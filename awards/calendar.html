@@ -118,33 +118,36 @@
   </style>
   <style>
     #zerith-awards-calendar{--zc-title:light-dark(#193458,#d6e7ff);--zc-heading:light-dark(#35679b,#a9cdf2);font-size:16px}
-    #zerith-awards-calendar .zc-header{padding:24px 26px 16px;gap:14px 24px}
-    #zerith-awards-calendar .zc-brand{font-size:clamp(22px,2.2vw,30px);font-weight:650;letter-spacing:-.6px;color:var(--zc-title)}
-    #zerith-awards-calendar .zc-toolbar{padding:0 26px 18px}
-    #zerith-awards-calendar .zc-control{min-height:36px;padding:5px 12px}
-    #zerith-awards-calendar .zc-legend{font-size:14px;gap:14px}
-    #zerith-awards-calendar .zc-swatch{height:9px;width:23px;border-radius:5px}
+    #zerith-awards-calendar .zc-header{padding:10px 18px 6px;gap:8px 18px}
+    #zerith-awards-calendar .zc-brand{font-size:22px;font-weight:650;letter-spacing:-.4px;color:var(--zc-title)}
+    #zerith-awards-calendar .zc-calendar-tab{font-size:12px;padding:3px 10px}
+    #zerith-awards-calendar .zc-toolbar{padding:0 18px 8px}
+    #zerith-awards-calendar .zc-control{min-height:28px;padding:2px 9px;font-size:12px}
+    #zerith-awards-calendar .zc-arrow{width:28px;font-size:12px;line-height:20px}
+    #zerith-awards-calendar .zc-year-label{font-size:12px}
+    #zerith-awards-calendar .zc-legend{font-size:12px;gap:10px}
+    #zerith-awards-calendar .zc-swatch{height:7px;width:18px;border-radius:4px}
     #zerith-awards-calendar .zc-months{display:none}
     #zerith-awards-calendar .zc-calendar-heading{display:none}
     #zerith-awards-calendar .zc-year-scroll{height:auto;max-height:none;overflow-x:auto;overflow-y:visible}
-    #zerith-awards-calendar .zc-year-grid{padding:0 24px 12px;min-width:1120px;--zc-month-label:64px}
-    #zerith-awards-calendar .zc-matrix-header{height:46px;position:relative}
-    #zerith-awards-calendar .zc-matrix-days{font-size:15px;font-weight:600}
-    #zerith-awards-calendar .zc-month-label{min-height:72px;font-size:18px;padding-left:10px;color:var(--zc-title)}
-    #zerith-awards-calendar .zc-month-lane{min-height:72px}
-    #zerith-awards-calendar .zc-month-row{border-color:light-dark(#eceef3,#363941)}
-    #zerith-awards-calendar .zc-event{height:24px;line-height:24px;border-radius:7px;font-size:13px;font-weight:500;padding:0 8px}
-    #zerith-awards-calendar .zc-event.zc-event-point{padding:0 2px;font-size:12px;text-align:center;text-overflow:clip}
+    #zerith-awards-calendar .zc-year-grid{padding:0 16px 6px;min-width:1120px;--zc-month-label:48px;--zc-month-height:clamp(42px,calc((100svh - 194px)/12),46px)}
+    #zerith-awards-calendar .zc-matrix-header{height:28px;position:relative}
+    #zerith-awards-calendar .zc-matrix-days{font-size:12px;font-weight:500}
+    #zerith-awards-calendar .zc-month-label{min-height:var(--zc-month-height);font-size:12px;padding-left:7px;color:var(--zc-title)}
+    #zerith-awards-calendar .zc-month-lane{min-height:var(--zc-month-height)}
+    #zerith-awards-calendar .zc-month-row{min-height:var(--zc-month-height);border-color:light-dark(#eceef3,#363941)}
+    #zerith-awards-calendar .zc-event{height:18px;line-height:18px;border-radius:4px;font-size:12px;font-weight:500;padding:0 5px}
+    #zerith-awards-calendar .zc-event.zc-event-point{padding:0 1px;font-size:12px;text-align:center;text-overflow:clip}
     #zerith-awards-calendar .zc-preview{position:fixed;z-index:50;width:320px;max-width:calc(100vw - 24px);background:var(--zc-bg);border:1px solid var(--zc-line);border-radius:10px;padding:12px 14px;box-shadow:0 8px 28px #19345820;pointer-events:none;color:var(--zc-title);font-size:14px;line-height:1.6}
     #zerith-awards-calendar .zc-preview p{font-size:12px;color:var(--zc-muted);margin-top:5px}
-    #zerith-awards-calendar .zc-event[data-reference="true"]{line-height:22px;background:var(--zc-submit);color:light-dark(#243b56,#e1eaff);border:1px dashed light-dark(#91a9c7,#9cb2cc)}
+    #zerith-awards-calendar .zc-event[data-reference="true"]{line-height:16px;background:var(--zc-submit);color:light-dark(#243b56,#e1eaff);border:1px dashed light-dark(#91a9c7,#9cb2cc)}
     #zerith-awards-calendar .zc-event.zc-review[data-reference="true"]{background:light-dark(#d9e9ff,#354f76)}
     #zerith-awards-calendar .zc-event.zc-award[data-reference="true"]{background:light-dark(#cbd9fb,#3b4c75)}
     #zerith-awards-calendar .zc-event[aria-pressed="true"]{outline:none;box-shadow:inset 0 0 0 2px light-dark(#215caa,#c6dcff)}
-    #zerith-awards-calendar .zc-more{right:4px;top:48px;height:20px;line-height:18px;border:0;background:var(--zc-bg);border-radius:5px;font-size:12px;padding:0 5px;box-shadow:0 0 0 1px var(--zc-line)}
+    #zerith-awards-calendar .zc-more{right:2px;top:auto;bottom:2px;height:15px;line-height:13px;border:0;background:var(--zc-bg);border-radius:4px;font-size:12px;padding:0 3px;box-shadow:0 0 0 1px var(--zc-line)}
     #zerith-awards-calendar .zc-month-agenda{padding:8px 8px 8px 20px}
-    #zerith-awards-calendar .zc-agenda-choice{font-size:14px;padding:4px 0}
-    #zerith-awards-calendar .zc-others{padding:10px 26px;max-height:260px}
+    #zerith-awards-calendar .zc-agenda-choice{font-size:12px;padding:4px 0}
+    #zerith-awards-calendar .zc-others{padding:5px 18px;max-height:260px;font-size:12px}
     #zerith-awards-calendar .zc-others .zc-categories{padding:10px 0 2px}
     #zerith-awards-calendar .zc-bottom{height:auto;max-height:none;overflow:visible;padding:30px 32px}
     #zerith-awards-calendar #zc-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px}
@@ -245,7 +248,7 @@
       for(let month=1;month<=12;month++){const row=make('section','zc-month-row');row.dataset.month=month;const label=make('button','zc-month-label',month+'月');label.type='button';label.addEventListener('click',()=>locateMonth(month));const lane=make('div','zc-month-lane'),cells=make('div','zc-month-cells');const monthStart=Date.UTC(state.year,month-1,1),days=new Date(Date.UTC(state.year,month,0)).getUTCDate(),monthEnd=Date.UTC(state.year,month-1,days);
         for(let day=1;day<=31;day++){const cell=make('div','zc-day'+(day>days?' zc-day-invalid':''));if(day<=days){cell.dataset.date=validDate(state.year,month,day);cell.setAttribute('aria-label',state.year+'年'+month+'月'+day+'日');}else{cell.setAttribute('aria-label',month+'月无'+day+'日');cell.dataset.invalid='true';}cells.append(cell);}lane.append(cells);
         const milestone=p=>(date(p.start)>=monthStart&&date(p.start)<=monthEnd)||(date(p.end)>=monthStart&&date(p.end)<=monthEnd);const entries=resources.events.filter(p=>date(p.start)<=monthEnd&&date(p.end)>=monthStart).sort((a,b)=>Number(a.reference)-Number(b.reference)||Number(milestone(b))-Number(milestone(a))||date(a.start)-date(b.start));const tracks=[[],[]],hidden=[];
-        for(const p of entries){const left=Math.max(0,Math.round((Math.max(date(p.start),monthStart)-monthStart)/dayMs)),right=Math.min(days-1,Math.round((Math.min(date(p.end),monthEnd)-monthStart)/dayMs));const track=tracks.findIndex(slots=>slots.every(s=>right<s.left||left>s.right));if(track<0){hidden.push(p);continue;}tracks[track].push({left,right});const button=make('button','zc-event zc-'+p.stage,eventLabel(p));button.type='button';button.dataset.reference=String(p.reference);button.dataset.phase=p.id;button.dataset.startDay=left+1;button.dataset.endDay=right+1;button.title=eventTitle(p);button.setAttribute('aria-label',eventTitle(p));button.style.left='calc('+left/31*100+'% + 1px)';button.style.width='calc('+(right-left+1)/31*100+'% - 2px)';button.style.top=(7+track*30)+'px';if(right-left<2){button.classList.add('zc-event-point');button.textContent=compactLabel(p);}bindChoice(button,p.award);bindPreview(button,p);lane.append(button);}
+        for(const p of entries){const left=Math.max(0,Math.round((Math.max(date(p.start),monthStart)-monthStart)/dayMs)),right=Math.min(days-1,Math.round((Math.min(date(p.end),monthEnd)-monthStart)/dayMs));const track=tracks.findIndex(slots=>slots.every(s=>right<s.left||left>s.right));if(track<0){hidden.push(p);continue;}tracks[track].push({left,right});const button=make('button','zc-event zc-'+p.stage,eventLabel(p));button.type='button';button.dataset.reference=String(p.reference);button.dataset.phase=p.id;button.dataset.startDay=left+1;button.dataset.endDay=right+1;button.title=eventTitle(p);button.setAttribute('aria-label',eventTitle(p));button.style.left='calc('+left/31*100+'% + 1px)';button.style.width='calc('+(right-left+1)/31*100+'% - 2px)';button.style.top=(2+track*20)+'px';if(right-left<2){button.classList.add('zc-event-point');button.textContent=compactLabel(p);}bindChoice(button,p.award);bindPreview(button,p);lane.append(button);}
         row.append(label,lane);
         const notes=resources.monthNotes.filter(p=>p.monthNumber===month);if(hidden.length||notes.length){const more=make('button','zc-more','＋'+(hidden.length+notes.length));more.type='button';more.setAttribute('aria-label',month+'月另有'+(hidden.length+notes.length)+'项日程');more.addEventListener('click',()=>{const prior=row.querySelector('.zc-month-agenda');if(prior){prior.remove();return;}const list=make('ul','zc-month-agenda');for(const p of hidden){const li=make('li'),button=make('button','zc-agenda-choice',eventLabel(p)+' · '+p.original);button.type='button';bindChoice(button,p.award);li.append(button);list.append(li);}for(const p of notes){const li=make('li'),button=make('button','zc-agenda-choice',byId.get(p.award).short+' · '+stages[p.stage]+'（仅列月份） · '+p.display);button.type='button';bindChoice(button,p.award);li.append(button);list.append(li);}row.append(list);markSelected();});lane.append(more);}grid.append(row);
       }
