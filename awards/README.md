@@ -2,7 +2,7 @@
 
 [打开交互日历](https://zoiewong-hub.github.io/robot/awards/) · [查看更新任务](https://github.com/zoiewong-hub/robot/actions/workflows/zerith-awards-update.yml)
 
-全年矩阵视图：横轴1—31日、纵轴1—12月，色条按实际日期排列，只保留必要的横向分隔线，无效日期置灰。悬停或点击日程查看逐项详情。
+全年矩阵视图：横轴1—31日、纵轴1—12月，色条按实际日期排列，只保留必要的横向分隔线，无效日期置灰。悬停日程预览，点击后自动平滑滚动到对应详情标题；键盘回车也可进入详情，系统启用减少动态效果时直接定位。重叠项目及全部奖项中的条目支持相同跳转。
 
 顶部支持两套独立日历：[创始人奖项](https://zoiewong-hub.github.io/robot/awards/?calendar=founder)包含27项申报候选及14条历史记录；[女性创始人奖项](https://zoiewong-hub.github.io/robot/awards/?calendar=women)包含46个女性专题及条件通用项目。两套日历独立显示条目、分类、日程及详情。条目收录不代表当前开放或所有个人条件已满足，也不表示已经穷尽全部奖项。
 
