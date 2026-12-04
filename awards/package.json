@@ -1,0 +1,1 @@
+{"name":"zerith-awards-calendar","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node test.mjs","dev":"node preview.mjs","start":"node server.mjs"}}

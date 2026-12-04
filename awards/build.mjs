@@ -1,0 +1,16 @@
+import fs from 'node:fs/promises';
+let seed=JSON.parse(await fs.readFile('seed.json','utf8'));
+let staticState=null;try{staticState=JSON.parse(await fs.readFile('calendar-state.json','utf8'));seed=staticState.data;}catch(e){if(e.code!=='ENOENT')throw e;}
+const fragment=(await fs.readFile('calendar.html','utf8')).replace('__CALENDAR_DATA__',JSON.stringify(seed).replaceAll('<','\\u003c')).replace('__SERVER_STATE__',JSON.stringify(staticState).replaceAll('<','\\u003c'));
+const shell=await fs.readFile('shell.html','utf8');
+const html=shell.replace('__CALENDAR_FRAGMENT__',fragment);
+let worker=await fs.readFile('worker.mjs','utf8');
+worker=worker.replace('__EMBEDDED_HTML__',JSON.stringify(html)).replace('__EMBEDDED_SEED__',JSON.stringify(seed));
+await fs.mkdir('dist/server',{recursive:true});await fs.mkdir('dist/.openai',{recursive:true});
+await fs.writeFile('dist/server/index.js',worker);
+await fs.copyFile('.openai/hosting.json','dist/.openai/hosting.json');
+await fs.mkdir('public',{recursive:true});
+await fs.writeFile('public/index.html',html);
+if(staticState)await fs.writeFile('public/calendar-state.json',JSON.stringify(staticState));
+await fs.writeFile('public/.nojekyll','');
+console.log(JSON.stringify({records:seed.awards.length,candidates:seed.awards.filter(a=>!a.history).length,bytes:Buffer.byteLength(worker)}));

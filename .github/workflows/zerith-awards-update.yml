@@ -1,0 +1,86 @@
+name: 零次方奖项日历定期更新
+
+on:
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'awards/**'
+      - '.github/workflows/zerith-awards-update.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: zerith-awards-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: 构建并检查日历
+        working-directory: awards
+        run: |
+          node build.mjs
+          node test.mjs
+      - name: 检查官方来源
+        working-directory: awards
+        run: node scripts/refresh-sources.mjs
+      - name: 保存资料与新版网页
+        if: always()
+        run: |
+          cd awards
+          node build.mjs
+          cp public/index.html index.html
+          cd ..
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add awards/index.html
+          if [ -f awards/calendar-state.json ]; then git add awards/calendar-state.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m '更新零次方奖项官方来源与日历'
+            git pull --rebase origin main
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zerith-awards-calendar
+          path: awards/public/
+          retention-days: 30
+
+  publish:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+      - name: 发布完整站点并保留原有页面
+        id: deployment
+        uses: actions/deploy-pages@v4
