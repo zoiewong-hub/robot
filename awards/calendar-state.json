@@ -1,7 +1,7 @@
 {
-  "revision": 19,
+  "revision": 28,
   "updatedAt": "2026-12-04T03:00:00Z",
-  "lastScanAt": "2026-12-04T04:34:56.908Z",
+  "lastScanAt": "2026-12-04T05:55:32.844Z",
   "lastResearchAt": null,
   "data": {
     "asOf": "2026-12-03",
@@ -36,8 +36,7 @@
         "catalogueCategory": "人工智能与机器人行业类",
         "reference": {},
         "overview": [
-          "C114通信网发起的AI与信息通信行业年度评选。",
-          "当届领域明确包含具身智能，并设置年度创新人物奖。"
+          "C114通信网面向人工智能与信息通信领域开展的年度评选，人物奖关注技术创新、AI融合、产业影响和商业落地。具身智能属于其覆盖方向，适合以创始人的技术贡献及实际应用案例参评，主要价值是相关行业媒体展示与案例传播。"
         ],
         "selectionFacts": [
           "评审维度：技术先进性、AI融合度、产业影响力、商业落地性。",
@@ -87,8 +86,7 @@
         "catalogueCategory": "人工智能与机器人行业类",
         "reference": {},
         "overview": [
-          "恰佩克奖委员会主办，2014年创办。",
-          "覆盖机器人个人、品牌、产品和应用场景等类别。"
+          "恰佩克奖创办于2014年，围绕机器人产业设置个人、品牌、产品和应用场景等类别，个人奖包括年度新锐企业家等称号。其价值主要体现在机器人行业内的成果展示、同行交流和产业传播，评估投入时应同时考虑申报费用、参会安排与具体类别的评审要求。"
         ],
         "selectionFacts": [
           "第十三届个人奖包含年度新锐企业家等8类称号。",
@@ -134,8 +132,7 @@
           "summary": "2026年度人物评选，页面未列截止日"
         },
         "overview": [
-          "国际科创节“科创之光”商业科技评选。",
-          "设人物、企业、产品或案例奖，人物类别包含AI先锋人物。"
+          "“科创之光”是国际科创节体系中的商业科技评选，AI先锋人物类别关注创新实践及产业推动作用。适合通过产品应用、技术成果和个人贡献建立人物案例，主要价值为活动展示与媒体传播，具体权益应结合当届规则及会务安排判断。"
         ],
         "selectionFacts": [
           "按创新力、影响力、推动力、社会责任、前瞻性等指标评选。",
@@ -184,8 +181,7 @@
           "summary": "往届：2026.04.10颁奖（2025年度）"
         },
         "overview": [
-          "OFweek维科网主办的中国机器人行业年度评选。",
-          "年度风云人物为个人类荣誉。"
+          "维科杯是OFweek维科网组织的机器人行业年度评选，年度风云人物为其中的个人荣誉，关注机器人领域从业者的创新及产业贡献。其受众与机器人产业较为直接，价值主要在于行业媒体曝光和创始人案例展示，适合结合产品、客户应用和商业化成果准备材料。"
         ],
         "selectionFacts": [
           "安诺机器人官方记载，创始人黄煌于2026年4月10日获得2025年度风云人物奖。",
@@ -235,8 +231,7 @@
           "summary": "往届：2026.11.02—11.23征集"
         },
         "overview": [
-          "立德机器人平台、机器人大讲堂组织的机器人行业评选项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "LeadeRobot具身智能行业影响力人物由立德机器人平台、机器人大讲堂相关渠道组织，面向具身智能领域的产业人物。与创始人的技术研发、产品实践和行业贡献具有较直接关联，主要价值为具身智能垂直圈层的成果展示与行业传播。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -281,8 +276,7 @@
           "summary": "往届：2026.03.01—11.30征集"
         },
         "overview": [
-          "创业黑马发起的“人工智能＋”年度榜单。",
-          "个人赛道含AI创业家，企业、产品和机构另有类别。"
+          "创业黑马“人工智能＋”年度榜单设AI创业家等人物类别，关注技术突破及商业化落地，覆盖具身智能等方向。适合以创始人的创业实践、产品进展和真实应用案例参评，主要价值是创业与AI产业受众中的人物传播和项目展示。"
         ],
         "selectionFacts": [
           "AI创业家强调技术突破与商业化，明确涵盖具身智能。",
@@ -330,8 +324,7 @@
           "summary": "往届：2026.10.30—11.25征集"
         },
         "overview": [
-          "网易科技组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "网易科技未来大奖中的年度AI新锐人物面向人工智能领域的青年科研、创业及技术实践者，关注当年度具有辨识度的个人成果。其价值主要为科技媒体报道和创新案例传播，适合以具身智能的产品迭代、场景应用及创始人贡献形成完整申报叙事。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -378,8 +371,7 @@
           "summary": "往届：年末颁奖"
         },
         "overview": [
-          "深圳市机器人协会组织的机器人行业评选项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "深圳市机器人协会相关年度评选面向机器人产业从业者，机器人产业新生代领袖奖关注新生代产业人物。本条的价值主要在深圳机器人行业的同行认可、成果展示和协会活动交流，适合结合本地业务及产业贡献判断参与价值。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -419,8 +411,7 @@
         "catalogueCategory": "创业与商业人物类",
         "reference": {},
         "overview": [
-          "福布斯中国、品牌发展中心BDC组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "福布斯中国与品牌发展中心BDC合作开展的大湾区人物评选，关注湾区经营活动、产业贡献和个人实践。主要价值是区域商业传播与创始人展示，参与时应结合合作评选的具体规则、经营年限要求及收费权益进行判断。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -463,8 +454,7 @@
           "summary": "往届：2026.04.08启动"
         },
         "overview": [
-          "36氪组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "36 Under 36是36氪面向青年创业与商业人才开展的人物评选，强调创新实践和企业成长。对科技创始人的价值主要在于创投及商业媒体受众中的人物展示，适合以个人创业经历、业务进展和可核验的产业化成果组织材料。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -507,8 +497,7 @@
           "summary": "往届：2026.04.28发布2025届榜单"
         },
         "overview": [
-          "胡润研究院组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "胡润U30中国创业先锋是胡润研究院围绕青年创业核心人物编制的榜单，结合创始人角色、企业成长和价值等维度开展遴选。其价值主要在青年创业者及商业受众中的品牌展示，年龄、企业价值和个人业绩需分别对应当届方法。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -552,8 +541,7 @@
           "summary": "往届：2026年5月启动，11月30日截止"
         },
         "overview": [
-          "福布斯中国、锐攀巅峰组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "福布斯中国新兴产业先锋人物由福布斯中国及合作方组织，围绕新兴产业中的创业与经营实践选取人物案例。适合以技术产业化、企业成长及行业应用形成个人叙事，主要价值为商业媒体展示，实际投入应结合合作属性、评选规则和收费信息评估。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -596,8 +584,7 @@
           "summary": "往届：2026.09.01—11.25征集"
         },
         "overview": [
-          "全球青年创新大会、创新观察网等组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "金领奖年度杰出青年创新领袖依托全球青年创新大会等平台开展，关注青年企业经营者的创新实践与成长表现。其价值主要为大会人物展示及综合创业传播，申报、评审与会务或品牌服务的费用应按各自规则分别判断。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -641,8 +628,7 @@
           "summary": "全年推荐池；往届年度节点2026.07.02"
         },
         "overview": [
-          "财富中文版组织的创业与商业人物项目。",
-          "参评对象为个人／竞争性榜单，具体类别及方式见下方原始规则。"
+          "《财富》中文版面向40岁以下商业人才开展的年度人物评选，包括“中国40位40岁以下商界精英”与“中国40岁以下最具潜力商界精英”两部分，关注经营表现、创新能力及发展潜力。入选的主要价值是综合财经媒体中的创始人品牌展示与商业影响力传播，适合以可验证的企业成长和个人贡献参评。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -686,8 +672,7 @@
           "summary": "往届：2026年春季评选"
         },
         "overview": [
-          "科创榜基金会、湾区科创节组委会等组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "粤港澳大湾区科创企业家TOP100中的新锐科创企业家类别，面向湾区科技创新及产业实践人物。其价值主要在区域科创圈层的案例展示和人物传播，适合结合湾区运营、技术转化与业务成长材料评估申报。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -732,8 +717,7 @@
           "summary": "全年接受参评意向登记"
         },
         "overview": [
-          "Acquisition International商业媒体运营的人物荣誉。",
-          "接受全球企业创始人、经营管理者的参评意向登记。"
+          "Business Leader Awards由商业媒体Acquisition International运营，接受全球企业经营者的参评意向，由主办方开展研究遴选。主要权益包括获奖名录展示，证书、奖杯及宣传服务另有安排，价值应结合目标受众和实际宣传需求判断。"
         ],
         "selectionFacts": [
           "由主办方内部研究遴选，无公众投票。",
@@ -780,8 +764,7 @@
           "summary": "往届：2026.03.28—07.31征集"
         },
         "overview": [
-          "中关村U30于2015年发起，面向青年创业者。",
-          "2026年主办单位包括中国科协科学技术传播中心等。"
+          "中关村U30于2015年发起，面向青年创业者，通过机构及专家评审遴选年度优胜者。其价值包括青年创业成果展示及创新创业交流机会，适合以技术、团队、商业模式和产业化进展形成项目材料，年龄及企业成立年限按当届规则审核。"
         ],
         "selectionFacts": [
           "2026年计划评选30位年度优胜者。",
@@ -825,8 +808,7 @@
           "summary": "往届资料未载具体日期"
         },
         "overview": [
-          "中国发明协会组织的创业与商业人物项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "发明创业奖人物奖由中国发明协会组织，关注个人技术发明及成果产业化贡献。适合以本人专利、原创技术和转化实绩建立证据链，主要价值为发明创新与成果转化方面的专业成果展示，申报需对应具体推荐渠道和奖项条件。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -873,8 +855,7 @@
           "summary": "往届资料未载中国区具体日期"
         },
         "overview": [
-          "麻省理工科技评论、DeepTech中国团队组织的青年科技榜单项目。",
-          "参评对象为个人／竞争性技术榜单，具体类别及方式见下方原始规则。"
+          "“35岁以下科技创新35人”中国区是《麻省理工科技评论》青年技术创新人物评选的区域项目，由中国团队独立组织征集与评审。重点在个人创新成果及其应用影响，价值主要为技术创新传播和青年科研创业者的专业展示。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -918,8 +899,7 @@
         "catalogueCategory": "青年科技与设计类",
         "reference": {},
         "overview": [
-          "MIT Technology Review的全球青年技术创新人物榜。",
-          "与中国区、亚太区分别组织，提名不要求先入选地区榜。"
+          "MIT Technology Review Innovators Under 35全球榜面向青年技术创新人才，每届遴选35位创新者，强调个人技术贡献及影响。其价值在于面向国际科技受众展示创新成果，材料准备需要清楚说明原创突破、应用意义和本人承担的工作。"
         ],
         "selectionFacts": [
           "全球最终评出35位创新者。",
@@ -963,8 +943,7 @@
           "summary": "往届资料未载具体日期"
         },
         "overview": [
-          "MIT Technology Review亚太区评选团队组织的青年科技榜单项目。",
-          "参评对象为个人，具体类别及方式见下方原始规则。"
+          "“35岁以下科技创新35人”亚太区是面向区域青年科技人才的创新人物评选，独立执行地域、年龄和材料规则。主要价值为亚太科技创新圈层中的人物及成果展示，适合以个人技术突破和实际影响形成英文材料。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -1009,8 +988,7 @@
         "catalogueCategory": "青年科技与设计类",
         "reference": {},
         "overview": [
-          "iF Design面向学生与近年毕业生的设计概念赛事。",
-          "可个人或最多4人组队，申报的是原创设计项目。"
+          "iF DESIGN STUDENT AWARD面向设计相关学生及近年毕业生征集原创设计概念，可由个人或小型团队参与。其价值包括设计作品展示、获奖证书及优秀项目奖金机会，适合具有清晰设计问题、创新方案和社会应用意义的机器人概念项目。"
         ],
         "selectionFacts": [
           "2027届有线上评审及终评两个阶段。",
@@ -1053,8 +1031,7 @@
           "summary": "往届资料未载中国区具体日期"
         },
         "overview": [
-          "Entrepreneurs’ Organization组织的全球学生企业家赛事。",
-          "兼具学生创业比赛与创业者社群交流属性。"
+          "GSEA全球学生企业家奖由Entrepreneurs’ Organization组织，将在校创业者的企业实践与赛事交流结合。其价值主要是创业经验展示及学生创业者之间的交流，申请需要同时符合学籍、年龄和企业实际运营等条件。"
         ],
         "selectionFacts": [
           "须先通过所属地区赛季及资格规则。",
@@ -1100,8 +1077,7 @@
           "summary": "往届：2026.06.14截止，09.19决赛"
         },
         "overview": [
-          "清华深圳国际研究生院、清华经管学院组织的清华项目赛事项目。",
-          "参评对象为团队／项目，具体类别及方式见下方原始规则。"
+          "清华“科创杯”创业大赛由清华深圳国际研究生院与清华经管学院相关平台组织，面向科技创业项目，设置不同发展阶段的参赛组别。主要价值为项目评审、路演展示与科技创业交流，适合以具身智能技术转化和应用成果组织参赛材料。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -1146,8 +1122,7 @@
           "summary": "往届：2026.05.16决赛"
         },
         "overview": [
-          "清华大学、清华x-lab等组织的清华项目赛事项目。",
-          "参评对象为团队／项目，具体类别及方式见下方原始规则。"
+          "清华大学“校长杯”创新挑战赛依托清华创新创业教育与实践体系开展，面向符合当届条件的师生及校友项目。其价值主要在校园创新创业生态中的项目验证、评审展示与交流，适合科研成果转化和早期创业团队参与。"
         ],
         "selectionFacts": [
           "现有公开材料未列完整的申请人数与获奖人数。",
@@ -1193,8 +1168,7 @@
         "catalogueCategory": "企业与技术项目类",
         "reference": {},
         "overview": [
-          "科创榜生态联盟、湾区科创节组委会组织的湾区企业评选。",
-          "本清单合并列示人工智能应用企业百强、科创新锐企业百强。"
+          "粤港澳大湾区科创百强评选面向湾区企业，本条合并列示人工智能应用企业百强与科创新锐企业百强等可选方向。评选关注企业创新和应用实绩，主要价值为区域案例展示及企业传播，获奖权益包括官方列明的电子荣誉证书等内容。"
         ],
         "selectionFacts": [
           "企业可兼报AI应用榜与科创新锐榜，最多入榜2项。",
@@ -1236,8 +1210,7 @@
         "catalogueCategory": "企业与技术项目类",
         "reference": {},
         "overview": [
-          "Sofoly Cultural Limited运营的国际AI项目评选。",
-          "全球个人、团队及企业可提交AI作品。"
+          "International AI Awards由Sofoly Cultural Limited运营，接受全球个人、团队及企业提交AI项目，并按评分设置不同奖级。主要权益为电子证书、徽章和官网作品展示，适合作为项目展示的补充，其行业传播价值应结合评审机制及使用场景判断。"
         ],
         "selectionFacts": [
           "官方按百分制评分：90—100分金奖、80—89分银奖、70—79分铜奖。",
@@ -1278,8 +1251,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为闵宇恒个人荣誉。",
-          "资料来自官方榜单。"
+          "福布斯中国30 Under 30围绕青年人才的创业、技术和行业实践开展人物遴选，价值主要为青年创始人的商业媒体展示。本条保存闵宇恒的2025年度个人荣誉记录，可用于对应年份的履历引用及人物介绍，具体范围以官方榜单为依据。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1319,8 +1291,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为闵宇恒、程颐共同入选。",
-          "资料来自官方入选档案。"
+          "福布斯亚洲30 Under 30面向亚太地区青年创新及商业人才，具有跨区域人物展示属性。本条依据官方档案保存闵宇恒、程颐的2026年度共同入选记录，主要用于国际传播及创始人履历展示，引用时保留共同入选与年度信息。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1360,8 +1331,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为零次方企业荣誉。",
-          "资料来自投资方获奖信息。"
+          "VENTURE50新芽50强由清科、投资界相关平台围绕早期企业成长开展遴选，主要面向创业与投资受众。本条保存零次方的2025年度企业荣誉记录，价值在于企业成长案例和资本市场传播，引用主体为企业。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1401,8 +1371,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为Zerith-H1产品荣誉。",
-          "资料来自主办方评选结果。"
+          "福布斯中国人机共生科技智能先锋评选中的家庭服务卓越奖关注相关产品及应用实践。本条按主办方结果保存Zerith-H1的产品荣誉，主要用于对应产品的案例介绍和传播，引用时应保留评选名称、类别及年度。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1442,8 +1411,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为零次方企业荣誉。",
-          "资料来自企业名单。"
+          "GEI中国科创未来之星企业由长城战略咨询相关研究体系开展企业识别与展示，关注科创企业的发展潜力。本条保存零次方的2025年度企业记录，主要用于科创成长案例与产业传播，具体身份及年度以所附名单为准。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1483,8 +1451,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为零次方产品荣誉线索。",
-          "资料来自新华财经报道。"
+          "现有公开报道提及零次方的Better Design Award产品设计相关荣誉，价值主要在产品设计成果展示。本条作为历史荣誉线索保存，现有资料尚未完整列出届次、级别及颁奖主体，引用范围应与原证书及官方名单对应。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1528,8 +1495,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为闵宇恒个人入选线索。",
-          "资料来自主办方账号结果发布。"
+          "创业邦35岁以下创业先锋围绕青年创业者的创新实践和企业成长开展人物评选，主要面向创业及创投受众。本条保存闵宇恒的2026年度入选线索，价值在青年创始人案例展示，具体引用以原始发布及名单归属为依据。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1569,8 +1535,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为零次方企业荣誉线索。",
-          "资料来自中安社区公开报道。"
+          "本条保存公开报道中“中国具身智能领军企业TOP50”的企业荣誉线索，可作为查找零次方行业展示记录的入口。现有资料未完整列出主办方和具体届次，其传播价值及正式引用范围需结合所附报道与原始名单理解。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1610,8 +1575,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为零次方企业荣誉线索。",
-          "资料来自相近榜单的主办方报道。"
+          "本条保存“最具价值成长企业TOP100”的企业荣誉线索，用于追溯零次方的成长类榜单记录。现有资料未完整对应主办方与届次，所附相近榜单报道提供查阅入口，正式引用应与具体企业名单和完整奖项名称对应。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1651,8 +1615,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为零次方产业化项目线索。",
-          "资料来自赛事名单转载。"
+          "合肥科创杯创新创业大赛面向创新创业项目，具有地方项目展示和产业交流属性。本条保存零次方产业化项目的一等奖相关历史线索，主要用于追溯参赛及成果记录，引用时保留具体届次、项目和获奖主体。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1692,8 +1655,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为团队历史线索。",
-          "资料来自清深院团队发言稿。"
+          "ICRA相关机器人操作挑战赛通过具体任务检验机器人操作与系统能力，主要价值在技术验证和学术交流。本条保存团队手内操作或抓取操作竞赛线索，具体赛道、名次及参赛成员按正式赛事材料引用。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1728,8 +1690,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为团队历史线索。",
-          "资料来自用户提供的历史材料。"
+          "人形机器人创新挑战赛围绕机器人系统及任务能力开展竞赛，主要价值为技术实测和团队成果展示。本条依据用户提供的历史材料保存团队竞赛线索，具体届次、赛道、名次和获奖主体仍以对应赛事文件为引用范围。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1764,8 +1725,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为团队历史线索。",
-          "资料来自用户提供的历史材料。"
+          "ICRA相关足式机器人挑战赛关注腿足运动及任务执行等能力，价值主要在技术实测和机器人研究交流。本条保存团队历史竞赛线索，引用时需对应具体届次、赛道及成员信息，保留原始材料的证明范围。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -1800,8 +1760,7 @@
         "catalogueCategory": "历史荣誉与竞赛记录",
         "reference": {},
         "overview": [
-          "历史荣誉或竞赛记录，归属为团队历史线索。",
-          "资料来自用户提供的历史材料。"
+          "机器人论文奖入围记录用于展示相关研究在会议评审环节获得的关注，价值主要在学术成果与团队研究能力介绍。本条保存历史入围线索，引用以论文名称、作者、会议、年份及正式入围类别为范围。"
         ],
         "selectionFacts": [
           "该条用于历史记录，不计入新的申报候选。",
@@ -2850,19 +2809,23 @@
   },
   "sourceStates": {
     "https://www.c114.com.cn/website/award2026/": {
-      "checkedAt": "2026-12-04T04:33:59.437Z",
-      "status": "error",
-      "error": "robots.txt 访问失败",
+      "checkedAt": "2026-12-04T05:54:36.095Z",
+      "status": "read",
+      "error": null,
       "awards": [
         "c114"
-      ]
+      ],
+      "hash": "38f94790045991c3f950577505a19e3beb10677b5bb0083909fa7b8fa11e646c",
+      "finalUrl": "https://www.c114.com.cn/website/award2026/",
+      "etag": null,
+      "lastModified": null
     },
     "https://capek.cn/": {
       "hash": "c70cd90913d446b3745f7a3002829b940731c75ebcc566cebc181cf79171b4ec",
       "finalUrl": "https://capek.cn/",
       "etag": "W/\"6b10cfb7-17662\"",
       "lastModified": "Thu, 03 Dec 2026 02:11:03 GMT",
-      "checkedAt": "2026-12-04T04:34:01.221Z",
+      "checkedAt": "2026-12-04T05:54:38.205Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -2871,7 +2834,7 @@
       "unchanged": true
     },
     "https://www.kejidaily.com/subject": {
-      "checkedAt": "2026-12-04T04:34:04.855Z",
+      "checkedAt": "2026-12-04T05:54:41.299Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -2883,7 +2846,7 @@
       "finalUrl": "https://robot.ofweek.com/2026-03/ART-8321203-8120-30683361.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:06.271Z",
+      "checkedAt": "2026-12-04T05:54:43.490Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -2891,7 +2854,7 @@
       ]
     },
     "https://www.robotanno.com/gongsixinwen/another-prestigious-honor-huang-huang-founder-of-anno-robotics-wins-the-2025-china-robotics-industry-person-of-the-year-award.html": {
-      "checkedAt": "2026-12-04T04:34:09.528Z",
+      "checkedAt": "2026-12-04T05:54:48.724Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -2903,7 +2866,7 @@
       "finalUrl": "https://leaderobot.com/news/10690",
       "etag": "\"jchlpet80memh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:11.032Z",
+      "checkedAt": "2026-12-04T05:54:50.685Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -2915,7 +2878,7 @@
       "finalUrl": "https://leaderobot.com/news/10641",
       "etag": "\"ei467x5dfqemh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:11.209Z",
+      "checkedAt": "2026-12-04T05:54:50.902Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -2927,7 +2890,7 @@
       "finalUrl": "https://www.iheima.com/article-402954.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:17.709Z",
+      "checkedAt": "2026-12-04T05:54:57.402Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -2935,11 +2898,11 @@
       ]
     },
     "https://m.163.com/dy/article/LANN2GCN00098IEO.html": {
-      "hash": "65c7db7191e3c49d0dfebacb34595712ad8f2f7dd2674bb02c5d57be30144b94",
+      "hash": "363094919b020a676e8dac60db2444539247852d96194be3ed2c4ff3d6e08435",
       "finalUrl": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:18.916Z",
+      "checkedAt": "2026-12-04T05:54:59.100Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -2947,11 +2910,11 @@
       ]
     },
     "https://www.ai-club.cn/news-article/52030": {
-      "hash": "96b4f03c20c83f11f241cb900cc4384796218dba896145aeb59ba4bbcdf5031e",
+      "hash": "7fa49b032bafb1de68b4a9e17b2d81699f6a4e36a83194251065898ab4463a72",
       "finalUrl": "https://www.ai-club.cn/news-article/52030",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:20.651Z",
+      "checkedAt": "2026-12-04T05:55:00.918Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -2959,7 +2922,7 @@
       ]
     },
     "https://szrobotics.cn/": {
-      "checkedAt": "2026-12-04T04:34:21.611Z",
+      "checkedAt": "2026-12-04T05:55:01.881Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -2967,7 +2930,7 @@
       ]
     },
     "https://www.baoanone.com/content212728.html": {
-      "checkedAt": "2026-12-04T04:34:21.943Z",
+      "checkedAt": "2026-12-04T05:55:02.146Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -2975,12 +2938,12 @@
       ]
     },
     "https://www.forbeschina.com/leadership/72197": {
-      "hash": "5e606e5f956bf4d84fc982cd8a0caa8dba6d6e8dab20a221bcc6fa2fc15236c7",
+      "hash": "64dfb81efb1c086b8d3d4f4ddaac04069af198153d02dfa0ecaaec63a690f317",
       "finalUrl": "https://www.forbeschina.com/leadership/72197",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:24.172Z",
-      "status": "read",
+      "checkedAt": "2026-12-04T05:55:05.077Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "forbesgba"
@@ -2991,7 +2954,7 @@
       "finalUrl": "https://www.36kr.com/p/3757769438609920",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:26.018Z",
+      "checkedAt": "2026-12-04T05:55:06.989Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -3003,27 +2966,27 @@
       "finalUrl": "https://www.hurun.net/zh-CN/Info/Detail?num=DNC16FWW1484",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:32.519Z",
-      "status": "error",
-      "error": "robots.txt 访问失败",
+      "checkedAt": "2026-12-04T05:55:10.334Z",
+      "status": "read",
+      "error": null,
       "awards": [
         "hurun"
       ]
     },
     "https://www.forbeschina.com/activity/news/72215": {
-      "hash": "36b05f072c4f107f243e118e9ff410f8b22011233e2664568d2437e67e10e4ee",
+      "hash": "ba650a1aca1f3142c9d41f1cc1ef006ab548c38e6f54178a4c8be3698ba121d6",
       "finalUrl": "https://www.forbeschina.com/activity/news/72215",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:33.600Z",
-      "status": "read",
+      "checkedAt": "2026-12-04T05:55:11.548Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "forbesnew"
       ]
     },
     "https://www.gyic360.com/?show=180": {
-      "checkedAt": "2026-12-04T04:34:34.640Z",
+      "checkedAt": "2026-12-04T05:55:13.486Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -3035,7 +2998,7 @@
       "finalUrl": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm",
       "etag": "W/\"6a293722-71d0\"",
       "lastModified": "Wed, 10 Jun 2026 10:06:26 GMT",
-      "checkedAt": "2026-12-04T04:34:36.005Z",
+      "checkedAt": "2026-12-04T05:55:14.831Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -3044,19 +3007,19 @@
       "unchanged": true
     },
     "https://www.sieia.cn/index/index/activity_details.html?id=80": {
-      "checkedAt": "2026-12-04T04:34:39.223Z",
-      "status": "read",
+      "checkedAt": "2026-12-04T05:55:17.192Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "gbaentrepreneur"
       ],
-      "hash": "d23aa15598f6de5917580d5eda2af854e3bab78cdae3fb1a30e0d26910283caf",
+      "hash": "154e9cbeb2d49630839bc56ade871dc5fa66ad195931187d7eb3c91816e72af6",
       "finalUrl": "https://www.sieia.cn/index/index/activity_details.html?id=80",
       "etag": null,
       "lastModified": null
     },
     "https://www.acquisition-international.com/awards/business-leader-awards/": {
-      "checkedAt": "2026-12-04T04:34:39.979Z",
+      "checkedAt": "2026-12-04T05:55:17.391Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -3068,7 +3031,7 @@
       "finalUrl": "https://u30.chuangqingchun.net/d109/about",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:41.719Z",
+      "checkedAt": "2026-12-04T05:55:19.145Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -3076,7 +3039,7 @@
       ]
     },
     "https://www.cainet.org.cn/fmcyj/index.html": {
-      "checkedAt": "2026-12-04T04:34:43.590Z",
+      "checkedAt": "2026-12-04T05:55:20.897Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -3088,7 +3051,7 @@
       "finalUrl": "https://tr35.mittrchina.com/",
       "etag": "W/\"6a632a72-ae2\"",
       "lastModified": "Fri, 24 Jul 2026 09:03:46 GMT",
-      "checkedAt": "2026-12-04T04:34:44.450Z",
+      "checkedAt": "2026-12-04T05:55:22.086Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -3097,7 +3060,7 @@
       "unchanged": true
     },
     "https://www.innovatorsunder35.com/regions/china/": {
-      "checkedAt": "2026-12-04T04:34:44.581Z",
+      "checkedAt": "2026-12-04T05:55:22.528Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -3109,7 +3072,7 @@
       "finalUrl": "https://35innovators.secure-platform.com/a",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:44.661Z",
+      "checkedAt": "2026-12-04T05:55:22.634Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -3121,7 +3084,7 @@
       "finalUrl": "https://35innovators.secure-platform.com/a/page/faq",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:44.661Z",
+      "checkedAt": "2026-12-04T05:55:22.634Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -3133,7 +3096,7 @@
       "finalUrl": "https://tr35.mittrasia.com/",
       "etag": "W/\"6ace076c-c97\"",
       "lastModified": "Tue, 13 Oct 2026 10:26:52 GMT",
-      "checkedAt": "2026-12-04T04:34:45.518Z",
+      "checkedAt": "2026-12-04T05:55:23.930Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -3142,7 +3105,7 @@
       "unchanged": true
     },
     "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf": {
-      "checkedAt": "2026-12-04T04:34:45.652Z",
+      "checkedAt": "2026-12-04T05:55:24.021Z",
       "status": "error",
       "error": "该来源为附件；通过定期研究任务读取原文件",
       "awards": [
@@ -3154,7 +3117,7 @@
       "finalUrl": "https://eonetwork.org/gsea/faqs",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:45.933Z",
+      "checkedAt": "2026-12-04T05:55:24.471Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -3166,7 +3129,7 @@
       "finalUrl": "https://mba.sem.tsinghua.edu.cn/kcbs/index.html",
       "etag": "W/\"23eb8-65c9ae09760c0-gzip\"",
       "lastModified": "Tue, 29 Sep 2026 08:22:03 GMT",
-      "checkedAt": "2026-12-04T04:34:47.523Z",
+      "checkedAt": "2026-12-04T05:55:26.552Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -3178,7 +3141,7 @@
       "finalUrl": "https://www.tsinghua.edu.cn/info/1177/126260.htm",
       "etag": null,
       "lastModified": "Fri, 04 Dec 2026 03:16:44 GMT",
-      "checkedAt": "2026-12-04T04:34:49.003Z",
+      "checkedAt": "2026-12-04T05:55:28.291Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -3187,11 +3150,11 @@
       "unchanged": true
     },
     "https://www.sieia.org/index.php/index/index/activity_details.html?id=90": {
-      "hash": "d9353926e2b5937a0fef910ff4d89b6fe30216e5106aaa01fae51ab44e20462f",
+      "hash": "5b17faf44a3bb9f75ac222c1bc76bc5f6f0f66f23250a2fec6595fef65403c89",
       "finalUrl": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:56.739Z",
+      "checkedAt": "2026-12-04T05:55:32.578Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -3203,7 +3166,7 @@
       "finalUrl": "https://www.inaiawards.com/",
       "etag": "W/\"ba0d3f6ec40b2bcde9dc267de0b2bd72\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T04:34:56.908Z",
+      "checkedAt": "2026-12-04T05:55:32.844Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -3213,6 +3176,76 @@
     }
   },
   "changes": [
+    {
+      "id": "f8dac313-a3eb-4c5a-acf9-23f8e125ae82",
+      "at": "2026-12-04T05:55:32.578Z",
+      "url": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90",
+      "awards": [
+        "gbai"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "b21b4e71-5894-4108-8414-2492a76e3ca6",
+      "at": "2026-12-04T05:55:17.192Z",
+      "url": "https://www.sieia.cn/index/index/activity_details.html?id=80",
+      "awards": [
+        "gbaentrepreneur"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "3923f56c-c4a3-4710-90b3-885ab08a1573",
+      "at": "2026-12-04T05:55:11.549Z",
+      "url": "https://www.forbeschina.com/activity/news/72215",
+      "awards": [
+        "forbesnew"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "e939987d-bedf-489e-9c69-b03176a735a2",
+      "at": "2026-12-04T05:55:05.077Z",
+      "url": "https://www.forbeschina.com/leadership/72197",
+      "awards": [
+        "forbesgba"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "bb920d0f-7336-4bc5-a9a1-df0194f2da00",
+      "at": "2026-12-04T05:55:00.918Z",
+      "url": "https://www.ai-club.cn/news-article/52030",
+      "awards": [
+        "netease"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "780920fe-1230-4a2d-8fbf-980ebcaf8a2a",
+      "at": "2026-12-04T05:54:59.100Z",
+      "url": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
+      "awards": [
+        "netease"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "af2dd130-f96c-4c6e-b394-bdb26ccb1385",
+      "at": "2026-12-04T05:54:36.096Z",
+      "url": "https://www.c114.com.cn/website/award2026/",
+      "awards": [
+        "c114"
+      ],
+      "kind": "首次读取",
+      "status": "线索"
+    },
     {
       "id": "34262e73-3256-4abc-b78a-a51492421fda",
       "at": "2026-12-04T04:34:56.739Z",
@@ -3476,6 +3509,78 @@
   ],
   "runs": [
     {
+      "at": "2026-12-04T05:55:32.844Z",
+      "kind": "source-scan",
+      "offset": 32,
+      "checked": 1,
+      "read": 1,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-04T05:55:32.578Z",
+      "kind": "source-scan",
+      "offset": 28,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-04T05:55:24.021Z",
+      "kind": "source-scan",
+      "offset": 24,
+      "checked": 4,
+      "read": 1,
+      "errors": 3
+    },
+    {
+      "at": "2026-12-04T05:55:22.529Z",
+      "kind": "source-scan",
+      "offset": 20,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-04T05:55:17.391Z",
+      "kind": "source-scan",
+      "offset": 16,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-04T05:55:11.549Z",
+      "kind": "source-scan",
+      "offset": 12,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-04T05:55:02.146Z",
+      "kind": "source-scan",
+      "offset": 8,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-04T05:54:57.402Z",
+      "kind": "source-scan",
+      "offset": 4,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-04T05:54:43.490Z",
+      "kind": "source-scan",
+      "offset": 0,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
       "at": "2026-12-04T04:34:56.908Z",
       "kind": "source-scan",
       "offset": 32,
@@ -3621,5 +3726,5 @@
     }
   ],
   "audit": [],
-  "sourceCheckedAt": "2026-12-04T04:34:56.909Z"
+  "sourceCheckedAt": "2026-12-04T05:55:32.845Z"
 }
