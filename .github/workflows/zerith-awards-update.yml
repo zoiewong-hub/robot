@@ -81,6 +81,10 @@ jobs:
           source: ./
           destination: ./_site
       - uses: actions/upload-pages-artifact@v3
+        with:
+          name: awards-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: 发布完整站点并保留原有页面
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: awards-pages-${{ github.run_id }}-${{ github.run_attempt }}
