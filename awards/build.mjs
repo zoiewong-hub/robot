@@ -5,11 +5,11 @@ let seed=JSON.parse(await fs.readFile('seed.json','utf8'));
 let staticState=null;try{staticState=JSON.parse(await fs.readFile('calendar-state.json','utf8'));seed=staticState.data;}catch(e){if(e.code!=='ENOENT')throw e;}
 enrichIntroductions(seed);
 seed.femaleCalendar=createWomenCalendar(seed);
-const fragment=(await fs.readFile('calendar.html','utf8')).replace('__CALENDAR_DATA__',JSON.stringify(staticState?null:seed).replaceAll('<','\\u003c')).replace('__SERVER_STATE__',JSON.stringify(staticState).replaceAll('<','\\u003c'));
+const fragment=(await fs.readFile('calendar.html','utf8')).replace('__CALENDAR_DATA__',()=>JSON.stringify(staticState?null:seed).replaceAll('<','\\u003c')).replace('__SERVER_STATE__',()=>JSON.stringify(staticState).replaceAll('<','\\u003c'));
 const shell=await fs.readFile('shell.html','utf8');
-const html=shell.replace('__CALENDAR_FRAGMENT__',fragment);
+const html=shell.replace('__CALENDAR_FRAGMENT__',()=>fragment);
 let worker=await fs.readFile('worker.mjs','utf8');
-worker=worker.replace('__EMBEDDED_HTML__',JSON.stringify(html)).replace('__EMBEDDED_SEED__',JSON.stringify(seed));
+worker=worker.replace('__EMBEDDED_HTML__',()=>JSON.stringify(html)).replace('__EMBEDDED_SEED__',()=>JSON.stringify(seed));
 await fs.mkdir('dist/server',{recursive:true});await fs.mkdir('dist/.openai',{recursive:true});
 await fs.writeFile('dist/server/index.js',worker);
 await fs.copyFile('.openai/hosting.json','dist/.openai/hosting.json');

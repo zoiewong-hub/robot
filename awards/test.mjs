@@ -1,5 +1,11 @@
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {Script} from 'node:vm';
 import worker,{robotsAllowed,plainText,publicURL,scan,apply,initial} from './dist/server/index.js';
+const rendered=await(await worker.fetch(new Request('https://calendar.example.com/'),{})).text();
+assert.equal(rendered,await readFile('public/index.html','utf8'));
+for(const [,script] of rendered.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(script);
+assert(rendered.includes("美元:'US$'"),'Currency literals must survive template insertion');
 const baseline=initial();
 assert.equal(robotsAllowed('User-agent: *\nDisallow: /private\nAllow: /private/open','/private/closed'),false);
 assert.equal(robotsAllowed('User-agent: *\nDisallow: /private\nAllow: /private/open','/private/open'),true);
