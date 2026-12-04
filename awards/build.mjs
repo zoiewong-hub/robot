@@ -1,8 +1,10 @@
 import fs from 'node:fs/promises';
 import {enrichIntroductions} from './award-introductions.mjs';
+import {createWomenCalendar} from './women-calendar.mjs';
 let seed=JSON.parse(await fs.readFile('seed.json','utf8'));
 let staticState=null;try{staticState=JSON.parse(await fs.readFile('calendar-state.json','utf8'));seed=staticState.data;}catch(e){if(e.code!=='ENOENT')throw e;}
 enrichIntroductions(seed);
+seed.femaleCalendar=createWomenCalendar(seed);
 const fragment=(await fs.readFile('calendar.html','utf8')).replace('__CALENDAR_DATA__',JSON.stringify(staticState?null:seed).replaceAll('<','\\u003c')).replace('__SERVER_STATE__',JSON.stringify(staticState).replaceAll('<','\\u003c'));
 const shell=await fs.readFile('shell.html','utf8');
 const html=shell.replace('__CALENDAR_FRAGMENT__',fragment);
