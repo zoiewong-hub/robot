@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {applyReviewedCatalogue} from './reviewed-catalogue.mjs';
+import {isExcludedAward} from './research-policy.mjs';
+const state=JSON.parse(await fs.readFile('calendar-state.json','utf8'));
+state.data.companyCalendar={awards:[{id:'old-wu',name:'吴文俊人工智能科学技术奖'},{id:'old-tech',name:'财富中国科技50强'}],phases:[]};
+state.data.femaleCalendar={awards:structuredClone(state.data.awards),phases:[]};
+applyReviewedCatalogue(state);
+assert(!state.data.companyCalendar.awards.some(a=>/吴文俊/.test(a.name)));
+assert(state.data.companyCalendar.phases.some(p=>p.award==='old-tech'&&p.end==='2026-04-30'));
+assert(state.data.phases.some(p=>p.award==='fortune'&&p.end==='2026-07-02'));
+assert(state.data.femaleCalendar.phases.some(p=>p.award==='fortune-mpw'&&p.end==='2026-08-14'));
+assert(!state.data.awards.some(a=>a.id==='fortune-mpw'));
+assert.equal(state.data.femaleCalendar.awards.find(a=>a.id==='fortune-mpw').subcategories.length,2);
+const once=JSON.stringify(state);applyReviewedCatalogue(state);assert.equal(JSON.stringify(state),once,'Rebuild is idempotent');
+assert(isExcludedAward({name:'某科技奖',participation:['实行单位提名，不受理自荐。']}));
+assert(!isExcludedAward({name:'某科技奖',participation:['可自荐或由专家提名。']}));
+console.log(JSON.stringify({nominationOnlyExcluded:true,fortuneDates:true,womenOnly:true,noDuplicate:true,idempotent:true}));

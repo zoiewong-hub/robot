@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {extractDeadline} from './keyword-search.mjs';
+const name='吴文俊人工智能科学技术奖';
+const notice='关于2026年度'+name+'提名工作延期的通知\n发布日期：2026-09-18\n各有关单位、专家：\n经奖励委员会研究决定，提名材料网上受理截止日期延期至10月20日17:00，请合理安排时间。\n纸质材料报送时间见原通知。';
+const parsed=extractDeadline(notice,name,2026);
+assert.equal(parsed?.date,'2026-10-20','A dated official notice supplies the year omitted in its body');
+assert.equal(parsed.time,'17:00');assert.equal(parsed.amended,true);assert.equal(parsed.publishedAt,'2026-09-18');
+assert.equal(extractDeadline(notice.replace('2026年度','2025年度'),name,2026),null,'Never carry old notices into the current year');
+assert.equal(extractDeadline(notice.replace(name,'另一项人工智能奖'),name,2026),null);
+assert.equal(extractDeadline(notice.replace('网上受理','纸质材料报送'),name,2026),null,'A postal deadline is not an online nomination deadline');
+assert.equal(extractDeadline(notice.replace('10月20日17:00','10月20日17:00。另一类提名网上受理截止10月25日'),name,2026),null,'Ambiguous category deadlines require separate records');
+assert.equal(extractDeadline('2026年《财富》中国科技50强申报 正文介绍。申报截止：2026年4月30日。','中国科技50强',2026)?.date,'2026-04-30');
+assert.equal(extractDeadline('2026年中国AI出海未来独角兽企业TOP100征集 申报条件：成立不超过10年。申报时间 即日起—2026年7月31日 发布时间 2026年9月中下旬','中国AI出海未来独角兽企业TOP100',2026)?.date,'2026-07-31');
+assert.equal(extractDeadline('榜单申报入口 2026年中国科技50强申报 申报截止：2026年4月30日 2026年商界女性申报 申报截止：2026年8月14日','中国科技50强',2026),null);
+assert.equal(extractDeadline('2026年中国科技50强申报。申报时间：2026年3月1日至4月30日。','中国科技50强',2026)?.date,'2026-04-30','A range ends on its last date');
+assert.equal(extractDeadline('2026年中国科技50强申报。申报时间：2026年3月1日开放，截止日期另行通知。','中国科技50强',2026),null,'An opening date is never a closing date');
+console.log(JSON.stringify({noticeYear:true,extension:true,time:true,noOldYearRollover:true,postalSeparated:true,ambiguousRejected:true}));

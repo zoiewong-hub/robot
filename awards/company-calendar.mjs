@@ -1,4 +1,5 @@
 import {companyPrograms,companyProgramRecord,validCompanyResearchName} from './company-programs.mjs';
+import {applyReviewedCatalogue} from './reviewed-catalogue.mjs';
 // Shared program records plus persistent discoveries, independent of personal-award eligibility.
 export function createCompanyCalendar(founder){
  const candidates=['capek','gbai','inai','tsinghuakc','tsinghuapresident'];
@@ -35,5 +36,6 @@ export function createCompanyCalendar(founder){
  const phases=[...new Map([...allPhases.filter(p=>ids.has(p.award)&&!managedIds.has(p.award)),...programPhases,...(founder.companyResearch?.phases||[])].map(p=>[p.id,structuredClone(p)])).values()];
  for(const evidence of founder.companyResearch?.evidence||[]){const a=merged.get(evidence.award);if(a&&!a.sources.some(s=>s[1]===evidence.url))a.sources.push(['检索资料（'+evidence.publisher+'）',evidence.url]);}
  const categories=['机器人与科技项目奖','企业榜单','国际与设计产品奖','创新创业赛事','企业评选资料线索','公司历史记录'];
- return {awards:finalAwards,phases,history:finalAwards.filter(a=>a.history).map(a=>a.id),aliases:{},catalogueCategories:categories.map(name=>({name,short:name,count:finalAwards.filter(a=>a.catalogueCategory===name).length})),scope:'零次方企业、品牌、产品、技术及应用场景奖项；同一评选按子项合并展示，查询发现的企业评选自动入表，历史日期仅作参考。'};
+ const calendar={awards:finalAwards,phases,history:finalAwards.filter(a=>a.history).map(a=>a.id),aliases:{},catalogueCategories:categories.map(name=>({name,short:name,count:finalAwards.filter(a=>a.catalogueCategory===name).length})),scope:'零次方企业、品牌、产品、技术及应用场景奖项；同一评选按子项合并展示，查询发现的企业评选自动入表，历史日期仅作参考。'};
+ applyReviewedCatalogue({project:{id:'company'},data:calendar});return calendar;
 }
