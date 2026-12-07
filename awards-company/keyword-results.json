@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-07T08:53:56.098Z",
-  "completedAt": "2026-12-07T08:53:57.090Z",
+  "startedAt": "2026-12-07T09:32:17.440Z",
+  "completedAt": "2026-12-07T09:32:18.606Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:56.222Z",
+      "checkedAt": "2026-12-07T09:32:17.570Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:56.339Z",
+      "checkedAt": "2026-12-07T09:32:17.725Z",
       "status": "complete",
       "results": [
         {
@@ -136,11 +136,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "北师大发布大学海外网络传播力榜单，清华北大浙大居前三 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNZUxZbVNyV2MwcVVpU0M5T0ExNi1WWHFBZXN3X1dmbnFCZ1JIRVpmNHl4N1AwZVZ5ajB5VFA3UzFYY0dBMldHc1BZd203SVpp?oc=5",
-          "publishedAt": "2026-02-03T08:00:00.000Z",
-          "publisherUrl": "https://www.sohu.com/",
-          "publisherName": "Sohu",
+          "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
+          "publishedAt": "2025-04-30T07:00:00.000Z",
+          "publisherUrl": "https://www.tsinghua.edu.cn/",
+          "publisherName": "清华大学",
           "official": false,
           "verification": "检索发现"
         }
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:56.443Z",
+      "checkedAt": "2026-12-07T09:32:17.890Z",
       "status": "complete",
       "results": [
         {
@@ -249,7 +249,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-07T08:53:56.443Z",
+      "checkedAt": "2026-12-07T09:32:17.890Z",
       "status": "complete",
       "results": [
         {
@@ -278,12 +278,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 0,
-    "matched": 19,
+    "added": 1,
+    "matched": 20,
     "updatedDates": 0,
-    "ignored": 66,
-    "at": "2026-12-07T08:54:08.485Z",
-    "programs": 10,
-    "totalCandidates": 25
+    "ignored": 62,
+    "at": "2026-12-07T09:32:32.029Z",
+    "programs": 11,
+    "totalCandidates": 26
   }
 }

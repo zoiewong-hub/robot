@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-07T08:53:11.383Z",
-  "completedAt": "2026-12-07T08:53:15.128Z",
+  "startedAt": "2026-12-07T09:31:22.484Z",
+  "completedAt": "2026-12-07T09:31:27.059Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:11.906Z",
+      "checkedAt": "2026-12-07T09:31:23.406Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:12.309Z",
+      "checkedAt": "2026-12-07T09:31:23.850Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +138,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:12.916Z",
+      "checkedAt": "2026-12-07T09:31:24.391Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +216,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:13.376Z",
+      "checkedAt": "2026-12-07T09:31:25.002Z",
       "status": "complete",
       "results": [
         {
@@ -265,11 +265,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "北师大发布大学海外网络传播力榜单，清华北大浙大居前三 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNZUxZbVNyV2MwcVVpU0M5T0ExNi1WWHFBZXN3X1dmbnFCZ1JIRVpmNHl4N1AwZVZ5ajB5VFA3UzFYY0dBMldHc1BZd203SVpp?oc=5",
-          "publishedAt": "2026-02-03T08:00:00.000Z",
-          "publisherUrl": "https://www.sohu.com/",
-          "publisherName": "Sohu",
+          "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
+          "publishedAt": "2025-04-30T07:00:00.000Z",
+          "publisherUrl": "https://www.tsinghua.edu.cn/",
+          "publisherName": "清华大学",
           "official": false,
           "verification": "检索发现"
         }
@@ -294,7 +294,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T08:53:13.838Z",
+      "checkedAt": "2026-12-07T09:31:25.618Z",
       "status": "complete",
       "results": [
         {
@@ -378,7 +378,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-07T08:53:13.839Z",
+      "checkedAt": "2026-12-07T09:31:25.618Z",
       "status": "complete",
       "results": [
         {
@@ -409,7 +409,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-07T08:53:14.484Z",
+      "checkedAt": "2026-12-07T09:31:26.340Z",
       "status": "complete",
       "results": [
         {
@@ -440,7 +440,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-07T08:53:14.484Z",
+      "checkedAt": "2026-12-07T09:31:26.340Z",
       "status": "complete",
       "results": [
         {
@@ -471,7 +471,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-07T08:53:14.805Z",
+      "checkedAt": "2026-12-07T09:31:26.701Z",
       "status": "complete",
       "results": [
         {
@@ -500,12 +500,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 0,
-    "matched": 19,
+    "added": 1,
+    "matched": 20,
     "updatedDates": 0,
-    "ignored": 66,
-    "at": "2026-12-07T08:53:30.372Z",
-    "programs": 10,
-    "totalCandidates": 25
+    "ignored": 65,
+    "at": "2026-12-07T09:31:43.266Z",
+    "programs": 11,
+    "totalCandidates": 26
   }
 }
