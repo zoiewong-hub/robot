@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-04T00:00:00Z",
+  "keywords": [
+    {"id":"capek","query":"恰佩克奖","calendar":"founder","award":"capek","enabled":true},
+    {"id":"embodied","query":"具身智能","calendar":"founder","award":"","enabled":true},
+    {"id":"founders","query":"青年创业者 榜单","calendar":"founder","award":"","enabled":true},
+    {"id":"women-founders","query":"女性创始人 榜单","calendar":"women","award":"","enabled":true}
+  ]
+}

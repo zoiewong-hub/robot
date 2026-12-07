@@ -46,4 +46,4 @@ export default {async fetch(req,env){const u=new URL(req.url);try{if(req.method=
  if(u.pathname==='/'&&req.method==='GET')return new Response(HTML,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'strict-origin-when-cross-origin','content-security-policy':"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'; form-action 'self'"}});
  return json({error:'未找到页面'},404);
  }catch(e){return json({error:String(e.message)},String(e.message).includes('版本')?409:400);}}};
-export {scan,apply,settings,initial};
+export {scan,apply,settings,initial,fetchSource};

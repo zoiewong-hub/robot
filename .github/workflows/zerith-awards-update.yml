@@ -1,6 +1,8 @@
 name: 零次方奖项日历定期更新
 
 on:
+  issues:
+    types: [opened]
   schedule:
     - cron: '0 1 * * 1'
   workflow_dispatch:
@@ -21,6 +23,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && github.event.issue.title == '[奖项关键词] 保存并查询')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -30,11 +33,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: 读取所有者确认的关键词
+        working-directory: awards
+        run: node scripts/import-keywords.mjs
       - name: 构建并检查日历
         working-directory: awards
         run: |
           node build.mjs
           node test.mjs
+          node test-keywords.mjs
       - name: 检查官方来源
         working-directory: awards
         run: node scripts/refresh-sources.mjs
@@ -48,6 +55,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add awards/index.html
+          git add awards/search-config.json
+          if [ -f awards/keyword-results.json ]; then git add awards/keyword-results.json; fi
           if [ -f awards/calendar-state.json ]; then git add awards/calendar-state.json; fi
           if ! git diff --cached --quiet; then
             git commit -m '更新零次方奖项官方来源与日历'
@@ -63,7 +72,7 @@ jobs:
 
   publish:
     needs: update
-    if: always()
+    if: always() && needs.update.result != 'skipped'
     runs-on: ubuntu-latest
     concurrency:
       group: pages
