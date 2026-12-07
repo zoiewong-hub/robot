@@ -97,6 +97,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           name: awards-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: 等待网页发布文件索引
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'NODE'
+          const name=`awards-pages-${process.env.GITHUB_RUN_ID}-${process.env.GITHUB_RUN_ATTEMPT}`;
+          const url=`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}/artifacts?per_page=100`;
+          for(let attempt=0;attempt<12;attempt++){
+            const r=await fetch(url,{headers:{accept:'application/vnd.github+json',authorization:`Bearer ${process.env.GH_TOKEN}`}});
+            if(r.ok&&(await r.json()).artifacts?.some(a=>a.name===name)){console.log('网页发布文件已可读取');process.exit(0);}
+            await new Promise(resolve=>setTimeout(resolve,5000));
+          }
+          throw Error('网页发布文件索引尚未可读取，请稍后重试发布。');
+          NODE
       - name: 发布完整站点并保留原有页面
         id: deployment
         uses: actions/deploy-pages@v4

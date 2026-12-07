@@ -1,4 +1,4 @@
-import {companyPrograms,companyProgramRecord} from './company-programs.mjs';
+import {companyPrograms,companyProgramRecord,validCompanyResearchName} from './company-programs.mjs';
 // Shared program records plus persistent discoveries, independent of personal-award eligibility.
 export function createCompanyCalendar(founder){
  const candidates=['capek','gbai','inai','tsinghuakc','tsinghuapresident'];
@@ -24,8 +24,8 @@ export function createCompanyCalendar(founder){
  const merged=new Map(awards.map(a=>[a.id,a]));
  const programPhases=[];
  for(const p of companyPrograms){const a=companyProgramRecord(p);programPhases.push(...a.phases);delete a.phases;merged.set(a.id,a);}
- for(const entry of founder.companyResearch?.programs||[]){if(!merged.has(entry.id))merged.set(entry.id,structuredClone(entry));}
- for(const a of founder.companyCalendar?.awards||[]){if(a.researchCandidate&&!merged.has(a.id))merged.set(a.id,structuredClone(a));}
+ for(const entry of founder.companyResearch?.programs||[]){if(validCompanyResearchName(entry.name)&&!merged.has(entry.id))merged.set(entry.id,structuredClone(entry));}
+ for(const a of founder.companyCalendar?.awards||[]){if(a.researchCandidate&&validCompanyResearchName(a.name)&&!merged.has(a.id))merged.set(a.id,structuredClone(a));}
  for(const [current,prior] of [['venture50','pastventure'],['forbesintelligent','pastfamily']]){const history=founder.awards.find(a=>a.id===prior),record=merged.get(current);if(history&&record){record.selectionFacts.push('已有历史荣誉：'+history.name);record.sources=[...new Map([...record.sources,...history.sources].map(s=>[s[1],s])).values()];}}
  const finalAwards=[...merged.values()];
  for(const a of finalAwards)if(!a.subcategories?.length)a.subcategories=[a.name];
