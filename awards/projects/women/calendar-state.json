@@ -5,9 +5,9 @@
     "slug": "awards-women",
     "title": "女性创始人奖项榜单日历"
   },
-  "revision": 4,
-  "updatedAt": "2026-12-07T07:28:22.604Z",
-  "sourceCheckedAt": "2026-12-07T07:28:22.603Z",
+  "revision": 5,
+  "updatedAt": "2026-12-07T08:53:56.094Z",
+  "sourceCheckedAt": "2026-12-07T08:53:56.094Z",
   "data": {
     "awards": [
       {
@@ -2113,6 +2113,16 @@
         "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
       },
       {
+        "id": "checked-fortune-2026-submit",
+        "award": "fortune",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2026-07-02",
+        "end": "2026-07-02",
+        "label": "2026年度申报截止；全年候选池另见规则",
+        "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
+      },
+      {
         "id": "women-mdpi-robotics-award",
         "award": "women-mdpi-robotics",
         "stage": "award",
@@ -2271,16 +2281,6 @@
         "end": "2027-09-10",
         "label": "提名截止",
         "source": "https://www.herizonawards.com/"
-      },
-      {
-        "id": "checked-fortune-2026-submit",
-        "award": "fortune",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2026-07-02",
-        "end": "2026-07-02",
-        "label": "2026年度申报截止；全年候选池另见规则",
-        "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
       },
       {
         "id": "checked-fortune-mpw-2026-submit",
