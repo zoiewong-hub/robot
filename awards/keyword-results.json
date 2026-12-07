@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-07T02:41:53.685Z",
-  "completedAt": "2026-12-07T02:41:56.218Z",
+  "startedAt": "2026-12-07T02:58:51.464Z",
+  "completedAt": "2026-12-07T02:58:53.658Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T02:41:54.247Z",
+      "checkedAt": "2026-12-07T02:58:52.010Z",
       "status": "complete",
       "results": [
         {
@@ -75,7 +75,7 @@
       "query": "青年创业者 榜单",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T02:41:54.760Z",
+      "checkedAt": "2026-12-07T02:58:52.406Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -98,7 +98,7 @@
       "query": "女性创始人 榜单",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T02:41:55.174Z",
+      "checkedAt": "2026-12-07T02:58:52.792Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -121,7 +121,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T02:41:55.728Z",
+      "checkedAt": "2026-12-07T02:58:53.213Z",
       "status": "complete",
       "results": [
         {
@@ -187,7 +187,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T02:41:56.218Z",
+      "checkedAt": "2026-12-07T02:58:53.658Z",
       "status": "complete",
       "results": [
         {
@@ -205,16 +205,16 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - eu.36kr.com",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
-          "publishedAt": "2026-12-03T19:26:00.000Z",
+          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
+          "publishedAt": "2026-12-02T10:02:00.000Z",
           "official": false,
           "verification": "检索发现"
         },
         {
-          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
-          "publishedAt": "2026-12-02T10:02:00.000Z",
+          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - eu.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
+          "publishedAt": "2026-12-03T19:26:00.000Z",
           "official": false,
           "verification": "检索发现"
         },
