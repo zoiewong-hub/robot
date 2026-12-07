@@ -1,53 +1,15 @@
 {
   "schemaVersion": 1,
-  "configRevision": 1,
-  "startedAt": "2026-12-07T02:35:14.720Z",
-  "completedAt": "2026-12-07T02:35:16.758Z",
+  "configRevision": 2,
+  "startedAt": "2026-12-07T02:41:53.685Z",
+  "completedAt": "2026-12-07T02:41:56.218Z",
   "keywords": [
-    {
-      "id": "capek",
-      "query": "恰佩克奖",
-      "calendar": "founder",
-      "award": "capek",
-      "checkedAt": "2026-12-07T02:35:15.185Z",
-      "status": "complete",
-      "results": [
-        {
-          "title": "华翔启源获恰佩克奖“年度新锐品牌” 以量产实力引领具身智能产业化浪潮 - zqrb.cn",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xQmlKN1hDc19SMmQ2SXBKMTRWXzlldU5GTmJrSzNyVDBIWVhOdzZnN1luQnVVNjd3SHdvY2NmMzVrTE9oallkR3A0Q19scU5rNWFCVkd0cmJjUnN6WEYxS3o3RDFjUjdnVkdEeGtR?oc=5",
-          "publishedAt": "2026-06-08T07:00:00.000Z",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "圆满落幕，第十一届恰佩克奖获奖名单出炉！ - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lRjdxSDRtUTRXdldrYzFheGdoWlNMbEEydDB3Z2pZVUs4QzRJdFFYS2oySHE0TVdvbjJuVGY3NV8tYzMwcVd2eW9obTdJWGNVTzUyZXpB?oc=5",
-          "publishedAt": "2025-05-31T07:00:00.000Z",
-          "official": false,
-          "verification": "检索发现"
-        }
-      ],
-      "providers": [
-        {
-          "name": "Bing RSS",
-          "status": "read",
-          "count": 0
-        },
-        {
-          "name": "Google News RSS",
-          "status": "read",
-          "count": 2
-        }
-      ],
-      "error": null,
-      "searchQuery": "恰佩克奖"
-    },
     {
       "id": "embodied",
       "query": "具身智能",
-      "calendar": "founder",
+      "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T02:35:15.653Z",
+      "checkedAt": "2026-12-07T02:41:54.247Z",
       "status": "complete",
       "results": [
         {
@@ -113,7 +75,7 @@
       "query": "青年创业者 榜单",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T02:35:16.216Z",
+      "checkedAt": "2026-12-07T02:41:54.760Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -136,7 +98,7 @@
       "query": "女性创始人 榜单",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T02:35:16.758Z",
+      "checkedAt": "2026-12-07T02:41:55.174Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -153,6 +115,138 @@
       ],
       "error": null,
       "searchQuery": "女性创始人 榜单"
+    },
+    {
+      "id": "k-8ba4e776-c417-4813-999a-12ae722d5dd1",
+      "query": "清华",
+      "calendar": "both",
+      "award": "",
+      "checkedAt": "2026-12-07T02:41:55.728Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
+          "publishedAt": "2026-06-06T07:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
+          "publishedAt": "2026-10-19T07:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "清华稳准智能联合发布LimiX-2，结构化数据基础模型登顶国际评测榜单 - 雷峰网",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHbTB1QmNXVjJwQ0pVcjVYOGw3c1ZMNjJ4LVJVWHlPNUY4Q3FBOVR6aDZSQWJ2SE5sR3k4NzFVOTdaR0pqZlg3SFBGWnU5SFVfSW1DT2pkSWZNRGs4UVdsajdWbXlZd0lfYmpJa0ZEMHNZT3BVXzJJ?oc=5",
+          "publishedAt": "2026-09-16T07:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "全球第五 中国第一！最“壕”校友圈榜单 浙大力压耶鲁清华 - 东方财富网",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYlQwQ3hLNGZqallrWjR5b1A0Z3B6THBnXzNHQ2VXd2gxQmtfZXBYcTdQMUt4WkhEUkdzVkVpTEVRTGhWSmJjZkxSQkthN1ZtcWR4dGIxLUU5VURGSXlLNA?oc=5",
+          "publishedAt": "2026-05-15T07:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
+          "publishedAt": "2026-07-06T07:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
+          "publishedAt": "2025-04-30T07:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 12
+        }
+      ],
+      "error": null,
+      "searchQuery": "清华"
+    },
+    {
+      "id": "k-214ab4ba-cc66-48f9-a05b-66a63f1e5fbb",
+      "query": "投资",
+      "calendar": "both",
+      "award": "",
+      "checkedAt": "2026-12-07T02:41:56.218Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "蝉联中国最佳科技VC、中国顶级投资人评选，元璟资本获甲子光年、界面新闻多项荣誉 | 元璟family - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OVd6dDg1TFNrZEN3d1l1LVhqQ1kwckdpNlRaOFZ4TzlQSHI4UEJIbDdnZTF0bzZiSXBMU3F6RnJyZF9BM0RIZXhGTG1PSmdwVjQ5ckRB?oc=5",
+          "publishedAt": "2026-12-02T13:53:53.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - eu.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
+          "publishedAt": "2026-12-03T19:26:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
+          "publishedAt": "2026-12-02T10:02:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "金麒麟最佳投资顾问评选丨12月3日ETF组日榜第五名：国金证券王利娟今日持仓标的最大涨幅0.75%(附明细) - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzhIdWVMYlNuOFNQbTlWcHhUakc5VDBJUXBzUUVxUGJsY05BRXExU3VrajRvLWpKb21aVU53dnFpaUFvWFlsMnlEX0J3MmxQTEVwN2tIYUNZd3dscW05NGU0Q2oyNk5kQ21tYVJsSlV2ODFPM1NVX3hkQzJCaDJ2LWM2cWUyNElWUE9oY3JvaDNNX2hrTDZvMVJ5UQ?oc=5",
+          "publishedAt": "2026-12-03T08:21:14.000Z",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 12
+        }
+      ],
+      "error": null,
+      "searchQuery": "投资"
     }
   ],
   "calendarUpdates": []

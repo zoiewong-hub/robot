@@ -1,7 +1,7 @@
 {
-  "revision": 154,
+  "revision": 168,
   "updatedAt": "2026-12-04T03:00:00Z",
-  "lastScanAt": "2026-12-07T02:35:14.717Z",
+  "lastScanAt": "2026-12-07T02:41:53.682Z",
   "lastResearchAt": null,
   "data": {
     "asOf": "2026-12-03",
@@ -4837,16 +4837,9 @@
     "maxBatch": 4,
     "keywords": [
       {
-        "id": "capek",
-        "query": "恰佩克奖",
-        "calendar": "founder",
-        "award": "capek",
-        "enabled": true
-      },
-      {
         "id": "embodied",
         "query": "具身智能",
-        "calendar": "founder",
+        "calendar": "both",
         "award": "",
         "enabled": true
       },
@@ -4863,6 +4856,20 @@
         "calendar": "women",
         "award": "",
         "enabled": true
+      },
+      {
+        "id": "k-8ba4e776-c417-4813-999a-12ae722d5dd1",
+        "query": "清华",
+        "calendar": "both",
+        "award": "",
+        "enabled": true
+      },
+      {
+        "id": "k-214ab4ba-cc66-48f9-a05b-66a63f1e5fbb",
+        "query": "投资",
+        "calendar": "both",
+        "award": "",
+        "enabled": true
       }
     ],
     "provider": "github-actions",
@@ -4870,7 +4877,7 @@
   },
   "sourceStates": {
     "https://www.c114.com.cn/website/award2026/": {
-      "checkedAt": "2026-12-07T02:33:50.800Z",
+      "checkedAt": "2026-12-07T02:40:36.939Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -4886,7 +4893,7 @@
       "finalUrl": "https://capek.cn/",
       "etag": "W/\"6b1618e2-17a27\"",
       "lastModified": "Mon, 07 Dec 2026 02:24:34 GMT",
-      "checkedAt": "2026-12-07T02:33:53.123Z",
+      "checkedAt": "2026-12-07T02:40:39.826Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -4895,7 +4902,7 @@
       "unchanged": true
     },
     "https://www.kejidaily.com/subject": {
-      "checkedAt": "2026-12-07T02:33:56.734Z",
+      "checkedAt": "2026-12-07T02:40:42.608Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -4907,7 +4914,7 @@
       "finalUrl": "https://robot.ofweek.com/2026-03/ART-8321203-8120-30683361.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:33:58.963Z",
+      "checkedAt": "2026-12-07T02:40:44.817Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -4915,7 +4922,7 @@
       ]
     },
     "https://www.robotanno.com/gongsixinwen/another-prestigious-honor-huang-huang-founder-of-anno-robotics-wins-the-2025-china-robotics-industry-person-of-the-year-award.html": {
-      "checkedAt": "2026-12-07T02:34:02.384Z",
+      "checkedAt": "2026-12-07T02:40:48.052Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -4927,7 +4934,7 @@
       "finalUrl": "https://leaderobot.com/news/10690",
       "etag": "\"jchlpet80memh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:04.864Z",
+      "checkedAt": "2026-12-07T02:40:50.475Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -4939,7 +4946,7 @@
       "finalUrl": "https://leaderobot.com/news/10641",
       "etag": "\"ei467x5dfqemh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:05.138Z",
+      "checkedAt": "2026-12-07T02:40:50.734Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -4951,7 +4958,7 @@
       "finalUrl": "https://www.iheima.com/article-402954.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:08.656Z",
+      "checkedAt": "2026-12-07T02:40:53.804Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -4959,11 +4966,11 @@
       ]
     },
     "https://m.163.com/dy/article/LANN2GCN00098IEO.html": {
-      "hash": "a406bfc2e3f4d73b9affbad664bafbea1e2b044f88556fffafd18ca7e25e184d",
+      "hash": "28f0a0144374f5e3ea589f10aeba71e1b6484a99d0db22e93f12d5df9a2300fa",
       "finalUrl": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:10.900Z",
+      "checkedAt": "2026-12-07T02:40:57.204Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -4971,11 +4978,11 @@
       ]
     },
     "https://www.ai-club.cn/news-article/52030": {
-      "hash": "ab82032902695a9709f7d82bb46ea3998c53734907827d708be5d6d176d54e7d",
+      "hash": "f268809df7f871c26771bb507669ff56a41caa6c96ee6dc4126f1f3074a36167",
       "finalUrl": "https://www.ai-club.cn/news-article/52030",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:13.424Z",
+      "checkedAt": "2026-12-07T02:41:00.407Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -4983,7 +4990,7 @@
       ]
     },
     "https://szrobotics.cn/": {
-      "checkedAt": "2026-12-07T02:34:14.960Z",
+      "checkedAt": "2026-12-07T02:41:01.596Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -4991,7 +4998,7 @@
       ]
     },
     "https://www.baoanone.com/content212728.html": {
-      "checkedAt": "2026-12-07T02:34:15.249Z",
+      "checkedAt": "2026-12-07T02:41:01.884Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5003,7 +5010,7 @@
       "finalUrl": "https://www.forbeschina.com/leadership/72197",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:23.626Z",
+      "checkedAt": "2026-12-07T02:41:06.499Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5015,7 +5022,7 @@
       "finalUrl": "https://www.36kr.com/p/3757769438609920",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:25.627Z",
+      "checkedAt": "2026-12-07T02:41:08.443Z",
       "status": "error",
       "error": "页面正文不足，可能需要浏览器读取",
       "awards": [
@@ -5027,7 +5034,7 @@
       "finalUrl": "https://www.hurun.net/zh-CN/Info/Detail?num=DNC16FWW1484",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:29.794Z",
+      "checkedAt": "2026-12-07T02:41:12.706Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5039,7 +5046,7 @@
       "finalUrl": "https://www.forbeschina.com/activity/news/72215",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:34.042Z",
+      "checkedAt": "2026-12-07T02:41:14.090Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5047,7 +5054,7 @@
       ]
     },
     "https://www.gyic360.com/?show=180": {
-      "checkedAt": "2026-12-07T02:34:35.802Z",
+      "checkedAt": "2026-12-07T02:41:16.166Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5059,7 +5066,7 @@
       "finalUrl": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm",
       "etag": "W/\"6a293722-71d0\"",
       "lastModified": "Wed, 10 Jun 2026 10:06:26 GMT",
-      "checkedAt": "2026-12-07T02:34:37.514Z",
+      "checkedAt": "2026-12-07T02:41:17.724Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5068,19 +5075,19 @@
       "unchanged": true
     },
     "https://www.sieia.cn/index/index/activity_details.html?id=80": {
-      "checkedAt": "2026-12-07T02:34:41.052Z",
+      "checkedAt": "2026-12-07T02:41:21.329Z",
       "status": "changed",
       "error": null,
       "awards": [
         "gbaentrepreneur"
       ],
-      "hash": "b1b01190773e44bec599b27eaf620bcc8a168725b6d82ce108ad9cc7ce311e0b",
+      "hash": "7bb248daa771ecd1dd4daf211a973c28808c281dba7a5d7f87fe12b951a5819c",
       "finalUrl": "https://www.sieia.cn/index/index/activity_details.html?id=80",
       "etag": null,
       "lastModified": null
     },
     "https://www.acquisition-international.com/awards/business-leader-awards/": {
-      "checkedAt": "2026-12-07T02:34:41.154Z",
+      "checkedAt": "2026-12-07T02:41:21.421Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -5092,7 +5099,7 @@
       "finalUrl": "https://u30.chuangqingchun.net/d109/about",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:43.254Z",
+      "checkedAt": "2026-12-07T02:41:23.410Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5100,7 +5107,7 @@
       ]
     },
     "https://www.cainet.org.cn/fmcyj/index.html": {
-      "checkedAt": "2026-12-07T02:34:45.399Z",
+      "checkedAt": "2026-12-07T02:41:25.997Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5112,7 +5119,7 @@
       "finalUrl": "https://tr35.mittrchina.com/",
       "etag": "W/\"6a632a72-ae2\"",
       "lastModified": "Fri, 24 Jul 2026 09:03:46 GMT",
-      "checkedAt": "2026-12-07T02:34:46.710Z",
+      "checkedAt": "2026-12-07T02:41:27.289Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5121,7 +5128,7 @@
       "unchanged": true
     },
     "https://www.innovatorsunder35.com/regions/china/": {
-      "checkedAt": "2026-12-07T02:34:46.812Z",
+      "checkedAt": "2026-12-07T02:41:27.408Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -5133,7 +5140,7 @@
       "finalUrl": "https://35innovators.secure-platform.com/a",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:46.886Z",
+      "checkedAt": "2026-12-07T02:41:27.469Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -5145,7 +5152,7 @@
       "finalUrl": "https://35innovators.secure-platform.com/a/page/faq",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:46.886Z",
+      "checkedAt": "2026-12-07T02:41:27.469Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -5157,7 +5164,7 @@
       "finalUrl": "https://tr35.mittrasia.com/",
       "etag": "W/\"6ace076c-c97\"",
       "lastModified": "Tue, 13 Oct 2026 10:26:52 GMT",
-      "checkedAt": "2026-12-07T02:34:48.167Z",
+      "checkedAt": "2026-12-07T02:41:28.811Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5166,7 +5173,7 @@
       "unchanged": true
     },
     "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf": {
-      "checkedAt": "2026-12-07T02:34:48.265Z",
+      "checkedAt": "2026-12-07T02:41:29.108Z",
       "status": "error",
       "error": "该来源为附件；通过定期研究任务读取原文件",
       "awards": [
@@ -5178,7 +5185,7 @@
       "finalUrl": "https://eonetwork.org/gsea/faqs",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:48.590Z",
+      "checkedAt": "2026-12-07T02:41:29.502Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5190,7 +5197,7 @@
       "finalUrl": "https://mba.sem.tsinghua.edu.cn/kcbs/index.html",
       "etag": "W/\"23eb8-65c9ae09760c0-gzip\"",
       "lastModified": "Tue, 29 Sep 2026 08:22:03 GMT",
-      "checkedAt": "2026-12-07T02:34:49.120Z",
+      "checkedAt": "2026-12-07T02:41:30.065Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5202,7 +5209,7 @@
       "finalUrl": "https://www.tsinghua.edu.cn/info/1177/126260.htm",
       "etag": null,
       "lastModified": "Fri, 04 Dec 2026 07:25:09 GMT",
-      "checkedAt": "2026-12-07T02:34:49.711Z",
+      "checkedAt": "2026-12-07T02:41:30.971Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5211,11 +5218,11 @@
       "unchanged": true
     },
     "https://www.sieia.org/index.php/index/index/activity_details.html?id=90": {
-      "hash": "8948e52c598d568e656901cdbfe80bb48f462498a84c9e95778dceb2120cb845",
+      "hash": "f9c04846c305343fc985e1bb07e1cf9c4b63d806cbbe36ff60064e0c9297c849",
       "finalUrl": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:53.054Z",
+      "checkedAt": "2026-12-07T02:41:34.132Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -5227,7 +5234,7 @@
       "finalUrl": "https://www.inaiawards.com/",
       "etag": "W/\"2898a713991864224e0fd5c603c3d525\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:53.185Z",
+      "checkedAt": "2026-12-07T02:41:34.517Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5240,7 +5247,7 @@
       "finalUrl": "https://www.asme.org/about-asme/honors-awards/unit-awards/women-in-advanced-manufacturing-%28wiam%29-rising-star-award",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:53.265Z",
+      "checkedAt": "2026-12-07T02:41:34.859Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5252,7 +5259,7 @@
       "finalUrl": "https://www.mdpi.com/journal/robotics/awards/4116",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:53.729Z",
+      "checkedAt": "2026-12-07T02:41:35.475Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5264,7 +5271,7 @@
       "finalUrl": "https://www.mdpi.com/journal/jimaging/awards/4023",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:54.063Z",
+      "checkedAt": "2026-12-07T02:41:35.760Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5276,7 +5283,7 @@
       "finalUrl": "https://www.mdpi.com/journal/designs/awards/4034",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:54.617Z",
+      "checkedAt": "2026-12-07T02:41:36.304Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5288,7 +5295,7 @@
       "finalUrl": "https://www.mdpi.com/journal/electronics/awards/4144",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:54.917Z",
+      "checkedAt": "2026-12-07T02:41:36.607Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5300,7 +5307,7 @@
       "finalUrl": "https://women.acm.org/scholarships/",
       "etag": "\"11784-1796610120;br\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:55.780Z",
+      "checkedAt": "2026-12-07T02:41:37.077Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5309,7 +5316,7 @@
       "unchanged": true
     },
     "https://www.womeninai.co/waiawards2026apac": {
-      "checkedAt": "2026-12-07T02:34:55.869Z",
+      "checkedAt": "2026-12-07T02:41:37.271Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -5317,7 +5324,7 @@
       ]
     },
     "https://www.womentech.net/women-in-tech-awards/rules": {
-      "checkedAt": "2026-12-07T02:34:56.062Z",
+      "checkedAt": "2026-12-07T02:41:37.570Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -5329,7 +5336,7 @@
       "finalUrl": "https://www.womeninrobotics.org/nominate",
       "etag": "W/\"b90183482e6cb3ec471e0f1a6152ab88-ssl\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:34:56.627Z",
+      "checkedAt": "2026-12-07T02:41:38.182Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5341,8 +5348,8 @@
       "hash": "2cebbda4e2eda8926c0b5e621bb07dbe703b99e98da422fd3897c7858c0ef3e8",
       "finalUrl": "https://ifr.org/ifr-press-releases/women-in-robotics-2026-awarded-by-ifr",
       "etag": null,
-      "lastModified": "Mon, 07 Dec 2026 02:34:57 GMT",
-      "checkedAt": "2026-12-07T02:34:57.341Z",
+      "lastModified": "Mon, 07 Dec 2026 02:41:38 GMT",
+      "checkedAt": "2026-12-07T02:41:38.972Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5350,11 +5357,11 @@
       ]
     },
     "https://www.cyzone.cn/article/823439.html": {
-      "hash": "5e31658e85d56bac293f1082f8bd2677bc60bd087cadcf7160e689cbce9d8933",
+      "hash": "32456cf34312f7405662e561ea09b493888991bb0f2d40f7e1f25596e6ee5069",
       "finalUrl": "https://www.cyzone.cn/article/823439.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:35:00.291Z",
+      "checkedAt": "2026-12-07T02:41:42.524Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -5366,8 +5373,8 @@
       "finalUrl": "https://www.herizonawards.com/",
       "etag": "W/\"eda816fcf27381eef412f1fdb6283578\"",
       "lastModified": "Mon, 23 Nov 2026 17:51:50 GMT",
-      "checkedAt": "2026-12-07T02:35:01.181Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T02:41:42.794Z",
+      "status": "unchanged",
       "error": null,
       "awards": [
         "women-herizon"
@@ -5379,7 +5386,7 @@
       "finalUrl": "https://www.herizonawards.com/faqs",
       "etag": "W/\"96bbee1849a3bd801358260f5bc3d300\"",
       "lastModified": "Mon, 23 Nov 2026 10:03:50 GMT",
-      "checkedAt": "2026-12-07T02:35:01.203Z",
+      "checkedAt": "2026-12-07T02:41:42.825Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5392,7 +5399,7 @@
       "finalUrl": "https://www.forbeschina.com/woman/72049",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:35:04.270Z",
+      "checkedAt": "2026-12-07T02:41:45.203Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5404,8 +5411,8 @@
       "finalUrl": "https://wie.ieee.org/awards/inspiring-student-member-award/",
       "etag": null,
       "lastModified": "Mon, 07 Dec 2026 02:35:05 GMT",
-      "checkedAt": "2026-12-07T02:35:06.502Z",
-      "status": "read",
+      "checkedAt": "2026-12-07T02:41:45.596Z",
+      "status": "unchanged",
       "error": null,
       "awards": [
         "women-wie"
@@ -5413,7 +5420,7 @@
       "unchanged": true
     },
     "https://fl.xjbt.gov.cn/c/2026-09-18/8505288.shtml": {
-      "checkedAt": "2026-12-07T02:35:07.941Z",
+      "checkedAt": "2026-12-07T02:41:47.281Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5425,7 +5432,7 @@
       "finalUrl": "https://www.gdwomen.org.cn/zxgg/content/post_1340412.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:35:10.588Z",
+      "checkedAt": "2026-12-07T02:41:49.938Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5433,7 +5440,7 @@
       ]
     },
     "https://www.innovation.tsinghua.edu.cn/info/1575/23948.htm": {
-      "checkedAt": "2026-12-07T02:35:11.372Z",
+      "checkedAt": "2026-12-07T02:41:50.509Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -5449,7 +5456,7 @@
       "finalUrl": "https://www.cast.org.cn/xw/tzgg/ZZRC/art/2023/art_cd69f1bb3554497aa5f7cebd7b8fb1f6.html",
       "etag": "W/\"6b1369a8-82df\"",
       "lastModified": "Sat, 05 Dec 2026 01:32:24 GMT",
-      "checkedAt": "2026-12-07T02:35:14.368Z",
+      "checkedAt": "2026-12-07T02:41:52.931Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -5462,7 +5469,7 @@
       "finalUrl": "https://www.cartierwomensinitiative.com/regional-awards",
       "etag": "\"206e2-yFYDgNDZjh6nU0Lz/5tT0uFYMkI\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:35:14.692Z",
+      "checkedAt": "2026-12-07T02:41:53.490Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5474,7 +5481,7 @@
       "finalUrl": "https://www.cartierwomensinitiative.com/science-technology-pioneer-award",
       "etag": "\"1d2aa-eKuimeZDoFZzKjGf5rnHgsBQ04k\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T02:35:14.717Z",
+      "checkedAt": "2026-12-07T02:41:53.682Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -5483,6 +5490,56 @@
     }
   },
   "changes": [
+    {
+      "id": "40454cb0-2547-4199-b4b0-b2d8b4264c94",
+      "at": "2026-12-07T02:41:42.524Z",
+      "url": "https://www.cyzone.cn/article/823439.html",
+      "awards": [
+        "women-cyzone"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "09a5e572-870d-4824-9643-7d928ab5bbde",
+      "at": "2026-12-07T02:41:34.132Z",
+      "url": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90",
+      "awards": [
+        "gbai"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "0b146c1f-b730-458d-a17e-82553fc3d0a8",
+      "at": "2026-12-07T02:41:21.329Z",
+      "url": "https://www.sieia.cn/index/index/activity_details.html?id=80",
+      "awards": [
+        "gbaentrepreneur"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "2e6563bd-4bab-4e37-b61b-c06034919103",
+      "at": "2026-12-07T02:41:00.407Z",
+      "url": "https://www.ai-club.cn/news-article/52030",
+      "awards": [
+        "netease"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "64180d73-b398-453d-b59a-67017673e3da",
+      "at": "2026-12-07T02:40:57.205Z",
+      "url": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
+      "awards": [
+        "netease"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
     {
       "id": "3f9938d4-a8da-4c3a-9711-ab807cc7c666",
       "at": "2026-12-07T02:35:01.181Z",
@@ -6566,6 +6623,118 @@
   ],
   "runs": [
     {
+      "at": "2026-12-07T02:41:53.682Z",
+      "kind": "source-scan",
+      "offset": 52,
+      "checked": 2,
+      "read": 2,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-07T02:41:52.931Z",
+      "kind": "source-scan",
+      "offset": 48,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-07T02:41:45.596Z",
+      "kind": "source-scan",
+      "offset": 44,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-07T02:41:42.524Z",
+      "kind": "source-scan",
+      "offset": 40,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-07T02:41:37.271Z",
+      "kind": "source-scan",
+      "offset": 36,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-07T02:41:35.760Z",
+      "kind": "source-scan",
+      "offset": 32,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-07T02:41:34.132Z",
+      "kind": "source-scan",
+      "offset": 28,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-07T02:41:29.108Z",
+      "kind": "source-scan",
+      "offset": 24,
+      "checked": 4,
+      "read": 1,
+      "errors": 3
+    },
+    {
+      "at": "2026-12-07T02:41:27.408Z",
+      "kind": "source-scan",
+      "offset": 20,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-07T02:41:21.421Z",
+      "kind": "source-scan",
+      "offset": 16,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-07T02:41:14.090Z",
+      "kind": "source-scan",
+      "offset": 12,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-07T02:41:01.884Z",
+      "kind": "source-scan",
+      "offset": 8,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-07T02:40:53.804Z",
+      "kind": "source-scan",
+      "offset": 4,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-07T02:40:44.817Z",
+      "kind": "source-scan",
+      "offset": 0,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
       "at": "2026-12-07T02:35:14.717Z",
       "kind": "source-scan",
       "offset": 52,
@@ -7092,128 +7261,16 @@
       "checked": 4,
       "read": 2,
       "errors": 2
-    },
-    {
-      "at": "2026-12-04T09:11:49.345Z",
-      "kind": "source-scan",
-      "offset": 12,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-04T09:11:34.341Z",
-      "kind": "source-scan",
-      "offset": 8,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-04T09:11:28.114Z",
-      "kind": "source-scan",
-      "offset": 4,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-04T09:11:14.253Z",
-      "kind": "source-scan",
-      "offset": 0,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-04T08:59:17.190Z",
-      "kind": "source-scan",
-      "offset": 52,
-      "checked": 2,
-      "read": 2,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-04T08:59:16.371Z",
-      "kind": "source-scan",
-      "offset": 48,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-04T08:59:03.612Z",
-      "kind": "source-scan",
-      "offset": 44,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-04T08:59:00.610Z",
-      "kind": "source-scan",
-      "offset": 40,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-04T08:58:53.806Z",
-      "kind": "source-scan",
-      "offset": 36,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-04T08:58:52.163Z",
-      "kind": "source-scan",
-      "offset": 32,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-04T08:58:50.955Z",
-      "kind": "source-scan",
-      "offset": 28,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-04T08:58:43.690Z",
-      "kind": "source-scan",
-      "offset": 24,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
-    },
-    {
-      "at": "2026-12-04T08:58:42.087Z",
-      "kind": "source-scan",
-      "offset": 20,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-04T08:58:37.338Z",
-      "kind": "source-scan",
-      "offset": 16,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
     }
   ],
   "audit": [],
-  "sourceCheckedAt": "2026-12-07T02:35:16.759Z",
+  "sourceCheckedAt": "2026-12-07T02:41:56.219Z",
   "keywordCalendarUpdates": [],
   "keywordSearch": {
-    "configRevision": 1,
-    "completedAt": "2026-12-07T02:35:16.758Z",
-    "searched": 4,
-    "found": 8,
+    "configRevision": 2,
+    "completedAt": "2026-12-07T02:41:56.218Z",
+    "searched": 5,
+    "found": 18,
     "errors": 0,
     "updated": 0
   }
