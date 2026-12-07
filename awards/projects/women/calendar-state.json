@@ -5,9 +5,9 @@
     "slug": "awards-women",
     "title": "女性创始人奖项榜单日历"
   },
-  "revision": 2,
-  "updatedAt": "2026-12-07T06:24:04.361Z",
-  "sourceCheckedAt": "2026-12-07T06:24:04.361Z",
+  "revision": 4,
+  "updatedAt": "2026-12-07T07:28:22.604Z",
+  "sourceCheckedAt": "2026-12-07T07:28:22.603Z",
   "data": {
     "awards": [
       {
@@ -924,46 +924,55 @@
       {
         "id": "fortune",
         "name": "财富中国40位40岁以下商界精英／最具潜力商界精英",
-        "short": "财富·40 Under 40潜力方向",
-        "subject": "个人／竞争性榜单",
-        "organizer": "财富中文版",
-        "window": "全年推荐池。往届2026.07.02后推荐纳入次年候选池",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "创始人或联合创始人，榜单发布时未满40岁；B轮及以上是偏好特质而非绝对门槛。",
+        "short": "财富·40 Under 40",
+        "subject": "个人／公开自荐",
+        "organizer": "《财富》（中文版）编辑部",
+        "window": "2026年度申报截止：2026年7月2日；全年接受申报，截止后的材料纳入次年候选池。",
+        "fee": "已读取的官方申报页未列收费标准；无依据认定免费或以付费换取入选。",
+        "eligibility": "候选人为创始人或联合创始人，榜单发布前未满40岁。官方列B轮及以上融资、产品创新与社会责任等期望特质，并明确“不局限于”；B轮不能写成绝对门槛。两位创始人2000年出生，2026年均为26岁，年龄符合；其他条件按真实成果评估。",
         "fit": "建议优先评估潜力方向，用个人贡献与成长数据支撑。",
-        "materials": "预申报意向、正式人物表、创新、融资和经营成果证明。",
+        "materials": "先填写官方预申报表；收到编辑部邮件后按正式申报表提交完整材料。预申报不等于完成正式申报。",
         "caution": "意向登记不等于完成正式申报；融资B轮偏好不能一概写成硬门槛。",
         "sources": [
           [
-            "官方条件及推荐渠道",
+            "官方申报条件、截止日期与自荐入口",
             "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
+          ],
+          [
+            "官方榜单申报目录",
+            "https://www.fortunechina.com/rankings/node_13102.htm"
           ]
         ],
         "code": "Z016",
         "history": false,
-        "planMonths": [
-          2,
-          6
-        ],
+        "planMonths": [],
         "action": "按计划月核对新公告、资格和费用后再安排提交。",
         "state": "下一届待公布",
-        "category": "创业与商业人物",
-        "evidenceDate": "2026-12-03",
+        "category": "创业与商业人物类",
+        "evidenceDate": "2026-12-07",
         "catalogueCategory": "创业与商业人物类",
         "reference": {
-          "submit": "全年推荐池。往届2026.07.02后推荐纳入次年候选池",
-          "summary": "全年推荐池；往届年度节点2026.07.02"
+          "submit": "2026年7月2日截止；之后进入次年候选池"
         },
         "overview": [
-          "《财富》中文版面向40岁以下商业人才开展的年度人物评选，包括“中国40位40岁以下商界精英”与“中国40岁以下最具潜力商界精英”两部分，关注经营表现、创新能力及发展潜力。入选的主要价值是综合财经媒体中的创始人品牌展示与商业影响力传播，适合以可验证的企业成长和个人贡献参评。"
+          "《财富》中文版自2011年推出的青年商业人物榜单，包含40人主榜和最具潜力商界精英榜。其价值在综合财经媒体中的创始人品牌展示与商业影响力传播；对早期企业可重点评估潜力榜，以本人创新贡献和可验证的企业进展支撑申请。"
         ],
         "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
+          "全年接受申报；年度截止后提交的信息纳入次年候选池，不代表下一届截止日已经公布。",
+          "编辑部进行遴选，接受自主申报不等于保证入选。"
         ],
         "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
+          "通过官方申报页填写预申报意向，收到邮件后提交完整材料。"
+        ],
+        "researchCandidate": false,
+        "selfApplication": true,
+        "noticeTracking": true,
+        "dateIdentity": "中国40位40岁以下的商界精英",
+        "subcategories": [
+          "中国40位40岁以下的商界精英（主榜40人）",
+          "中国40岁以下最具潜力的商界精英"
+        ],
+        "programKey": "fortune"
       },
       {
         "id": "gbaentrepreneur",
@@ -1851,6 +1860,54 @@
           "Science & Technology Pioneer Award：科技创新类别，另按技术阶段及融资条件",
           "同届按官方规则选择申请类别"
         ]
+      },
+      {
+        "organizer": "《财富》（中文版）编辑部",
+        "history": false,
+        "researchCandidate": false,
+        "selfApplication": true,
+        "evidenceDate": "2026-12-07",
+        "planMonths": [],
+        "materials": "先填写官方预申报表；收到编辑部邮件后按正式申报表提交完整材料。预申报不等于完成正式申报。",
+        "fee": "已读取的官方申报页未列收费标准；无依据认定免费或以付费换取入选。",
+        "participation": [
+          "通过官方申报页填写预申报意向，收到邮件后提交完整材料。"
+        ],
+        "selectionFacts": [
+          "全年接受申报；年度截止后提交的信息纳入次年候选池，不代表下一届截止日已经公布。",
+          "编辑部进行遴选，接受自主申报不等于保证入选。"
+        ],
+        "reference": {
+          "submit": "2026年8月14日截止；之后进入次年候选池"
+        },
+        "noticeTracking": true,
+        "id": "fortune-mpw",
+        "name": "财富中国最具影响力的商界女性",
+        "short": "财富·商界女性",
+        "dateIdentity": "中国最具影响力的商界女性",
+        "subject": "女性个人／公开申报",
+        "category": "创业与商业人物类",
+        "catalogueCategory": "创业与商业人物类",
+        "overview": [
+          "《财富》中文版自2010年推出的女性商业领导力榜单，包含主榜与未来榜，关注女性通过核心决策对企业、行业和中国市场产生的影响。对科技女性创始人，未来榜是更值得评估的方向；主要价值为商业媒体曝光与行业影响力展示，仍需以实际经营和核心业务贡献竞争入选。"
+        ],
+        "eligibility": "女性创始人、联合创始人或管理核心业务的核心管理者；在相关行业具有一定影响力，且影响力主要覆盖中国市场。身份符合可申报范围，不据此认定已具备竞争优势。",
+        "subcategories": [
+          "中国最具影响力的商界女性（主榜）",
+          "中国最具影响力的商界女性未来榜"
+        ],
+        "window": "2026年度申报截止：2026年8月14日；全年接受申报，截止后的材料纳入次年候选池。",
+        "sources": [
+          [
+            "官方资格、截止日期与预申报入口",
+            "https://www.fortunechina.com/rankings/c/2026-01/27/content_406041.htm"
+          ],
+          [
+            "官方榜单申报目录",
+            "https://www.fortunechina.com/rankings/node_13102.htm"
+          ]
+        ],
+        "programKey": "fortune-mpw"
       }
     ],
     "phases": [
@@ -2214,6 +2271,26 @@
         "end": "2027-09-10",
         "label": "提名截止",
         "source": "https://www.herizonawards.com/"
+      },
+      {
+        "id": "checked-fortune-2026-submit",
+        "award": "fortune",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2026-07-02",
+        "end": "2026-07-02",
+        "label": "2026年度申报截止；全年候选池另见规则",
+        "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
+      },
+      {
+        "id": "checked-fortune-mpw-2026-submit",
+        "award": "fortune-mpw",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2026-08-14",
+        "end": "2026-08-14",
+        "label": "2026年度申报截止；全年候选池另见规则",
+        "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_406041.htm"
       }
     ],
     "history": [],
@@ -2232,7 +2309,7 @@
       {
         "name": "创业与商业人物类",
         "short": "创业与商业人物",
-        "count": 13
+        "count": 14
       },
       {
         "name": "青年科技与地方荣誉类",

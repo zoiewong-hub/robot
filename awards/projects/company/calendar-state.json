@@ -5,9 +5,9 @@
     "slug": "awards-company",
     "title": "公司奖项榜单日历"
   },
-  "revision": 2,
-  "updatedAt": "2026-12-07T06:24:05.666Z",
-  "sourceCheckedAt": "2026-12-07T06:24:05.660Z",
+  "revision": 4,
+  "updatedAt": "2026-12-07T07:28:39.113Z",
+  "sourceCheckedAt": "2026-12-07T07:28:39.103Z",
   "data": {
     "awards": [
       {
@@ -634,6 +634,10 @@
           [
             "检索资料（OFweek机器人）",
             "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDM2VIenBGaWRPNjdCX3hLTmZua3NTOS03REVlX0RtTGxzSlRtMDNheDhoQWN0V0Zsa1hCOW93VU10Qk5CWjhuZmlUOWd1cVl1bjZtU0h2Mklrc2lwTVctbXJqMExhblluVjhyX3BuenA?oc=5"
+          ],
+          [
+            "检索资料（OFweek机器人）",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZ0w1YmJucER3NGloVFRZZ0FITWhoOHFYcWsweHpXUUluY2FuTnlqRHREUTFPM0ZoTVh2cktlNTl6SG4tNDhxeUtjb3puSUd3VWFwbXl6M2JjdjdkN21FcXNGcWc2Z19rbG5GTGtncw?oc=5"
           ]
         ]
       },
@@ -1430,73 +1434,98 @@
         "id": "discovered-88de1605",
         "name": "中国AI出海未来独角兽企业TOP100",
         "short": "中国AI出海未来独角兽企业TOP100",
-        "organizer": "检索来源：网易科技；举办机构以原始公告为准",
-        "subject": "企业评选／研究候选",
+        "organizer": "微链（已核对官方报名平台）；联合主办方见当届完整征集通知",
+        "subject": "企业／公开报名",
         "history": false,
         "researchCandidate": true,
-        "catalogueCategory": "企业评选资料线索",
-        "category": "企业评选资料线索",
+        "catalogueCategory": "企业榜单",
+        "category": "企业榜单",
         "overview": [
-          "从网易科技的企业评选资料中发现“中国AI出海未来独角兽企业TOP100”。该记录进入全年规划总览，原始链接保留于下方；仅凭标题不认定已满足参选条件。"
+          "面向中国AI出海企业的未来独角兽榜单，微链官方平台提供企业自主报名表。可用于出海业务、产业合作与企业成长性的对外展示。网易是发现该评选的媒体来源，不能据此把网易写成主办方；报名价值应结合出海业务与估值等条件评估。"
         ],
-        "eligibility": "资料指向企业、产品或技术项目；具体主体、地区与成果门槛须查看原始规则。",
-        "window": "原始资料尚未提取可靠申报日期；日历不虚构申报区间。",
+        "eligibility": "截图明确列出：获专业投资机构投资，最新估值经评估达到1亿美元及以上（7亿元人民币及以上）；企业成立不超过10年。还需满足完整征集通知中的中国AI出海业务等条件。不能将融资金额当成估值，也不能仅因机器人业务就认定符合。",
+        "window": "用户提供的网易原文截图写明：2026年7月31日申报截止，计划于2026年9月中下旬发布。原文“即日起”的开始日未从完整文章核对，不推算起始日。",
         "fee": "检索资料未载完整费用；报价核实前不作免费认定。",
-        "materials": "先从原始公告取得当届申请表，再按企业、产品或应用类别整理证明。",
+        "materials": "官方报名表包括企业全称、成立日期、注册地、简介、估值与融资轮次、创始团队、对接人、Logo、估值证明及其他材料。",
         "participation": [
-          "打开下方来源，按当届正式通知的渠道参与。"
+          "微链官方报名平台选择“2026中国AI出海未来独角兽企业TOP100”，填写企业资料并上传附件。"
         ],
         "subcategories": [
-          "企业、产品或技术方向，正式类别以原始规则为准。"
+          "2026中国AI出海未来独角兽企业TOP100"
         ],
         "selectionFacts": [
-          "自动发现的研究候选，与已有完整规则的奖项分开标记。"
+          "已核对微链官方自主报名入口；日程与部分条件来自用户提供的网易正文截图，未把截图误标成已读取的官方原文。",
+          "估值须有评估或证明；不保证企业达到条件或能够入选。"
         ],
-        "reference": {},
+        "reference": {
+          "submit": "2026年7月31日截止（用户提供的原文截图）",
+          "award": "计划2026年9月中下旬发布（用户提供的原文截图，非实际发布日期确认）"
+        },
         "sources": [
+          [
+            "微链官方2026榜单报名表",
+            "https://ecohub.welian.com/apply"
+          ],
+          [
+            "微链2026榜单介绍",
+            "https://ecohub.welian.com/lists/7"
+          ],
           [
             "发现来源：网易科技",
             "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YlpzREFJRmgxMDBzWmllVEh2a1Vtc3drczZYSXdJYk1qNEcxalgyRkMwZlV4UDVGUzdpcm1ySnVVMnA4THdCbmd5UnlNMDRRcm9HUXMxSW5uZWU2UWdtQ1pWUS1NM2h6Zm1KOWI0QkQ?oc=5"
           ]
         ],
         "planMonths": [],
-        "evidenceDate": "2026-12-07"
+        "evidenceDate": "2026-12-07",
+        "selfApplication": true,
+        "dateEvidence": "用户提供的网易原文截图"
       },
       {
         "id": "discovered-d1507f31",
         "name": "财富中国科技50强",
-        "short": "财富中国科技50强",
-        "organizer": "检索来源：财富中国；举办机构以原始公告为准",
-        "subject": "企业评选／研究候选",
+        "short": "财富·中国科技50强",
+        "organizer": "《财富》（中文版）编辑部",
+        "subject": "企业／公开申报",
         "history": false,
-        "researchCandidate": true,
-        "catalogueCategory": "企业评选资料线索",
-        "category": "企业评选资料线索",
+        "researchCandidate": false,
+        "catalogueCategory": "企业榜单",
+        "category": "企业榜单",
         "overview": [
-          "从财富中国的企业评选资料中发现“财富中国科技50强”。该记录进入全年规划总览，原始链接保留于下方；仅凭标题不认定已满足参选条件。"
+          "《财富》中文版面向以技术创新为核心、具有长期潜力与全球视野的中国科技企业开展的年度榜单，重视研发创新、商业价值和社会影响。其价值为企业在综合财经媒体与产业受众中的技术品牌展示；适合具身智能企业用原创技术、实际客户和商业化成果参评。"
         ],
-        "eligibility": "资料指向企业、产品或技术项目；具体主体、地区与成果门槛须查看原始规则。",
-        "window": "原始资料尚未提取可靠申报日期；日历不虚构申报区间。",
-        "fee": "检索资料未载完整费用；报价核实前不作免费认定。",
-        "materials": "先从原始公告取得当届申请表，再按企业、产品或应用类别整理证明。",
+        "eligibility": "企业主营业务在中国（含港澳台），实控人为中国国籍人士或华人；企业具备一定商业价值和社会影响力。未列必须上市或特定融资轮次的条件。",
+        "window": "2026年度申报截止：2026年4月30日；全年接受申报，截止后的材料纳入次年候选池。",
+        "fee": "已读取的官方申报页未列收费标准；无依据认定免费或以付费换取入选。",
+        "materials": "先填写官方预申报表；收到编辑部邮件后按正式申报表提交完整材料。预申报不等于完成正式申报。",
         "participation": [
-          "打开下方来源，按当届正式通知的渠道参与。"
+          "通过官方申报页填写预申报意向，收到邮件后提交完整材料。"
         ],
         "subcategories": [
-          "企业、产品或技术方向，正式类别以原始规则为准。"
+          "中国科技50强（企业榜单）"
         ],
         "selectionFacts": [
-          "自动发现的研究候选，与已有完整规则的奖项分开标记。"
+          "全年接受申报；年度截止后提交的信息纳入次年候选池，不代表下一届截止日已经公布。",
+          "编辑部进行遴选，接受自主申报不等于保证入选。"
         ],
-        "reference": {},
+        "reference": {
+          "submit": "2026年4月30日截止；之后进入次年候选池"
+        },
         "sources": [
           [
-            "发现来源：财富中国",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvYTByNWViTWtPeE4tcXZJYTVzdjhWdF94M3Jmcmp0ZDBMSmlCQl9ZMS1GUmVlbGFjdUN1RFo0V2FSdjhvemktSnJ0THJhYmxSdVFPRTc0Y3NBQTVSVXVqbk5QX0RrWC1tOUYxb2Q2ME0zbmpxeWc4?oc=5"
+            "官方企业条件、截止日期与预申报入口",
+            "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm"
+          ],
+          [
+            "官方榜单申报目录",
+            "https://www.fortunechina.com/rankings/node_13102.htm"
           ]
         ],
         "planMonths": [],
-        "evidenceDate": "2026-12-07"
+        "evidenceDate": "2026-12-07",
+        "selfApplication": true,
+        "noticeTracking": true,
+        "dateIdentity": "中国科技50强",
+        "programKey": "fortune-tech50"
       },
       {
         "id": "discovered-373c8b5e",
@@ -1535,17 +1564,17 @@
         "evidenceDate": "2026-12-07"
       },
       {
-        "id": "discovered-65c5dad6",
-        "name": "吴文俊人工智能科学技术奖",
-        "short": "吴文俊人工智能科学技术奖",
-        "organizer": "检索来源：中国人工智能学会；举办机构以原始公告为准",
+        "id": "discovered-da3b1f07",
+        "name": "三家量子科技企业入选中国潜在独角兽榜单",
+        "short": "三家量子科技企业入选中国潜在独角兽榜单",
+        "organizer": "检索来源：C114通信网；举办机构以原始公告为准",
         "subject": "企业评选／研究候选",
         "history": false,
         "researchCandidate": true,
         "catalogueCategory": "企业评选资料线索",
         "category": "企业评选资料线索",
         "overview": [
-          "从中国人工智能学会的企业评选资料中发现“吴文俊人工智能科学技术奖”。该记录进入全年规划总览，原始链接保留于下方；仅凭标题不认定已满足参选条件。"
+          "从C114通信网的企业评选资料中发现“三家量子科技企业入选中国潜在独角兽榜单”。该记录进入全年规划总览，原始链接保留于下方；仅凭标题不认定已满足参选条件。"
         ],
         "eligibility": "资料指向企业、产品或技术项目；具体主体、地区与成果门槛须查看原始规则。",
         "window": "原始资料尚未提取可靠申报日期；日历不虚构申报区间。",
@@ -1563,8 +1592,8 @@
         "reference": {},
         "sources": [
           [
-            "发现来源：中国人工智能学会",
-            "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyel9XLWlObGVKblp4SnhBTjNUTEtGZFNjUW12T0lYbXhtano5T1JMdjZIS2xTeGM0U0RtblltWHFRdHZDcFJZWlVDa2w3akltR3RHdw?oc=5"
+            "发现来源：C114通信网",
+            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jV0hxSlVYMzVmLXZQZjRqenhlZ1hSMGxsQmttQlY0NGtPVk1Bd2VjQTBTblVRWkdVTlVmZHoxVDRnb0lNN2YySjB2S3Y0eG9xQ3c?oc=5"
           ]
         ],
         "planMonths": [],
@@ -1993,6 +2022,39 @@
         "source": "https://www.ffcap.cn/research/20261119a07o7900",
         "id": "company-chinaai100-award-2-2026-11-19",
         "award": "chinaai100"
+      },
+      {
+        "id": "checked-discovered-d1507f31-2026-submit",
+        "award": "discovered-d1507f31",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2026-04-30",
+        "end": "2026-04-30",
+        "label": "2026年度申报截止；全年候选池另见规则",
+        "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm"
+      },
+      {
+        "stage": "submit",
+        "precision": "day",
+        "start": "2026-07-31",
+        "end": "2026-07-31",
+        "label": "申报截止（用户提供原文截图）",
+        "id": "checked-discovered-88de1605-submit-2026",
+        "award": "discovered-88de1605",
+        "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YlpzREFJRmgxMDBzWmllVEh2a1Vtc3drczZYSXdJYk1qNEcxalgyRkMwZlV4UDVGUzdpcm1ySnVVMnA4THdCbmd5UnlNMDRRcm9HUXMxSW5uZWU2UWdtQ1pWUS1NM2h6Zm1KOWI0QkQ?oc=5",
+        "evidenceType": "user-provided-source-screenshot"
+      },
+      {
+        "stage": "award",
+        "precision": "month",
+        "start": "2026-09-01",
+        "end": "2026-09-30",
+        "display": "2026年9月中下旬（计划，原文截图）",
+        "label": "仅确定月份与中下旬，非精确日期",
+        "id": "checked-discovered-88de1605-award-2026",
+        "award": "discovered-88de1605",
+        "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YlpzREFJRmgxMDBzWmllVEh2a1Vtc3drczZYSXdJYk1qNEcxalgyRkMwZlV4UDVGUzdpcm1ySnVVMnA4THdCbmd5UnlNMDRRcm9HUXMxSW5uZWU2UWdtQ1pWUS1NM2h6Zm1KOWI0QkQ?oc=5",
+        "evidenceType": "user-provided-source-screenshot"
       }
     ],
     "history": [
@@ -2012,7 +2074,7 @@
       {
         "name": "企业榜单",
         "short": "企业榜单",
-        "count": 5
+        "count": 7
       },
       {
         "name": "国际与设计产品奖",
@@ -2027,7 +2089,7 @@
       {
         "name": "企业评选资料线索",
         "short": "企业评选资料线索",
-        "count": 4
+        "count": 2
       },
       {
         "name": "公司历史记录",
@@ -2147,17 +2209,17 @@
           "evidenceDate": "2026-12-07"
         },
         {
-          "id": "discovered-65c5dad6",
-          "name": "吴文俊人工智能科学技术奖",
-          "short": "吴文俊人工智能科学技术奖",
-          "organizer": "检索来源：中国人工智能学会；举办机构以原始公告为准",
+          "id": "discovered-da3b1f07",
+          "name": "三家量子科技企业入选中国潜在独角兽榜单",
+          "short": "三家量子科技企业入选中国潜在独角兽榜单",
+          "organizer": "检索来源：C114通信网；举办机构以原始公告为准",
           "subject": "企业评选／研究候选",
           "history": false,
           "researchCandidate": true,
           "catalogueCategory": "企业评选资料线索",
           "category": "企业评选资料线索",
           "overview": [
-            "从中国人工智能学会的企业评选资料中发现“吴文俊人工智能科学技术奖”。该记录进入全年规划总览，原始链接保留于下方；仅凭标题不认定已满足参选条件。"
+            "从C114通信网的企业评选资料中发现“三家量子科技企业入选中国潜在独角兽榜单”。该记录进入全年规划总览，原始链接保留于下方；仅凭标题不认定已满足参选条件。"
           ],
           "eligibility": "资料指向企业、产品或技术项目；具体主体、地区与成果门槛须查看原始规则。",
           "window": "原始资料尚未提取可靠申报日期；日历不虚构申报区间。",
@@ -2175,8 +2237,8 @@
           "reference": {},
           "sources": [
             [
-              "发现来源：中国人工智能学会",
-              "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyel9XLWlObGVKblp4SnhBTjNUTEtGZFNjUW12T0lYbXhtano5T1JMdjZIS2xTeGM0U0RtblltWHFRdHZDcFJZWlVDa2w3akltR3RHdw?oc=5"
+              "发现来源：C114通信网",
+              "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jV0hxSlVYMzVmLXZQZjRqenhlZ1hSMGxsQmttQlY0NGtPVk1Bd2VjQTBTblVRWkdVTlVmZHoxVDRnb0lNN2YySjB2S3Y0eG9xQ3c?oc=5"
             ]
           ],
           "planMonths": [],
@@ -2190,84 +2252,84 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rUnd3UHB3TThlalp1RW42WVpHVG9FRWVFOHlpcnlnZHQ1NGdiVFJrMk1nSFctNWZSS1dsLTQ0Y0F6eXpVWFZQMWpieFlKM3lFaWU3X0V4T01pRm0yVGdRaEZhbk1HSzJiN19HVDIyTEg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【宇泛智能】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZW1zeWZCRXlpSUFZa2IydFN1Z1FYYnBEY2VrVVc5dFhOR25vR2FIcjIwQmdnY183Z1ZJdmhnLXZNaWlvUU9PbVZoS0RyRldwQkJRejdscGNFeTVrdzBEVmZ5ZlhwMV9PVjFncDF4aGE?oc=5",
           "publisher": "OFweek机器人",
           "title": "“维科杯·OFweek 2025中国机器人行业年度评选”网络投票正式开启！ - OFweek机器人网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sRmU3RHlfaUJGeEhFaktKeFEwR1JNZkZoYkNDQVk2bXZZYTBTUUZGc2ZJOGFfS19IZTN6TG4zZ2RUMWJqUmRlYW1QQ1VLbkpyYUpjMlB3dGZWVGxJX2dKY0Jja3pmZTEzcHdNTWNJZzg?oc=5",
           "publisher": "OFweek机器人",
           "title": "高光时刻！“维科杯·OFweek 2025中国机器人行业年度评选” 获奖榜单发布 - OFweek机器人网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15b01qVU9xNjdJckRuSlRVVGc1d2xKT0NpdXVHbkh4RGtiaUtZR3k3TGFOVkRucW16TUFPQTJaeFpqa1Y0d0duTy1vWDZDMFZxeDNmOE5oUWdkcFdxSVhTa1NaUi1xbHltUmFrSV9XTWg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【凯乐士】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDM2VIenBGaWRPNjdCX3hLTmZua3NTOS03REVlX0RtTGxzSlRtMDNheDhoQWN0V0Zsa1hCOW93VU10Qk5CWjhuZmlUOWd1cVl1bjZtU0h2Mklrc2lwTVctbXJqMExhblluVjhyX3BuenA?oc=5",
           "publisher": "OFweek机器人",
           "title": "【猿声科技】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QVI2QlllRkxicGRIRDYxRFNBU0I2bTh0NmtqS3dhdmExdjhTM2FGd2wzQzFvMHlaekFNLUxWcFl3TXlvckJzSEkzVnhaZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "奖项申报 | 第七届 LeadeRobot 机器人行业评选：盘点 2026 年真正跑出来的力量 - 机器人大讲堂",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yRnJnTDk2azFtWV9rZk4ySHR3bE9Zb0puZ1VwME9NZFIzUFhsdnV2M05xQ2dvdTJQUGpzR251X0VnS2N3TFVsSDZoejduZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "申报倒计时｜第七届LeadeRobot机器人行业评选申报即将截止 - 机器人大讲堂",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mQ1pyTG41b0RSQVN2Wk5jZWFLdnE1WG42Q3BFQnFWQmN5WWhqVjQ4N09QN0syblNlMTdOWjZiTE50Uk95TXlGT20wai1qZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "第七届LeadeRobot机器人行业评选，22个奖项、6大榜单|今日启动申报 - 机器人大讲堂",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "c114",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pMjBCcDVOMmhwTDJicFYwbHpYQjRnNE1fY1l3b1hISS1JT0dXXzdqMW1vdDZqX3pVWUlDaGZHM2ZaNjR2MFFXMmNZdEpFZm8?oc=5",
           "publisher": "C114通信网",
           "title": "欢迎申报！2026年度AI+“硬核”榜单启动征集 - C114通信网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "c114",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pQTZkQkJLa1VHZVJZWVlFYjlkaUNVY1k1TnEtTHpPVFNySGRDNXlDSVNpVURUU1FSRmk5bjRUQndjSlV3ZUVzWjhTYkNjTFFlUFB5LQ?oc=5",
           "publisher": "C114通信网",
           "title": "2025年度AI+“硬核”榜单 - C114通信网",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "qbit",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaXJ5dHBDTEtYVU1OVUpvLUFiY2lZX0M0ZDdsTGFDRmpNMXBIckIzcjdkaGNoZ0NKcm0tMS1IZEhpSFA0MWVWcG00T3ZERUM5VzNDTw?oc=5",
           "publisher": "量子位",
           "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ - 量子位",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "qbit",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcXh6NTVpdS1pWEVndVpxVThheGhFcEp6cHVwNWZlQ2hpUlBTeXAwdUZFUy1GTjFiV2VNYk5icHY0WldZcVNUTk5DcEpTT3J2SzBnMg?oc=5",
           "publisher": "量子位",
           "title": "今天截止！2026年度AI表彰，错过再等一年！ - 量子位",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "discovered-7abfc06f",
@@ -2281,7 +2343,7 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YlpzREFJRmgxMDBzWmllVEh2a1Vtc3drczZYSXdJYk1qNEcxalgyRkMwZlV4UDVGUzdpcm1ySnVVMnA4THdCbmd5UnlNMDRRcm9HUXMxSW5uZWU2UWdtQ1pWUS1NM2h6Zm1KOWI0QkQ?oc=5",
           "publisher": "网易科技",
           "title": "2026中国AI出海未来独角兽企业TOP100榜单征集启动 - 网易新闻客户端",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "forbesintelligent",
@@ -2302,7 +2364,7 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcURlaXJWNjRJcDNkV2NMVlFJVVFneHJoNmhqZ203OTlPMUlMOEhwZ2ljczJFT2JZSlA1ckl1WnEtZGllZmFLMHBnSmFqU3M3dllPM3kwel9BcVE?oc=5",
           "publisher": "云深处科技",
           "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 云深处",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "discovered-65c5dad6",
@@ -2316,7 +2378,7 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWk1PRTBCTGVYRzRLa0JlWnhLbVladWYtNmtiY0tqNnhkWm9MMzFrS1JRWWlJZDNJMnhUV1JVT0ZNRy1NTmtwc3VSYmNyWFBUdFJKY3VmTUgxUlUwb2wxVU5UZFNUS3AwbndlSEhBcnpaNC1rSDRZOWY0TnJScUd6NDlJNmtBNlJqTVB6VmFrdGtXRWNYZFE?oc=5",
           "publisher": "WIPO全球奖",
           "title": "Apply Now: WIPO Global Awards 2026 Open for Innovative and Creative Startups and SMEs Worldwide - WIPO",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
         },
         {
           "award": "wipo",
@@ -2365,16 +2427,37 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
           "publisher": "关键词：投资",
           "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
-          "at": "2026-12-07T06:24:05.660Z"
+          "at": "2026-12-07T07:28:39.103Z"
+        },
+        {
+          "award": "ofweek",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZ0w1YmJucER3NGloVFRZZ0FITWhoOHFYcWsweHpXUUluY2FuTnlqRHREUTFPM0ZoTVh2cktlNTl6SG4tNDhxeUtjb3puSUd3VWFwbXl6M2JjdjdkN21FcXNGcWc2Z19rbG5GTGtncw?oc=5",
+          "publisher": "OFweek机器人",
+          "title": "【格蓝若机器人】参加“维科杯·OFweek 2025中国机器人行业年度评选” - OFweek机器人网",
+          "at": "2026-12-07T07:28:39.103Z"
+        },
+        {
+          "award": "discovered-da3b1f07",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jV0hxSlVYMzVmLXZQZjRqenhlZ1hSMGxsQmttQlY0NGtPVk1Bd2VjQTBTblVRWkdVTlVmZHoxVDRnb0lNN2YySjB2S3Y0eG9xQ3c?oc=5",
+          "publisher": "C114通信网",
+          "title": "三家量子科技企业入选“中国潜在独角兽”榜单 - C114通信网",
+          "at": "2026-12-07T07:28:39.103Z"
+        },
+        {
+          "award": "discovered-d1507f31",
+          "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm",
+          "publisher": "财富中国",
+          "title": "2026年《财富》中国科技50强申报",
+          "at": "2026-12-07T07:28:39.103Z"
         }
       ],
       "lastSync": {
-        "added": 0,
-        "matched": 22,
+        "added": 1,
+        "matched": 19,
         "updatedDates": 0,
-        "ignored": 52,
-        "at": "2026-12-07T06:24:05.662Z",
-        "programs": 11,
+        "ignored": 67,
+        "at": "2026-12-07T07:28:39.105Z",
+        "programs": 10,
         "totalCandidates": 25
       }
     }

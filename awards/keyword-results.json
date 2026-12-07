@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-07T06:23:54.572Z",
-  "completedAt": "2026-12-07T06:23:57.435Z",
+  "startedAt": "2026-12-07T07:27:38.100Z",
+  "completedAt": "2026-12-07T07:27:42.209Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T06:23:55.162Z",
+      "checkedAt": "2026-12-07T07:27:38.766Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T06:23:55.616Z",
+      "checkedAt": "2026-12-07T07:27:39.280Z",
       "status": "complete",
       "results": [
         {
@@ -100,20 +100,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "2025年度长三角G60科创走廊U30青年创业榜单和“星耀G60”创业人才榜单入榜名单公示_上观新闻 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vNzlLWmxMc2pFOThvZWN4ODJRMUJ1NXJOb2t6cFVZVG05QjNOQ3J4VWk2RUdBOExPX1N0ZHJianRCM3RJTFdIQjNYZGdFZ1F0SGVSaWZRenI?oc=5",
-          "publishedAt": "2026-03-19T07:00:00.000Z",
-          "publisherUrl": "https://www.jfdaily.com/",
-          "publisherName": "上观新闻",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "2024年“科创中国”天津U30青年创业榜单入选者揭晓（图） - 天津日报",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFk4cFo2blNKVmdEX2RaMHpZQ25yVTRvVjJkeVdFOWJfXzY5VUJtWWt1TjlscmZCT1VHRnp4TE42N3dfRXp3dWR4MG5iUTIzUGxEaDJfcEZMM0RJOE9HOE1fZzFmMDhodmVUR2FzTnk1WWxwYWVTZG9zbDhfd2hRV2tB?oc=5",
           "publishedAt": "2025-01-24T08:00:00.000Z",
           "publisherUrl": "https://epaper.tianjinwe.com/",
           "publisherName": "天津日报",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2025年度长三角G60科创走廊U30青年创业榜单和“星耀G60”创业人才榜单入榜名单公示_上观新闻 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vNzlLWmxMc2pFOThvZWN4ODJRMUJ1NXJOb2t6cFVZVG05QjNOQ3J4VWk2RUdBOExPX1N0ZHJianRCM3RJTFdIQjNYZGdFZ1F0SGVSaWZRenI?oc=5",
+          "publishedAt": "2026-03-19T07:00:00.000Z",
+          "publisherUrl": "https://www.jfdaily.com/",
+          "publisherName": "上观新闻",
           "official": false,
           "verification": "检索发现"
         }
@@ -138,7 +138,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T06:23:56.092Z",
+      "checkedAt": "2026-12-07T07:27:39.871Z",
       "status": "complete",
       "results": [
         {
@@ -216,24 +216,24 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T06:23:56.547Z",
+      "checkedAt": "2026-12-07T07:27:40.367Z",
       "status": "complete",
       "results": [
-        {
-          "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
-          "publishedAt": "2026-10-19T07:00:00.000Z",
-          "publisherUrl": "https://wjw.beijing.gov.cn/",
-          "publisherName": "北京市卫生健康委员会",
-          "official": false,
-          "verification": "检索发现"
-        },
         {
           "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
           "publishedAt": "2026-06-06T07:00:00.000Z",
           "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
           "publisherName": "清华大学公共管理学院",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
+          "publishedAt": "2026-10-19T07:00:00.000Z",
+          "publisherUrl": "https://wjw.beijing.gov.cn/",
+          "publisherName": "北京市卫生健康委员会",
           "official": false,
           "verification": "检索发现"
         },
@@ -294,7 +294,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T06:23:57.435Z",
+      "checkedAt": "2026-12-07T07:27:40.889Z",
       "status": "complete",
       "results": [
         {
@@ -340,20 +340,20 @@
           "verification": "检索发现"
         },
         {
+          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "publisherUrl": "https://m.chinaventure.com.cn/",
+          "publisherName": "投中网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "投资南京周报（11.23—11.29）| 全球科研城市榜单发布，南京升至第三 - 凤凰网财经",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2UmNmazhpRk8yU2J5eUp6eGt4clRpVkNZX3RWQ3lseWljOEhwd0JlR0Zhbm41WVFORkxhTXpULVpnQ2JPQUlPNWpCUzBTT2pU?oc=5",
           "publishedAt": "2026-11-30T11:06:00.000Z",
           "publisherUrl": "https://finance.ifeng.com/",
           "publisherName": "凤凰网财经",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "启明星 | 近30家启明创投投资企业入选2026中国生物医药领跑者100榜单 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQS3F6SFZKNGdpd2lYQkxWRTl3bFo5VU5weXNLZHpmRTVnOFVQMTFfZVB5OElsRTlnQXlJMVFxSWM0ZkoxVWdSLTE5Q0dtR1d6SWJFd3JHQnoyVENQUktDMFNESVhwc2FfeUJLZnA2cTJFSnIyalN3dmJHMERVZklkLUdwQm9FSGlHQ01vU1U2dW1lZWctVWxqb2FBWU9pck1JN2JwaHgtZXVhVzQ0eVdWdFA0QjBSdmU4Tmx2THlZVUpIYVR6dlhyUDVwYldWUk9jMVdfM0xydzUzdk82NFRhUF9zak1lTGRmcGNEblU1SC1NU3NTZzZORjZEbkx4WHNnSURBdkZEVVBhbUpSUmMxOUhRTW9VQ3BydFRHZHdNYTNqLUlkNW1oWEJ3bjJTR1hRenVyNDgwbVNQNms2eGpTbVBxMTNieXZpeTRCS2I5NXU2dXR1NTdKZFFXY29pMzBmWXlySnBjekxxMVB3VVJmY0xvNGY4OG9pNmdfQmM2aFVzQ1BTZFh4TVpkRWFyZw?oc=5",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
           "official": false,
           "verification": "检索发现"
         }
@@ -372,16 +372,140 @@
       ],
       "error": null,
       "searchQuery": "投资"
+    },
+    {
+      "id": "official-founder-fortune",
+      "query": "中国40位40岁以下的商界精英",
+      "calendar": "founder",
+      "award": "fortune",
+      "checkedAt": "2026-12-07T07:27:40.889Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "中国40位40岁以下的商界精英 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "中国40位40岁以下的商界精英 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/node_13102.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 2
+        }
+      ],
+      "error": null,
+      "searchQuery": "中国40位40岁以下的商界精英"
+    },
+    {
+      "id": "official-women-fortune",
+      "query": "中国40位40岁以下的商界精英",
+      "calendar": "women",
+      "award": "fortune",
+      "checkedAt": "2026-12-07T07:27:41.549Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "中国40位40岁以下的商界精英 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "中国40位40岁以下的商界精英 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/node_13102.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 2
+        }
+      ],
+      "error": null,
+      "searchQuery": "中国40位40岁以下的商界精英"
+    },
+    {
+      "id": "official-women-fortune-mpw",
+      "query": "中国最具影响力的商界女性",
+      "calendar": "women",
+      "award": "fortune-mpw",
+      "checkedAt": "2026-12-07T07:27:41.550Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "中国最具影响力的商界女性 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_406041.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "中国最具影响力的商界女性 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/node_13102.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 2
+        }
+      ],
+      "error": null,
+      "searchQuery": "中国最具影响力的商界女性"
+    },
+    {
+      "id": "official-company-discovered-d1507f31",
+      "query": "中国科技50强",
+      "calendar": "company",
+      "award": "discovered-d1507f31",
+      "checkedAt": "2026-12-07T07:27:41.879Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "中国科技50强 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "中国科技50强 · 官方申报资料",
+          "url": "https://www.fortunechina.com/rankings/node_13102.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 2
+        }
+      ],
+      "error": null,
+      "searchQuery": "中国科技50强"
     }
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 0,
-    "matched": 22,
+    "added": 1,
+    "matched": 19,
     "updatedDates": 0,
-    "ignored": 52,
-    "at": "2026-12-07T06:24:00.605Z",
-    "programs": 11,
+    "ignored": 67,
+    "at": "2026-12-07T07:27:56.318Z",
+    "programs": 10,
     "totalCandidates": 25
   }
 }
