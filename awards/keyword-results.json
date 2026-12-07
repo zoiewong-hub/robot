@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-07T05:45:27.468Z",
-  "completedAt": "2026-12-07T05:45:30.089Z",
+  "startedAt": "2026-12-07T06:23:54.572Z",
+  "completedAt": "2026-12-07T06:23:57.435Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T05:45:28.068Z",
+      "checkedAt": "2026-12-07T06:23:55.162Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T05:45:28.527Z",
+      "checkedAt": "2026-12-07T06:23:55.616Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +138,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T05:45:29.035Z",
+      "checkedAt": "2026-12-07T06:23:56.092Z",
       "status": "complete",
       "results": [
         {
@@ -178,11 +178,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "黄仁勋接任者身份曝光，临时女CEO今年59岁，13年前因黄仁勋加入英伟达，曾在《财富》全球最具影响力商界女性榜单排第16位 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TUXlvWmpBeDZ3N0k1VWJZMVF6WUhtak4yT2hleUVINVF4WGNkdWZXRmRVUF8wLVlBLV9nNkU2TzBNV19rYkZLaWhMRFZWcHNFNHU1LWpR?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "publisherUrl": "https://www.sohu.com/",
-          "publisherName": "Sohu",
+          "title": "周群飞第二！2026《财富》中国最具影响力商界女性榜单发布 - 红网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15M3lmZS0tYWVYcmxiMm1LcFgtUDc4ZU1EZlBqZ0xwZVIyN3lhNllFeWg4R0hWUUNtcVVUbUNQN2tUYkRiMm44blJUd1pKN3ByNVc4Q3ppaVNRNkpiRVBHUlR3?oc=5",
+          "publishedAt": "2026-09-11T07:00:00.000Z",
+          "publisherUrl": "https://hn.rednet.cn/",
+          "publisherName": "红网",
           "official": false,
           "verification": "检索发现"
         },
@@ -216,7 +216,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T05:45:29.600Z",
+      "checkedAt": "2026-12-07T06:23:56.547Z",
       "status": "complete",
       "results": [
         {
@@ -294,15 +294,15 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T05:45:30.089Z",
+      "checkedAt": "2026-12-07T06:23:57.435Z",
       "status": "complete",
       "results": [
         {
-          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
-          "publishedAt": "2026-12-03T19:49:54.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
+          "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
+          "publishedAt": "2026-12-07T05:55:05.000Z",
+          "publisherUrl": "https://m.sohu.com/",
+          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现",
           "calendarSync": {
@@ -311,15 +311,6 @@
             "name": "2026 VENTURE50投资价值企业评选",
             "status": "已同步公司日历"
           }
-        },
-        {
-          "title": "蝉联中国最佳科技VC、中国顶级投资人评选，元璟资本获甲子光年、界面新闻多项荣誉 | 元璟family - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OVd6dDg1TFNrZEN3d1l1LVhqQ1kwckdpNlRaOFZ4TzlQSHI4UEJIbDdnZTF0bzZiSXBMU3F6RnJyZF9BM0RIZXhGTG1PSmdwVjQ5ckRB?oc=5",
-          "publishedAt": "2026-12-02T13:53:53.000Z",
-          "publisherUrl": "https://www.sohu.com/",
-          "publisherName": "Sohu",
-          "official": false,
-          "verification": "检索发现"
         },
         {
           "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - eu.36kr.com",
@@ -349,11 +340,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
-          "publisherUrl": "https://m.chinaventure.com.cn/",
-          "publisherName": "投中网",
+          "title": "投资南京周报（11.23—11.29）| 全球科研城市榜单发布，南京升至第三 - 凤凰网财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2UmNmazhpRk8yU2J5eUp6eGt4clRpVkNZX3RWQ3lseWljOEhwd0JlR0Zhbm41WVFORkxhTXpULVpnQ2JPQUlPNWpCUzBTT2pU?oc=5",
+          "publishedAt": "2026-11-30T11:06:00.000Z",
+          "publisherUrl": "https://finance.ifeng.com/",
+          "publisherName": "凤凰网财经",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "启明星 | 近30家启明创投投资企业入选2026中国生物医药领跑者100榜单 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQS3F6SFZKNGdpd2lYQkxWRTl3bFo5VU5weXNLZHpmRTVnOFVQMTFfZVB5OElsRTlnQXlJMVFxSWM0ZkoxVWdSLTE5Q0dtR1d6SWJFd3JHQnoyVENQUktDMFNESVhwc2FfeUJLZnA2cTJFSnIyalN3dmJHMERVZklkLUdwQm9FSGlHQ01vU1U2dW1lZWctVWxqb2FBWU9pck1JN2JwaHgtZXVhVzQ0eVdWdFA0QjBSdmU4Tmx2THlZVUpIYVR6dlhyUDVwYldWUk9jMVdfM0xydzUzdk82NFRhUF9zak1lTGRmcGNEblU1SC1NU3NTZzZORjZEbkx4WHNnSURBdkZEVVBhbUpSUmMxOUhRTW9VQ3BydFRHZHdNYTNqLUlkNW1oWEJ3bjJTR1hRenVyNDgwbVNQNms2eGpTbVBxMTNieXZpeTRCS2I5NXU2dXR1NTdKZFFXY29pMzBmWXlySnBjekxxMVB3VVJmY0xvNGY4OG9pNmdfQmM2aFVzQ1BTZFh4TVpkRWFyZw?oc=5",
+          "publishedAt": "2026-10-30T07:00:00.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
           "official": false,
           "verification": "检索发现"
         }
@@ -380,7 +380,7 @@
     "matched": 22,
     "updatedDates": 0,
     "ignored": 52,
-    "at": "2026-12-07T05:45:33.447Z",
+    "at": "2026-12-07T06:24:00.605Z",
     "programs": 11,
     "totalCandidates": 25
   }

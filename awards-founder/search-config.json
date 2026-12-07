@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "project": "founder",
+  "revision": 1,
+  "updatedAt": "2026-12-07T06:07:52.945Z",
+  "lastRequestId": null,
+  "keywords": [
+    {
+      "id": "embodied",
+      "query": "具身智能",
+      "calendar": "founder",
+      "award": "",
+      "enabled": true
+    },
+    {
+      "id": "founders",
+      "query": "青年创业",
+      "calendar": "founder",
+      "award": "",
+      "enabled": true
+    },
+    {
+      "id": "k-8ba4e776-c417-4813-999a-12ae722d5dd1",
+      "query": "清华",
+      "calendar": "founder",
+      "award": "",
+      "enabled": true
+    },
+    {
+      "id": "k-214ab4ba-cc66-48f9-a05b-66a63f1e5fbb",
+      "query": "投资",
+      "calendar": "founder",
+      "award": "",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>查询设置 · 公司奖项榜单日历</title><link rel="stylesheet" href="./keywords.css"><link rel="stylesheet" href="./research.css"><meta name="award-project" content="company"></head>
+<body><main>
+ <header><div><a class="back" href="./">← 返回奖项日历</a><h1>查询设置</h1><p>本项目：公司奖项榜单日历。来源与关键词独立保存，不影响其他项目。</p></div><span class="schedule-label">每周一 · 09:00 自动查询</span></header>
+ <section class="research-paths" aria-label="三条研究路径">
+  <button type="button" data-research-tab="media" class="path-card"><span class="path-number">01</span><strong>媒体查奖 <span id="count-media">—</span></strong><span>主要媒体 → 年度评选 → 全部奖项设置</span></button>
+  <button type="button" data-research-tab="peer" class="path-card"><span class="path-number">02</span><strong>同行反查 <span id="count-peer">—</span></strong><span>同行企业 → 历年获奖 → 主办方与规则</span></button>
+  <button type="button" data-research-tab="other" class="path-card"><span class="path-number">03</span><strong>补充渠道 <span id="count-other">—</span></strong><span>协会／政府／高校／场景 → 评选与提名</span></button>
+ </section>
+ <div class="research-flow" aria-label="资料归档流程"><span>发现线索</span><i>→</i><span>核对官方规则与费用</span><i>→</i><span>识别个人／企业子项</span><i>→</i><span>更新本项目日历</span></div>
+ <nav class="research-tabs" aria-label="查询方式"><button type="button" data-research-tab="media" aria-pressed="true">媒体查奖</button><button type="button" data-research-tab="peer" aria-pressed="false">同行反查</button><button type="button" data-research-tab="other" aria-pressed="false">补充渠道</button><button type="button" data-research-tab="keywords" aria-pressed="false">自定义关键词</button></nav>
+ <div id="source-panel">
+  <section class="card"><div class="section-head"><div><h2 id="source-heading">媒体目录</h2><p id="source-help">维护媒体名称与官网，检索其奖项、榜单和征集信息。</p></div><button type="button" id="source-refresh" class="button">刷新状态</button></div>
+   <form id="source-form"><label>名称<input id="source-name" maxlength="40" required placeholder="例如：网易科技"></label><label>官网／栏目地址<input id="source-url" type="url" maxlength="240" required placeholder="https://…"></label><label>分类<select id="source-category"></select></label><label>补充检索词（选填）<input id="source-query" maxlength="80" placeholder="留空则按渠道自动检索"></label><div class="source-form-actions"><button id="source-add" class="button" type="submit">＋ 加入清单</button><button id="source-cancel" class="button" type="button" hidden>取消编辑</button></div></form>
+   <div class="source-list-heading"><span>研究来源</span><span id="source-count"></span></div><div id="source-list"></div><p id="source-empty" hidden>此渠道暂无来源，可在上方加入。</p>
+   <footer class="editor-footer"><div><p id="source-status" role="status">正在读取来源配置…</p><p class="muted">来源与关键词独立保存。修改多条后可统一保存；确认页点击绿色 Create 后生效；整轮查询可能需要数分钟。</p></div><button type="button" id="source-save" class="button primary" disabled>保存并查询 ↗</button></footer>
+   <p class="notice">“加入清单”先修改当前草稿，“保存并查询”才会提交云端。官网与查询词会公开保存。</p>
+  </section>
+  <section class="card"><div class="section-head"><div><h2>来源查询结果</h2><p id="source-results-status">正在读取查询记录…</p></div><label>筛选来源<select id="source-result-filter"><option value="">本渠道全部来源</option></select></label></div><div id="source-results"></div><p class="notice">相关公司评选会同步到日历，同一奖项自动合并；点击结果旁的“已同步”可直接查看。新发现但规则不完整的项目标记为研究候选，无可靠日期时不绘制申报区间。获奖报道、模型评测和个人荣誉不会直接认定为公司可申报奖。</p></section>
+ </div>
+ <div id="keyword-panel" hidden>
+ <section class="card" aria-labelledby="keywords-heading"><div class="section-head"><div><h2 id="keywords-heading">查询关键词 <span id="keyword-count"></span></h2><p>适合补充特定奖项或主题。保存后在确认页点击绿色 <strong>Create</strong>，之后自动查询，每周一09:00继续更新。</p></div><button id="refresh" class="button" type="button">刷新状态</button></div>
+  <form id="add-form"><label class="query-label" for="query">关键词<input id="query" name="query" maxlength="80" required placeholder="例如：具身智能、恰佩克奖、青年创业者榜单"></label><label>所属日历<select id="calendar"><option value="founder">创始人奖项</option><option value="women">女性创始人奖项</option><option value="company">公司奖项</option><option value="both">全部日历</option></select></label><label>关联已有奖项<select id="award"><option value="">发现新奖项</option></select></label><button class="button" type="submit">＋ 添加</button></form>
+  <div id="keyword-list" class="keyword-list"></div><p id="empty-config" hidden>还没有关键词。可先添加您关注的奖项名称或行业词。</p>
+  <footer class="editor-footer"><div><p id="save-status" role="status">正在读取已保存配置…</p><p class="muted">关键词和查询结果会随公开日历保存，请填写可公开的研究词。</p></div><button id="save" class="button primary" type="button" disabled>保存并查询 ↗</button></footer>
+ </section>
+ <section class="card" aria-labelledby="results-heading"><div class="section-head"><div><h2 id="results-heading">查询结果</h2><p id="result-status">正在读取查询记录…</p></div><label class="filter-label">筛选关键词<select id="result-filter"><option value="">全部关键词</option></select></label></div><div id="results"></div></section>
+ <p class="explanation">查询结果保留原始来源与时间。关联已有奖项后，系统可根据已知官方域名的正文，补充明确的申报截止日；遇到冲突会保留原记录。费用、资格及只有新闻发布日期的内容不会自动改写为申报条件。</p>
+ </div>
+</main><script type="module" src="./keywords.mjs"></script><script type="module" src="./research.mjs"></script></body></html>

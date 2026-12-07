@@ -5,9 +5,9 @@
     "slug": "awards-company",
     "title": "公司奖项榜单日历"
   },
-  "revision": 1,
-  "updatedAt": "2026-12-07T05:45:33.447Z",
-  "sourceCheckedAt": "2026-12-07T05:45:33.455Z",
+  "revision": 2,
+  "updatedAt": "2026-12-07T06:24:05.666Z",
+  "sourceCheckedAt": "2026-12-07T06:24:05.660Z",
   "data": {
     "awards": [
       {
@@ -1206,6 +1206,10 @@
           [
             "检索资料（关键词：投资）",
             "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5"
+          ],
+          [
+            "检索资料（关键词：投资）",
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5"
           ]
         ]
       },
@@ -2186,84 +2190,84 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rUnd3UHB3TThlalp1RW42WVpHVG9FRWVFOHlpcnlnZHQ1NGdiVFJrMk1nSFctNWZSS1dsLTQ0Y0F6eXpVWFZQMWpieFlKM3lFaWU3X0V4T01pRm0yVGdRaEZhbk1HSzJiN19HVDIyTEg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【宇泛智能】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZW1zeWZCRXlpSUFZa2IydFN1Z1FYYnBEY2VrVVc5dFhOR25vR2FIcjIwQmdnY183Z1ZJdmhnLXZNaWlvUU9PbVZoS0RyRldwQkJRejdscGNFeTVrdzBEVmZ5ZlhwMV9PVjFncDF4aGE?oc=5",
           "publisher": "OFweek机器人",
           "title": "“维科杯·OFweek 2025中国机器人行业年度评选”网络投票正式开启！ - OFweek机器人网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sRmU3RHlfaUJGeEhFaktKeFEwR1JNZkZoYkNDQVk2bXZZYTBTUUZGc2ZJOGFfS19IZTN6TG4zZ2RUMWJqUmRlYW1QQ1VLbkpyYUpjMlB3dGZWVGxJX2dKY0Jja3pmZTEzcHdNTWNJZzg?oc=5",
           "publisher": "OFweek机器人",
           "title": "高光时刻！“维科杯·OFweek 2025中国机器人行业年度评选” 获奖榜单发布 - OFweek机器人网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15b01qVU9xNjdJckRuSlRVVGc1d2xKT0NpdXVHbkh4RGtiaUtZR3k3TGFOVkRucW16TUFPQTJaeFpqa1Y0d0duTy1vWDZDMFZxeDNmOE5oUWdkcFdxSVhTa1NaUi1xbHltUmFrSV9XTWg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【凯乐士】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDM2VIenBGaWRPNjdCX3hLTmZua3NTOS03REVlX0RtTGxzSlRtMDNheDhoQWN0V0Zsa1hCOW93VU10Qk5CWjhuZmlUOWd1cVl1bjZtU0h2Mklrc2lwTVctbXJqMExhblluVjhyX3BuenA?oc=5",
           "publisher": "OFweek机器人",
           "title": "【猿声科技】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QVI2QlllRkxicGRIRDYxRFNBU0I2bTh0NmtqS3dhdmExdjhTM2FGd2wzQzFvMHlaekFNLUxWcFl3TXlvckJzSEkzVnhaZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "奖项申报 | 第七届 LeadeRobot 机器人行业评选：盘点 2026 年真正跑出来的力量 - 机器人大讲堂",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yRnJnTDk2azFtWV9rZk4ySHR3bE9Zb0puZ1VwME9NZFIzUFhsdnV2M05xQ2dvdTJQUGpzR251X0VnS2N3TFVsSDZoejduZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "申报倒计时｜第七届LeadeRobot机器人行业评选申报即将截止 - 机器人大讲堂",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mQ1pyTG41b0RSQVN2Wk5jZWFLdnE1WG42Q3BFQnFWQmN5WWhqVjQ4N09QN0syblNlMTdOWjZiTE50Uk95TXlGT20wai1qZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "第七届LeadeRobot机器人行业评选，22个奖项、6大榜单|今日启动申报 - 机器人大讲堂",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "c114",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pMjBCcDVOMmhwTDJicFYwbHpYQjRnNE1fY1l3b1hISS1JT0dXXzdqMW1vdDZqX3pVWUlDaGZHM2ZaNjR2MFFXMmNZdEpFZm8?oc=5",
           "publisher": "C114通信网",
           "title": "欢迎申报！2026年度AI+“硬核”榜单启动征集 - C114通信网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "c114",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pQTZkQkJLa1VHZVJZWVlFYjlkaUNVY1k1TnEtTHpPVFNySGRDNXlDSVNpVURUU1FSRmk5bjRUQndjSlV3ZUVzWjhTYkNjTFFlUFB5LQ?oc=5",
           "publisher": "C114通信网",
           "title": "2025年度AI+“硬核”榜单 - C114通信网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "qbit",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaXJ5dHBDTEtYVU1OVUpvLUFiY2lZX0M0ZDdsTGFDRmpNMXBIckIzcjdkaGNoZ0NKcm0tMS1IZEhpSFA0MWVWcG00T3ZERUM5VzNDTw?oc=5",
           "publisher": "量子位",
           "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ - 量子位",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "qbit",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcXh6NTVpdS1pWEVndVpxVThheGhFcEp6cHVwNWZlQ2hpUlBTeXAwdUZFUy1GTjFiV2VNYk5icHY0WldZcVNUTk5DcEpTT3J2SzBnMg?oc=5",
           "publisher": "量子位",
           "title": "今天截止！2026年度AI表彰，错过再等一年！ - 量子位",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "discovered-7abfc06f",
@@ -2277,63 +2281,63 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YlpzREFJRmgxMDBzWmllVEh2a1Vtc3drczZYSXdJYk1qNEcxalgyRkMwZlV4UDVGUzdpcm1ySnVVMnA4THdCbmd5UnlNMDRRcm9HUXMxSW5uZWU2UWdtQ1pWUS1NM2h6Zm1KOWI0QkQ?oc=5",
           "publisher": "网易科技",
           "title": "2026中国AI出海未来独角兽企业TOP100榜单征集启动 - 网易新闻客户端",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "forbesintelligent",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EUC1zZERvaVN5NVJkdm9ldGxzMVB5R0J0a25CZDMxbWg0MDgzU2xVUkxoT1lUX18xd1hKVWdJV3QyZ3YwRll6SWE3ckJ3WlpYS1huMHJSTFhJT1Uy?oc=5",
           "publisher": "福布斯中国",
           "title": "活动 | “2026 福布斯中国人机共生科技智能先锋评选”结果正式发布 - Forbes China",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "discovered-d1507f31",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvYTByNWViTWtPeE4tcXZJYTVzdjhWdF94M3Jmcmp0ZDBMSmlCQl9ZMS1GUmVlbGFjdUN1RFo0V2FSdjhvemktSnJ0THJhYmxSdVFPRTc0Y3NBQTVSVXVqbk5QX0RrWC1tOUYxb2Q2ME0zbmpxeWc4?oc=5",
           "publisher": "财富中国",
           "title": "2025《财富》中国科技50强榜单新晋企业——中控技术，面向“人工智能+”呈现的工业AI“中国答卷” - 财富中文网",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "discovered-373c8b5e",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcURlaXJWNjRJcDNkV2NMVlFJVVFneHJoNmhqZ203OTlPMUlMOEhwZ2ljczJFT2JZSlA1ckl1WnEtZGllZmFLMHBnSmFqU3M3dllPM3kwel9BcVE?oc=5",
           "publisher": "云深处科技",
           "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 云深处",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "discovered-65c5dad6",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyel9XLWlObGVKblp4SnhBTjNUTEtGZFNjUW12T0lYbXhtano5T1JMdjZIS2xTeGM0U0RtblltWHFRdHZDcFJZWlVDa2w3akltR3RHdw?oc=5",
           "publisher": "中国人工智能学会",
           "title": "吴文俊人工智能科学技术奖各奖项提名书模板 - 人工智能学会",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "wipo",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWk1PRTBCTGVYRzRLa0JlWnhLbVladWYtNmtiY0tqNnhkWm9MMzFrS1JRWWlJZDNJMnhUV1JVT0ZNRy1NTmtwc3VSYmNyWFBUdFJKY3VmTUgxUlUwb2wxVU5UZFNUS3AwbndlSEhBcnpaNC1rSDRZOWY0TnJScUd6NDlJNmtBNlJqTVB6VmFrdGtXRWNYZFE?oc=5",
           "publisher": "WIPO全球奖",
           "title": "Apply Now: WIPO Global Awards 2026 Open for Innovative and Creative Startups and SMEs Worldwide - WIPO",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "wipo",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZVJwUzBXaWprLVBFMWdEVW03UFo5a3plTEU4ZHhxZTk4WG1yZEFKSzBKMlc3dG5KeUo5NmQzb2dIY0VTZHQ4SHdJbFFHUXk5RHpCcGxDYjMzLVRlMko1cjhOa0hvdTdJRkY4T0dhRlhlTjhEcjU4WDRZbHBhblhnOUk4WGRpZFpWR1UwTmc1NUdRS3dqZ3hibmpuVmUycHg4WFFkRWNobjliWjdyQU1acTRrZHhzM3JhRjhLVi1ET1FybkFwd0tGUkZIS3JnR2lYRU1mbFVKamJRb291aHBaZl9ocTRHcjBVbVNOMU04NlZITzh0c1FfNEJnTVRZSzItUUNhN2RTWGdnaGxw?oc=5",
           "publisher": "WIPO全球奖",
           "title": "WIPO 中国：2026 年产权组织全球奖获奖者：11 家企业因运用知识产权构建并扩大业务而受到表彰 - WIPO",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "wipo",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZTF9WX2l2TWZCbGVKS1ZFM1NVNUF6NHVBeG9ndnh0WXVvV04xVE5yekh4a3NlMXBOSUNGNld1OHFqX2NZekJWVUVwSTY5WnRQVlJDYTFhbHlhd1JGaVRpNXdjclBVajdLV21uZ3FkVEIxbkU?oc=5",
           "publisher": "WIPO全球奖",
           "title": "2026年产权组织全球奖获奖者：11家企业因运用知识产权构建并扩大业务而受到表彰 - World Intellectual Property Organization (WIPO)",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "wipo",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vU0lyZDZkS3ZSWTZ6U2dmaXVpTW92WXBtLXRKRGdnWW1jYVBORHVKZ3l1UU9HUkYyc3NGX0tMT2xfNGJIWk5UUUVhUElWcHItOTdfal90a0dEakhVMFhIREpkSGgwbHhnUzNiWEhhSzI2N0k?oc=5",
           "publisher": "WIPO全球奖",
           "title": "产权组织宣布2025年全球奖获奖者名单：表彰知识产权驱动的创新和影响 - World Intellectual Property Organization (WIPO)",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-07T06:24:05.660Z"
         },
         {
           "award": "discovered-2d0a7cdd",
@@ -2355,6 +2359,13 @@
           "publisher": "关键词：投资",
           "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
           "at": "2026-12-07T05:45:33.446Z"
+        },
+        {
+          "award": "venture50",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
+          "publisher": "关键词：投资",
+          "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
+          "at": "2026-12-07T06:24:05.660Z"
         }
       ],
       "lastSync": {
@@ -2362,7 +2373,7 @@
         "matched": 22,
         "updatedDates": 0,
         "ignored": 52,
-        "at": "2026-12-07T05:45:33.447Z",
+        "at": "2026-12-07T06:24:05.662Z",
         "programs": 11,
         "totalCandidates": 25
       }

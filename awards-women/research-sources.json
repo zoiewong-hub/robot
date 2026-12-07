@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "project": "women",
+  "revision": 1,
+  "updatedAt": "2026-12-07T06:07:52.984Z",
+  "lastRequestId": null,
+  "sources": [
+    {
+      "id": "ofweek",
+      "kind": "media",
+      "category": "ai",
+      "name": "OFweek机器人",
+      "url": "https://robot.ofweek.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "leaderobot",
+      "kind": "media",
+      "category": "ai",
+      "name": "机器人大讲堂 LeadeRobot",
+      "url": "https://www.leaderobot.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "robotchina",
+      "kind": "media",
+      "category": "ai",
+      "name": "中国机器人网",
+      "url": "https://www.robot-china.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "gaogong",
+      "kind": "media",
+      "category": "ai",
+      "name": "高工机器人",
+      "url": "https://www.gg-robot.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "c114",
+      "kind": "media",
+      "category": "ai",
+      "name": "C114通信网",
+      "url": "https://www.c114.com.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "qbit",
+      "kind": "media",
+      "category": "ai",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "jiqizhixin",
+      "kind": "media",
+      "category": "ai",
+      "name": "机器之心",
+      "url": "https://www.jiqizhixin.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "netease",
+      "kind": "media",
+      "category": "ai",
+      "name": "网易科技",
+      "url": "https://www.163.com/tech/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "cyzone",
+      "kind": "media",
+      "category": "startup",
+      "name": "创业邦",
+      "url": "https://www.cyzone.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "kr36",
+      "kind": "media",
+      "category": "startup",
+      "name": "36氪",
+      "url": "https://36kr.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "forbes",
+      "kind": "media",
+      "category": "business",
+      "name": "福布斯中国",
+      "url": "https://www.forbeschina.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "fortune",
+      "kind": "media",
+      "category": "business",
+      "name": "财富中国",
+      "url": "https://www.fortunechina.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "unitree",
+      "kind": "peer",
+      "category": "robot",
+      "name": "宇树科技",
+      "url": "https://www.unitree.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "agibot",
+      "kind": "peer",
+      "category": "robot",
+      "name": "智元机器人",
+      "url": "https://www.agibot.com.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "ubtech",
+      "kind": "peer",
+      "category": "robot",
+      "name": "优必选",
+      "url": "https://www.ubtrobot.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "deep",
+      "kind": "peer",
+      "category": "robot",
+      "name": "云深处科技",
+      "url": "https://www.deeprobotics.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "galaxea",
+      "kind": "peer",
+      "category": "model",
+      "name": "星海图",
+      "url": "https://www.galaxea-ai.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "caai",
+      "kind": "other",
+      "category": "association",
+      "name": "中国人工智能学会",
+      "url": "https://www.caai.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "ahkj",
+      "kind": "other",
+      "category": "government",
+      "name": "安徽省科技厅",
+      "url": "https://kjt.ah.gov.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "tsinghua",
+      "kind": "other",
+      "category": "university",
+      "name": "清华技术创新研究中心",
+      "url": "https://www.innovation.tsinghua.edu.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "wipo",
+      "kind": "other",
+      "category": "international",
+      "name": "WIPO全球奖",
+      "url": "https://www.wipo.int/en/web/awards/global/",
+      "query": "",
+      "enabled": true
+    }
+  ]
+}

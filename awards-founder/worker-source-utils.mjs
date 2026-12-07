@@ -1,0 +1,2 @@
+// Shared URL validation for offline tests and scheduled discovery; no network side effects.
+export function publicURL(raw){let u;try{u=new URL(raw);}catch{throw new Error('来源网址格式不正确');}const h=u.hostname.toLowerCase();if(u.protocol!=='https:'||u.username||u.password||u.port||!h.includes('.')||/^\d+(\.\d+){3}$/.test(h)||h.includes(':')||/(^|\.)(localhost|local|internal|test|invalid)$/.test(h)||h.endsWith('.localhost'))throw new Error('只接受公开 HTTPS 官方来源');return u;}
