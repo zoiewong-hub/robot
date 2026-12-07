@@ -5,6 +5,7 @@ import {createCompanyCalendar} from '../company-calendar.mjs';
 import {scan,initial,fetchSource} from '../dist/server/index.js';
 import {normalizeKeywords} from '../keyword-config.mjs';
 import {searchKeywords,applyRecordedDeadlines} from '../keyword-search.mjs';
+import {searchSources} from '../research-search.mjs';
 let initialState;try{initialState=JSON.parse(await fs.readFile('calendar-state.json','utf8'));}catch(e){if(e.code!=='ENOENT')throw e;initialState=initial();}
 initialState.data.femaleCalendar=createWomenCalendar(initialState.data);
 initialState.data.companyCalendar=createCompanyCalendar(initialState.data);
@@ -21,6 +22,10 @@ const config=JSON.parse(await fs.readFile('search-config.json','utf8'));
 config.keywords=normalizeKeywords(config.keywords);
 const discovery=await searchKeywords(state,config,{verify:fetchSource});
 await fs.writeFile('keyword-results.json',JSON.stringify(discovery,null,2)+'\n');
+const sourcesConfig=JSON.parse(await fs.readFile('research-sources.json','utf8'));
+const sourceDiscovery=await searchSources(sourcesConfig,{verify:fetchSource});
+await fs.writeFile('research-results.json',JSON.stringify(sourceDiscovery,null,2)+'\n');
+console.log(JSON.stringify({researchSources:sourceDiscovery.sources.length,found:sourceDiscovery.sources.reduce((n,s)=>n+s.results.length,0),errors:sourceDiscovery.sources.filter(s=>s.status==='error').length}));
 state.settings.keywords=config.keywords;
 state.keywordSearch={configRevision:config.revision,completedAt:discovery.completedAt,searched:discovery.keywords.filter(k=>k.status!=='disabled').length,found:discovery.keywords.reduce((n,k)=>n+k.results.length,0),errors:discovery.keywords.filter(k=>k.status==='error').length,updated:discovery.calendarUpdates.length};
 if(process.env.GITHUB_REPOSITORY)state.settings.workflowUrl='https://github.com/'+process.env.GITHUB_REPOSITORY+'/actions/workflows/zerith-awards-update.yml';

@@ -204,14 +204,40 @@
     #zerith-awards-calendar .zc-year-grid[data-current-month]>.zc-timeline-header,#zerith-awards-calendar .zc-year-grid[data-current-month]>.zc-award-row{background-image:linear-gradient(to right,transparent var(--zc-current-start),var(--zc-current-month) var(--zc-current-start),var(--zc-current-month) var(--zc-current-end),transparent var(--zc-current-end))}
     #zerith-awards-calendar .zc-timeline-month[aria-current="date"]{font-weight:650;color:var(--zc-accent)}
   </style>
+  <style>
+    #zerith-awards-calendar .zc-layout-control{font-size:12px;display:flex;gap:5px;align-items:center;color:var(--zc-muted)}
+    #zerith-awards-calendar #zc-layout{font:inherit;color:var(--zc-title);border:1px solid var(--zc-line);border-radius:6px;background:var(--zc-bg);padding:5px;max-width:150px}
+    #zerith-awards-calendar .zc-workspace,#zerith-awards-calendar .zc-calendar-pane{min-width:0}
+    @media(min-width:1000px){
+      html:has(#zerith-awards-calendar[data-layout="split"]){overflow:hidden}
+      body:has(#zerith-awards-calendar[data-layout="split"]){padding:14px;overflow:hidden}
+      body:has(#zerith-awards-calendar[data-layout="split"])>main{max-width:none}
+      #zerith-awards-calendar[data-layout="split"] .zc-window{height:calc(100svh - 28px);display:flex;flex-direction:column}
+      #zerith-awards-calendar[data-layout="split"] .zc-header,#zerith-awards-calendar[data-layout="split"] .zc-toolbar{flex-shrink:0}
+      #zerith-awards-calendar[data-layout="split"] .zc-workspace{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);flex:1;min-height:0;border-top:1px solid var(--zc-line)}
+      #zerith-awards-calendar[data-layout="split"] .zc-calendar-pane{display:flex;flex-direction:column;min-height:0}
+      #zerith-awards-calendar[data-layout="split"] .zc-year-scroll{flex:1;min-height:0;height:auto;max-height:none;overflow:auto;overscroll-behavior:contain}
+      #zerith-awards-calendar[data-layout="split"] .zc-year-grid{min-width:0;padding:0 12px 8px;--zc-timeline-row:28px}
+      #zerith-awards-calendar[data-layout="split"] .zc-timeline-header{position:sticky;top:0;z-index:9}
+      #zerith-awards-calendar[data-layout="split"] .zc-others{flex-shrink:0;max-height:180px;overflow:auto;font-size:12px}
+      #zerith-awards-calendar[data-layout="split"] .zc-bottom{height:auto;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain;padding:20px;border-left:1px solid var(--zc-line);border-top:0}
+      #zerith-awards-calendar[data-layout="split"] #zc-detail{display:block}
+      #zerith-awards-calendar[data-layout="split"] .zc-detail-header{display:block}
+      #zerith-awards-calendar[data-layout="split"] .zc-detail-title{font-size:22px}
+      #zerith-awards-calendar[data-layout="split"] .zc-section{padding:18px 0}
+      #zerith-awards-calendar[data-layout="split"] .zc-section>h3{font-size:16px}
+      #zerith-awards-calendar[data-layout="split"] .zc-schedule,#zerith-awards-calendar[data-layout="split"] .zc-facts{grid-template-columns:1fr;gap:14px}
+      #zerith-awards-calendar[data-layout="split"] .zc-official{display:inline-flex;margin-top:10px}
+    }
+  </style>
   <section class="zc-window" aria-label="零次方全年奖项申报日历">
     <header class="zc-header"><h2 class="zc-brand">创始人个人奖项榜单日历</h2><div class="zc-calendar-tabs" role="tablist" aria-label="奖项日历"><button id="zc-tab-founder" class="zc-calendar-tab" type="button" role="tab" aria-controls="zc-year-scroll" aria-selected="true">创始人奖项</button><button id="zc-tab-women" class="zc-calendar-tab" type="button" role="tab" aria-controls="zc-year-scroll" aria-selected="false" tabindex="-1">女性创始人奖项</button><button id="zc-tab-company" class="zc-calendar-tab" type="button" role="tab" aria-controls="zc-year-scroll" aria-selected="false" tabindex="-1">公司奖项</button></div><span id="zc-data-date" class="zc-caption"></span></header>
-    <div class="zc-toolbar"><div class="zc-controls"><span id="zc-year-label" class="zc-year-label"></span><button id="zc-prev" class="zc-control zc-arrow" type="button" aria-label="上一年">‹</button><button id="zc-next" class="zc-control zc-arrow" type="button" aria-label="下一年">›</button><button id="zc-today" class="zc-control" type="button">本月</button><a id="zc-keywords" class="zc-control" href="./keywords.html">关键词管理</a></div><div class="zc-legend"><span><i class="zc-swatch zc-submit"></i>资料提交</span><span><i class="zc-swatch zc-review"></i>评选</span><span><i class="zc-swatch zc-award"></i>颁奖／发布</span><span><i class="zc-swatch zc-reference-swatch"></i>往届参考</span></div></div>
+    <div class="zc-toolbar"><div class="zc-controls"><span id="zc-year-label" class="zc-year-label"></span><button id="zc-prev" class="zc-control zc-arrow" type="button" aria-label="上一年">‹</button><button id="zc-next" class="zc-control zc-arrow" type="button" aria-label="下一年">›</button><button id="zc-today" class="zc-control" type="button">本月</button><a id="zc-keywords" class="zc-control" href="./keywords.html">查询设置</a><label class="zc-layout-control">页面风格<select id="zc-layout"><option value="stack">上下浏览</option><option value="split">左右工作台</option></select></label></div><div class="zc-legend"><span><i class="zc-swatch zc-submit"></i>资料提交</span><span><i class="zc-swatch zc-review"></i>评选</span><span><i class="zc-swatch zc-award"></i>颁奖／发布</span><span><i class="zc-swatch zc-reference-swatch"></i>往届参考</span></div></div>
     <nav id="zc-months" class="zc-months" aria-label="定位月份"></nav>
     <div id="zc-calendar-heading" class="zc-calendar-heading"></div>
-    <div id="zc-year-scroll" class="zc-year-scroll" role="tabpanel" aria-labelledby="zc-tab-founder" aria-label="全年日历"><div id="zc-year-grid" class="zc-year-grid"></div></div>
+    <div class="zc-workspace"><div class="zc-calendar-pane"><div id="zc-year-scroll" class="zc-year-scroll" role="tabpanel" aria-labelledby="zc-tab-founder" aria-label="全年日历"><div id="zc-year-grid" class="zc-year-grid"></div></div>
     <details id="zc-others" class="zc-others"><summary id="zc-others-label"></summary><nav id="zc-categories" class="zc-categories" aria-label="奖项分类定位"></nav><div id="zc-undated" class="zc-undated-choices"></div></details>
-    <div id="zc-bottom" class="zc-bottom" role="region" aria-label="奖项详情和参选规则"><article id="zc-detail">
+    </div><div id="zc-bottom" class="zc-bottom" role="region" aria-label="奖项详情和参选规则"><article id="zc-detail">
       <div class="zc-detail-header"><div><h2 id="zc-detail-title" class="zc-detail-title" tabindex="-1"></h2><div id="zc-subject" class="zc-subtitle"></div></div><a id="zc-official" class="zc-official" target="_blank" rel="noopener noreferrer">官方规则</a></div>
       <section class="zc-section zc-intro-section"><h3>基础介绍</h3><div id="zc-overview"></div></section>
       <section class="zc-section zc-organizer-section"><h3>主办方</h3><div id="zc-organizer"></div></section>
@@ -219,7 +245,7 @@
       <section class="zc-section zc-awards-section"><h3>奖项设置</h3><div id="zc-award-settings"></div></section>
       <section class="zc-section zc-fees-section"><h3>费用信息</h3><div id="zc-fees"></div></section>
       <section class="zc-section zc-rules-section"><h3>参选规则与资料链接</h3><div id="zc-facts" class="zc-facts"></div><ul id="zc-links" class="zc-links"></ul></section>
-    </article></div>
+    </article></div></div>
   </section>
   <p id="zc-live" class="zc-live" aria-live="polite"></p>
   <aside id="zc-preview" class="zc-preview" role="tooltip" hidden></aside>
@@ -240,6 +266,8 @@
     const pointList=v=>{const list=make('ul','zc-points');for(const text of points(v))list.append(make('li','',text));return list;};
     const restored=window.openai?.widgetState?.privateContent?.calendarV2||{};
     const state={year:2027,month:1,selected:'c114',calendar:'founder',selections:{},...restored};
+    let layout='stack';try{layout=localStorage.getItem('zerith-calendar-layout')||'stack';}catch{}
+    const requestedLayout=new URLSearchParams(location.search).get('layout');if(['stack','split'].includes(requestedLayout))layout=requestedLayout;if(!['stack','split'].includes(layout))layout='stack';root.dataset.layout=layout;$('#zc-layout').value=layout;
     const requestedCalendar=new URLSearchParams(location.search).get('calendar');if(['founder','women','company'].includes(requestedCalendar))state.calendar=requestedCalendar;
     if(!calendars[state.calendar])state.calendar='founder';state.selections=state.selections||{};
     if(!Number.isInteger(state.year)||state.year<2020||state.year>2100)state.year=2027;
@@ -257,7 +285,7 @@
       $('#zc-facts').replaceChildren(...[['申报要求',a.eligibility],['所需材料',a.materials],['参与方式',a.participation]].map(([label,value])=>{const block=make('section','zc-fact');block.append(make('h3','',label),pointList(value));return block;}));
       $('#zc-links').replaceChildren(...a.sources.map(([label,url])=>{const li=make('li'),link=make('a','',label);link.href=url;link.target='_blank';link.rel='noopener noreferrer';li.append(link);return li;}));if(!a.sources.length)$('#zc-links').append(make('li','zc-caption','用户提供的历史材料，未附公开规则链接。'));markSelected();if(announce)$('#zc-live').textContent='已选择'+a.name;}
     let detailNavigation=0,previewLocked=false;
-    function openDetail(id){const token=++detailNavigation;previewLocked=true;detail(id,true);$('#zc-bottom').scrollTop=0;$('#zc-preview').hidden=true;const heading=$('#zc-detail-title');heading.focus({preventScroll:true});const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const unlock=()=>{if(token===detailNavigation)previewLocked=false;window.removeEventListener('scrollend',unlock);};window.addEventListener('scrollend',unlock,{once:true});setTimeout(unlock,1000);heading.scrollIntoView({behavior:reduced?'instant':'smooth',block:'start',inline:'nearest'});if(reduced)unlock();save();}
+    function openDetail(id){const token=++detailNavigation;previewLocked=true;detail(id,true);$('#zc-bottom').scrollTop=0;$('#zc-preview').hidden=true;const heading=$('#zc-detail-title');heading.focus({preventScroll:true});if(root.dataset.layout==='split'&&matchMedia('(min-width:1000px)').matches){previewLocked=false;save();return;}const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const unlock=()=>{if(token===detailNavigation)previewLocked=false;window.removeEventListener('scrollend',unlock);};window.addEventListener('scrollend',unlock,{once:true});setTimeout(unlock,1000);heading.scrollIntoView({behavior:reduced?'instant':'smooth',block:'start',inline:'nearest'});if(reduced)unlock();save();}
     function bindChoice(n,id){n.dataset.award=id;n.addEventListener('pointerenter',()=>{if(!previewLocked&&state.selected!==id){detail(id);$('#zc-bottom').scrollTop=0;}});n.addEventListener('focus',()=>{if(!previewLocked)detail(id);});n.addEventListener('click',()=>openDetail(id));}
     function validDate(y,m,d){const value=Date.UTC(y,m-1,d),t=new Date(value);return t.getUTCFullYear()===y&&t.getUTCMonth()===m-1&&t.getUTCDate()===d?iso(value):null;}
     function parseReference(text){const match=String(text||'').match(/(20\d{2})[年./-](\d{1,2})[月./-](\d{1,2})(?:日)?/);if(!match)return null;const start=validDate(+match[1],+match[2],+match[3]);if(!start)return null;const tail=String(text).slice(match.index+match[0].length);const endMatch=tail.match(/^\s*(?:—|–|－|-|~|至|到)+\s*(?:(20\d{2})[年./-])?(\d{1,2})[月./-](\d{1,2})(?:日)?/);let end=start;if(endMatch){const year=endMatch[1]?+endMatch[1]:+match[1];end=validDate(year,+endMatch[2],+endMatch[3]);if(!end||end<start)return null;}return {start,end,display:String(text)};}
@@ -298,6 +326,7 @@
     const calendarKeys=['founder','women','company'];for(const key of calendarKeys){$('#zc-tab-'+key).addEventListener('click',()=>selectCalendar(key));$('#zc-tab-'+key).addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=calendarKeys[(calendarKeys.indexOf(key)+(e.key==='ArrowRight'?1:-1)+calendarKeys.length)%calendarKeys.length];selectCalendar(next);$('#zc-tab-'+next).focus();}});}
     for(const [id,delta]of [['zc-prev',-1],['zc-next',1]])$('#'+id).addEventListener('click',()=>{state.year+=delta;renderYear();locateMonth(state.month);save();});
     $('#zc-today').addEventListener('click',()=>{const today=beijingMonth();state.year=today.year;state.month=today.month;renderYear();locateMonth(state.month);});
+    $('#zc-layout').addEventListener('change',()=>{layout=$('#zc-layout').value;root.dataset.layout=layout;try{localStorage.setItem('zerith-calendar-layout',layout);}catch{}const url=new URL(location.href);url.searchParams.delete('layout');history.replaceState(null,'',url);$('#zc-preview').hidden=true;renderYear();save();});
     selectCalendar(state.calendar);setInterval(updateCurrentMonth,60000);
   })();
   </script>

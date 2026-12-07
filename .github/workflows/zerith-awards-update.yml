@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && github.event.issue.title == '[奖项关键词] 保存并查询')
+    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && (github.event.issue.title == '[奖项关键词] 保存并查询' || github.event.issue.title == '[奖项来源] 保存并查询'))
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -43,6 +43,7 @@ jobs:
           node test.mjs
           node test-keywords.mjs
           node test-company.mjs
+          node test-research.mjs
       - name: 检查官方来源
         working-directory: awards
         run: node scripts/refresh-sources.mjs
@@ -57,6 +58,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add awards/index.html
           git add awards/search-config.json
+          git add awards/research-sources.json
+          if [ -f awards/research-results.json ]; then git add awards/research-results.json; fi
           if [ -f awards/keyword-results.json ]; then git add awards/keyword-results.json; fi
           if [ -f awards/calendar-state.json ]; then git add awards/calendar-state.json; fi
           if ! git diff --cached --quiet; then
