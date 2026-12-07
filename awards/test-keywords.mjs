@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {normalizeKeywords,encodeRequest,decodeRequest,acceptRequest,buildIssueUrl} from './keyword-config.mjs';
-import {parseFeed,searchKeywords,extractDeadline} from './keyword-search.mjs';
+import {parseFeed,searchKeywords,extractDeadline,isRelevant} from './keyword-search.mjs';
 const keywords=[{id:'capek',query:'恰佩克奖',calendar:'founder',award:'capek',enabled:true}];
 const runSearch=(state,config,options)=>searchKeywords(state,config,{trustedDomains:{capek:['official.example.org']},...options});
 const config={revision:3,keywords};
@@ -17,6 +17,10 @@ assert.throws(()=>acceptRequest(event,'zoiewong-hub/robot',{...config,revision:4
 assert.deepEqual(normalizeKeywords([]),[]);
 const feed='<rss><channel><item><title><![CDATA[恰佩克奖 2027 征集]]></title><link>https://official.example.org/capek</link><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item><item><title>重复</title><link>https://official.example.org/capek</link></item><item><title>不安全</title><link>javascript:alert(1)</link></item></channel></rss>';
 assert.equal(parseFeed(feed).length,1);
+assert.equal(isRelevant('凯美瑞官方网站 广汽丰田','恰佩克奖'),false);
+assert.equal(isRelevant('Google Maps','具身智能'),false);
+assert.equal(isRelevant('2027年恰佩克奖申报通知','恰佩克奖'),true);
+assert.equal(isRelevant('具身智能行业年度人物榜单发布','具身智能'),true);
 assert.equal(extractDeadline('恰佩克奖报名截止日期为2027年3月15日。','恰佩克奖',2026)?.date,'2027-03-15');
 assert.equal(extractDeadline('恰佩克奖公告发布于2027年3月15日。','恰佩克奖',2026),null);
 assert.equal(extractDeadline('恰佩克奖现已公布。其他奖报名截止2027年3月15日。','恰佩克奖',2026),null,'An unrelated award deadline must not be assigned');
