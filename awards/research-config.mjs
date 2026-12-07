@@ -1,4 +1,4 @@
-import {REPOSITORY} from './keyword-config.mjs';
+import {REPOSITORY,ACTIVE_PROJECT,checkedProject} from './keyword-config.mjs';
 import {publicURL} from './worker-source-utils.mjs';
 export const SOURCE_TITLE='[奖项来源] 保存并查询';
 export const SOURCE_KINDS={media:'媒体查奖',peer:'同行反查',other:'补充渠道'};
@@ -24,17 +24,17 @@ function requestValue(v){
  if(!/^[a-zA-Z0-9-]{8,80}$/.test(v.requestId||''))throw Error('请求编号不正确');
  if(!Array.isArray(v.removed)||v.removed.length>60||!v.removed.every(validId)||new Set(v.removed).size!==v.removed.length)throw Error('删除来源编号不正确');
  const upserts=normalizeSources(v.upserts);if(upserts.some(s=>v.removed.includes(s.id)))throw Error('不能同时修改和删除同一来源');
- return {baseRevision:v.baseRevision,requestId:v.requestId,upserts,removed:v.removed};
+ const project=checkedProject(v.project);return {baseRevision:v.baseRevision,requestId:v.requestId,upserts,removed:v.removed,...(project?{project}:{})};
 }
 export function sourceChanges(before,after){const previous=new Map(normalizeSources(before).map(s=>[s.id,s])),next=normalizeSources(after);return {upserts:next.filter(s=>JSON.stringify(s)!==JSON.stringify(previous.get(s.id))),removed:[...previous.keys()].filter(id=>!next.some(s=>s.id===id))};}
 export function encodeSourceRequest(v){const bytes=new TextEncoder().encode(JSON.stringify(requestValue(v)));return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');}
 export function decodeSourceRequest(v){if(typeof v!=='string'||v.length>12000||!/^[A-Za-z0-9_-]+$/.test(v))throw Error('来源请求过长或格式不正确');return requestValue(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(v.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0)))));}
-export function buildSourceIssueUrl(request){const u=new URL('https://github.com/'+REPOSITORY+'/issues/new');u.searchParams.set('title',SOURCE_TITLE);u.searchParams.set('body','awards-sources:v1\n'+encodeSourceRequest(request));if(u.href.length>7500)throw Error('本次改动较多，请分批保存来源');return u.href;}
+export function buildSourceIssueUrl(request){const u=new URL('https://github.com/'+REPOSITORY+'/issues/new');u.searchParams.set('title',SOURCE_TITLE);u.searchParams.set('body','awards-sources:v1\n'+encodeSourceRequest({...request,...(ACTIVE_PROJECT?{project:ACTIVE_PROJECT}:{})}));if(u.href.length>7500)throw Error('本次改动较多，请分批保存来源');return u.href;}
 export function acceptSourceRequest(event,repository,current){
  const issue=event?.issue;if(repository!==REPOSITORY||issue?.user?.login!==REPOSITORY.split('/')[0])throw Error('仅仓库所有者可以保存研究来源');
  if(issue.title!==SOURCE_TITLE)throw Error('不是研究来源保存请求');
- const m=String(issue.body||'').match(/^awards-sources:v1\s+([A-Za-z0-9_-]+)\s*$/);if(!m)throw Error('来源请求格式不正确');const v=decodeSourceRequest(m[1]);
+ const m=String(issue.body||'').match(/^awards-sources:v1\s+([A-Za-z0-9_-]+)\s*$/);if(!m)throw Error('来源请求格式不正确');const v=decodeSourceRequest(m[1]);if((v.project||null)!==(current.project||null))throw Error('项目范围不一致');
  if(v.baseRevision!==current.revision)throw Error('配置版本已变化，请保留草稿并重新读取云端配置后保存');
  const map=new Map(normalizeSources(current.sources).map(s=>[s.id,s]));for(const id of v.removed)map.delete(id);for(const s of v.upserts)map.set(s.id,s);
- return {schemaVersion:1,revision:current.revision+1,updatedAt:new Date().toISOString(),lastRequestId:v.requestId,lastRequestUrl:issue.html_url,sources:normalizeSources([...map.values()])};
+ return {schemaVersion:1,revision:current.revision+1,updatedAt:new Date().toISOString(),lastRequestId:v.requestId,lastRequestUrl:issue.html_url,sources:normalizeSources([...map.values()]),...(v.project?{project:v.project}:{})};
 }

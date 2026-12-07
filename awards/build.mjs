@@ -3,6 +3,7 @@ import {enrichIntroductions} from './award-introductions.mjs';
 import {createWomenCalendar} from './women-calendar.mjs';
 import {createCompanyCalendar} from './company-calendar.mjs';
 import {applyRecordedDeadlines} from './keyword-search.mjs';
+import {buildProjects} from './project-build.mjs';
 let seed=JSON.parse(await fs.readFile('seed.json','utf8'));
 let staticState=null;try{staticState=JSON.parse(await fs.readFile('calendar-state.json','utf8'));seed=staticState.data;}catch(e){if(e.code!=='ENOENT')throw e;}
 enrichIntroductions(seed);
@@ -24,4 +25,5 @@ try{await fs.copyFile('research-results.json','public/research-results.json');}c
 try{await fs.copyFile('keyword-results.json','public/keyword-results.json');}catch(e){if(e.code!=='ENOENT')throw e;await fs.writeFile('public/keyword-results.json',JSON.stringify({configRevision:0,completedAt:null,keywords:[],calendarUpdates:[]}));}
 if(staticState)await fs.writeFile('public/calendar-state.json',JSON.stringify(staticState));
 await fs.writeFile('public/.nojekyll','');
+await buildProjects(staticState||{data:seed,updatedAt:new Date().toISOString()});
 console.log(JSON.stringify({records:seed.awards.length,candidates:seed.awards.filter(a=>!a.history).length,bytes:Buffer.byteLength(worker)}));
