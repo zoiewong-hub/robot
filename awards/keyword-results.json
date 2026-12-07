@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-07T04:23:48.838Z",
-  "completedAt": "2026-12-07T04:23:51.202Z",
+  "startedAt": "2026-12-07T05:35:54.452Z",
+  "completedAt": "2026-12-07T05:35:57.097Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T04:23:49.409Z",
+      "checkedAt": "2026-12-07T05:35:55.102Z",
       "status": "complete",
       "results": [
         {
@@ -19,7 +19,13 @@
           "publisherUrl": "https://www.xhby.net/",
           "publisherName": "新华报业网",
           "official": false,
-          "verification": "检索发现"
+          "verification": "检索发现",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-2d0a7cdd",
+            "name": "江苏人形机器人企业拿下全球具身智能榜单",
+            "status": "研究候选已入表"
+          }
         },
         {
           "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
@@ -55,7 +61,13 @@
           "publisherUrl": "https://m.sohu.com/",
           "publisherName": "Sohu",
           "official": false,
-          "verification": "检索发现"
+          "verification": "检索发现",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-cc638602",
+            "name": "具身智能企业估值50强",
+            "status": "研究候选已入表"
+          }
         },
         {
           "title": "人均第一，具身智能榜单能信吗？ - 36Kr",
@@ -87,7 +99,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T04:23:49.756Z",
+      "checkedAt": "2026-12-07T05:35:55.523Z",
       "status": "complete",
       "results": [
         {
@@ -138,9 +150,18 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T04:23:50.227Z",
+      "checkedAt": "2026-12-07T05:35:56.136Z",
       "status": "complete",
       "results": [
+        {
+          "title": "矿业领域百强女性评选工作正在进行中。 - Mining Review Africa",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR0tSTFY3T19LTjhsVTZ4bXRkalV4MHZ6QmE1SVc3MWUzdEQ2WFVtWTlWb0d1TkdUa3B4OUtURW1BNnh5aFY4Qk1BbDlfMnM5UzNBNFJJZHM2cU02RTAyeGxwRml5enBlaUZYVGduQk8wSlc5N2hDR0RJQW4ySzUzaXpEQXltb1lQUTY0ZTRWR3ZsbmtLd1czWVVDdTl6QVdibHpMTzd5R0d2b0dWRVI1NDZ0a2g5SkNZMlVGakQxUEvSAcgBQVVfeXFMT0lZOEQ3T2tRUUt1dng1ek9KeWVmUlZfdDczM0pXR2ZISThKTTRGcHU0WnVWNXVpaGZvcWd4MEVHUUU0MmM1Q3Y2SDRGM1lvRGtBNmZmSlp2WnJ5Q0liUDdERmFKdzc3RkFvRXJUQVpQSzJBckJYS2EtYWtvNWRxMW5waWlTc0FsQmdHMTNzd0w1UTFvMEdSZWJ0YUZQa29ObjY4UkNHaDA2SUpmckxRRDUwMzF3U1pRZ01TWUpnQ1FnZF9BMGRSZXQ?oc=5",
+          "publishedAt": "2026-12-02T20:44:06.000Z",
+          "publisherUrl": "https://www.miningreview.com/",
+          "publisherName": "Mining Review Africa",
+          "official": false,
+          "verification": "检索发现"
+        },
         {
           "title": "六大顶级数学奖项缘何女性获奖者寥寥？ - 新民周刊",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RExjd29FaTFkbTBvYjEtaE50WW9CN211d3Q4WV9CR3VWN2ZrV1dEbF9Xc0RFZVoxVWdaNWE2eGRXeXVJVkNkZXR0cmNmbC13NUNFNnVrNVpCZlhMd0pma2tERGRIbF94T3dF?oc=5",
@@ -169,11 +190,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "周群飞第二！2026《财富》中国最具影响力商界女性榜单发布 - 红网",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15M3lmZS0tYWVYcmxiMm1LcFgtUDc4ZU1EZlBqZ0xwZVIyN3lhNllFeWg4R0hWUUNtcVVUbUNQN2tUYkRiMm44blJUd1pKN3ByNVc4Q3ppaVNRNkpiRVBHUlR3?oc=5",
-          "publishedAt": "2026-09-11T07:00:00.000Z",
-          "publisherUrl": "https://hn.rednet.cn/",
-          "publisherName": "红网",
+          "title": "黄仁勋接任者身份曝光，临时女CEO今年59岁，13年前因黄仁勋加入英伟达，曾在《财富》全球最具影响力商界女性榜单排第16位 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TUXlvWmpBeDZ3N0k1VWJZMVF6WUhtak4yT2hleUVINVF4WGNkdWZXRmRVUF8wLVlBLV9nNkU2TzBNV19rYkZLaWhMRFZWcHNFNHU1LWpR?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "publisherUrl": "https://www.sohu.com/",
+          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
         },
@@ -183,15 +204,6 @@
           "publishedAt": "2026-11-06T08:00:00.000Z",
           "publisherUrl": "https://news.bjd.com.cn/",
           "publisherName": "京报网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "《财富》商界女性榜单发布！无锡两位上榜！ - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aVjl2T284WndaVmpidjR3aXdJTVZrOWN2ZXBvMjF0bF9ZcW5QREczbDNDS3M2YWJzUnBwMXN4QzJrdlJQX1NDYWNzRGg5VlU2UEtIeDBRYTZaUVpWRXRuQ1BxajdrSFZpZEpkOVdMN1FuRGxzZ3pwMQ?oc=5",
-          "publishedAt": "2026-09-16T07:00:00.000Z",
-          "publisherUrl": "https://finance.sina.com.cn/",
-          "publisherName": "新浪财经",
           "official": false,
           "verification": "检索发现"
         }
@@ -216,18 +228,9 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T04:23:50.682Z",
+      "checkedAt": "2026-12-07T05:35:56.636Z",
       "status": "complete",
       "results": [
-        {
-          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
-          "publishedAt": "2026-06-06T07:00:00.000Z",
-          "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
-          "publisherName": "清华大学公共管理学院",
-          "official": false,
-          "verification": "检索发现"
-        },
         {
           "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
@@ -247,15 +250,6 @@
           "verification": "检索发现"
         },
         {
-          "title": "全球第五 中国第一！最“壕”校友圈榜单 浙大力压耶鲁清华 - 东方财富网",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYlQwQ3hLNGZqallrWjR5b1A0Z3B6THBnXzNHQ2VXd2gxQmtfZXBYcTdQMUt4WkhEUkdzVkVpTEVRTGhWSmJjZkxSQkthN1ZtcWR4dGIxLUU5VURGSXlLNA?oc=5",
-          "publishedAt": "2026-05-15T07:00:00.000Z",
-          "publisherUrl": "https://wap.eastmoney.com/",
-          "publisherName": "东方财富网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
           "publishedAt": "2026-07-06T07:00:00.000Z",
@@ -265,11 +259,29 @@
           "verification": "检索发现"
         },
         {
+          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
+          "publishedAt": "2026-06-06T07:00:00.000Z",
+          "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
+          "publisherName": "清华大学公共管理学院",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
           "publishedAt": "2025-04-30T07:00:00.000Z",
           "publisherUrl": "https://www.tsinghua.edu.cn/",
           "publisherName": "清华大学",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "祝贺！AIR可进化AI医疗智能体入选清华2025前沿科技榜单 - 清华大学智能产业研究院",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSXMyM1NtY0NOd2xldm9uTnBuYjN2c0lHSVV6Ym1CV2VLczNlOE43VElWUjczUUNuYzhiWXZfMlZOMkgtdXBJekpGSHJocUFwY21BOG56aF9tdw?oc=5",
+          "publishedAt": "2025-11-24T08:00:00.000Z",
+          "publisherUrl": "https://air.tsinghua.edu.cn/",
+          "publisherName": "清华大学智能产业研究院",
           "official": false,
           "verification": "检索发现"
         }
@@ -294,7 +306,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T04:23:51.202Z",
+      "checkedAt": "2026-12-07T05:35:57.097Z",
       "status": "complete",
       "results": [
         {
@@ -304,7 +316,13 @@
           "publisherUrl": "https://www.qimingvc.com/",
           "publisherName": "启明创投",
           "official": false,
-          "verification": "检索发现"
+          "verification": "检索发现",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "venture50",
+            "name": "2026 VENTURE50投资价值企业评选",
+            "status": "已同步公司日历"
+          }
         },
         {
           "title": "蝉联中国最佳科技VC、中国顶级投资人评选，元璟资本获甲子光年、界面新闻多项荣誉 | 元璟family - Sohu",
@@ -368,5 +386,14 @@
       "searchQuery": "投资"
     }
   ],
-  "calendarUpdates": []
+  "calendarUpdates": [],
+  "calendarSync": {
+    "added": 7,
+    "matched": 25,
+    "updatedDates": 0,
+    "ignored": 48,
+    "at": "2026-12-07T05:36:00.681Z",
+    "programs": 14,
+    "totalCandidates": 28
+  }
 }
