@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-07T05:35:54.452Z",
-  "completedAt": "2026-12-07T05:35:57.097Z",
+  "startedAt": "2026-12-07T05:45:27.468Z",
+  "completedAt": "2026-12-07T05:45:30.089Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T05:35:55.102Z",
+      "checkedAt": "2026-12-07T05:45:28.068Z",
       "status": "complete",
       "results": [
         {
@@ -19,13 +19,7 @@
           "publisherUrl": "https://www.xhby.net/",
           "publisherName": "新华报业网",
           "official": false,
-          "verification": "检索发现",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "discovered-2d0a7cdd",
-            "name": "江苏人形机器人企业拿下全球具身智能榜单",
-            "status": "研究候选已入表"
-          }
+          "verification": "检索发现"
         },
         {
           "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
@@ -46,11 +40,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
           "publishedAt": "2026-07-30T07:00:00.000Z",
           "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "publisherName": "36氪",
           "official": false,
           "verification": "检索发现"
         },
@@ -61,13 +55,7 @@
           "publisherUrl": "https://m.sohu.com/",
           "publisherName": "Sohu",
           "official": false,
-          "verification": "检索发现",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "discovered-cc638602",
-            "name": "具身智能企业估值50强",
-            "status": "研究候选已入表"
-          }
+          "verification": "检索发现"
         },
         {
           "title": "人均第一，具身智能榜单能信吗？ - 36Kr",
@@ -99,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-07T05:35:55.523Z",
+      "checkedAt": "2026-12-07T05:45:28.527Z",
       "status": "complete",
       "results": [
         {
@@ -150,7 +138,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T05:35:56.136Z",
+      "checkedAt": "2026-12-07T05:45:29.035Z",
       "status": "complete",
       "results": [
         {
@@ -228,7 +216,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T05:35:56.636Z",
+      "checkedAt": "2026-12-07T05:45:29.600Z",
       "status": "complete",
       "results": [
         {
@@ -237,24 +225,6 @@
           "publishedAt": "2026-10-19T07:00:00.000Z",
           "publisherUrl": "https://wjw.beijing.gov.cn/",
           "publisherName": "北京市卫生健康委员会",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "清华稳准智能联合发布LimiX-2，结构化数据基础模型登顶国际评测榜单 - 雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHbTB1QmNXVjJwQ0pVcjVYOGw3c1ZMNjJ4LVJVWHlPNUY4Q3FBOVR6aDZSQWJ2SE5sR3k4NzFVOTdaR0pqZlg3SFBGWnU5SFVfSW1DT2pkSWZNRGs4UVdsajdWbXlZd0lfYmpJa0ZEMHNZT3BVXzJJ?oc=5",
-          "publishedAt": "2026-09-16T07:00:00.000Z",
-          "publisherUrl": "https://www.leiphone.com/",
-          "publisherName": "雷峰网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
-          "publishedAt": "2026-07-06T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -268,20 +238,38 @@
           "verification": "检索发现"
         },
         {
-          "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
-          "publishedAt": "2025-04-30T07:00:00.000Z",
-          "publisherUrl": "https://www.tsinghua.edu.cn/",
-          "publisherName": "清华大学",
+          "title": "清华稳准智能联合发布LimiX-2，结构化数据基础模型登顶国际评测榜单 - 雷峰网",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHbTB1QmNXVjJwQ0pVcjVYOGw3c1ZMNjJ4LVJVWHlPNUY4Q3FBOVR6aDZSQWJ2SE5sR3k4NzFVOTdaR0pqZlg3SFBGWnU5SFVfSW1DT2pkSWZNRGs4UVdsajdWbXlZd0lfYmpJa0ZEMHNZT3BVXzJJ?oc=5",
+          "publishedAt": "2026-09-16T07:00:00.000Z",
+          "publisherUrl": "https://www.leiphone.com/",
+          "publisherName": "雷峰网",
           "official": false,
           "verification": "检索发现"
         },
         {
-          "title": "祝贺！AIR可进化AI医疗智能体入选清华2025前沿科技榜单 - 清华大学智能产业研究院",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSXMyM1NtY0NOd2xldm9uTnBuYjN2c0lHSVV6Ym1CV2VLczNlOE43VElWUjczUUNuYzhiWXZfMlZOMkgtdXBJekpGSHJocUFwY21BOG56aF9tdw?oc=5",
-          "publishedAt": "2025-11-24T08:00:00.000Z",
-          "publisherUrl": "https://air.tsinghua.edu.cn/",
-          "publisherName": "清华大学智能产业研究院",
+          "title": "全球第五 中国第一！最“壕”校友圈榜单 浙大力压耶鲁清华 - 东方财富网",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYlQwQ3hLNGZqallrWjR5b1A0Z3B6THBnXzNHQ2VXd2gxQmtfZXBYcTdQMUt4WkhEUkdzVkVpTEVRTGhWSmJjZkxSQkthN1ZtcWR4dGIxLUU5VURGSXlLNA?oc=5",
+          "publishedAt": "2026-05-15T07:00:00.000Z",
+          "publisherUrl": "https://wap.eastmoney.com/",
+          "publisherName": "东方财富网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
+          "publishedAt": "2026-07-06T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "北师大发布大学海外网络传播力榜单，清华北大浙大居前三 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNZUxZbVNyV2MwcVVpU0M5T0ExNi1WWHFBZXN3X1dmbnFCZ1JIRVpmNHl4N1AwZVZ5ajB5VFA3UzFYY0dBMldHc1BZd203SVpp?oc=5",
+          "publishedAt": "2026-02-03T08:00:00.000Z",
+          "publisherUrl": "https://www.sohu.com/",
+          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
         }
@@ -306,7 +294,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-07T05:35:57.097Z",
+      "checkedAt": "2026-12-07T05:45:30.089Z",
       "status": "complete",
       "results": [
         {
@@ -388,12 +376,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 7,
-    "matched": 25,
+    "added": 0,
+    "matched": 22,
     "updatedDates": 0,
-    "ignored": 48,
-    "at": "2026-12-07T05:36:00.681Z",
-    "programs": 14,
-    "totalCandidates": 28
+    "ignored": 52,
+    "at": "2026-12-07T05:45:33.447Z",
+    "programs": 11,
+    "totalCandidates": 25
   }
 }
