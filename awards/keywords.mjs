@@ -1,10 +1,10 @@
 import {normalizeKeywords,buildIssueUrl} from './keyword-config.mjs';
 const $=s=>document.querySelector(s),make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 let saved=null,draft=[],state=null,results=null,dirty=false,pending=null,poll=null,loading=false;
-const scopes={founder:'创始人奖项',women:'女性创始人奖项',both:'两套日历'};
+const scopes={founder:'创始人奖项',women:'女性创始人奖项',company:'公司奖项',both:'全部日历'};
 const fmt=value=>value?new Date(value).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}):'尚无查询记录';
 const status=(message,error=false)=>{$('#save-status').textContent=message;$('#save-status').dataset.error=String(error);};
-const allAwards=scope=>(scope==='women'?state?.data.femaleCalendar?.awards:state?.data.awards)||[];
+const allAwards=scope=>(scope==='women'?state?.data.femaleCalendar?.awards:scope==='company'?state?.data.companyCalendar?.awards:state?.data.awards)||[];
 function options(select,items,value){select.replaceChildren(...items.map(([id,label])=>{const o=make('option','',label);o.value=id;return o;}));select.value=value;}
 function awardOptions(select,scope,value=''){options(select,[['','发现新奖项'],...(scope==='both'?[]:allAwards(scope).filter(a=>!a.history).map(a=>[a.id,a.name]))],value);select.disabled=scope==='both';}
 function changed(){dirty=true;status('有未保存的修改；确认 GitHub 请求后才会加入定期查询。');}

@@ -15,6 +15,7 @@ assert.equal(acceptRequest(event,'zoiewong-hub/robot',config).revision,4);
 assert.throws(()=>acceptRequest({...event,issue:{...event.issue,user:{login:'someone'}}},'zoiewong-hub/robot',config),/所有者/);
 assert.throws(()=>acceptRequest(event,'zoiewong-hub/robot',{...config,revision:4}),/版本/);
 assert.deepEqual(normalizeKeywords([]),[]);
+assert.equal(normalizeKeywords([{...keywords[0],calendar:'company'}])[0].calendar,'company');
 const feed='<rss><channel><item><title><![CDATA[恰佩克奖 2027 征集]]></title><link>https://official.example.org/capek</link><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item><item><title>重复</title><link>https://official.example.org/capek</link></item><item><title>不安全</title><link>javascript:alert(1)</link></item></channel></rss>';
 assert.equal(parseFeed(feed).length,1);
 assert.equal(parseFeed(feed.replace('2026 00:00:00','2022 00:00:00'),'恰佩克奖',2025).length,0,'Dated search results before the previous year are excluded');
@@ -45,4 +46,5 @@ const conflict=structuredClone(state);conflict.data.phases[0].end='2027-03-20';c
 assert.equal(conflict.data.phases.length,1,'A historical search overlay must not restore a conflicting date');
 const redirect=structuredClone(state);redirect.data.phases=[];const r=await runSearch(redirect,{revision:4,keywords},{fetcher:fakeFetch,verify:async()=>({text:'恰佩克奖报名截止2027年3月15日。',finalUrl:'https://evil.example.org/page'}),now:new Date('2026-12-04T00:00:00Z')});assert.equal(r.calendarUpdates.length,0);assert.match(r.keywords[0].results[0].verification,/离开/);
 assert(!JSON.stringify(results).includes('"text"'),'Publisher full text must never be saved in the search report');
+const corporate={data:{awards:[],phases:[],companyCalendar:{awards:[structuredClone(award)],phases:[]}},audit:[]};const corporateReport=await runSearch(corporate,{revision:4,keywords:[{...keywords[0],calendar:'company'}]},{fetcher:fakeFetch,verify,now:new Date('2026-12-04T00:00:00Z')});assert.equal(corporateReport.calendarUpdates.length,1);assert.equal(corporate.data.companyCalendar.phases.length,1);assert.equal(corporate.data.phases.length,0,'Company-only updates must not leak into personal calendar data');
 console.log(JSON.stringify({keywordValidation:true,ownerOnly:true,revisionGuard:true,rssDeduplication:true,officialEvidence:true,deadlineOnly:true,failuresVisible:true,noDuplicatePhases:true}));

@@ -2,9 +2,9 @@
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>关键词管理 · 奖项日历</title><link rel="stylesheet" href="./keywords.css"></head>
 <body><main>
- <header><div><a class="back" href="./">← 返回奖项日历</a><h1>关键词管理</h1><p>按您关注的词发现新资料，持续更新全年奖项日历。</p></div><a class="button" id="task-link" href="https://github.com/zoiewong-hub/robot/actions/workflows/zerith-awards-update.yml" target="_blank" rel="noopener noreferrer">查看查询任务 ↗</a></header>
+ <header><div><a class="back" href="./">← 返回奖项日历</a><h1>关键词管理</h1><p>按您关注的词发现新资料，持续更新全年奖项日历。</p></div></header>
  <section class="card" aria-labelledby="keywords-heading"><div class="section-head"><div><h2 id="keywords-heading">查询关键词 <span id="keyword-count"></span></h2><p>添加后点击“保存并查询”，在 GitHub 页面点击 <strong>Submit new issue</strong> 确认一次。之后自动查询，每周一09:00继续更新。</p></div><button id="refresh" class="button" type="button">刷新状态</button></div>
-  <form id="add-form"><label class="query-label" for="query">关键词<input id="query" name="query" maxlength="80" required placeholder="例如：具身智能、恰佩克奖、青年创业者榜单"></label><label>所属日历<select id="calendar"><option value="founder">创始人奖项</option><option value="women">女性创始人奖项</option><option value="both">两套日历</option></select></label><label>关联已有奖项<select id="award"><option value="">发现新奖项</option></select></label><button class="button" type="submit">＋ 添加</button></form>
+  <form id="add-form"><label class="query-label" for="query">关键词<input id="query" name="query" maxlength="80" required placeholder="例如：具身智能、恰佩克奖、青年创业者榜单"></label><label>所属日历<select id="calendar"><option value="founder">创始人奖项</option><option value="women">女性创始人奖项</option><option value="company">公司奖项</option><option value="both">全部日历</option></select></label><label>关联已有奖项<select id="award"><option value="">发现新奖项</option></select></label><button class="button" type="submit">＋ 添加</button></form>
   <div id="keyword-list" class="keyword-list"></div><p id="empty-config" hidden>还没有关键词。可先添加您关注的奖项名称或行业词。</p>
   <footer class="editor-footer"><div><p id="save-status" role="status">正在读取已保存配置…</p><p class="muted">关键词和查询结果会随公开日历保存，请填写可公开的研究词。</p></div><button id="save" class="button primary" type="button" disabled>保存并查询 ↗</button></footer>
  </section>

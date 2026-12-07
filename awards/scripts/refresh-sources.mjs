@@ -1,11 +1,13 @@
 import fs from 'node:fs/promises';
 import {enrichIntroductions} from '../award-introductions.mjs';
 import {createWomenCalendar} from '../women-calendar.mjs';
+import {createCompanyCalendar} from '../company-calendar.mjs';
 import {scan,initial,fetchSource} from '../dist/server/index.js';
 import {normalizeKeywords} from '../keyword-config.mjs';
 import {searchKeywords,applyRecordedDeadlines} from '../keyword-search.mjs';
 let initialState;try{initialState=JSON.parse(await fs.readFile('calendar-state.json','utf8'));}catch(e){if(e.code!=='ENOENT')throw e;initialState=initial();}
 initialState.data.femaleCalendar=createWomenCalendar(initialState.data);
+initialState.data.companyCalendar=createCompanyCalendar(initialState.data);
 applyRecordedDeadlines(initialState);
 let record={etag:crypto.randomUUID(),body:JSON.stringify(initialState)};
 const env={BUCKET:{async get(){return {etag:record.etag,json:async()=>JSON.parse(record.body)};},async put(key,body,options){if(options.onlyIf?.etagMatches!==record.etag)return null;record={etag:crypto.randomUUID(),body};return {etag:record.etag};}}};

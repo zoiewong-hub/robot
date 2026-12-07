@@ -6,7 +6,7 @@ export function normalizeKeywords(value){
  return value.map(k=>{if(!k||typeof k!=='object'||Array.isArray(k))throw new Error('关键词格式不正确');const id=String(k.id||''),query=String(k.query||'').trim(),calendar=k.calendar||'founder',award=String(k.award||'');
   if(!/^[a-z][a-z0-9-]{1,60}$/.test(id)||ids.has(id))throw new Error('关键词编号不正确或重复');ids.add(id);
   if(!query||query.length>80||/[\u0000-\u001f<>]/.test(query))throw new Error('关键词须为1—80字，不能包含换行或标签');
-  if(!['founder','women','both'].includes(calendar))throw new Error('日历分类不正确');
+  if(!['founder','women','company','both'].includes(calendar))throw new Error('日历分类不正确');
   if(award&&!/^[a-z][a-z0-9-]{1,60}$/.test(award))throw new Error('关联奖项编号不正确');
   if(award&&calendar==='both')throw new Error('关联具体奖项时请选择单个日历');
   if(k.enabled!==undefined&&typeof k.enabled!=='boolean')throw new Error('启用状态不正确');
