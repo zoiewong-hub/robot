@@ -10,7 +10,7 @@ export async function searchSources(config,{fetcher=fetch,verify,now=new Date()}
  const report={schemaVersion:1,configRevision:config.revision,startedAt:now.toISOString(),completedAt:null,sources:new Array(sources.length)};
  let cursor=0;
  async function run(){while(cursor<sources.length){const index=cursor++,s=sources[index],host=sourceHost(s.url),row={id:s.id,name:s.name,kind:s.kind,category:s.category,url:s.url,status:s.enabled?'searching':'disabled',checkedAt:null,searchQuery:null,results:[],providers:[],error:null};report.sources[index]=row;if(!s.enabled)continue;
-  const q='site:'+host+' '+(s.query||(s.kind==='peer'?'(获奖 OR 入选 OR 荣誉 OR award)':'(奖项 OR 榜单 OR 评选 OR 征集)'));row.searchQuery=q;
+  const q='site:'+host+' '+(s.query||(s.kind==='peer'?'(获奖 OR 入选 OR 荣誉 OR award)':(s.kind==='media'?'(机器人 OR 具身智能 OR AI OR 科技 OR 创业) ':'')+'(奖项 OR 榜单 OR 评选 OR 征集)'));row.searchQuery=q;
   const bing=new URL('https://www.bing.com/search');bing.search=new URLSearchParams({q,format:'rss',setmkt:'zh-CN'});
   const google=new URL('https://news.google.com/rss/search');google.search=new URLSearchParams({q,hl:'zh-CN',gl:'CN',ceid:'CN:zh-Hans'});
   let succeeded=false;

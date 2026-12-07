@@ -44,6 +44,7 @@ jobs:
           node test-keywords.mjs
           node test-company.mjs
           node test-research.mjs
+          node test-company-sync.mjs
       - name: 检查官方来源
         working-directory: awards
         run: node scripts/refresh-sources.mjs

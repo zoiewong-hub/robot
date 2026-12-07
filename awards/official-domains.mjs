@@ -1,6 +1,7 @@
 // Explicit award-organizer domains. Reference articles and peer award announcements
 // are deliberately not promoted to official sources. Unlisted awards remain discoveries.
 export const OFFICIAL_DOMAINS={
+ qbit:['qbitai.com'],wipo:['wipo.int'],reddot:['red-dot.org'],ces:['ces.tech'],ifprofessional:['ifdesign.com'],sail:['worldaic.com.cn'],venture50:['news.pedaily.cn','events.pedaily.cn'],cyzone100:['cyzone.cn'],ggrobot:['gg-robot.com'],forbesintelligent:['forbeschina.com'],chinaai100:['ffcap.cn'],netease:['tech.163.com'],
  capek:['capek.cn'],c114:['c114.com.cn'],stif:['kejidaily.com'],ofweek:['robot.ofweek.com'],leaderobot:['leaderobot.com'],blackhorse:['iheima.com'],sra:['szrobotics.cn'],
  forbesgba:['forbeschina.com'],forbesnew:['forbeschina.com'],fortune:['fortunechina.com'],hurun:['hurun.net'],gold:['gyic360.com'],gbaentrepreneur:['sieia.cn'],gbai:['sieia.org'],
  businessleader:['acquisition-international.com'],u30:['u30.chuangqingchun.net'],invention:['cainet.org.cn'],tr35:['tr35.mittrchina.com','innovatorsunder35.com'],tr35global:['35innovators.secure-platform.com'],tr35apac:['tr35.mittrasia.com'],gsea:['eonetwork.org'],inai:['inaiawards.com'],
