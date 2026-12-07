@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "configRevision": 1,
+  "startedAt": "2026-12-07T04:14:49.717Z",
+  "completedAt": "2026-12-07T04:14:53.058Z",
+  "sources": [
+    {
+      "id": "ofweek",
+      "name": "OFweek机器人",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://robot.ofweek.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.126Z",
+      "searchQuery": "site:robot.ofweek.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "leaderobot",
+      "name": "机器人大讲堂 LeadeRobot",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.leaderobot.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.210Z",
+      "searchQuery": "site:leaderobot.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "robotchina",
+      "name": "中国机器人网",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.robot-china.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.155Z",
+      "searchQuery": "site:robot-china.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "gaogong",
+      "name": "高工机器人",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.gg-robot.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.469Z",
+      "searchQuery": "site:gg-robot.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "c114",
+      "name": "C114通信网",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.c114.com.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.669Z",
+      "searchQuery": "site:c114.com.cn (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "qbit",
+      "name": "量子位",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.qbitai.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.698Z",
+      "searchQuery": "site:qbitai.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.jiqizhixin.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:50.796Z",
+      "searchQuery": "site:jiqizhixin.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "netease",
+      "name": "网易科技",
+      "kind": "media",
+      "category": "ai",
+      "url": "https://www.163.com/tech/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:51.416Z",
+      "searchQuery": "site:163.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "cyzone",
+      "name": "创业邦",
+      "kind": "media",
+      "category": "startup",
+      "url": "https://www.cyzone.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:51.275Z",
+      "searchQuery": "site:cyzone.cn (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "kr36",
+      "name": "36氪",
+      "kind": "media",
+      "category": "startup",
+      "url": "https://36kr.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:51.293Z",
+      "searchQuery": "site:36kr.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "forbes",
+      "name": "福布斯中国",
+      "kind": "media",
+      "category": "business",
+      "url": "https://www.forbeschina.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:51.913Z",
+      "searchQuery": "site:forbeschina.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "fortune",
+      "name": "财富中国",
+      "kind": "media",
+      "category": "business",
+      "url": "https://www.fortunechina.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:51.868Z",
+      "searchQuery": "site:fortunechina.com (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "unitree",
+      "name": "宇树科技",
+      "kind": "peer",
+      "category": "robot",
+      "url": "https://www.unitree.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:51.774Z",
+      "searchQuery": "site:unitree.com (获奖 OR 入选 OR 荣誉 OR award)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "agibot",
+      "name": "智元机器人",
+      "kind": "peer",
+      "category": "robot",
+      "url": "https://www.agibot.com.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:52.237Z",
+      "searchQuery": "site:agibot.com.cn (获奖 OR 入选 OR 荣誉 OR award)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "ubtech",
+      "name": "优必选",
+      "kind": "peer",
+      "category": "robot",
+      "url": "https://www.ubtrobot.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:52.285Z",
+      "searchQuery": "site:ubtrobot.com (获奖 OR 入选 OR 荣誉 OR award)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "deep",
+      "name": "云深处科技",
+      "kind": "peer",
+      "category": "robot",
+      "url": "https://www.deeprobotics.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:52.312Z",
+      "searchQuery": "site:deeprobotics.cn (获奖 OR 入选 OR 荣誉 OR award)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "galaxea",
+      "name": "星海图",
+      "kind": "peer",
+      "category": "model",
+      "url": "https://www.galaxea-ai.com/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:52.638Z",
+      "searchQuery": "site:galaxea-ai.com (获奖 OR 入选 OR 荣誉 OR award)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "caai",
+      "name": "中国人工智能学会",
+      "kind": "other",
+      "category": "association",
+      "url": "https://www.caai.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:52.839Z",
+      "searchQuery": "site:caai.cn (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "ahkj",
+      "name": "安徽省科技厅",
+      "kind": "other",
+      "category": "government",
+      "url": "https://kjt.ah.gov.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:52.635Z",
+      "searchQuery": "site:kjt.ah.gov.cn (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tsinghua",
+      "name": "清华技术创新研究中心",
+      "kind": "other",
+      "category": "university",
+      "url": "https://www.innovation.tsinghua.edu.cn/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:53.032Z",
+      "searchQuery": "site:innovation.tsinghua.edu.cn (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "wipo",
+      "name": "WIPO全球奖",
+      "kind": "other",
+      "category": "international",
+      "url": "https://www.wipo.int/en/web/awards/global/",
+      "status": "complete",
+      "checkedAt": "2026-12-07T04:14:53.058Z",
+      "searchQuery": "site:wipo.int (奖项 OR 榜单 OR 评选 OR 征集)",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null
+    }
+  ]
+}
