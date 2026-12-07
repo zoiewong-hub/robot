@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-07T02:40:29.889Z",
-  "lastRequestId": "c604be0d-65f6-4247-b448-5185324ed5b7",
-  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/5",
+  "revision": 3,
+  "updatedAt": "2026-12-07T03:23:59.788Z",
+  "lastRequestId": "a2acd64f-37ed-433a-bbed-3e38ac000ad8",
+  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/6",
   "keywords": [
     {
       "id": "embodied",
@@ -14,14 +14,14 @@
     },
     {
       "id": "founders",
-      "query": "青年创业者 榜单",
+      "query": "青年创业",
       "calendar": "founder",
       "award": "",
       "enabled": true
     },
     {
       "id": "women-founders",
-      "query": "女性创始人 榜单",
+      "query": "女性",
       "calendar": "women",
       "award": "",
       "enabled": true
