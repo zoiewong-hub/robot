@@ -19,18 +19,21 @@ function add(data,key){
 }
 function updateGoGlobal(data){
  const a=data?.awards?.find(a=>/中国AI出海未来独角兽企业TOP100/.test(a.name));if(!a)return;
- a.organizer='微链（已核对官方报名平台）；联合主办方见当届完整征集通知';a.subject='企业／公开报名';a.selfApplication=true;
+ const original='https://www.163.com/dy/article/L1T9L7EP05118VIB.html';
+ a.organizer='微链联合多家合作单位（2026征集通知未列合作单位名单）';a.subject='企业／公开报名';a.selfApplication=true;a.researchCandidate=false;
  a.catalogueCategory='企业榜单';a.category='企业榜单';
- a.overview=['面向中国AI出海企业的未来独角兽榜单，微链官方平台提供企业自主报名表。可用于出海业务、产业合作与企业成长性的对外展示。网易是发现该评选的媒体来源，不能据此把网易写成主办方；报名价值应结合出海业务与估值等条件评估。'];
- a.window='用户提供的网易原文截图写明：2026年7月31日申报截止，计划于2026年9月中下旬发布。原文“即日起”的开始日未从完整文章核对，不推算起始日。';
- a.eligibility='截图明确列出：获专业投资机构投资，最新估值经评估达到1亿美元及以上（7亿元人民币及以上）；企业成立不超过10年。还需满足完整征集通知中的中国AI出海业务等条件。不能将融资金额当成估值，也不能仅因机器人业务就认定符合。';
- a.materials='官方报名表包括企业全称、成立日期、注册地、简介、估值与融资轮次、创始团队、对接人、Logo、估值证明及其他材料。';
- a.participation=['微链官方报名平台选择“2026中国AI出海未来独角兽企业TOP100”，填写企业资料并上传附件。'];
+ a.overview=['微链联合合作单位发起的中国AI出海企业榜单，围绕东盟产业需求，寻找具备独角兽潜力的AI企业。征集覆盖智能交互、工业AI与智能制造、跨境商贸、智慧农业、公共服务、金融科技、文旅、AIGC和AI基础设施等方向。其价值主要为东盟市场的企业展示与产业合作对接；具身智能业务需同时满足技术、东盟布局、投资和估值条件。网易号是微链发布通知的平台，网易不因此成为主办方。'];
+ a.window='2026年7月15日—7月31日申报：原文7月15日发布，并写明“即日起”开放。计划2026年9月中下旬于第23届中国—东盟博览会（广西南宁）发布榜单；该时间为征集通知中的计划，不等同于已核实的实际发布日期。';
+ a.eligibility='中国境内注册并持续正常运营的独立法人企业；核心业务属于AI赛道，具备自主核心技术或差异化场景方案；已在东盟落地商业化业务，或已有明确的东盟落地计划及可适配方案；获得过专业投资机构投资，最新估值经评估达1亿美元及以上（原文同时列7亿元人民币及以上）；成立年限须符合原文口径。存在危害国家安全、行贿受贿、重大负面舆情、濒临破产清算或属于国有企业的，原则上不予上榜。';
+ a.materials='微链公开报名表包括企业全称、成立日期、注册地、简介、估值与融资轮次、创始团队、对接人、Logo、估值证明及其他材料；完整征集原文还提供咨询方式。';
+ a.participation=['通过微链公开报名平台选择“2026中国AI出海未来独角兽企业TOP100”，填写资料并上传附件。','原文咨询对接：微信 welian-02；联系电话 13157121973。'];
  a.subcategories=['2026中国AI出海未来独角兽企业TOP100'];
- a.reference={submit:'2026年7月31日截止（用户提供的原文截图）',award:'计划2026年9月中下旬发布（用户提供的原文截图，非实际发布日期确认）'};
- a.selectionFacts=['已核对微链官方自主报名入口；日程与部分条件来自用户提供的网易正文截图，未把截图误标成已读取的官方原文。','估值须有评估或证明；不保证企业达到条件或能够入选。'];a.dateEvidence='用户提供的网易原文截图';
- a.sources=[...new Map([['微链官方2026榜单报名表','https://ecohub.welian.com/apply'],['微链2026榜单介绍','https://ecohub.welian.com/lists/7'],...a.sources].map(s=>[s[1],s])).values()];
- for(const p of [{stage:'submit',precision:'day',start:'2026-07-31',end:'2026-07-31',label:'申报截止（用户提供原文截图）'},{stage:'award',precision:'month',start:'2026-09-01',end:'2026-09-30',display:'2026年9月中下旬（计划，原文截图）',label:'仅确定月份与中下旬，非精确日期'}])if(!data.phases.some(x=>x.award===a.id&&x.stage===p.stage&&x.end===p.end))data.phases.push({...p,id:'checked-'+a.id+'-'+p.stage+'-2026',award:a.id,source:a.sources.find(([label])=>/发现来源/.test(label))?.[1]||a.sources[0][1],evidenceType:'user-provided-source-screenshot'});
+ a.fee='已读取的2026征集原文未披露报名、评审或获选后费用，不能据此认定免费。';
+ a.reference={submit:'2026年7月15日—7月31日（主办方微链发布的网易号原文）',award:'计划2026年9月中下旬发布，地点为广西南宁第23届中国—东盟博览会；尚未以该通知认定实际发布日期'};
+ a.selectionFacts=['原文已完整读取，发布时间为2026年7月15日18:30:59，发布账号为微链。申报“即日起”据此归入7月15日，不沿用截图时无法确定的开始日。','原文同时写“成立不超过10年”和“2015年1月1日后成立”，与2026届年份存在口径不一致；保留两项表述，由组织方解释，不擅自改成年份。','专业投资机构投资与至少1亿美元估值是分别列出的条件；融资金额不能替代估值证明。','报名属于自主申请，最终资格和入选仍取决于实际材料与评选。'];a.dateEvidence='已读取主办方微链发布的网易号征集原文';a.evidenceDate='2026-12-07';a.sourcePublishedAt='2026-07-15T18:30:59+08:00';
+ const prior=a.sources||[];a.sources=[['主办方微链发布的2026征集原文（网易号，含条件与日程）',original],['微链官方2026榜单报名表','https://ecohub.welian.com/apply'],['微链2026榜单介绍','https://ecohub.welian.com/lists/7'],...prior.filter(([,url])=>!url.includes('news.google.com')&&!url.includes('ecohub.welian.com')&&url!==original)];
+ data.phases=data.phases.filter(p=>!(p.award===a.id&&(p.id?.startsWith('checked-'+a.id+'-')||p.evidenceType==='user-provided-source-screenshot')));
+ for(const p of [{stage:'submit',precision:'day',start:'2026-07-15',end:'2026-07-31',label:'2026申报：原文发布之日起至7月31日'},{stage:'award',precision:'month',start:'2026-09-01',end:'2026-09-30',display:'2026年9月中下旬（征集通知中的发布计划）',label:'计划发布，仅确定月份与中下旬，非实际日期确认'}])data.phases.push({...p,id:'checked-'+a.id+'-'+p.stage+'-2026',award:a.id,source:original,evidenceType:'organizer-announcement'});
 }
 export function applyReviewedCatalogue(state){
  const scopes=state.project?[[state.project.id,state.data]]:[['founder',state.data],['women',state.data.femaleCalendar],['company',state.data.companyCalendar]];
