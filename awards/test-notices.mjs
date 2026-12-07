@@ -11,6 +11,7 @@ assert.equal(extractDeadline(notice.replace('网上受理','纸质材料报送')
 assert.equal(extractDeadline(notice.replace('10月20日17:00','10月20日17:00。另一类提名网上受理截止10月25日'),name,2026),null,'Ambiguous category deadlines require separate records');
 assert.equal(extractDeadline('2026年《财富》中国科技50强申报 正文介绍。申报截止：2026年4月30日。','中国科技50强',2026)?.date,'2026-04-30');
 assert.equal(extractDeadline('2026年中国AI出海未来独角兽企业TOP100征集 申报条件：成立不超过10年。申报时间 即日起—2026年7月31日 发布时间 2026年9月中下旬','中国AI出海未来独角兽企业TOP100',2026)?.date,'2026-07-31');
+assert.equal(extractDeadline('2026中国AI出海未来独角兽企业TOP100榜单征集启动 2026-07-15 18:30:59 来源：微链。03 申报时间 即日起—2026年7月31日 04 发布时间 2026年9月中下旬','中国AI出海未来独角兽企业TOP100',2026)?.date,'2026-07-31','Actual publisher title omits 年 after the edition year');
 assert.equal(extractDeadline('榜单申报入口 2026年中国科技50强申报 申报截止：2026年4月30日 2026年商界女性申报 申报截止：2026年8月14日','中国科技50强',2026),null);
 assert.equal(extractDeadline('2026年中国科技50强申报。申报时间：2026年3月1日至4月30日。','中国科技50强',2026)?.date,'2026-04-30','A range ends on its last date');
 assert.equal(extractDeadline('2026年中国科技50强申报。申报时间：2026年3月1日开放，截止日期另行通知。','中国科技50强',2026),null,'An opening date is never a closing date');

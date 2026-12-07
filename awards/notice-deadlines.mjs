@@ -19,7 +19,7 @@ export function extractSectionDeadline(text,identity,year){
  const compact=s=>s.normalize('NFKC').replace(/[\s\p{P}]/gu,'');
  if(!identity||!compact(text).includes(compact(identity))||/榜单申报入口/.test(text))return null;
  // This fallback is for a single award's application page, never a multi-award directory.
- const title=text.match(/20\d{2}年[^。\n]{0,100}?(?:申报|征集)/);
+ const title=text.match(/20\d{2}年?[^。\n]{0,100}?(?:申报|征集)/);
  if(!title||!compact(title[0]).includes(compact(identity)))return null;
  const section=text.match(/申报时间\s*[:：]?\s*即日起\s*[—–\-至到]\s*(20\d{2})年(\d{1,2})月(\d{1,2})日/);
  const span=text.match(/申报时间\s*[:：]?\s*(20\d{2})年\d{1,2}月\d{1,2}日\s*[—–\-至到]\s*(?:(20\d{2})年)?(\d{1,2})月(\d{1,2})日/);
