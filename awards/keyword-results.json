@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "configRevision": 1,
+  "startedAt": "2026-12-07T02:22:25.012Z",
+  "completedAt": "2026-12-07T02:22:25.352Z",
+  "keywords": [
+    {
+      "id": "capek",
+      "query": "恰佩克奖",
+      "calendar": "founder",
+      "award": "capek",
+      "checkedAt": "2026-12-07T02:22:25.116Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "凯美瑞官方网站 - 广汽丰田",
+          "url": "https://www.gac-toyota.com.cn/vehicles/newCamry",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "【凯美瑞】丰田_凯美瑞报价_凯美瑞图片_汽车之家",
+          "url": "https://www.autohome.com.cn/110/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "【凯美瑞 2027款】丰田_凯美瑞 2027款价格_图片_太平洋汽车",
+          "url": "https://www.pcauto.com.cn/sg4550/s51192/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "丰田凯美瑞_百度百科",
+          "url": "https://baike.baidu.com/item/%E5%87%AF%E7%BE%8E%E7%91%9E/3174579",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "凯美瑞 - 广汽丰田官方网站",
+          "url": "https://www.gac-toyota.com.cn/vehicle/detail/camry",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "丰田凯美瑞 - 维基百科，自由的百科全书",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%B0%E7%94%B0%E5%87%AF%E7%BE%8E%E7%91%9E",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 10
+        }
+      ],
+      "error": null,
+      "searchQuery": "恰佩克奖 (2026 OR 2027)"
+    },
+    {
+      "id": "embodied",
+      "query": "具身智能",
+      "calendar": "founder",
+      "award": "",
+      "checkedAt": "2026-12-07T02:22:25.201Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "Google Maps",
+          "url": "https://maps.google.com/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "Eseguire una ricerca in base a latitudine e longitudine in Google Maps",
+          "url": "https://support.google.com/maps/answer/18539?hl=it&co=GENIE.Platform%3DAndroid",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "Maps Hjälp - Google Help",
+          "url": "https://support.google.com/maps/?hl=sv",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "How to display a label next to a Marker for Google Maps?",
+          "url": "https://stackoverflow.com/questions/1056330/how-to-display-a-label-next-to-a-marker-for-google-maps",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "What parameters should I use in a Google Maps URL to go to a lat-lon?",
+          "url": "https://stackoverflow.com/questions/2660201/what-parameters-should-i-use-in-a-google-maps-url-to-go-to-a-lat-lon",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "Anyone want to try and find mels hole / m cave? - Reddit",
+          "url": "https://www.reddit.com/r/GoogleMaps/comments/b2nsmo/anyone_want_to_try_and_find_mels_hole_m_cave/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 10
+        }
+      ],
+      "error": null,
+      "searchQuery": "具身智能 (2026 OR 2027) (奖项 OR 榜单 OR 评选 OR award)"
+    },
+    {
+      "id": "founders",
+      "query": "青年创业者 榜单",
+      "calendar": "founder",
+      "award": "",
+      "checkedAt": "2026-12-07T02:22:25.283Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "北京市 10 大披萨餐厅- Tripadvisor",
+          "url": "https://cn.tripadvisor.com/Restaurants-g294212-c31-Beijing.html",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "比萨店十大品牌-2026年披萨店连锁有哪些品牌-十大品牌网CNPP",
+          "url": "https://www.cnpp.cn/china/list_5157.html",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "dominos点餐",
+          "url": "https://www.dominos.com.cn/index.htm",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026披萨十大品牌排行榜_披萨品牌前十名-品牌网",
+          "url": "https://www.chinapp.com/best/pisa.html",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "十大披萨店品牌-2026年连锁披萨店_披萨店连锁品牌-买购 ...",
+          "url": "https://www.maigoo.com/maigoo/5157psd_index.html",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "达美乐比萨订餐官网-外送30分钟必达-超时送免费比萨券",
+          "url": "https://m8.dominos.com.cn/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 10
+        }
+      ],
+      "error": null,
+      "searchQuery": "青年创业者 榜单 (2026 OR 2027)"
+    },
+    {
+      "id": "women-founders",
+      "query": "女性创始人 榜单",
+      "calendar": "women",
+      "award": "",
+      "checkedAt": "2026-12-07T02:22:25.352Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "百度地图",
+          "url": "https://map.baidu.com/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "高德地图",
+          "url": "https://www.amap.com/%EF%BC%89",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "Google Maps",
+          "url": "https://ditu.google.com/",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "西单 (北京市西城区)地址路线导航-Amap",
+          "url": "https://amap.com/place/B000A8WS9A",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "西单地图_北京市西城区西单高清全图_757地图",
+          "url": "https://www.757dy.com/map-47.html",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "Google 地图",
+          "url": "https://www.google.com/maps/search/?hl=zh-CN",
+          "publishedAt": null,
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 9
+        }
+      ],
+      "error": null,
+      "searchQuery": "女性创始人 榜单 (2026 OR 2027)"
+    }
+  ],
+  "calendarUpdates": []
+}
