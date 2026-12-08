@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-07T09:32:02.140Z",
-  "completedAt": "2026-12-07T09:32:04.825Z",
+  "startedAt": "2026-12-08T07:20:26.963Z",
+  "completedAt": "2026-12-08T07:20:29.949Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T09:32:02.578Z",
+      "checkedAt": "2026-12-08T07:20:27.048Z",
       "status": "complete",
       "results": [
         {
@@ -18,6 +18,15 @@
           "publishedAt": "2026-10-13T07:00:00.000Z",
           "publisherUrl": "https://www.xhby.net/",
           "publisherName": "新华报业网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
+          "publishedAt": "2026-07-30T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -36,15 +45,6 @@
           "publishedAt": "2026-06-29T07:00:00.000Z",
           "publisherUrl": "https://www.leiphone.com/",
           "publisherName": "雷峰网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36氪",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
-          "publishedAt": "2026-07-30T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36氪",
           "official": false,
           "verification": "检索发现"
         },
@@ -87,15 +87,15 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T09:32:02.773Z",
+      "checkedAt": "2026-12-08T07:20:27.154Z",
       "status": "complete",
       "results": [
         {
-          "title": "矿业领域百强女性评选工作正在进行中。 - Mining Review Africa",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR0tSTFY3T19LTjhsVTZ4bXRkalV4MHZ6QmE1SVc3MWUzdEQ2WFVtWTlWb0d1TkdUa3B4OUtURW1BNnh5aFY4Qk1BbDlfMnM5UzNBNFJJZHM2cU02RTAyeGxwRml5enBlaUZYVGduQk8wSlc5N2hDR0RJQW4ySzUzaXpEQXltb1lQUTY0ZTRWR3ZsbmtLd1czWVVDdTl6QVdibHpMTzd5R0d2b0dWRVI1NDZ0a2g5SkNZMlVGakQxUEvSAcgBQVVfeXFMT0lZOEQ3T2tRUUt1dng1ek9KeWVmUlZfdDczM0pXR2ZISThKTTRGcHU0WnVWNXVpaGZvcWd4MEVHUUU0MmM1Q3Y2SDRGM1lvRGtBNmZmSlp2WnJ5Q0liUDdERmFKdzc3RkFvRXJUQVpQSzJBckJYS2EtYWtvNWRxMW5waWlTc0FsQmdHMTNzd0w1UTFvMEdSZWJ0YUZQa29ObjY4UkNHaDA2SUpmckxRRDUwMzF3U1pRZ01TWUpnQ1FnZF9BMGRSZXQ?oc=5",
-          "publishedAt": "2026-12-02T20:44:06.000Z",
-          "publisherUrl": "https://www.miningreview.com/",
-          "publisherName": "Mining Review Africa",
+          "title": "日首相高市登顶《福布斯》全球最具影响力女性榜单 - 共同网",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrQm9uZkxtRGNoWlA2ekxGZUNVVnpBQURkbkVZQldzNFZ0dG5ZbmxwSnctUjc0d3FGUjNYaGZXOUNweXVsS3BabF9vRkdXWUJPSzhZMjRUVQ?oc=5",
+          "publishedAt": "2026-12-08T02:08:00.000Z",
+          "publisherUrl": "https://china.kyodonews.net/",
+          "publisherName": "共同网",
           "official": false,
           "verification": "检索发现"
         },
@@ -109,7 +109,16 @@
           "verification": "检索发现"
         },
         {
-          "title": "Akeso, Inc | 夏瑜博士入选2026年《财富》中国最具影响力的商界女性榜单 - 康方生物",
+          "title": "韩成淑总理在福布斯“全球100位最具影响力女性”榜单中排名第57……日本高市早苗居首 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WRUM4NndjRFR6V2lwdG5GS1FONmlJa1YtMlkwNldQS3ByNWF5czh6ZjkzXzNObWlXZGJzN0dJX0xSVXRjLTZZV1Bnd2kzblk?oc=5",
+          "publishedAt": "2026-12-08T02:23:24.000Z",
+          "publisherUrl": "https://www.mk.co.kr/",
+          "publisherName": "매일경제",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "夏瑜博士入选2026年《财富》中国最具影响力的商界女性榜单 - 康方生物",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56V3JiQkNKdGRLb3VpXzgyNWMyZ2xNbWVESkQybUtaNzBRZUMxYnZkZU43V2NoSDF6Mk1RUEM0UWthYnFWSFRDUm16b1pYemZ5SF9hOWhWNG1iSWdCZDVQcGJ1RXY?oc=5",
           "publishedAt": "2026-10-10T07:00:00.000Z",
           "publisherUrl": "https://www.akesobio.com/",
@@ -134,15 +143,6 @@
           "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
-        },
-        {
-          "title": "陈祉希入选2026年度“全球影院女性影响力榜单”儒意电影“超级娱乐空间”获国际关注 - 京报网",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LQlNjRlpsM2tmRWpoZ09NT2QwX0h3amkwRkMxUjZVaE9vUFFwY0tZWE9XWHo0Q3RNZ1pZZFJpSUNsQktPRXpwWmxIVktJRWwyNXhkblNVWWpvRXNNYVE?oc=5",
-          "publishedAt": "2026-11-06T08:00:00.000Z",
-          "publisherUrl": "https://news.bjd.com.cn/",
-          "publisherName": "京报网",
-          "official": false,
-          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -165,18 +165,9 @@
       "query": "清华",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T09:32:02.908Z",
+      "checkedAt": "2026-12-08T07:20:27.266Z",
       "status": "complete",
       "results": [
-        {
-          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
-          "publishedAt": "2026-06-06T07:00:00.000Z",
-          "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
-          "publisherName": "清华大学公共管理学院",
-          "official": false,
-          "verification": "检索发现"
-        },
         {
           "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
@@ -196,15 +187,6 @@
           "verification": "检索发现"
         },
         {
-          "title": "全球第五 中国第一！最“壕”校友圈榜单 浙大力压耶鲁清华 - 东方财富网",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYlQwQ3hLNGZqallrWjR5b1A0Z3B6THBnXzNHQ2VXd2gxQmtfZXBYcTdQMUt4WkhEUkdzVkVpTEVRTGhWSmJjZkxSQkthN1ZtcWR4dGIxLUU5VURGSXlLNA?oc=5",
-          "publishedAt": "2026-05-15T07:00:00.000Z",
-          "publisherUrl": "https://wap.eastmoney.com/",
-          "publisherName": "东方财富网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
           "publishedAt": "2026-07-06T07:00:00.000Z",
@@ -214,11 +196,29 @@
           "verification": "检索发现"
         },
         {
+          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
+          "publishedAt": "2026-06-06T07:00:00.000Z",
+          "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
+          "publisherName": "清华大学公共管理学院",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
           "publishedAt": "2025-04-30T07:00:00.000Z",
           "publisherUrl": "https://www.tsinghua.edu.cn/",
           "publisherName": "清华大学",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "祝贺！AIR可进化AI医疗智能体入选清华2025前沿科技榜单 - 清华大学智能产业研究院",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSXMyM1NtY0NOd2xldm9uTnBuYjN2c0lHSVV6Ym1CV2VLczNlOE43VElWUjczUUNuYzhiWXZfMlZOMkgtdXBJekpGSHJocUFwY21BOG56aF9tdw?oc=5",
+          "publishedAt": "2025-11-24T08:00:00.000Z",
+          "publisherUrl": "https://air.tsinghua.edu.cn/",
+          "publisherName": "清华大学智能产业研究院",
           "official": false,
           "verification": "检索发现"
         }
@@ -243,9 +243,36 @@
       "query": "投资",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-07T09:32:03.040Z",
+      "checkedAt": "2026-12-08T07:20:27.375Z",
       "status": "complete",
       "results": [
+        {
+          "title": "在《外国直接投资》（fDi）杂志的 2026 年度评选中，苏哈自贸区（SOHAR Freezone） 成功跻身全球第四位 - 美通社",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tcjRtdFRLRHJ5RHB4TGlBanhyaFZxMHQwZTEwbGgtaXlDTzNkVDJmNlptQmYxOEFEM1pFMFVuOTZkMXRFeXZ3NlBaaTJGcUQ5bmJJWlg3MA?oc=5",
+          "publishedAt": "2026-12-07T21:26:00.000Z",
+          "publisherUrl": "https://www.prnasia.com/",
+          "publisherName": "美通社",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
+          "publishedAt": "2026-12-08T01:42:46.000Z",
+          "publisherUrl": "https://f.sdnews.com.cn/",
+          "publisherName": "泰山财经",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现"
+        },
         {
           "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
@@ -256,11 +283,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - eu.36kr.com",
+          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
           "publishedAt": "2026-12-03T19:26:00.000Z",
           "publisherUrl": "https://eu.36kr.com/",
-          "publisherName": "eu.36kr.com",
+          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -270,33 +297,6 @@
           "publishedAt": "2026-12-02T10:02:00.000Z",
           "publisherUrl": "https://wap.stockstar.com/",
           "publisherName": "证券之星",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "金麒麟最佳投资顾问评选丨12月3日ETF组日榜第五名：国金证券王利娟今日持仓标的最大涨幅0.75%(附明细) - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzhIdWVMYlNuOFNQbTlWcHhUakc5VDBJUXBzUUVxUGJsY05BRXExU3VrajRvLWpKb21aVU53dnFpaUFvWFlsMnlEX0J3MmxQTEVwN2tIYUNZd3dscW05NGU0Q2oyNk5kQ21tYVJsSlV2ODFPM1NVX3hkQzJCaDJ2LWM2cWUyNElWUE9oY3JvaDNNX2hrTDZvMVJ5UQ?oc=5",
-          "publishedAt": "2026-12-03T08:21:14.000Z",
-          "publisherUrl": "https://finance.sina.com.cn/",
-          "publisherName": "新浪财经",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
-          "publisherUrl": "https://m.chinaventure.com.cn/",
-          "publisherName": "投中网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "启明星 | 近30家启明创投投资企业入选2026中国生物医药领跑者100榜单 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQS3F6SFZKNGdpd2lYQkxWRTl3bFo5VU5weXNLZHpmRTVnOFVQMTFfZVB5OElsRTlnQXlJMVFxSWM0ZkoxVWdSLTE5Q0dtR1d6SWJFd3JHQnoyVENQUktDMFNESVhwc2FfeUJLZnA2cTJFSnIyalN3dmJHMERVZklkLUdwQm9FSGlHQ01vU1U2dW1lZWctVWxqb2FBWU9pck1JN2JwaHgtZXVhVzQ0eVdWdFA0QjBSdmU4Tmx2THlZVUpIYVR6dlhyUDVwYldWUk9jMVdfM0xydzUzdk82NFRhUF9zak1lTGRmcGNEblU1SC1NU3NTZzZORjZEbkx4WHNnSURBdkZEVVBhbUpSUmMxOUhRTW9VQ3BydFRHZHdNYTNqLUlkNW1oWEJ3bjJTR1hRenVyNDgwbVNQNms2eGpTbVBxMTNieXZpeTRCS2I5NXU2dXR1NTdKZFFXY29pMzBmWXlySnBjekxxMVB3VVJmY0xvNGY4OG9pNmdfQmM2aFVzQ1BTZFh4TVpkRWFyZw?oc=5",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
           "official": false,
           "verification": "检索发现"
         }
@@ -317,11 +317,62 @@
       "searchQuery": "投资"
     },
     {
+      "id": "discovery-women-women-apea-top100",
+      "query": "亚太最具影响力青年女性TOP100",
+      "calendar": "women",
+      "award": "women-apea-top100",
+      "checkedAt": "2026-12-08T07:20:27.506Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "全红婵入选2026亚太最具影响力青年女性TOP100榜单 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02SjB2MjBTNFMtdXJ4UnVScDRJQjNRODZfYjBEQ2tMaDJjNVd4TDBmMjNpdnBTZVZBTFJDeDJwRHEyOC1rb0VkQ3BFeEZpU0ZmZUNOVlZGRHQ3T05hYURYX0RnVmZIYnlxSHdCbTBBaW1iam8?oc=5",
+          "publishedAt": "2026-12-07T02:01:38.000Z",
+          "publisherUrl": "https://k.sina.com.cn/",
+          "publisherName": "新浪网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "#全Perfectionism_收录[超话]# 恭喜@全红婵 入选2026 APEA亚太最具影响力青年女性TOP100榜单！ ​ - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RZ3JMeFBmZEYxV0FfejMxM1Rla1RmSTJsMXlYNHBCZDZ4RTZYZ2xwUHZ0OHpYZVBRVWx2UHktcWV1RHhUWW5UaERFWE9URzJWZzhfQ0syb1lpVmtwbXVkejhCWQ?oc=5",
+          "publishedAt": "2026-11-22T08:00:00.000Z",
+          "publisherUrl": "https://www.sina.cn/",
+          "publisherName": "手机新浪网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "恭喜孙颖莎登上2026亚太最具影响力青年女性TOP100榜单，青年榜样实至名归😍😍 ​ - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBERF9iUFY2QUg2WkhnTkxPTVhFT0xiLW4zc3hrejlIQXRXbFNvYURLX1ZnaWl6ejV2M19PM25CREw3eFM4MV9NUnNvS3ZTY2dPYzZlSlYxYWUwM1piUWVxZ1hOaHRMZGhNM2JSUDgzdGtVRGs?oc=5",
+          "publishedAt": "2026-11-24T07:49:50.000Z",
+          "publisherUrl": "https://k.sina.com.cn/",
+          "publisherName": "手机新浪网",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 3
+        }
+      ],
+      "error": null,
+      "searchQuery": "亚太最具影响力青年女性TOP100"
+    },
+    {
       "id": "official-women-fortune",
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-07T09:32:03.040Z",
+      "checkedAt": "2026-12-08T07:20:27.507Z",
       "status": "complete",
       "results": [
         {
@@ -352,7 +403,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-07T09:32:04.467Z",
+      "checkedAt": "2026-12-08T07:20:29.614Z",
       "status": "complete",
       "results": [
         {

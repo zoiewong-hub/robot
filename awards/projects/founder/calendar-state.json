@@ -5,9 +5,9 @@
     "slug": "awards-founder",
     "title": "创始人奖项榜单日历"
   },
-  "revision": 6,
-  "updatedAt": "2026-12-07T09:32:02.135Z",
-  "sourceCheckedAt": "2026-12-07T09:32:02.135Z",
+  "revision": 8,
+  "updatedAt": "2026-12-08T07:20:26.958Z",
+  "sourceCheckedAt": "2026-12-08T07:20:26.958Z",
   "data": {
     "asOf": "2026-12-03",
     "awards": [
@@ -57,12 +57,12 @@
         "id": "capek",
         "name": "第十三届恰佩克奖",
         "short": "恰佩克奖",
-        "subject": "个人／企业／产品／项目",
+        "subject": "个人／人物奖类别",
         "organizer": "恰佩克奖委员会",
         "window": "第十三届：2026年12月1日至2027年3月15日申报。",
         "fee": "3000元人民币或500美元／申报主体；同一企业多项仅收一份费用，含3个参会名额。",
-        "eligibility": "从事机器人相关业务的个人及企事业单位。个人奖、品牌奖、产品奖和应用场景奖分别按对应申报表审核。产品及项目须满足当届销售、落地或验收要求。",
-        "fit": "闵宇恒重点评估年度新锐企业家奖；零次方可结合品牌、产品及已落地案例选择其他类别。",
+        "eligibility": "仅选择个人奖，如年度新锐企业家等；提交本人在机器人技术、经营或产业发展中的贡献。品牌、产品及应用场景类别归公司日历，不作为个人荣誉。",
+        "fit": "以本人在机器人行业的实际贡献匹配个人奖类别；企业成果可作贡献证明。",
         "materials": "按所选类别填写申报表，提交个人贡献或品牌、产品、应用证明。电子材料按官网要求发送，推荐表盖章后邮寄。",
         "caution": "同一企业申报多项只收一份费用，含3个参会名额。个人与企业同时申报能否合并计费须确认。子类别保留在详情，不重复列入日历。",
         "sources": [
@@ -83,10 +83,7 @@
         "category": "机器人行业评选",
         "evidenceDate": "2026-12-03",
         "subcategories": [
-          "个人奖：年度新锐企业家等",
-          "品牌奖：年度创新品牌、新锐品牌等",
-          "产品奖：技术创新、工业设计、质量",
-          "应用场景奖：卓越、示范、创新"
+          "个人奖：年度新锐企业家等"
         ],
         "catalogueCategory": "人工智能与机器人行业类",
         "reference": {},
@@ -968,51 +965,6 @@
         ]
       },
       {
-        "id": "ifstudent",
-        "name": "iF DESIGN STUDENT AWARD 2027",
-        "short": "iF DESIGN STUDENT AWARD 2027",
-        "subject": "个人／学生团队",
-        "organizer": "iF Design",
-        "window": "2027年2月3日截止。3月10—19日网评，4月23日终评，5月4日通知，6月颁奖及发布。",
-        "fee": "免费。差旅另计。",
-        "eligibility": "设计相关课程或项目的在校生，或毕业不超过2年的毕业生。团队最多4人，提交原创概念。",
-        "materials": "英文项目、两张图片、单页海报、全体成员在学或毕业证明。",
-        "caution": "机器人或AI专业不自动满足设计相关资格。先确认本人、成员及项目是否适用。截止时区未列明，应提前提交。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "官方参赛说明",
-            "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "code": "Z031",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "设计资格待核",
-        "category": "学生设计赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "青年科技与设计类",
-        "reference": {},
-        "overview": [
-          "iF DESIGN STUDENT AWARD面向设计相关学生及近年毕业生征集原创设计概念，可由个人或小型团队参与。其价值包括设计作品展示、获奖证书及优秀项目奖金机会，适合具有清晰设计问题、创新方案和社会应用意义的机器人概念项目。"
-        ],
-        "selectionFacts": [
-          "2027届有线上评审及终评两个阶段。",
-          "官方列明获奖证书、作品展示，并在最佳项目间分配奖金。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
         "id": "gsea",
         "name": "GSEA全球学生企业家奖",
         "short": "GSEA·学生企业家奖",
@@ -1020,7 +972,7 @@
         "organizer": "Entrepreneurs’ Organization",
         "window": "按中国区赛季组织；现有往届资料未载具体日期。",
         "fee": "现有往届资料未载中国区报名费及差旅承担方式。",
-        "eligibility": "18—30岁，申请时在校；研究生还需满足连续就学规则，企业运行至少6个月等。",
+        "eligibility": "18—30岁，在校学生企业家；同一家公司同届只允许一位所有者或联合创始人参选。企业经营至少6个月，须达官方收入或投资标准；研究生还须满足连续就学要求。当前在读状态需核实。",
         "fit": "仅在确认闵宇恒当前学籍与连续就学要求后启动。",
         "materials": "年龄、在读及就学经历、创始人或股权、企业运行与收入或投资证明。",
         "caution": "2025年在读介绍不证明2026或2027仍在读；创业或工作中断情形需按规则审核。",
@@ -1053,186 +1005,6 @@
         ],
         "participation": [
           "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "tsinghuakc",
-        "name": "清华“科创杯”创业大赛",
-        "short": "清华“科创杯”创业大赛",
-        "subject": "团队／项目",
-        "organizer": "清华深圳国际研究生院、清华经管学院",
-        "window": "往届参考：2026.06.14报名结束",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "科技创业项目，往届设初创期与成长期组。并非清华校友专属，按当届组别及法人条件审核。",
-        "materials": "商业计划书、团队背景、产品技术、融资及落地案例。",
-        "caution": "属于项目赛事。投资意向及资源支持不等于无偿奖金。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "经管学院赛事专题",
-            "https://mba.sem.tsinghua.edu.cn/kcbs/index.html"
-          ]
-        ],
-        "planMonths": [
-          3,
-          4,
-          5
-        ],
-        "code": "Z029",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "下一届待公布",
-        "category": "清华项目赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "清华系与学生创业类",
-        "reference": {
-          "submit": "往届参考：2026.06.14报名结束",
-          "award": "往届参考：2026.09.19总决赛",
-          "summary": "往届：2026.06.14截止，09.19决赛"
-        },
-        "overview": [
-          "清华“科创杯”创业大赛由清华深圳国际研究生院与清华经管学院相关平台组织，面向科技创业项目，设置不同发展阶段的参赛组别。主要价值为项目评审、路演展示与科技创业交流，适合以具身智能技术转化和应用成果组织参赛材料。"
-        ],
-        "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "tsinghuapresident",
-        "name": "清华大学“校长杯”创新挑战赛",
-        "short": "清华大学“校长杯”创新挑战赛",
-        "subject": "团队／项目",
-        "organizer": "清华大学、清华x-lab等",
-        "window": "往届参考：2026年5月16日决赛，现有资料未载征集起止日。",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "清华创新创业团队，学生及校友身份、项目阶段和参赛成员要求须按新届公告审核。",
-        "materials": "项目介绍、团队与学籍或校友证明、原创技术及商业验证材料。",
-        "caution": "闵宇恒当前学籍未确认。不能仅凭清华背景认定满足当届学生团队要求。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "清华官方赛事报道",
-            "https://www.tsinghua.edu.cn/info/1177/126260.htm"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2,
-          3
-        ],
-        "code": "Z030",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "下一届待公布",
-        "category": "清华项目赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "清华系与学生创业类",
-        "reference": {
-          "award": "往届参考：2026.05.16决赛",
-          "summary": "往届：2026.05.16决赛"
-        },
-        "overview": [
-          "清华大学“校长杯”创新挑战赛依托清华创新创业教育与实践体系开展，面向符合当届条件的师生及校友项目。其价值主要在校园创新创业生态中的项目验证、评审展示与交流，适合科研成果转化和早期创业团队参与。"
-        ],
-        "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "gbai",
-        "name": "粤港澳大湾区科创百强评选",
-        "short": "湾区科创百强",
-        "subject": "企业",
-        "organizer": "科创榜生态联盟、湾区科创节组委会",
-        "window": "2026年10月26日至12月16日征集，12月31日在深圳揭榜。",
-        "fee": "报名免费。",
-        "eligibility": "AI应用榜：湾区注册或主营业务实质在湾区，至少有1个可核验AI落地案例。科创新锐榜：原则上湾区注册的投后或相关认定科技企业等。各子榜按其规则审核。",
-        "fit": "可围绕零次方具身智能应用案例及科技企业成长性，选择AI应用榜、新锐榜或兼报。",
-        "materials": "企业申报表、注册与投融资证明、可核验AI案例及成效数据。按选择的子榜补充材料。",
-        "caution": "AI应用与科创新锐榜可叠加，最多入榜2项。新锐与专精特新标杆榜不重复入榜。须核对申报法人、地域及案例适用条件。企业榜不记为创始人个人奖。",
-        "sources": [
-          [
-            "最新官方企业申报专题",
-            "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-          ]
-        ],
-        "code": "Z004",
-        "history": false,
-        "planMonths": [
-          10,
-          11,
-          12
-        ],
-        "action": "核对申报法人及地域，选择适用子榜，2026年12月16日前提交。下一届等待新公告。",
-        "state": "征集中，资格待核",
-        "category": "企业与技术项目评选",
-        "evidenceDate": "2026-12-03",
-        "subcategories": [
-          "人工智能应用企业百强",
-          "科创新锐企业百强"
-        ],
-        "catalogueCategory": "企业与技术项目类",
-        "reference": {},
-        "overview": [
-          "粤港澳大湾区科创百强评选面向湾区企业，本条合并列示人工智能应用企业百强与科创新锐企业百强等可选方向。评选关注企业创新和应用实绩，主要价值为区域案例展示及企业传播，获奖权益包括官方列明的电子荣誉证书等内容。"
-        ],
-        "selectionFacts": [
-          "企业可兼报AI应用榜与科创新锐榜，最多入榜2项。",
-          "AI应用初创通道不设营收硬门槛，按案例、付费或第三方证明等审核。",
-          "官方列明电子荣誉证书及大会展示权益。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "inai",
-        "name": "International AI Awards",
-        "short": "International AI Awards",
-        "subject": "个人／团队／企业项目",
-        "organizer": "Sofoly Cultural Limited",
-        "window": "2027春季赛1月30日截止，2月28日公布结果。",
-        "fee": "报名及接受奖项均免费。",
-        "eligibility": "全球个人、团队或企业提交AI项目。每季限一个项目、一个类别。",
-        "materials": "英文项目介绍、演示视频、可访问作品或佐证。",
-        "caution": "属于AI项目评选。行业认可度需独立评估，参与证书不等于获奖。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "规则与报名",
-            "https://www.inaiawards.com/"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2
-        ],
-        "code": "Z027",
-        "history": false,
-        "action": "整理英文项目和演示材料，1月30日前提交。",
-        "state": "征集中，资格待核",
-        "category": "企业与技术项目评选",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "企业与技术项目类",
-        "reference": {},
-        "overview": [
-          "International AI Awards由Sofoly Cultural Limited运营，接受全球个人、团队及企业提交AI项目，并按评分设置不同奖级。主要权益为电子证书、徽章和官网作品展示，适合作为项目展示的补充，其行业传播价值应结合评审机制及使用场景判断。"
-        ],
-        "selectionFacts": [
-          "官方按百分制评分：90—100分金奖、80—89分银奖、70—79分铜奖。",
-          "低于70分获得参与电子证书，参与证书不属于获奖证书。",
-          "获奖权益含电子证书、电子徽章与官网作品展示。"
-        ],
-        "participation": [
-          "每季限一个项目、一个类别，通过官网表单提交。"
         ]
       },
       {
@@ -1316,166 +1088,6 @@
         ]
       },
       {
-        "id": "pastventure",
-        "name": "2025 VENTURE50新芽50强",
-        "short": "2025·VENTURE50新芽50",
-        "subject": "零次方企业荣誉",
-        "organizer": "清科、投资界",
-        "window": "2025年度历史入选。",
-        "fee": "不适用。",
-        "eligibility": "此前核验到投资方公布零次方入选记录。",
-        "fit": "作为企业成长、融资与资本认可材料。",
-        "materials": "官方名单或投资方公开发布。",
-        "caution": "企业荣誉不能直接计为闵宇恒个人获奖。",
-        "sources": [
-          [
-            "投资方获奖信息",
-            "https://www.gz-chantou.com/gsxw/gsdt/1056.html"
-          ]
-        ],
-        "code": "Z034",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史已获，复参待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "VENTURE50新芽50强由清科、投资界相关平台围绕早期企业成长开展遴选，主要面向创业与投资受众。本条保存零次方的2025年度企业荣誉记录，价值在于企业成长案例和资本市场传播，引用主体为企业。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastfamily",
-        "name": "2025福布斯中国人机共生科技智能先锋评选·家庭服务卓越奖",
-        "short": "2025·家庭服务卓越奖",
-        "subject": "Zerith-H1产品荣誉",
-        "organizer": "福布斯中国等",
-        "window": "2025年度历史入选。",
-        "fee": "不适用。",
-        "eligibility": "此前主办方报道明确列示Zerith-H1入选。",
-        "fit": "用于产品及家庭服务技术能力证明。",
-        "materials": "官方评选结果及对应产品。",
-        "caution": "评选总名称与具体子奖不重复计数；产品奖不记为个人奖。",
-        "sources": [
-          [
-            "主办方评选结果",
-            "https://www.forbeschina.com/fga_wrxlspplm/70752"
-          ]
-        ],
-        "code": "Z035",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史已获，复参待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "福布斯中国人机共生科技智能先锋评选中的家庭服务卓越奖关注相关产品及应用实践。本条按主办方结果保存Zerith-H1的产品荣誉，主要用于对应产品的案例介绍和传播，引用时应保留评选名称、类别及年度。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastgei",
-        "name": "2025 GEI中国科创未来之星企业",
-        "short": "2025·科创未来之星",
-        "subject": "零次方企业荣誉",
-        "organizer": "长城战略咨询",
-        "window": "2025年度历史入选。",
-        "fee": "不适用。",
-        "eligibility": "此前名单及媒体有明确企业记录。",
-        "fit": "用于初创成长和科技成果转化证明。",
-        "materials": "最终入选名单与证书。",
-        "caution": "推荐意见与最终入选分开存档。",
-        "sources": [
-          [
-            "企业名单",
-            "https://www.ahchanye.com/cyxt/58691.html"
-          ]
-        ],
-        "code": "Z036",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史已获，复参待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "GEI中国科创未来之星企业由长城战略咨询相关研究体系开展企业识别与展示，关注科创企业的发展潜力。本条保存零次方的2025年度企业记录，主要用于科创成长案例与产业传播，具体身份及年度以所附名单为准。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastbda",
-        "name": "Better Design Award产品设计奖",
-        "short": "待补证·Better Design Award",
-        "subject": "零次方产品荣誉线索",
-        "organizer": "具体届次及颁奖主体待证书核对",
-        "window": "2026年5月已有获奖报道。",
-        "fee": "不适用。",
-        "eligibility": "新华财经报道提及零次方获奖，但未明确产品、等级与届次。",
-        "fit": "补证后可作为产品设计荣誉。",
-        "materials": "获奖证书、产品名称、等级、获奖名单。",
-        "caution": "报道时间不能直接当作获奖年度。",
-        "sources": [
-          [
-            "新华财经报道",
-            "https://www.cnfin.com/cmjj-lb/detail/20260510/4410392_1.html"
-          ]
-        ],
-        "code": "Z037",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "现有公开报道提及零次方的Better Design Award产品设计相关荣誉，价值主要在产品设计成果展示。本条作为历史荣誉线索保存，现有资料尚未完整列出届次、级别及颁奖主体，引用范围应与原证书及官方名单对应。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
         "id": "pastcyzone",
         "name": "2026创业邦35岁以下创业先锋入选线索",
         "short": "待官方名单核对·创业邦U35",
@@ -1520,269 +1132,70 @@
         ]
       },
       {
-        "id": "pasttop50",
-        "name": "中国具身智能领军企业TOP50",
-        "short": "待届次核对·具身智能TOP50",
-        "subject": "零次方企业荣誉线索",
-        "organizer": "现有资料未列主办方及具体届次",
-        "window": "2026年9月公开报道提及零次方入选。",
-        "fee": "不适用。",
-        "eligibility": "用户资料及公开媒体有支持，尚未对上正式届次与证书。",
-        "fit": "补证后用于行业地位和企业荣誉。",
-        "materials": "完整榜单、证书及届次。",
-        "caution": "不能仅凭同名榜单判定就是LeadeRobot某一批次。",
+        "id": "women-forbes-u30",
+        "name": "福布斯中国30 Under 30",
+        "short": "福布斯中国U30",
+        "organizer": "福布斯中国",
+        "category": "创业与商业人物类",
+        "catalogueCategory": "创业与商业人物类",
+        "overview": [
+          "福布斯中国30 Under 30围绕青年创业、技术及行业实践开展人物遴选，主要价值在青年创始人的商业媒体展示。可围绕个人原创贡献和企业产业化成果准备材料，是否满足年龄及重复入选规则须按当届规定判断。"
+        ],
+        "eligibility": "2026届要求1996年1月1日及以后出生，企业总部、主要团队或核心业务在中国内地；可自荐。两位创始人按2000年出生，年龄符合。闵宇恒2025年已入选；后续重复参评资格须按当届规则核对，不能直接认定可再次入选。",
+        "window": "2026年8月21日启动；所附通知未列统一截止日。",
+        "fee": "所附公开规则未列完整申报收费，不按免费认定。",
+        "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
+        "participation": [
+          "通过所附官方页面的表单或推荐渠道提交。"
+        ],
+        "selectionFacts": [
+          "具体类别、评审要求和权益见下方官方规则。"
+        ],
+        "subject": "个人／不限性别",
+        "history": false,
+        "planMonths": [],
+        "reference": {
+          "submit": "往届参考：2026.08.21启动"
+        },
         "sources": [
           [
-            "中安社区公开报道",
-            "https://sq.anhuinews.com/hdbd/202609/t20260916_9589685.html"
+            "福布斯中国官方征集",
+            "https://www.forbeschina.com/woman/72049"
           ]
         ],
-        "code": "Z039",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "本条保存公开报道中“中国具身智能领军企业TOP50”的企业荣誉线索，可作为查找零次方行业展示记录的入口。现有资料未完整列出主办方和具体届次，其传播价值及正式引用范围需结合所附报道与原始名单理解。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
+        "genderRestriction": "any"
       },
       {
-        "id": "pasttop100",
-        "name": "最具价值成长企业TOP100",
-        "short": "待核·最具价值成长TOP100",
-        "subject": "零次方企业荣誉线索",
-        "organizer": "用户资料未列主办方，36氪有相近名称榜单",
-        "window": "用户公司资料提供。",
-        "fee": "不适用。",
-        "eligibility": "尚未从正式名单中核实零次方对应记录。",
-        "fit": "核实后再作为荣誉材料。",
-        "materials": "获奖证书、主办方原榜和企业名称。",
-        "caution": "相近榜名不可直接合并；不把候选名册当最终获奖。",
+        "id": "women-wie",
+        "name": "IEEE WIE Inspiring Student Member Award",
+        "short": "IEEE WIE学生贡献奖",
+        "organizer": "IEEE Women in Engineering",
+        "category": "女性综合荣誉与社群贡献类",
+        "catalogueCategory": "女性综合荣誉与社群贡献类",
+        "overview": [
+          "IEEE WIE面向学生会员设置的年度社群贡献奖，重点考察志愿服务、社群参与和支持女性工程师发展的实际工作。其价值在专业组织的服务贡献认可，学术成果和创业经历需要与社群工作分别呈现。"
+        ],
+        "eligibility": "IEEE学生或研究生会员，连续WIE会员满2年，未获过此奖；重点为志愿服务与社群贡献，不限性别。当前在读状态及IEEE、WIE会员年限未核实。满足这些条件后才能安排申报。",
+        "window": "2027届于2027年1月1日重新开放，公开页未列本届截止日。",
+        "fee": "公开页未列申报费；须考虑会员资格成本。",
+        "materials": "提名表及两封教授或同行会员支持信。",
+        "participation": [
+          "通过所附官方页面的表单或推荐渠道提交。"
+        ],
+        "selectionFacts": [
+          "每年1名；官方列证书及1000美元奖励。"
+        ],
+        "subject": "个人／不限性别／会员条件",
+        "history": false,
+        "planMonths": [],
+        "reference": {},
         "sources": [
           [
-            "相近榜单的主办方报道",
-            "https://36kr.com/p/3865226824389892"
+            "IEEE官方资格与日程",
+            "https://wie.ieee.org/awards/inspiring-student-member-award/"
           ]
         ],
-        "code": "Z040",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "本条保存“最具价值成长企业TOP100”的企业荣誉线索，用于追溯零次方的成长类榜单记录。现有资料未完整对应主办方与届次，所附相近榜单报道提供查阅入口，正式引用应与具体企业名单和完整奖项名称对应。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastcup",
-        "name": "第三届合肥科创杯创新创业大赛一等奖线索",
-        "short": "待核·合肥科创杯",
-        "subject": "零次方产业化项目线索",
-        "organizer": "合肥科创杯赛事相关单位",
-        "window": "历史赛事线索。",
-        "fee": "不适用。",
-        "eligibility": "此前检索到获奖线索，尚未完成证书与主办方完整名单交叉核验。",
-        "fit": "核实后归项目或团队荣誉。",
-        "materials": "最终获奖名单、证书、参赛项目和主体。",
-        "caution": "不能直接记为闵宇恒个人一等奖。",
-        "sources": [
-          [
-            "赛事名单转载",
-            "https://www.10100.com/article/70041508"
-          ]
-        ],
-        "code": "Z041",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "合肥科创杯创新创业大赛面向创新创业项目，具有地方项目展示和产业交流属性。本条保存零次方产业化项目的一等奖相关历史线索，主要用于追溯参赛及成果记录，引用时保留具体届次、项目和获奖主体。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teamicra",
-        "name": "ICRA手内操作／抓取操作挑战赛",
-        "short": "ICRA手内操作／抓取操作挑战赛",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "2024年团队赛成绩线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "用户材料及清深院发言稿提及。应核对赛事、参赛名单和个人贡献。",
-        "sources": [
-          [
-            "清深院团队发言稿",
-            "https://www.sigs.tsinghua.edu.cn/2026/0828/c7626a292799/page.htm"
-          ]
-        ],
-        "planMonths": [
-          1
-        ],
-        "code": "Z042",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "ICRA相关机器人操作挑战赛通过具体任务检验机器人操作与系统能力，主要价值在技术验证和学术交流。本条保存团队手内操作或抓取操作竞赛线索，具体赛道、名次及参赛成员按正式赛事材料引用。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teamhumanoid",
-        "name": "人形机器人创新挑战赛",
-        "short": "人形机器人创新挑战赛",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "全国一等奖线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "目前为用户申报材料陈述，未按闵宇恒个人获奖登记。",
-        "sources": [],
-        "planMonths": [
-          1
-        ],
-        "code": "Z043",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "人形机器人创新挑战赛围绕机器人系统及任务能力开展竞赛，主要价值为技术实测和团队成果展示。本条依据用户提供的历史材料保存团队竞赛线索，具体届次、赛道、名次和获奖主体仍以对应赛事文件为引用范围。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teamlegged",
-        "name": "ICRA足式机器人挑战赛",
-        "short": "ICRA足式机器人挑战赛",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "全球第四名线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "不根据材料相邻位置推定为2024同一届。",
-        "sources": [],
-        "planMonths": [
-          1
-        ],
-        "code": "Z044",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "ICRA相关足式机器人挑战赛关注腿足运动及任务执行等能力，价值主要在技术实测和机器人研究交流。本条保存团队历史竞赛线索，引用时需对应具体届次、赛道及成员信息，保留原始材料的证明范围。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teampaper",
-        "name": "机器人论文奖入围记录",
-        "short": "机器人论文奖入围记录",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "Best Paper Finalist线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "入围不能写成最佳论文获奖。未形成可直接复用的个人荣誉。",
-        "sources": [],
-        "planMonths": [
-          1
-        ],
-        "code": "Z045",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "机器人论文奖入围记录用于展示相关研究在会议评审环节获得的关注，价值主要在学术成果与团队研究能力介绍。本条保存历史入围线索，引用以论文名称、作者、会议、年份及正式入围类别为范围。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
+        "genderRestriction": "any"
       }
     ],
     "months": [
@@ -2333,18 +1746,7 @@
     "history": [
       "pastchina",
       "pastasia",
-      "pastventure",
-      "pastfamily",
-      "pastgei",
-      "pastbda",
-      "pastcyzone",
-      "pasttop50",
-      "pasttop100",
-      "pastcup",
-      "teamicra",
-      "teamhumanoid",
-      "teamlegged",
-      "teampaper"
+      "pastcyzone"
     ],
     "phaseAsOf": "2026-12-04",
     "phases": [
@@ -2449,26 +1851,6 @@
         "source": "https://www.forbeschina.com/leadership/72197"
       },
       {
-        "id": "gbai-submit",
-        "award": "gbai",
-        "stage": "submit",
-        "label": "资料提交",
-        "precision": "day",
-        "start": "2026-10-26",
-        "end": "2026-12-16",
-        "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-      },
-      {
-        "id": "gbai-award",
-        "award": "gbai",
-        "stage": "award",
-        "label": "深圳科创大会揭榜",
-        "precision": "day",
-        "start": "2026-12-31",
-        "end": "2026-12-31",
-        "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-      },
-      {
         "id": "tr35global-deadline",
         "award": "tr35global",
         "stage": "submit",
@@ -2480,76 +1862,6 @@
         "source": "https://35innovators.secure-platform.com/a"
       },
       {
-        "id": "inai-deadline",
-        "award": "inai",
-        "stage": "submit",
-        "label": "春季赛截止",
-        "precision": "day",
-        "start": "2027-01-30",
-        "end": "2027-01-30",
-        "source": "https://www.inaiawards.com/"
-      },
-      {
-        "id": "inai-results",
-        "award": "inai",
-        "stage": "award",
-        "label": "结果发布",
-        "precision": "day",
-        "start": "2027-02-28",
-        "end": "2027-02-28",
-        "source": "https://www.inaiawards.com/"
-      },
-      {
-        "id": "ifstudent-deadline",
-        "award": "ifstudent",
-        "stage": "submit",
-        "label": "材料截止",
-        "precision": "day",
-        "start": "2027-02-03",
-        "end": "2027-02-03",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-online",
-        "award": "ifstudent",
-        "stage": "review",
-        "label": "线上评审",
-        "precision": "day",
-        "start": "2027-03-10",
-        "end": "2027-03-19",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-final",
-        "award": "ifstudent",
-        "stage": "review",
-        "label": "终评",
-        "precision": "day",
-        "start": "2027-04-23",
-        "end": "2027-04-23",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-inform",
-        "award": "ifstudent",
-        "stage": "award",
-        "label": "获奖者通知，非公开发布",
-        "precision": "day",
-        "start": "2027-05-04",
-        "end": "2027-05-04",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-publish",
-        "award": "ifstudent",
-        "stage": "award",
-        "label": "颁奖及公开发布",
-        "precision": "month",
-        "month": "2027-06",
-        "display": "2027年6月（公告仅到月份）",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
         "id": "checked-fortune-2026-submit",
         "award": "fortune",
         "stage": "submit",
@@ -2558,6 +1870,16 @@
         "end": "2026-07-02",
         "label": "2026年度申报截止；全年候选池另见规则",
         "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
+      },
+      {
+        "id": "women-wie-open",
+        "award": "women-wie",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "label": "开始受理（截止日未列）",
+        "source": "https://wie.ieee.org/awards/inspiring-student-member-award/"
       }
     ],
     "scope": "仅闵宇恒、零次方及其项目团队相关记录。女性专属和明确要求博士身份的项目未迁入。",
@@ -2577,27 +1899,27 @@
       {
         "name": "创业与商业人物类",
         "short": "创业与商业",
-        "count": 8
+        "count": 9
       },
       {
         "name": "青年科技与设计类",
         "short": "青年科技与设计",
-        "count": 6
+        "count": 5
       },
       {
         "name": "清华系与学生创业类",
         "short": "清华与学生创业",
-        "count": 3
+        "count": 1
       },
       {
         "name": "企业与技术项目类",
         "short": "企业与项目",
-        "count": 2
+        "count": 0
       },
       {
         "name": "历史荣誉与竞赛记录",
         "short": "历史记录",
-        "count": 14
+        "count": 3
       }
     ]
   },

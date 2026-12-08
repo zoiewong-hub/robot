@@ -1,7 +1,7 @@
 {
-  "revision": 383,
-  "updatedAt": "2026-12-07T09:31:43.266Z",
-  "lastScanAt": "2026-12-07T09:31:22.478Z",
+  "revision": 408,
+  "updatedAt": "2026-12-08T07:20:11.494Z",
+  "lastScanAt": "2026-12-08T07:19:52.454Z",
   "lastResearchAt": null,
   "data": {
     "asOf": "2026-12-03",
@@ -52,12 +52,12 @@
         "id": "capek",
         "name": "第十三届恰佩克奖",
         "short": "恰佩克奖",
-        "subject": "个人／企业／产品／项目",
+        "subject": "个人／人物奖类别",
         "organizer": "恰佩克奖委员会",
         "window": "第十三届：2026年12月1日至2027年3月15日申报。",
         "fee": "3000元人民币或500美元／申报主体；同一企业多项仅收一份费用，含3个参会名额。",
-        "eligibility": "从事机器人相关业务的个人及企事业单位。个人奖、品牌奖、产品奖和应用场景奖分别按对应申报表审核。产品及项目须满足当届销售、落地或验收要求。",
-        "fit": "闵宇恒重点评估年度新锐企业家奖；零次方可结合品牌、产品及已落地案例选择其他类别。",
+        "eligibility": "仅选择个人奖，如年度新锐企业家等；提交本人在机器人技术、经营或产业发展中的贡献。品牌、产品及应用场景类别归公司日历，不作为个人荣誉。",
+        "fit": "以本人在机器人行业的实际贡献匹配个人奖类别；企业成果可作贡献证明。",
         "materials": "按所选类别填写申报表，提交个人贡献或品牌、产品、应用证明。电子材料按官网要求发送，推荐表盖章后邮寄。",
         "caution": "同一企业申报多项只收一份费用，含3个参会名额。个人与企业同时申报能否合并计费须确认。子类别保留在详情，不重复列入日历。",
         "sources": [
@@ -78,10 +78,7 @@
         "category": "机器人行业评选",
         "evidenceDate": "2026-12-03",
         "subcategories": [
-          "个人奖：年度新锐企业家等",
-          "品牌奖：年度创新品牌、新锐品牌等",
-          "产品奖：技术创新、工业设计、质量",
-          "应用场景奖：卓越、示范、创新"
+          "个人奖：年度新锐企业家等"
         ],
         "catalogueCategory": "人工智能与机器人行业类",
         "reference": {},
@@ -963,51 +960,6 @@
         ]
       },
       {
-        "id": "ifstudent",
-        "name": "iF DESIGN STUDENT AWARD 2027",
-        "short": "iF DESIGN STUDENT AWARD 2027",
-        "subject": "个人／学生团队",
-        "organizer": "iF Design",
-        "window": "2027年2月3日截止。3月10—19日网评，4月23日终评，5月4日通知，6月颁奖及发布。",
-        "fee": "免费。差旅另计。",
-        "eligibility": "设计相关课程或项目的在校生，或毕业不超过2年的毕业生。团队最多4人，提交原创概念。",
-        "materials": "英文项目、两张图片、单页海报、全体成员在学或毕业证明。",
-        "caution": "机器人或AI专业不自动满足设计相关资格。先确认本人、成员及项目是否适用。截止时区未列明，应提前提交。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "官方参赛说明",
-            "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "code": "Z031",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "设计资格待核",
-        "category": "学生设计赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "青年科技与设计类",
-        "reference": {},
-        "overview": [
-          "iF DESIGN STUDENT AWARD面向设计相关学生及近年毕业生征集原创设计概念，可由个人或小型团队参与。其价值包括设计作品展示、获奖证书及优秀项目奖金机会，适合具有清晰设计问题、创新方案和社会应用意义的机器人概念项目。"
-        ],
-        "selectionFacts": [
-          "2027届有线上评审及终评两个阶段。",
-          "官方列明获奖证书、作品展示，并在最佳项目间分配奖金。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
         "id": "gsea",
         "name": "GSEA全球学生企业家奖",
         "short": "GSEA·学生企业家奖",
@@ -1015,7 +967,7 @@
         "organizer": "Entrepreneurs’ Organization",
         "window": "按中国区赛季组织；现有往届资料未载具体日期。",
         "fee": "现有往届资料未载中国区报名费及差旅承担方式。",
-        "eligibility": "18—30岁，申请时在校；研究生还需满足连续就学规则，企业运行至少6个月等。",
+        "eligibility": "18—30岁，在校学生企业家；同一家公司同届只允许一位所有者或联合创始人参选。企业经营至少6个月，须达官方收入或投资标准；研究生还须满足连续就学要求。当前在读状态需核实。",
         "fit": "仅在确认闵宇恒当前学籍与连续就学要求后启动。",
         "materials": "年龄、在读及就学经历、创始人或股权、企业运行与收入或投资证明。",
         "caution": "2025年在读介绍不证明2026或2027仍在读；创业或工作中断情形需按规则审核。",
@@ -1048,186 +1000,6 @@
         ],
         "participation": [
           "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "tsinghuakc",
-        "name": "清华“科创杯”创业大赛",
-        "short": "清华“科创杯”创业大赛",
-        "subject": "团队／项目",
-        "organizer": "清华深圳国际研究生院、清华经管学院",
-        "window": "往届参考：2026.06.14报名结束",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "科技创业项目，往届设初创期与成长期组。并非清华校友专属，按当届组别及法人条件审核。",
-        "materials": "商业计划书、团队背景、产品技术、融资及落地案例。",
-        "caution": "属于项目赛事。投资意向及资源支持不等于无偿奖金。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "经管学院赛事专题",
-            "https://mba.sem.tsinghua.edu.cn/kcbs/index.html"
-          ]
-        ],
-        "planMonths": [
-          3,
-          4,
-          5
-        ],
-        "code": "Z029",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "下一届待公布",
-        "category": "清华项目赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "清华系与学生创业类",
-        "reference": {
-          "submit": "往届参考：2026.06.14报名结束",
-          "award": "往届参考：2026.09.19总决赛",
-          "summary": "往届：2026.06.14截止，09.19决赛"
-        },
-        "overview": [
-          "清华“科创杯”创业大赛由清华深圳国际研究生院与清华经管学院相关平台组织，面向科技创业项目，设置不同发展阶段的参赛组别。主要价值为项目评审、路演展示与科技创业交流，适合以具身智能技术转化和应用成果组织参赛材料。"
-        ],
-        "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "tsinghuapresident",
-        "name": "清华大学“校长杯”创新挑战赛",
-        "short": "清华大学“校长杯”创新挑战赛",
-        "subject": "团队／项目",
-        "organizer": "清华大学、清华x-lab等",
-        "window": "往届参考：2026年5月16日决赛，现有资料未载征集起止日。",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "清华创新创业团队，学生及校友身份、项目阶段和参赛成员要求须按新届公告审核。",
-        "materials": "项目介绍、团队与学籍或校友证明、原创技术及商业验证材料。",
-        "caution": "闵宇恒当前学籍未确认。不能仅凭清华背景认定满足当届学生团队要求。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "清华官方赛事报道",
-            "https://www.tsinghua.edu.cn/info/1177/126260.htm"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2,
-          3
-        ],
-        "code": "Z030",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "下一届待公布",
-        "category": "清华项目赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "清华系与学生创业类",
-        "reference": {
-          "award": "往届参考：2026.05.16决赛",
-          "summary": "往届：2026.05.16决赛"
-        },
-        "overview": [
-          "清华大学“校长杯”创新挑战赛依托清华创新创业教育与实践体系开展，面向符合当届条件的师生及校友项目。其价值主要在校园创新创业生态中的项目验证、评审展示与交流，适合科研成果转化和早期创业团队参与。"
-        ],
-        "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "gbai",
-        "name": "粤港澳大湾区科创百强评选",
-        "short": "湾区科创百强",
-        "subject": "企业",
-        "organizer": "科创榜生态联盟、湾区科创节组委会",
-        "window": "2026年10月26日至12月16日征集，12月31日在深圳揭榜。",
-        "fee": "报名免费。",
-        "eligibility": "AI应用榜：湾区注册或主营业务实质在湾区，至少有1个可核验AI落地案例。科创新锐榜：原则上湾区注册的投后或相关认定科技企业等。各子榜按其规则审核。",
-        "fit": "可围绕零次方具身智能应用案例及科技企业成长性，选择AI应用榜、新锐榜或兼报。",
-        "materials": "企业申报表、注册与投融资证明、可核验AI案例及成效数据。按选择的子榜补充材料。",
-        "caution": "AI应用与科创新锐榜可叠加，最多入榜2项。新锐与专精特新标杆榜不重复入榜。须核对申报法人、地域及案例适用条件。企业榜不记为创始人个人奖。",
-        "sources": [
-          [
-            "最新官方企业申报专题",
-            "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-          ]
-        ],
-        "code": "Z004",
-        "history": false,
-        "planMonths": [
-          10,
-          11,
-          12
-        ],
-        "action": "核对申报法人及地域，选择适用子榜，2026年12月16日前提交。下一届等待新公告。",
-        "state": "征集中，资格待核",
-        "category": "企业与技术项目评选",
-        "evidenceDate": "2026-12-03",
-        "subcategories": [
-          "人工智能应用企业百强",
-          "科创新锐企业百强"
-        ],
-        "catalogueCategory": "企业与技术项目类",
-        "reference": {},
-        "overview": [
-          "粤港澳大湾区科创百强评选面向湾区企业，本条合并列示人工智能应用企业百强与科创新锐企业百强等可选方向。评选关注企业创新和应用实绩，主要价值为区域案例展示及企业传播，获奖权益包括官方列明的电子荣誉证书等内容。"
-        ],
-        "selectionFacts": [
-          "企业可兼报AI应用榜与科创新锐榜，最多入榜2项。",
-          "AI应用初创通道不设营收硬门槛，按案例、付费或第三方证明等审核。",
-          "官方列明电子荣誉证书及大会展示权益。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "inai",
-        "name": "International AI Awards",
-        "short": "International AI Awards",
-        "subject": "个人／团队／企业项目",
-        "organizer": "Sofoly Cultural Limited",
-        "window": "2027春季赛1月30日截止，2月28日公布结果。",
-        "fee": "报名及接受奖项均免费。",
-        "eligibility": "全球个人、团队或企业提交AI项目。每季限一个项目、一个类别。",
-        "materials": "英文项目介绍、演示视频、可访问作品或佐证。",
-        "caution": "属于AI项目评选。行业认可度需独立评估，参与证书不等于获奖。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "规则与报名",
-            "https://www.inaiawards.com/"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2
-        ],
-        "code": "Z027",
-        "history": false,
-        "action": "整理英文项目和演示材料，1月30日前提交。",
-        "state": "征集中，资格待核",
-        "category": "企业与技术项目评选",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "企业与技术项目类",
-        "reference": {},
-        "overview": [
-          "International AI Awards由Sofoly Cultural Limited运营，接受全球个人、团队及企业提交AI项目，并按评分设置不同奖级。主要权益为电子证书、徽章和官网作品展示，适合作为项目展示的补充，其行业传播价值应结合评审机制及使用场景判断。"
-        ],
-        "selectionFacts": [
-          "官方按百分制评分：90—100分金奖、80—89分银奖、70—79分铜奖。",
-          "低于70分获得参与电子证书，参与证书不属于获奖证书。",
-          "获奖权益含电子证书、电子徽章与官网作品展示。"
-        ],
-        "participation": [
-          "每季限一个项目、一个类别，通过官网表单提交。"
         ]
       },
       {
@@ -1311,166 +1083,6 @@
         ]
       },
       {
-        "id": "pastventure",
-        "name": "2025 VENTURE50新芽50强",
-        "short": "2025·VENTURE50新芽50",
-        "subject": "零次方企业荣誉",
-        "organizer": "清科、投资界",
-        "window": "2025年度历史入选。",
-        "fee": "不适用。",
-        "eligibility": "此前核验到投资方公布零次方入选记录。",
-        "fit": "作为企业成长、融资与资本认可材料。",
-        "materials": "官方名单或投资方公开发布。",
-        "caution": "企业荣誉不能直接计为闵宇恒个人获奖。",
-        "sources": [
-          [
-            "投资方获奖信息",
-            "https://www.gz-chantou.com/gsxw/gsdt/1056.html"
-          ]
-        ],
-        "code": "Z034",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史已获，复参待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "VENTURE50新芽50强由清科、投资界相关平台围绕早期企业成长开展遴选，主要面向创业与投资受众。本条保存零次方的2025年度企业荣誉记录，价值在于企业成长案例和资本市场传播，引用主体为企业。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastfamily",
-        "name": "2025福布斯中国人机共生科技智能先锋评选·家庭服务卓越奖",
-        "short": "2025·家庭服务卓越奖",
-        "subject": "Zerith-H1产品荣誉",
-        "organizer": "福布斯中国等",
-        "window": "2025年度历史入选。",
-        "fee": "不适用。",
-        "eligibility": "此前主办方报道明确列示Zerith-H1入选。",
-        "fit": "用于产品及家庭服务技术能力证明。",
-        "materials": "官方评选结果及对应产品。",
-        "caution": "评选总名称与具体子奖不重复计数；产品奖不记为个人奖。",
-        "sources": [
-          [
-            "主办方评选结果",
-            "https://www.forbeschina.com/fga_wrxlspplm/70752"
-          ]
-        ],
-        "code": "Z035",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史已获，复参待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "福布斯中国人机共生科技智能先锋评选中的家庭服务卓越奖关注相关产品及应用实践。本条按主办方结果保存Zerith-H1的产品荣誉，主要用于对应产品的案例介绍和传播，引用时应保留评选名称、类别及年度。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastgei",
-        "name": "2025 GEI中国科创未来之星企业",
-        "short": "2025·科创未来之星",
-        "subject": "零次方企业荣誉",
-        "organizer": "长城战略咨询",
-        "window": "2025年度历史入选。",
-        "fee": "不适用。",
-        "eligibility": "此前名单及媒体有明确企业记录。",
-        "fit": "用于初创成长和科技成果转化证明。",
-        "materials": "最终入选名单与证书。",
-        "caution": "推荐意见与最终入选分开存档。",
-        "sources": [
-          [
-            "企业名单",
-            "https://www.ahchanye.com/cyxt/58691.html"
-          ]
-        ],
-        "code": "Z036",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史已获，复参待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "GEI中国科创未来之星企业由长城战略咨询相关研究体系开展企业识别与展示，关注科创企业的发展潜力。本条保存零次方的2025年度企业记录，主要用于科创成长案例与产业传播，具体身份及年度以所附名单为准。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastbda",
-        "name": "Better Design Award产品设计奖",
-        "short": "待补证·Better Design Award",
-        "subject": "零次方产品荣誉线索",
-        "organizer": "具体届次及颁奖主体待证书核对",
-        "window": "2026年5月已有获奖报道。",
-        "fee": "不适用。",
-        "eligibility": "新华财经报道提及零次方获奖，但未明确产品、等级与届次。",
-        "fit": "补证后可作为产品设计荣誉。",
-        "materials": "获奖证书、产品名称、等级、获奖名单。",
-        "caution": "报道时间不能直接当作获奖年度。",
-        "sources": [
-          [
-            "新华财经报道",
-            "https://www.cnfin.com/cmjj-lb/detail/20260510/4410392_1.html"
-          ]
-        ],
-        "code": "Z037",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "现有公开报道提及零次方的Better Design Award产品设计相关荣誉，价值主要在产品设计成果展示。本条作为历史荣誉线索保存，现有资料尚未完整列出届次、级别及颁奖主体，引用范围应与原证书及官方名单对应。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
         "id": "pastcyzone",
         "name": "2026创业邦35岁以下创业先锋入选线索",
         "short": "待官方名单核对·创业邦U35",
@@ -1515,269 +1127,70 @@
         ]
       },
       {
-        "id": "pasttop50",
-        "name": "中国具身智能领军企业TOP50",
-        "short": "待届次核对·具身智能TOP50",
-        "subject": "零次方企业荣誉线索",
-        "organizer": "现有资料未列主办方及具体届次",
-        "window": "2026年9月公开报道提及零次方入选。",
-        "fee": "不适用。",
-        "eligibility": "用户资料及公开媒体有支持，尚未对上正式届次与证书。",
-        "fit": "补证后用于行业地位和企业荣誉。",
-        "materials": "完整榜单、证书及届次。",
-        "caution": "不能仅凭同名榜单判定就是LeadeRobot某一批次。",
+        "id": "women-forbes-u30",
+        "name": "福布斯中国30 Under 30",
+        "short": "福布斯中国U30",
+        "organizer": "福布斯中国",
+        "category": "创业与商业人物类",
+        "catalogueCategory": "创业与商业人物类",
+        "overview": [
+          "福布斯中国30 Under 30围绕青年创业、技术及行业实践开展人物遴选，主要价值在青年创始人的商业媒体展示。可围绕个人原创贡献和企业产业化成果准备材料，是否满足年龄及重复入选规则须按当届规定判断。"
+        ],
+        "eligibility": "2026届要求1996年1月1日及以后出生，企业总部、主要团队或核心业务在中国内地；可自荐。两位创始人按2000年出生，年龄符合。闵宇恒2025年已入选；后续重复参评资格须按当届规则核对，不能直接认定可再次入选。",
+        "window": "2026年8月21日启动；所附通知未列统一截止日。",
+        "fee": "所附公开规则未列完整申报收费，不按免费认定。",
+        "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
+        "participation": [
+          "通过所附官方页面的表单或推荐渠道提交。"
+        ],
+        "selectionFacts": [
+          "具体类别、评审要求和权益见下方官方规则。"
+        ],
+        "subject": "个人／不限性别",
+        "history": false,
+        "planMonths": [],
+        "reference": {
+          "submit": "往届参考：2026.08.21启动"
+        },
         "sources": [
           [
-            "中安社区公开报道",
-            "https://sq.anhuinews.com/hdbd/202609/t20260916_9589685.html"
+            "福布斯中国官方征集",
+            "https://www.forbeschina.com/woman/72049"
           ]
         ],
-        "code": "Z039",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "本条保存公开报道中“中国具身智能领军企业TOP50”的企业荣誉线索，可作为查找零次方行业展示记录的入口。现有资料未完整列出主办方和具体届次，其传播价值及正式引用范围需结合所附报道与原始名单理解。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
+        "genderRestriction": "any"
       },
       {
-        "id": "pasttop100",
-        "name": "最具价值成长企业TOP100",
-        "short": "待核·最具价值成长TOP100",
-        "subject": "零次方企业荣誉线索",
-        "organizer": "用户资料未列主办方，36氪有相近名称榜单",
-        "window": "用户公司资料提供。",
-        "fee": "不适用。",
-        "eligibility": "尚未从正式名单中核实零次方对应记录。",
-        "fit": "核实后再作为荣誉材料。",
-        "materials": "获奖证书、主办方原榜和企业名称。",
-        "caution": "相近榜名不可直接合并；不把候选名册当最终获奖。",
+        "id": "women-wie",
+        "name": "IEEE WIE Inspiring Student Member Award",
+        "short": "IEEE WIE学生贡献奖",
+        "organizer": "IEEE Women in Engineering",
+        "category": "女性综合荣誉与社群贡献类",
+        "catalogueCategory": "女性综合荣誉与社群贡献类",
+        "overview": [
+          "IEEE WIE面向学生会员设置的年度社群贡献奖，重点考察志愿服务、社群参与和支持女性工程师发展的实际工作。其价值在专业组织的服务贡献认可，学术成果和创业经历需要与社群工作分别呈现。"
+        ],
+        "eligibility": "IEEE学生或研究生会员，连续WIE会员满2年，未获过此奖；重点为志愿服务与社群贡献，不限性别。当前在读状态及IEEE、WIE会员年限未核实。满足这些条件后才能安排申报。",
+        "window": "2027届于2027年1月1日重新开放，公开页未列本届截止日。",
+        "fee": "公开页未列申报费；须考虑会员资格成本。",
+        "materials": "提名表及两封教授或同行会员支持信。",
+        "participation": [
+          "通过所附官方页面的表单或推荐渠道提交。"
+        ],
+        "selectionFacts": [
+          "每年1名；官方列证书及1000美元奖励。"
+        ],
+        "subject": "个人／不限性别／会员条件",
+        "history": false,
+        "planMonths": [],
+        "reference": {},
         "sources": [
           [
-            "相近榜单的主办方报道",
-            "https://36kr.com/p/3865226824389892"
+            "IEEE官方资格与日程",
+            "https://wie.ieee.org/awards/inspiring-student-member-award/"
           ]
         ],
-        "code": "Z040",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "本条保存“最具价值成长企业TOP100”的企业荣誉线索，用于追溯零次方的成长类榜单记录。现有资料未完整对应主办方与届次，所附相近榜单报道提供查阅入口，正式引用应与具体企业名单和完整奖项名称对应。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "pastcup",
-        "name": "第三届合肥科创杯创新创业大赛一等奖线索",
-        "short": "待核·合肥科创杯",
-        "subject": "零次方产业化项目线索",
-        "organizer": "合肥科创杯赛事相关单位",
-        "window": "历史赛事线索。",
-        "fee": "不适用。",
-        "eligibility": "此前检索到获奖线索，尚未完成证书与主办方完整名单交叉核验。",
-        "fit": "核实后归项目或团队荣誉。",
-        "materials": "最终获奖名单、证书、参赛项目和主体。",
-        "caution": "不能直接记为闵宇恒个人一等奖。",
-        "sources": [
-          [
-            "赛事名单转载",
-            "https://www.10100.com/article/70041508"
-          ]
-        ],
-        "code": "Z041",
-        "history": true,
-        "planMonths": [
-          1
-        ],
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史记录待补证",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "合肥科创杯创新创业大赛面向创新创业项目，具有地方项目展示和产业交流属性。本条保存零次方产业化项目的一等奖相关历史线索，主要用于追溯参赛及成果记录，引用时保留具体届次、项目和获奖主体。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teamicra",
-        "name": "ICRA手内操作／抓取操作挑战赛",
-        "short": "ICRA手内操作／抓取操作挑战赛",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "2024年团队赛成绩线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "用户材料及清深院发言稿提及。应核对赛事、参赛名单和个人贡献。",
-        "sources": [
-          [
-            "清深院团队发言稿",
-            "https://www.sigs.tsinghua.edu.cn/2026/0828/c7626a292799/page.htm"
-          ]
-        ],
-        "planMonths": [
-          1
-        ],
-        "code": "Z042",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "ICRA相关机器人操作挑战赛通过具体任务检验机器人操作与系统能力，主要价值在技术验证和学术交流。本条保存团队手内操作或抓取操作竞赛线索，具体赛道、名次及参赛成员按正式赛事材料引用。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teamhumanoid",
-        "name": "人形机器人创新挑战赛",
-        "short": "人形机器人创新挑战赛",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "全国一等奖线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "目前为用户申报材料陈述，未按闵宇恒个人获奖登记。",
-        "sources": [],
-        "planMonths": [
-          1
-        ],
-        "code": "Z043",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "人形机器人创新挑战赛围绕机器人系统及任务能力开展竞赛，主要价值为技术实测和团队成果展示。本条依据用户提供的历史材料保存团队竞赛线索，具体届次、赛道、名次和获奖主体仍以对应赛事文件为引用范围。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teamlegged",
-        "name": "ICRA足式机器人挑战赛",
-        "short": "ICRA足式机器人挑战赛",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "全球第四名线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "不根据材料相邻位置推定为2024同一届。",
-        "sources": [],
-        "planMonths": [
-          1
-        ],
-        "code": "Z044",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "ICRA相关足式机器人挑战赛关注腿足运动及任务执行等能力，价值主要在技术实测和机器人研究交流。本条保存团队历史竞赛线索，引用时需对应具体届次、赛道及成员信息，保留原始材料的证明范围。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "teampaper",
-        "name": "机器人论文奖入围记录",
-        "short": "机器人论文奖入围记录",
-        "subject": "团队历史线索",
-        "organizer": "以正式赛事或会议文件为准",
-        "window": "Best Paper Finalist线索。",
-        "fee": "历史记录，不安排缴费。",
-        "eligibility": "仅归档核证，不列为已确认个人获奖。",
-        "fit": "核实后可用于本人贡献或团队成果证明。",
-        "materials": "证书、结果公告、参赛名单或论文信息、个人贡献说明。",
-        "caution": "入围不能写成最佳论文获奖。未形成可直接复用的个人荣誉。",
-        "sources": [],
-        "planMonths": [
-          1
-        ],
-        "code": "Z045",
-        "history": true,
-        "action": "补齐名单、证书及归属证明，核对下一届是否允许重复参评。",
-        "state": "历史线索待核",
-        "category": "历史荣誉与团队线索",
-        "evidenceDate": "2026-12-03",
-        "catalogueCategory": "历史荣誉与竞赛记录",
-        "reference": {},
-        "overview": [
-          "机器人论文奖入围记录用于展示相关研究在会议评审环节获得的关注，价值主要在学术成果与团队研究能力介绍。本条保存历史入围线索，引用以论文名称、作者、会议、年份及正式入围类别为范围。"
-        ],
-        "selectionFacts": [
-          "该条用于历史记录，不计入新的申报候选。",
-          "所附来源保留其原有证明范围，不将团队成绩改写为个人获奖。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
+        "genderRestriction": "any"
       }
     ],
     "months": [
@@ -2328,18 +1741,7 @@
     "history": [
       "pastchina",
       "pastasia",
-      "pastventure",
-      "pastfamily",
-      "pastgei",
-      "pastbda",
-      "pastcyzone",
-      "pasttop50",
-      "pasttop100",
-      "pastcup",
-      "teamicra",
-      "teamhumanoid",
-      "teamlegged",
-      "teampaper"
+      "pastcyzone"
     ],
     "phaseAsOf": "2026-12-04",
     "phases": [
@@ -2444,26 +1846,6 @@
         "source": "https://www.forbeschina.com/leadership/72197"
       },
       {
-        "id": "gbai-submit",
-        "award": "gbai",
-        "stage": "submit",
-        "label": "资料提交",
-        "precision": "day",
-        "start": "2026-10-26",
-        "end": "2026-12-16",
-        "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-      },
-      {
-        "id": "gbai-award",
-        "award": "gbai",
-        "stage": "award",
-        "label": "深圳科创大会揭榜",
-        "precision": "day",
-        "start": "2026-12-31",
-        "end": "2026-12-31",
-        "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-      },
-      {
         "id": "tr35global-deadline",
         "award": "tr35global",
         "stage": "submit",
@@ -2475,76 +1857,6 @@
         "source": "https://35innovators.secure-platform.com/a"
       },
       {
-        "id": "inai-deadline",
-        "award": "inai",
-        "stage": "submit",
-        "label": "春季赛截止",
-        "precision": "day",
-        "start": "2027-01-30",
-        "end": "2027-01-30",
-        "source": "https://www.inaiawards.com/"
-      },
-      {
-        "id": "inai-results",
-        "award": "inai",
-        "stage": "award",
-        "label": "结果发布",
-        "precision": "day",
-        "start": "2027-02-28",
-        "end": "2027-02-28",
-        "source": "https://www.inaiawards.com/"
-      },
-      {
-        "id": "ifstudent-deadline",
-        "award": "ifstudent",
-        "stage": "submit",
-        "label": "材料截止",
-        "precision": "day",
-        "start": "2027-02-03",
-        "end": "2027-02-03",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-online",
-        "award": "ifstudent",
-        "stage": "review",
-        "label": "线上评审",
-        "precision": "day",
-        "start": "2027-03-10",
-        "end": "2027-03-19",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-final",
-        "award": "ifstudent",
-        "stage": "review",
-        "label": "终评",
-        "precision": "day",
-        "start": "2027-04-23",
-        "end": "2027-04-23",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-inform",
-        "award": "ifstudent",
-        "stage": "award",
-        "label": "获奖者通知，非公开发布",
-        "precision": "day",
-        "start": "2027-05-04",
-        "end": "2027-05-04",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-publish",
-        "award": "ifstudent",
-        "stage": "award",
-        "label": "颁奖及公开发布",
-        "precision": "month",
-        "month": "2027-06",
-        "display": "2027年6月（公告仅到月份）",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
         "id": "checked-fortune-2026-submit",
         "award": "fortune",
         "stage": "submit",
@@ -2553,6 +1865,16 @@
         "end": "2026-07-02",
         "label": "2026年度申报截止；全年候选池另见规则",
         "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
+      },
+      {
+        "id": "women-wie-open",
+        "award": "women-wie",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "label": "开始受理（截止日未列）",
+        "source": "https://wie.ieee.org/awards/inspiring-student-member-award/"
       }
     ],
     "scope": "仅闵宇恒、零次方及其项目团队相关记录。女性专属和明确要求博士身份的项目未迁入。",
@@ -2572,27 +1894,27 @@
       {
         "name": "创业与商业人物类",
         "short": "创业与商业",
-        "count": 8
+        "count": 9
       },
       {
         "name": "青年科技与设计类",
         "short": "青年科技与设计",
-        "count": 6
+        "count": 5
       },
       {
         "name": "清华系与学生创业类",
         "short": "清华与学生创业",
-        "count": 3
+        "count": 1
       },
       {
         "name": "企业与技术项目类",
         "short": "企业与项目",
-        "count": 2
+        "count": 0
       },
       {
         "name": "历史荣誉与竞赛记录",
         "short": "历史记录",
-        "count": 14
+        "count": 3
       }
     ],
     "femaleCalendar": {
@@ -2625,163 +1947,6 @@
             [
               "ASME官方规则",
               "https://www.asme.org/about-asme/honors-awards/unit-awards/women-in-advanced-manufacturing-%28wiam%29-rising-star-award"
-            ]
-          ]
-        },
-        {
-          "id": "women-mdpi-robotics",
-          "name": "Robotics Travel Award",
-          "short": "Robotics差旅奖",
-          "organizer": "MDPI《Robotics》",
-          "category": "科技与学术支持类",
-          "catalogueCategory": "科技与学术支持类",
-          "overview": [
-            "MDPI《Robotics》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-          ],
-          "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-          "window": "2026-11-30申请截止；2027-01-31公布结果。",
-          "fee": "公开规则未列申报收费。",
-          "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "个人／按资格参选",
-          "history": false,
-          "planMonths": [],
-          "reference": {
-            "submit": "此前调研记录：2026.11.30截止；现页已转结果安排"
-          },
-          "sources": [
-            [
-              "期刊官方规则与申请",
-              "https://www.mdpi.com/journal/robotics/awards/4116"
-            ]
-          ]
-        },
-        {
-          "id": "women-mdpi-jimaging",
-          "name": "Journal of Imaging Travel Award",
-          "short": "Journal of Imaging差旅奖",
-          "organizer": "MDPI《Journal of Imaging》",
-          "category": "科技与学术支持类",
-          "catalogueCategory": "科技与学术支持类",
-          "overview": [
-            "MDPI《Journal of Imaging》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-          ],
-          "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-          "window": "2026-12-31申请截止；2027-02-28公布结果。",
-          "fee": "公开规则未列申报收费。",
-          "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "个人／按资格参选",
-          "history": false,
-          "planMonths": [],
-          "reference": {},
-          "sources": [
-            [
-              "期刊官方规则与申请",
-              "https://www.mdpi.com/journal/jimaging/awards/4023"
-            ]
-          ]
-        },
-        {
-          "id": "women-mdpi-designs",
-          "name": "Designs Travel Award",
-          "short": "Designs差旅奖",
-          "organizer": "MDPI《Designs》",
-          "category": "科技与学术支持类",
-          "catalogueCategory": "科技与学术支持类",
-          "overview": [
-            "MDPI《Designs》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-          ],
-          "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-          "window": "2026-12-31申请截止；2027-02-28公布结果。",
-          "fee": "公开规则未列申报收费。",
-          "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "个人／按资格参选",
-          "history": false,
-          "planMonths": [],
-          "reference": {},
-          "sources": [
-            [
-              "期刊官方规则与申请",
-              "https://www.mdpi.com/journal/designs/awards/4034"
-            ]
-          ]
-        },
-        {
-          "id": "women-mdpi-electronics",
-          "name": "Electronics Travel Award",
-          "short": "Electronics差旅奖",
-          "organizer": "MDPI《Electronics》",
-          "category": "科技与学术支持类",
-          "catalogueCategory": "科技与学术支持类",
-          "overview": [
-            "MDPI《Electronics》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-          ],
-          "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-          "window": "2027-02-28申请截止；2027-04-30公布结果。",
-          "fee": "公开规则未列申报收费。",
-          "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "个人／按资格参选",
-          "history": false,
-          "planMonths": [],
-          "reference": {},
-          "sources": [
-            [
-              "期刊官方规则与申请",
-              "https://www.mdpi.com/journal/electronics/awards/4144"
-            ]
-          ]
-        },
-        {
-          "id": "women-acmw",
-          "name": "ACM-W计算机研究会议奖学金",
-          "short": "ACM-W参会奖学金",
-          "organizer": "ACM-W",
-          "category": "科技与学术支持类",
-          "catalogueCategory": "科技与学术支持类",
-          "overview": [
-            "ACM-W为计算机及相关方向在校生提供会议参会支持，全年分批评审，不要求必须有论文录用。主要价值为差旅资助与接触学术研究社群，需将拟参加会议、申请理由和导师支持材料对应到相应批次。"
-          ],
-          "eligibility": "计算机及相关方向在校生；需导师支持信及参会计划，不要求论文录用；具体申请限制见常见问题。",
-          "window": "2026年12月15日对应2027年2—3月会议；官网每两个月15日设常设批次截止日。",
-          "fee": "公开页面未列申报收费。",
-          "materials": "个人信息、会议资料、参会理由及导师支持信。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "官网列洲内最高600美元、跨洲最高1200美元支持；具体金额按评审。"
-          ],
-          "subject": "个人／按资格参选",
-          "history": false,
-          "planMonths": [],
-          "reference": {},
-          "sources": [
-            [
-              "ACM-W官方申请与批次",
-              "https://women.acm.org/scholarships/"
             ]
           ]
         },
@@ -2831,12 +1996,12 @@
           "id": "capek",
           "name": "第十三届恰佩克奖",
           "short": "恰佩克奖",
-          "subject": "个人／企业／产品／项目",
+          "subject": "个人／人物奖类别",
           "organizer": "恰佩克奖委员会",
           "window": "第十三届：2026年12月1日至2027年3月15日申报。",
           "fee": "3000元人民币或500美元／申报主体；同一企业多项仅收一份费用，含3个参会名额。",
-          "eligibility": "从事机器人相关业务的个人及企事业单位。个人奖、品牌奖、产品奖和应用场景奖分别按对应申报表审核。产品及项目须满足当届销售、落地或验收要求。",
-          "fit": "闵宇恒重点评估年度新锐企业家奖；零次方可结合品牌、产品及已落地案例选择其他类别。",
+          "eligibility": "仅选择个人奖，如年度新锐企业家等；提交本人在机器人技术、经营或产业发展中的贡献。品牌、产品及应用场景类别归公司日历，不作为个人荣誉。",
+          "fit": "以本人在机器人行业的实际贡献匹配个人奖类别；企业成果可作贡献证明。",
           "materials": "按所选类别填写申报表，提交个人贡献或品牌、产品、应用证明。电子材料按官网要求发送，推荐表盖章后邮寄。",
           "caution": "同一企业申报多项只收一份费用，含3个参会名额。个人与企业同时申报能否合并计费须确认。子类别保留在详情，不重复列入日历。",
           "sources": [
@@ -2857,10 +2022,7 @@
           "category": "机器人行业评选",
           "evidenceDate": "2026-12-03",
           "subcategories": [
-            "个人奖：年度新锐企业家等",
-            "品牌奖：年度创新品牌、新锐品牌等",
-            "产品奖：技术创新、工业设计、质量",
-            "应用场景奖：卓越、示范、创新"
+            "个人奖：年度新锐企业家等"
           ],
           "catalogueCategory": "人工智能与科技行业类",
           "reference": {},
@@ -3652,95 +2814,6 @@
           ]
         },
         {
-          "id": "gbai",
-          "name": "粤港澳大湾区科创百强评选",
-          "short": "湾区科创百强",
-          "subject": "企业",
-          "organizer": "科创榜生态联盟、湾区科创节组委会",
-          "window": "2026年10月26日至12月16日征集，12月31日在深圳揭榜。",
-          "fee": "报名免费。",
-          "eligibility": "AI应用榜：湾区注册或主营业务实质在湾区，至少有1个可核验AI落地案例。科创新锐榜：原则上湾区注册的投后或相关认定科技企业等。各子榜按其规则审核。",
-          "fit": "可围绕零次方具身智能应用案例及科技企业成长性，选择AI应用榜、新锐榜或兼报。",
-          "materials": "企业申报表、注册与投融资证明、可核验AI案例及成效数据。按选择的子榜补充材料。",
-          "caution": "AI应用与科创新锐榜可叠加，最多入榜2项。新锐与专精特新标杆榜不重复入榜。须核对申报法人、地域及案例适用条件。企业榜不记为创始人个人奖。",
-          "sources": [
-            [
-              "最新官方企业申报专题",
-              "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-            ]
-          ],
-          "code": "Z004",
-          "history": false,
-          "planMonths": [
-            10,
-            11,
-            12
-          ],
-          "action": "核对申报法人及地域，选择适用子榜，2026年12月16日前提交。下一届等待新公告。",
-          "state": "征集中，资格待核",
-          "category": "企业与技术项目评选",
-          "evidenceDate": "2026-12-03",
-          "subcategories": [
-            "人工智能应用企业百强",
-            "科创新锐企业百强"
-          ],
-          "catalogueCategory": "创业与商业人物类",
-          "reference": {},
-          "overview": [
-            "粤港澳大湾区科创百强评选面向湾区企业，本条合并列示人工智能应用企业百强与科创新锐企业百强等可选方向。评选关注企业创新和应用实绩，主要价值为区域案例展示及企业传播，获奖权益包括官方列明的电子荣誉证书等内容。"
-          ],
-          "selectionFacts": [
-            "企业可兼报AI应用榜与科创新锐榜，最多入榜2项。",
-            "AI应用初创通道不设营收硬门槛，按案例、付费或第三方证明等审核。",
-            "官方列明电子荣誉证书及大会展示权益。"
-          ],
-          "participation": [
-            "按所附主办方规则或官方项目页提交材料。"
-          ]
-        },
-        {
-          "id": "inai",
-          "name": "International AI Awards",
-          "short": "International AI Awards",
-          "subject": "个人／团队／企业项目",
-          "organizer": "Sofoly Cultural Limited",
-          "window": "2027春季赛1月30日截止，2月28日公布结果。",
-          "fee": "报名及接受奖项均免费。",
-          "eligibility": "全球个人、团队或企业提交AI项目。每季限一个项目、一个类别。",
-          "materials": "英文项目介绍、演示视频、可访问作品或佐证。",
-          "caution": "属于AI项目评选。行业认可度需独立评估，参与证书不等于获奖。",
-          "fit": "作为年度储备，先完成资格及成果匹配。",
-          "sources": [
-            [
-              "规则与报名",
-              "https://www.inaiawards.com/"
-            ]
-          ],
-          "planMonths": [
-            1,
-            2
-          ],
-          "code": "Z027",
-          "history": false,
-          "action": "整理英文项目和演示材料，1月30日前提交。",
-          "state": "征集中，资格待核",
-          "category": "企业与技术项目评选",
-          "evidenceDate": "2026-12-04",
-          "catalogueCategory": "创业与商业人物类",
-          "reference": {},
-          "overview": [
-            "International AI Awards由Sofoly Cultural Limited运营，接受全球个人、团队及企业提交AI项目，并按评分设置不同奖级。主要权益为电子证书、徽章和官网作品展示，适合作为项目展示的补充，其行业传播价值应结合评审机制及使用场景判断。"
-          ],
-          "selectionFacts": [
-            "官方按百分制评分：90—100分金奖、80—89分银奖、70—79分铜奖。",
-            "低于70分获得参与电子证书，参与证书不属于获奖证书。",
-            "获奖权益含电子证书、电子徽章与官网作品展示。"
-          ],
-          "participation": [
-            "每季限一个项目、一个类别，通过官网表单提交。"
-          ]
-        },
-        {
           "id": "women-cyzone",
           "name": "创业邦科创女性影响力大奖·值得关注的女性创业者",
           "short": "创业邦·科创女性",
@@ -3818,7 +2891,7 @@
           "overview": [
             "福布斯中国30 Under 30围绕青年创业、技术及行业实践开展人物遴选，主要价值在青年创始人的商业媒体展示。可围绕个人原创贡献和企业产业化成果准备材料，是否满足年龄及重复入选规则须按当届规定判断。"
           ],
-          "eligibility": "2026届要求1996年1月1日及以后出生，企业总部、主要团队或核心业务在中国内地；可自荐或提名。",
+          "eligibility": "2026届要求1996年1月1日及以后出生，企业总部、主要团队或核心业务在中国内地；可自荐。两位创始人按2000年出生，年龄符合。未将另一位创始人2025年的入选记录视为本人的历史荣誉；其他条件按本人实际资料审核。",
           "window": "2026年8月21日启动；所附通知未列统一截止日。",
           "fee": "所附公开规则未列完整申报收费，不按免费认定。",
           "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
@@ -3828,7 +2901,7 @@
           "selectionFacts": [
             "具体类别、评审要求和权益见下方官方规则。"
           ],
-          "subject": "个人／按资格参选",
+          "subject": "个人／不限性别",
           "history": false,
           "planMonths": [],
           "reference": {
@@ -3839,7 +2912,8 @@
               "福布斯中国官方征集",
               "https://www.forbeschina.com/woman/72049"
             ]
-          ]
+          ],
+          "genderRestriction": "any"
         },
         {
           "id": "u30",
@@ -4067,51 +3141,6 @@
           ]
         },
         {
-          "id": "ifstudent",
-          "name": "iF DESIGN STUDENT AWARD 2027",
-          "short": "iF DESIGN STUDENT AWARD 2027",
-          "subject": "个人／学生团队",
-          "organizer": "iF Design",
-          "window": "2027年2月3日截止。3月10—19日网评，4月23日终评，5月4日通知，6月颁奖及发布。",
-          "fee": "免费。差旅另计。",
-          "eligibility": "设计相关课程或项目的在校生，或毕业不超过2年的毕业生。团队最多4人，提交原创概念。",
-          "materials": "英文项目、两张图片、单页海报、全体成员在学或毕业证明。",
-          "caution": "机器人或AI专业不自动满足设计相关资格。先确认本人、成员及项目是否适用。截止时区未列明，应提前提交。",
-          "fit": "作为年度储备，先完成资格及成果匹配。",
-          "sources": [
-            [
-              "官方参赛说明",
-              "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-            ]
-          ],
-          "planMonths": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
-          "code": "Z031",
-          "history": false,
-          "action": "按计划月核对新公告、资格和费用后再安排提交。",
-          "state": "设计资格待核",
-          "category": "学生设计赛事",
-          "evidenceDate": "2026-12-04",
-          "catalogueCategory": "青年科技与地方荣誉类",
-          "reference": {},
-          "overview": [
-            "iF DESIGN STUDENT AWARD面向设计相关学生及近年毕业生征集原创设计概念，可由个人或小型团队参与。其价值包括设计作品展示、获奖证书及优秀项目奖金机会，适合具有清晰设计问题、创新方案和社会应用意义的机器人概念项目。"
-          ],
-          "selectionFacts": [
-            "2027届有线上评审及终评两个阶段。",
-            "官方列明获奖证书、作品展示，并在最佳项目间分配奖金。"
-          ],
-          "participation": [
-            "按所附主办方规则或官方项目页提交材料。"
-          ]
-        },
-        {
           "id": "women-wie",
           "name": "IEEE WIE Inspiring Student Member Award",
           "short": "IEEE WIE学生贡献奖",
@@ -4121,7 +3150,7 @@
           "overview": [
             "IEEE WIE面向学生会员设置的年度社群贡献奖，重点考察志愿服务、社群参与和支持女性工程师发展的实际工作。其价值在专业组织的服务贡献认可，学术成果和创业经历需要与社群工作分别呈现。"
           ],
-          "eligibility": "IEEE学生或研究生会员；WIE连续会员满2年；未获过此奖。不以性别作唯一条件，重点考察志愿服务。",
+          "eligibility": "IEEE学生或研究生会员，连续WIE会员满2年，未获过此奖；重点为志愿服务与社群贡献，不限性别。博士在读背景不自动证明IEEE、WIE会员资格及年限。满足这些条件后才能安排申报。",
           "window": "2027届于2027年1月1日重新开放，公开页未列本届截止日。",
           "fee": "公开页未列申报费；须考虑会员资格成本。",
           "materials": "提名表及两封教授或同行会员支持信。",
@@ -4131,7 +3160,7 @@
           "selectionFacts": [
             "每年1名；官方列证书及1000美元奖励。"
           ],
-          "subject": "个人／按资格参选",
+          "subject": "个人／不限性别／会员条件",
           "history": false,
           "planMonths": [],
           "reference": {},
@@ -4140,7 +3169,8 @@
               "IEEE官方资格与日程",
               "https://wie.ieee.org/awards/inspiring-student-member-award/"
             ]
-          ]
+          ],
+          "genderRestriction": "any"
         },
         {
           "id": "women-national",
@@ -4216,7 +3246,7 @@
           "organizer": "Entrepreneurs’ Organization",
           "window": "按中国区赛季组织；现有往届资料未载具体日期。",
           "fee": "现有往届资料未载中国区报名费及差旅承担方式。",
-          "eligibility": "18—30岁，申请时在校；研究生还需满足连续就学规则，企业运行至少6个月等。",
+          "eligibility": "18—30岁，在校学生企业家；同一家公司同届只允许一位所有者或联合创始人参选。企业经营至少6个月，须达官方收入或投资标准；研究生还须满足连续就学要求。在读身份仍须符合连续学习及企业经营等条件。",
           "fit": "仅在确认闵宇恒当前学籍与连续就学要求后启动。",
           "materials": "年龄、在读及就学经历、创始人或股权、企业运行与收入或投资证明。",
           "caution": "2025年在读介绍不证明2026或2027仍在读；创业或工作中断情形需按规则审核。",
@@ -4252,130 +3282,6 @@
           ]
         },
         {
-          "id": "tsinghuakc",
-          "name": "清华“科创杯”创业大赛",
-          "short": "清华“科创杯”创业大赛",
-          "subject": "团队／项目",
-          "organizer": "清华深圳国际研究生院、清华经管学院",
-          "window": "往届参考：2026.06.14报名结束",
-          "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-          "eligibility": "科技创业项目，往届设初创期与成长期组。并非清华校友专属，按当届组别及法人条件审核。",
-          "materials": "商业计划书、团队背景、产品技术、融资及落地案例。",
-          "caution": "属于项目赛事。投资意向及资源支持不等于无偿奖金。",
-          "fit": "作为年度储备，先完成资格及成果匹配。",
-          "sources": [
-            [
-              "经管学院赛事专题",
-              "https://mba.sem.tsinghua.edu.cn/kcbs/index.html"
-            ]
-          ],
-          "planMonths": [
-            3,
-            4,
-            5
-          ],
-          "code": "Z029",
-          "history": false,
-          "action": "按计划月核对新公告、资格和费用后再安排提交。",
-          "state": "下一届待公布",
-          "category": "清华项目赛事",
-          "evidenceDate": "2026-12-04",
-          "catalogueCategory": "清华系创新创业类",
-          "reference": {
-            "submit": "往届参考：2026.06.14报名结束",
-            "award": "往届参考：2026.09.19总决赛",
-            "summary": "往届：2026.06.14截止，09.19决赛"
-          },
-          "overview": [
-            "清华“科创杯”创业大赛由清华深圳国际研究生院与清华经管学院相关平台组织，面向科技创业项目，设置不同发展阶段的参赛组别。主要价值为项目评审、路演展示与科技创业交流，适合以具身智能技术转化和应用成果组织参赛材料。"
-          ],
-          "selectionFacts": [
-            "现有公开材料未列完整的申请人数与获奖人数。",
-            "入选规则与获奖权益以所附主办方资料为准。"
-          ],
-          "participation": [
-            "按所附主办方规则或官方项目页提交材料。"
-          ]
-        },
-        {
-          "id": "tsinghuapresident",
-          "name": "清华大学“校长杯”创新挑战赛",
-          "short": "清华大学“校长杯”创新挑战赛",
-          "subject": "团队／项目",
-          "organizer": "清华大学、清华x-lab等",
-          "window": "往届参考：2026年5月16日决赛，现有资料未载征集起止日。",
-          "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-          "eligibility": "清华创新创业团队，学生及校友身份、项目阶段和参赛成员要求须按新届公告审核。",
-          "materials": "项目介绍、团队与学籍或校友证明、原创技术及商业验证材料。",
-          "caution": "闵宇恒当前学籍未确认。不能仅凭清华背景认定满足当届学生团队要求。",
-          "fit": "作为年度储备，先完成资格及成果匹配。",
-          "sources": [
-            [
-              "清华官方赛事报道",
-              "https://www.tsinghua.edu.cn/info/1177/126260.htm"
-            ]
-          ],
-          "planMonths": [
-            1,
-            2,
-            3
-          ],
-          "code": "Z030",
-          "history": false,
-          "action": "按计划月核对新公告、资格和费用后再安排提交。",
-          "state": "下一届待公布",
-          "category": "清华项目赛事",
-          "evidenceDate": "2026-12-04",
-          "catalogueCategory": "清华系创新创业类",
-          "reference": {
-            "award": "往届参考：2026.05.16决赛",
-            "summary": "往届：2026.05.16决赛"
-          },
-          "overview": [
-            "清华大学“校长杯”创新挑战赛依托清华创新创业教育与实践体系开展，面向符合当届条件的师生及校友项目。其价值主要在校园创新创业生态中的项目验证、评审展示与交流，适合科研成果转化和早期创业团队参与。"
-          ],
-          "selectionFacts": [
-            "现有公开材料未列完整的申请人数与获奖人数。",
-            "入选规则与获奖权益以所附主办方资料为准。"
-          ],
-          "participation": [
-            "按所附主办方规则或官方项目页提交材料。"
-          ]
-        },
-        {
-          "id": "women-tsinghua-doctor",
-          "name": "清华大学博士博士后科技创新创业大赛",
-          "short": "清华博士创业大赛",
-          "organizer": "清华大学技术创新研究中心、博士后联谊会",
-          "category": "清华系创新创业类",
-          "catalogueCategory": "清华系创新创业类",
-          "overview": [
-            "清华大学博士博士后科技创新创业大赛面向科研转化与科技创业团队，覆盖人工智能、先进制造和高端装备等方向。主要价值为清华科研创业生态中的项目展示和交流，女性在读博士可按团队与身份条件参与。"
-          ],
-          "eligibility": "团队须含符合当届条件的清华在读博士、在站博士后或离校10年内博士、博士后校友等。",
-          "window": "首届于2026年8月25日至9月20日征集。",
-          "fee": "官方通知未列申报收费。",
-          "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "团队／项目",
-          "history": false,
-          "planMonths": [],
-          "reference": {
-            "submit": "往届参考：2026.08.25—09.20"
-          },
-          "sources": [
-            [
-              "清华官方招募与资格",
-              "https://www.innovation.tsinghua.edu.cn/info/1575/23948.htm"
-            ]
-          ]
-        },
-        {
           "id": "women-future",
           "name": "未来女科学家计划",
           "short": "未来女科学家计划",
@@ -4407,46 +3313,49 @@
           ]
         },
         {
-          "id": "women-cartier",
-          "name": "Cartier Women’s Initiative",
-          "short": "Cartier女性创业项目奖",
-          "organizer": "卡地亚",
-          "category": "女性科研资助与创始人项目奖",
-          "catalogueCategory": "女性科研资助与创始人项目奖",
-          "overview": [
-            "Cartier Women’s Initiative支持女性领导的影响力企业，设区域奖及科技先锋奖等类别，结合资金支持、培训和创业者社群交流。其价值主要为企业影响力成长及国际创业交流，两个类别的企业阶段、融资和技术条件需分别对应。"
-          ],
-          "eligibility": "女性创始领导者；区域奖2027规则为年营收5万—500万美元、5—250人团队、股权等稀释性融资不超200万美元；科技先锋奖另按技术、融资及股权规则。",
-          "window": "2027届于2026年6月16日截止，已结束。",
-          "fee": "所附公开规则未列完整申报收费，不按免费认定。",
-          "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "个人／按资格参选",
+          "id": "women-apea-top100",
+          "name": "亚太最具影响力青年女性TOP100",
+          "short": "亚太青年女性TOP100",
+          "organizer": "APEA亚太青年企业家论坛旗下亚太青年领袖计划",
+          "subject": "女性个人／报名渠道尚未公开",
+          "genderRestriction": "women",
           "history": false,
-          "planMonths": [],
-          "reference": {
-            "submit": "往届参考：2026.06.16截止"
-          },
-          "sources": [
-            [
-              "区域奖官方规则",
-              "https://www.cartierwomensinitiative.com/regional-awards"
-            ],
-            [
-              "科技先锋奖官方规则",
-              "https://www.cartierwomensinitiative.com/science-technology-pioneer-award"
-            ]
+          "researchCandidate": true,
+          "category": "创业与商业人物类",
+          "catalogueCategory": "创业与商业人物类",
+          "overview": [
+            "亚太青年领袖计划发布的跨领域青年女性人物榜单，覆盖商业、科技、文化、体育和学术。2026届100位入选者中，商业科技领域13位；主要价值为区域人物传播与跨领域交流。它不是Enterprise Asia的同名APEA企业奖，也不能据此称为APEC官方奖。"
+          ],
+          "eligibility": "主办方介绍面向APEC经济体45岁以下女性，关注个人成就、社会贡献与国际影响力。2000年出生满足已公开的年龄范围；完整申报办法及公开自荐渠道尚未披露，不能认定已开放申请。",
+          "window": "2026年11月22日已发布结果；2027届报名起止日、报名表和评审安排尚未公布。",
+          "fee": "已读取的发布资料没有披露申请或入选后的费用，不据此认定免费。",
+          "materials": "主办方尚未公开本项目的完整申报表和材料清单。",
+          "participation": [
+            "用户指定关注项目，保留在女性日历中跟踪。正式公开报名入口公布前，不列为已开放自主申报。"
           ],
           "subcategories": [
-            "Regional Awards：东亚区域类别，须符合营收、人数、融资及股权门槛",
-            "Science & Technology Pioneer Award：科技创新类别，另按技术阶段及融资条件",
-            "同届按官方规则选择申请类别"
-          ]
+            "亚太最具影响力青年女性TOP100（跨领域人物榜）"
+          ],
+          "selectionFacts": [
+            "已核实2026届榜单和主办账号；结果公布日期不是申报日期。",
+            "报名渠道未公开，既不虚构申报窗口，也不擅自认定仅限外部提名。"
+          ],
+          "reference": {
+            "award": "2026年11月22日发布榜单"
+          },
+          "planMonths": [],
+          "sources": [
+            [
+              "主办方认证账号发布2026榜单",
+              "https://www.sina.cn/news/detail/5368107680140316.html"
+            ],
+            [
+              "主办方介绍评选范围",
+              "https://www.sina.cn/news/detail/5368375528133717.html"
+            ]
+          ],
+          "evidenceDate": "2026-12-08",
+          "discoveryTracking": true
         },
         {
           "organizer": "《财富》（中文版）编辑部",
@@ -4599,26 +3508,6 @@
           "source": "https://www.forbeschina.com/leadership/72197"
         },
         {
-          "id": "gbai-submit",
-          "award": "gbai",
-          "stage": "submit",
-          "label": "资料提交",
-          "precision": "day",
-          "start": "2026-10-26",
-          "end": "2026-12-16",
-          "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-        },
-        {
-          "id": "gbai-award",
-          "award": "gbai",
-          "stage": "award",
-          "label": "深圳科创大会揭榜",
-          "precision": "day",
-          "start": "2026-12-31",
-          "end": "2026-12-31",
-          "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-        },
-        {
           "id": "tr35global-deadline",
           "award": "tr35global",
           "stage": "submit",
@@ -4630,76 +3519,6 @@
           "source": "https://35innovators.secure-platform.com/a"
         },
         {
-          "id": "inai-deadline",
-          "award": "inai",
-          "stage": "submit",
-          "label": "春季赛截止",
-          "precision": "day",
-          "start": "2027-01-30",
-          "end": "2027-01-30",
-          "source": "https://www.inaiawards.com/"
-        },
-        {
-          "id": "inai-results",
-          "award": "inai",
-          "stage": "award",
-          "label": "结果发布",
-          "precision": "day",
-          "start": "2027-02-28",
-          "end": "2027-02-28",
-          "source": "https://www.inaiawards.com/"
-        },
-        {
-          "id": "ifstudent-deadline",
-          "award": "ifstudent",
-          "stage": "submit",
-          "label": "材料截止",
-          "precision": "day",
-          "start": "2027-02-03",
-          "end": "2027-02-03",
-          "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-        },
-        {
-          "id": "ifstudent-online",
-          "award": "ifstudent",
-          "stage": "review",
-          "label": "线上评审",
-          "precision": "day",
-          "start": "2027-03-10",
-          "end": "2027-03-19",
-          "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-        },
-        {
-          "id": "ifstudent-final",
-          "award": "ifstudent",
-          "stage": "review",
-          "label": "终评",
-          "precision": "day",
-          "start": "2027-04-23",
-          "end": "2027-04-23",
-          "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-        },
-        {
-          "id": "ifstudent-inform",
-          "award": "ifstudent",
-          "stage": "award",
-          "label": "获奖者通知，非公开发布",
-          "precision": "day",
-          "start": "2027-05-04",
-          "end": "2027-05-04",
-          "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-        },
-        {
-          "id": "ifstudent-publish",
-          "award": "ifstudent",
-          "stage": "award",
-          "label": "颁奖及公开发布",
-          "precision": "month",
-          "month": "2027-06",
-          "display": "2027年6月（公告仅到月份）",
-          "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-        },
-        {
           "id": "checked-fortune-2026-submit",
           "award": "fortune",
           "stage": "submit",
@@ -4708,146 +3527,6 @@
           "end": "2026-07-02",
           "label": "2026年度申报截止；全年候选池另见规则",
           "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
-        },
-        {
-          "id": "women-mdpi-robotics-award",
-          "award": "women-mdpi-robotics",
-          "stage": "award",
-          "precision": "day",
-          "start": "2027-01-31",
-          "end": "2027-01-31",
-          "label": "结果公布",
-          "source": "https://www.mdpi.com/journal/robotics/awards/4116"
-        },
-        {
-          "id": "women-mdpi-jimaging-submit",
-          "award": "women-mdpi-jimaging",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2026-12-31",
-          "end": "2026-12-31",
-          "label": "申请截止",
-          "source": "https://www.mdpi.com/journal/jimaging/awards/4023"
-        },
-        {
-          "id": "women-mdpi-jimaging-award",
-          "award": "women-mdpi-jimaging",
-          "stage": "award",
-          "precision": "day",
-          "start": "2027-02-28",
-          "end": "2027-02-28",
-          "label": "结果公布",
-          "source": "https://www.mdpi.com/journal/jimaging/awards/4023"
-        },
-        {
-          "id": "women-mdpi-designs-submit",
-          "award": "women-mdpi-designs",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2026-12-31",
-          "end": "2026-12-31",
-          "label": "申请截止",
-          "source": "https://www.mdpi.com/journal/designs/awards/4034"
-        },
-        {
-          "id": "women-mdpi-designs-award",
-          "award": "women-mdpi-designs",
-          "stage": "award",
-          "precision": "day",
-          "start": "2027-02-28",
-          "end": "2027-02-28",
-          "label": "结果公布",
-          "source": "https://www.mdpi.com/journal/designs/awards/4034"
-        },
-        {
-          "id": "women-mdpi-electronics-submit",
-          "award": "women-mdpi-electronics",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-02-28",
-          "end": "2027-02-28",
-          "label": "申请截止",
-          "source": "https://www.mdpi.com/journal/electronics/awards/4144"
-        },
-        {
-          "id": "women-mdpi-electronics-award",
-          "award": "women-mdpi-electronics",
-          "stage": "award",
-          "precision": "day",
-          "start": "2027-04-30",
-          "end": "2027-04-30",
-          "label": "结果公布",
-          "source": "https://www.mdpi.com/journal/electronics/awards/4144"
-        },
-        {
-          "id": "women-acmw-2026-12-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2026-12-15",
-          "end": "2026-12-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
-        },
-        {
-          "id": "women-acmw-2027-02-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-02-15",
-          "end": "2027-02-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
-        },
-        {
-          "id": "women-acmw-2027-04-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-04-15",
-          "end": "2027-04-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
-        },
-        {
-          "id": "women-acmw-2027-06-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-06-15",
-          "end": "2027-06-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
-        },
-        {
-          "id": "women-acmw-2027-08-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-08-15",
-          "end": "2027-08-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
-        },
-        {
-          "id": "women-acmw-2027-10-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-10-15",
-          "end": "2027-10-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
-        },
-        {
-          "id": "women-acmw-2027-12-15",
-          "award": "women-acmw",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2027-12-15",
-          "end": "2027-12-15",
-          "label": "官网常设批次截止日",
-          "source": "https://women.acm.org/scholarships/"
         },
         {
           "id": "women-wie-open",
@@ -4870,6 +3549,16 @@
           "source": "https://www.herizonawards.com/"
         },
         {
+          "id": "women-apea-top100-2026-published",
+          "award": "women-apea-top100",
+          "stage": "award",
+          "precision": "day",
+          "start": "2026-11-22",
+          "end": "2026-11-22",
+          "label": "2026榜单发布，非申报日期",
+          "source": "https://www.sina.cn/news/detail/5368107680140316.html"
+        },
+        {
           "id": "checked-fortune-mpw-2026-submit",
           "award": "fortune-mpw",
           "stage": "submit",
@@ -4886,7 +3575,7 @@
         {
           "name": "科技与学术支持类",
           "short": "科技与学术支持",
-          "count": 6
+          "count": 1
         },
         {
           "name": "人工智能与科技行业类",
@@ -4896,12 +3585,12 @@
         {
           "name": "创业与商业人物类",
           "short": "创业与商业人物",
-          "count": 14
+          "count": 13
         },
         {
           "name": "青年科技与地方荣誉类",
           "short": "青年科技与地方荣誉",
-          "count": 6
+          "count": 5
         },
         {
           "name": "女性综合荣誉与社群贡献类",
@@ -4911,12 +3600,12 @@
         {
           "name": "清华系创新创业类",
           "short": "清华系创新创业",
-          "count": 4
+          "count": 1
         },
         {
           "name": "女性科研资助与创始人项目奖",
           "short": "女性科研资助与创始人项目奖",
-          "count": 2
+          "count": 1
         }
       ],
       "scope": "女性创始人独立日历：女性专题与条件通用项目；记录申报条件，不保证每位候选人均合格。"
@@ -5018,54 +3707,6 @@
           ],
           "subcategories": [
             "清华“科创杯”创业大赛"
-          ]
-        },
-        {
-          "id": "tsinghuapresident",
-          "name": "清华大学“校长杯”创新挑战赛",
-          "short": "清华大学“校长杯”创新挑战赛",
-          "subject": "团队／企业项目",
-          "organizer": "清华大学、清华x-lab等",
-          "window": "往届参考：2026年5月16日决赛，现有资料未载征集起止日。",
-          "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-          "eligibility": "清华创新创业团队，学生及校友身份、项目阶段和参赛成员要求须按新届公告审核。",
-          "materials": "项目介绍、团队与学籍或校友证明、原创技术及商业验证材料。",
-          "caution": "闵宇恒当前学籍未确认。不能仅凭清华背景认定满足当届学生团队要求。",
-          "fit": "作为年度储备，先完成资格及成果匹配。",
-          "sources": [
-            [
-              "清华官方赛事报道",
-              "https://www.tsinghua.edu.cn/info/1177/126260.htm"
-            ]
-          ],
-          "planMonths": [
-            1,
-            2,
-            3
-          ],
-          "code": "Z030",
-          "history": false,
-          "action": "按计划月核对新公告、资格和费用后再安排提交。",
-          "state": "下一届待公布",
-          "category": "清华项目赛事",
-          "evidenceDate": "2026-12-04",
-          "catalogueCategory": "创新创业赛事",
-          "reference": {
-            "award": "往届参考：2026.05.16决赛",
-            "summary": "往届：2026.05.16决赛"
-          },
-          "overview": [
-            "清华大学“校长杯”创新挑战赛依托清华创新创业教育与实践体系开展，面向符合当届条件的师生及校友项目。其价值主要在校园创新创业生态中的项目验证、评审展示与交流，适合科研成果转化和早期创业团队参与。"
-          ],
-          "selectionFacts": [
-            "现有公开材料未列完整的申请人数与获奖人数。",
-            "入选规则与获奖权益以所附主办方资料为准。"
-          ],
-          "participation": [
-            "按所附主办方规则或官方项目页提交材料。"
-          ],
-          "subcategories": [
-            "清华大学“校长杯”创新挑战赛"
           ]
         },
         {
@@ -5376,42 +4017,6 @@
           ]
         },
         {
-          "id": "women-tsinghua-doctor",
-          "name": "清华大学博士博士后科技创新创业大赛",
-          "short": "清华博士创业大赛",
-          "organizer": "清华大学技术创新研究中心、博士后联谊会",
-          "category": "清华系创新创业类",
-          "catalogueCategory": "创新创业赛事",
-          "overview": [
-            "清华大学博士博士后科技创新创业大赛面向科研转化与科技创业团队，覆盖人工智能、先进制造和高端装备等方向。主要价值为清华科研创业生态中的项目展示和交流，女性在读博士可按团队与身份条件参与。"
-          ],
-          "eligibility": "团队须含符合当届条件的清华在读博士、在站博士后或离校10年内博士、博士后校友等。",
-          "window": "首届于2026年8月25日至9月20日征集。",
-          "fee": "官方通知未列申报收费。",
-          "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
-          "participation": [
-            "通过所附官方页面的表单或推荐渠道提交。"
-          ],
-          "selectionFacts": [
-            "具体类别、评审要求和权益见下方官方规则。"
-          ],
-          "subject": "团队／企业项目",
-          "history": false,
-          "planMonths": [],
-          "reference": {
-            "submit": "往届参考：2026.08.25—09.20"
-          },
-          "sources": [
-            [
-              "清华官方招募与资格",
-              "https://www.innovation.tsinghua.edu.cn/info/1575/23948.htm"
-            ]
-          ],
-          "subcategories": [
-            "清华大学博士博士后科技创新创业大赛"
-          ]
-        },
-        {
           "history": false,
           "evidenceDate": "2026-12-07",
           "planMonths": [],
@@ -5677,6 +4282,10 @@
             [
               "保留官方原文链接的全文转载，规则与日期的可读依据",
               "https://www.ai-club.cn/news-article/52030"
+            ],
+            [
+              "检索资料（网易科技）",
+              "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RR0F2RS1tUnNnVXNWTnVXRkxwUzRwSjN0VVhoQlEzZmk4aFFIYUhadVZiVTNaWFJ2Vk51VXpxMUEwUjA1azVjMnpDV21tYlFIODJmbFdfUEpkaEU2bUZUNW0xaWs?oc=5"
             ]
           ]
         },
@@ -6625,6 +5234,16 @@
           "source": "https://www.inaiawards.com/"
         },
         {
+          "id": "checked-discovered-d1507f31-2026-submit",
+          "award": "discovered-d1507f31",
+          "stage": "submit",
+          "precision": "day",
+          "start": "2026-04-30",
+          "end": "2026-04-30",
+          "label": "2026年度申报截止；全年候选池另见规则",
+          "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm"
+        },
+        {
           "stage": "submit",
           "precision": "day",
           "start": "2026-11-16",
@@ -6977,16 +5596,6 @@
           "award": "chinaai100"
         },
         {
-          "id": "checked-discovered-d1507f31-2026-submit",
-          "award": "discovered-d1507f31",
-          "stage": "submit",
-          "precision": "day",
-          "start": "2026-04-30",
-          "end": "2026-04-30",
-          "label": "2026年度申报截止；全年候选池另见规则",
-          "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm"
-        },
-        {
           "stage": "submit",
           "precision": "day",
           "start": "2026-07-15",
@@ -7037,7 +5646,7 @@
         {
           "name": "创新创业赛事",
           "short": "创新创业赛事",
-          "count": 3
+          "count": 1
         },
         {
           "name": "企业评选资料线索",
@@ -7242,84 +5851,84 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rUnd3UHB3TThlalp1RW42WVpHVG9FRWVFOHlpcnlnZHQ1NGdiVFJrMk1nSFctNWZSS1dsLTQ0Y0F6eXpVWFZQMWpieFlKM3lFaWU3X0V4T01pRm0yVGdRaEZhbk1HSzJiN19HVDIyTEg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【宇泛智能】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZW1zeWZCRXlpSUFZa2IydFN1Z1FYYnBEY2VrVVc5dFhOR25vR2FIcjIwQmdnY183Z1ZJdmhnLXZNaWlvUU9PbVZoS0RyRldwQkJRejdscGNFeTVrdzBEVmZ5ZlhwMV9PVjFncDF4aGE?oc=5",
           "publisher": "OFweek机器人",
           "title": "“维科杯·OFweek 2025中国机器人行业年度评选”网络投票正式开启！ - OFweek机器人网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sRmU3RHlfaUJGeEhFaktKeFEwR1JNZkZoYkNDQVk2bXZZYTBTUUZGc2ZJOGFfS19IZTN6TG4zZ2RUMWJqUmRlYW1QQ1VLbkpyYUpjMlB3dGZWVGxJX2dKY0Jja3pmZTEzcHdNTWNJZzg?oc=5",
           "publisher": "OFweek机器人",
           "title": "高光时刻！“维科杯·OFweek 2025中国机器人行业年度评选” 获奖榜单发布 - OFweek机器人网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15b01qVU9xNjdJckRuSlRVVGc1d2xKT0NpdXVHbkh4RGtiaUtZR3k3TGFOVkRucW16TUFPQTJaeFpqa1Y0d0duTy1vWDZDMFZxeDNmOE5oUWdkcFdxSVhTa1NaUi1xbHltUmFrSV9XTWg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【凯乐士】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDM2VIenBGaWRPNjdCX3hLTmZua3NTOS03REVlX0RtTGxzSlRtMDNheDhoQWN0V0Zsa1hCOW93VU10Qk5CWjhuZmlUOWd1cVl1bjZtU0h2Mklrc2lwTVctbXJqMExhblluVjhyX3BuenA?oc=5",
           "publisher": "OFweek机器人",
           "title": "【猿声科技】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QVI2QlllRkxicGRIRDYxRFNBU0I2bTh0NmtqS3dhdmExdjhTM2FGd2wzQzFvMHlaekFNLUxWcFl3TXlvckJzSEkzVnhaZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "奖项申报 | 第七届 LeadeRobot 机器人行业评选：盘点 2026 年真正跑出来的力量 - 机器人大讲堂",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yRnJnTDk2azFtWV9rZk4ySHR3bE9Zb0puZ1VwME9NZFIzUFhsdnV2M05xQ2dvdTJQUGpzR251X0VnS2N3TFVsSDZoejduZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "申报倒计时｜第七届LeadeRobot机器人行业评选申报即将截止 - 机器人大讲堂",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mQ1pyTG41b0RSQVN2Wk5jZWFLdnE1WG42Q3BFQnFWQmN5WWhqVjQ4N09QN0syblNlMTdOWjZiTE50Uk95TXlGT20wai1qZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "第七届LeadeRobot机器人行业评选，22个奖项、6大榜单|今日启动申报 - 机器人大讲堂",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "c114",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pMjBCcDVOMmhwTDJicFYwbHpYQjRnNE1fY1l3b1hISS1JT0dXXzdqMW1vdDZqX3pVWUlDaGZHM2ZaNjR2MFFXMmNZdEpFZm8?oc=5",
           "publisher": "C114通信网",
           "title": "欢迎申报！2026年度AI+“硬核”榜单启动征集 - C114通信网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "c114",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pQTZkQkJLa1VHZVJZWVlFYjlkaUNVY1k1TnEtTHpPVFNySGRDNXlDSVNpVURUU1FSRmk5bjRUQndjSlV3ZUVzWjhTYkNjTFFlUFB5LQ?oc=5",
           "publisher": "C114通信网",
           "title": "2025年度AI+“硬核”榜单 - C114通信网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "qbit",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaXJ5dHBDTEtYVU1OVUpvLUFiY2lZX0M0ZDdsTGFDRmpNMXBIckIzcjdkaGNoZ0NKcm0tMS1IZEhpSFA0MWVWcG00T3ZERUM5VzNDTw?oc=5",
           "publisher": "量子位",
           "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ - 量子位",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "qbit",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcXh6NTVpdS1pWEVndVpxVThheGhFcEp6cHVwNWZlQ2hpUlBTeXAwdUZFUy1GTjFiV2VNYk5icHY0WldZcVNUTk5DcEpTT3J2SzBnMg?oc=5",
           "publisher": "量子位",
           "title": "今天截止！2026年度AI表彰，错过再等一年！ - 量子位",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "discovered-7abfc06f",
@@ -7354,7 +5963,7 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcURlaXJWNjRJcDNkV2NMVlFJVVFneHJoNmhqZ203OTlPMUlMOEhwZ2ljczJFT2JZSlA1ckl1WnEtZGllZmFLMHBnSmFqU3M3dllPM3kwel9BcVE?oc=5",
           "publisher": "云深处科技",
           "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 云深处",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "discovered-65c5dad6",
@@ -7368,7 +5977,7 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWk1PRTBCTGVYRzRLa0JlWnhLbVladWYtNmtiY0tqNnhkWm9MMzFrS1JRWWlJZDNJMnhUV1JVT0ZNRy1NTmtwc3VSYmNyWFBUdFJKY3VmTUgxUlUwb2wxVU5UZFNUS3AwbndlSEhBcnpaNC1rSDRZOWY0TnJScUd6NDlJNmtBNlJqTVB6VmFrdGtXRWNYZFE?oc=5",
           "publisher": "WIPO全球奖",
           "title": "Apply Now: WIPO Global Awards 2026 Open for Innovative and Creative Startups and SMEs Worldwide - WIPO",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "wipo",
@@ -7410,52 +6019,66 @@
           "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
           "publisher": "关键词：投资",
           "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "at": "2026-12-07T05:45:33.446Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "venture50",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
           "publisher": "关键词：投资",
           "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZ0w1YmJucER3NGloVFRZZ0FITWhoOHFYcWsweHpXUUluY2FuTnlqRHREUTFPM0ZoTVh2cktlNTl6SG4tNDhxeUtjb3puSUd3VWFwbXl6M2JjdjdkN21FcXNGcWc2Z19rbG5GTGtncw?oc=5",
           "publisher": "OFweek机器人",
           "title": "【格蓝若机器人】参加“维科杯·OFweek 2025中国机器人行业年度评选” - OFweek机器人网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "discovered-da3b1f07",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jV0hxSlVYMzVmLXZQZjRqenhlZ1hSMGxsQmttQlY0NGtPVk1Bd2VjQTBTblVRWkdVTlVmZHoxVDRnb0lNN2YySjB2S3Y0eG9xQ3c?oc=5",
           "publisher": "C114通信网",
           "title": "三家量子科技企业入选“中国潜在独角兽”榜单 - C114通信网",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "discovered-d1507f31",
           "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm",
           "publisher": "财富中国",
           "title": "2026年《财富》中国科技50强申报",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
         },
         {
           "award": "discovered-38c5789f",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02RUN6V2V3emZVQ0djS2FJdW03MzZVYzhVVDd4ckhIMHFqNDAzQUk2WmxVcXdhd3JLRzN3Q2tscWNCR3R2WW10R3daU29fMThSamNqRzNkbXI4Q2JL?oc=5",
           "publisher": "网易科技",
           "title": "“2026AI出海未来独角兽企业TOP100”榜单发布！ - 网易新闻客户端",
-          "at": "2026-12-07T09:31:43.265Z"
+          "at": "2026-12-08T07:20:11.494Z"
+        },
+        {
+          "award": "discovered-88de1605",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tWXdwcDdIYkNkWnFSUkFSYm5icFRvcXhVZEhBRnJQOWZMVDdjZ1ptaHVoUWxxOTdUZTZIRHJVYy1PYjFNSEVWQkI2dW1iNkRVdDFJX2JmQ215YVpV?oc=5",
+          "publisher": "网易科技",
+          "title": "2026中国AI出海未来独角兽企业TOP100榜单征集启动 - 网易新闻客户端",
+          "at": "2026-12-08T07:20:11.494Z"
+        },
+        {
+          "award": "netease",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RR0F2RS1tUnNnVXNWTnVXRkxwUzRwSjN0VVhoQlEzZmk4aFFIYUhadVZiVTNaWFJ2Vk51VXpxMUEwUjA1azVjMnpDV21tYlFIODJmbFdfUEpkaEU2bUZUNW0xaWs?oc=5",
+          "publisher": "网易科技",
+          "title": "2026网易科技未来大奖年度AI榜单揭晓：AI进入“交付”时代|新锐|腾讯|讯飞_手机网易网 - 手机网易网",
+          "at": "2026-12-08T07:20:11.494Z"
         }
       ],
       "lastSync": {
-        "added": 1,
-        "matched": 20,
+        "added": 0,
+        "matched": 22,
         "updatedDates": 0,
-        "ignored": 65,
-        "at": "2026-12-07T09:31:43.266Z",
-        "programs": 11,
-        "totalCandidates": 26
+        "ignored": 56,
+        "at": "2026-12-08T07:20:11.494Z",
+        "programs": 12,
+        "totalCandidates": 24
       }
     }
   },
@@ -7510,9 +6133,9 @@
   },
   "sourceStates": {
     "https://www.c114.com.cn/website/award2026/": {
-      "checkedAt": "2026-12-07T09:28:38.862Z",
-      "status": "error",
-      "error": "robots.txt 访问失败",
+      "checkedAt": "2026-12-08T07:17:35.163Z",
+      "status": "read",
+      "error": null,
       "awards": [
         "c114"
       ],
@@ -7527,7 +6150,7 @@
       "finalUrl": "https://capek.cn/",
       "etag": "W/\"6b1618e2-17a27\"",
       "lastModified": "Mon, 07 Dec 2026 02:24:34 GMT",
-      "checkedAt": "2026-12-07T09:28:40.815Z",
+      "checkedAt": "2026-12-08T07:17:36.981Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -7536,7 +6159,7 @@
       "unchanged": true
     },
     "https://www.kejidaily.com/subject": {
-      "checkedAt": "2026-12-07T09:28:44.198Z",
+      "checkedAt": "2026-12-08T07:17:42.333Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -7548,7 +6171,7 @@
       "finalUrl": "https://robot.ofweek.com/2026-03/ART-8321203-8120-30683361.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:28:46.288Z",
+      "checkedAt": "2026-12-08T07:17:44.395Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -7557,7 +6180,7 @@
       "links": []
     },
     "https://www.robotanno.com/gongsixinwen/another-prestigious-honor-huang-huang-founder-of-anno-robotics-wins-the-2025-china-robotics-industry-person-of-the-year-award.html": {
-      "checkedAt": "2026-12-07T09:28:50.242Z",
+      "checkedAt": "2026-12-08T07:17:47.562Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -7569,7 +6192,7 @@
       "finalUrl": "https://leaderobot.com/news/10690",
       "etag": "\"jchlpet80memh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:28:52.306Z",
+      "checkedAt": "2026-12-08T07:17:49.469Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -7582,7 +6205,7 @@
       "finalUrl": "https://leaderobot.com/news/10641",
       "etag": "\"ei467x5dfqemh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:28:52.540Z",
+      "checkedAt": "2026-12-08T07:17:49.684Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -7591,11 +6214,11 @@
       "links": []
     },
     "https://www.iheima.com/article-402954.html": {
-      "hash": "b10e505dbf78ee4b72e225a0dc5cca052ba7a9ca3e68bab819e09a171fa164c5",
+      "hash": "f07b474805f4a365c1b1847a35cc2bedc4309254eebbc630260fec4965156903",
       "finalUrl": "https://www.iheima.com/article-402954.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:28:56.439Z",
+      "checkedAt": "2026-12-08T07:17:51.846Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -7604,11 +6227,11 @@
       "links": []
     },
     "https://m.163.com/dy/article/LANN2GCN00098IEO.html": {
-      "hash": "5ddfe5c64a307ada84741fc2aacc6194655ca84546f9f7e1d011bb130ab3891b",
+      "hash": "56de9239a5bc0841541ea09a6d893f907266702c576ef434d719723d4f5641da",
       "finalUrl": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:28:58.716Z",
+      "checkedAt": "2026-12-08T07:17:56.389Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -7620,21 +6243,25 @@
           "url": "https://m.163.com/v/video/VKCGM4GRP.html"
         },
         {
-          "title": "女排第九轮榜单更新：吴梦洁27分登顶，倪梦杰仍守一传第一 残梦重生来 3跟贴",
-          "url": "https://m.163.com/tech/article/LDI820KT0556BUP5.html"
+          "title": "2027福建省米其林指南餐厅榜单发布，福鼎2家上榜！ 幸福福鼎 16跟贴",
+          "url": "https://m.163.com/tech/article/LDIONGNC0514C0UE.html"
         },
         {
-          "title": "小舞蹈家巅峰之作！《蛙趣》获最高奖项“鎏·金花”，不服不行 搞笑强哥哥 1跟贴",
+          "title": "全球最强护照榜单出炉！澳洲排第八，第一不是新加坡，而是 澳洲红领巾",
+          "url": "https://m.163.com/tech/article/LDKPBVF00534I43Y.html"
+        },
+        {
+          "title": "小舞蹈家巅峰之作！《蛙趣》获最高奖项“鎏·金花”，不服不行 搞笑强哥哥 64跟贴",
           "url": "https://m.163.com/v/video/VXCJJ4JE8.html"
         }
       ]
     },
     "https://www.ai-club.cn/news-article/52030": {
-      "hash": "4583294fdc8cbe1c706c2d99a78002d2ae830cc05aefe13ec4cf9e0a46a83c92",
+      "hash": "c0706d2692cf75069a1019ac21489866a09df16a91fffc7567cf3f1d2a4ab29e",
       "finalUrl": "https://www.ai-club.cn/news-article/52030",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:00.969Z",
+      "checkedAt": "2026-12-08T07:17:58.378Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -7652,7 +6279,7 @@
       ]
     },
     "https://szrobotics.cn/": {
-      "checkedAt": "2026-12-07T09:29:02.085Z",
+      "checkedAt": "2026-12-08T07:17:59.231Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -7660,7 +6287,7 @@
       ]
     },
     "https://www.baoanone.com/content212728.html": {
-      "checkedAt": "2026-12-07T09:29:02.328Z",
+      "checkedAt": "2026-12-08T07:17:59.476Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -7668,11 +6295,11 @@
       ]
     },
     "https://www.forbeschina.com/leadership/72197": {
-      "hash": "edad488a8828600642cfcf5bae58cc15bb5e5a48eb3b9c0c0a6693a7d4138322",
+      "hash": "0ec0ef8997cfa0b1ae242dc4ad569bf8b91f8702a348bf72d6bc5eea37ef453b",
       "finalUrl": "https://www.forbeschina.com/leadership/72197",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:04.542Z",
+      "checkedAt": "2026-12-08T07:18:01.645Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -7690,7 +6317,7 @@
       "finalUrl": "https://www.36kr.com/p/3757769438609920",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:07.093Z",
+      "checkedAt": "2026-12-08T07:18:03.417Z",
       "status": "error",
       "error": "页面正文不足，可能需要浏览器读取",
       "awards": [
@@ -7702,9 +6329,9 @@
       "finalUrl": "https://www.hurun.net/zh-CN/Info/Detail?num=DNC16FWW1484",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:13.595Z",
-      "status": "error",
-      "error": "robots.txt 访问失败",
+      "checkedAt": "2026-12-08T07:18:06.709Z",
+      "status": "read",
+      "error": null,
       "awards": [
         "hurun"
       ],
@@ -7716,12 +6343,12 @@
       ]
     },
     "https://www.forbeschina.com/activity/news/72215": {
-      "hash": "88963cc04cc5680c42ebcbd54b81343cec9d6138600edd5062f8bc2db543450c",
+      "hash": "c67a0f73ed9a7b7e4e058817a0cebfd8cfe78f97db99db90313d1201e0f85290",
       "finalUrl": "https://www.forbeschina.com/activity/news/72215",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:15.176Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:18:07.847Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "forbesnew"
@@ -7734,7 +6361,7 @@
       ]
     },
     "https://www.gyic360.com/?show=180": {
-      "checkedAt": "2026-12-07T09:29:17.271Z",
+      "checkedAt": "2026-12-08T07:18:09.040Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -7746,7 +6373,7 @@
       "finalUrl": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm",
       "etag": "W/\"6a293722-71d0\"",
       "lastModified": "Wed, 10 Jun 2026 10:06:26 GMT",
-      "checkedAt": "2026-12-07T09:29:18.556Z",
+      "checkedAt": "2026-12-08T07:18:10.375Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -7755,25 +6382,20 @@
       "unchanged": true
     },
     "https://www.sieia.cn/index/index/activity_details.html?id=80": {
-      "checkedAt": "2026-12-07T09:29:25.238Z",
-      "status": "error",
-      "error": "robots.txt 访问失败",
+      "checkedAt": "2026-12-08T07:18:13.085Z",
+      "status": "changed",
+      "error": null,
       "awards": [
         "gbaentrepreneur"
       ],
-      "hash": "ea7a67f7273a955b06c65a02794b4ab3f0d56ee23708a55b08e9f867d18e8d49",
+      "hash": "f0faeb3222fb234cd9d0e44f6a8d30b8029a43c51f360f01d82590cd8dfb78c9",
       "finalUrl": "https://www.sieia.cn/index/index/activity_details.html?id=80",
       "etag": null,
       "lastModified": null,
-      "links": [
-        {
-          "title": "报名 | 科创榜标杆企业行：走进优必 报名通过审核后，通知集合 2026-12-24 立即报名",
-          "url": "https://www.sieia.cn/index/index/activity_details.html?id=89"
-        }
-      ]
+      "links": []
     },
     "https://www.acquisition-international.com/awards/business-leader-awards/": {
-      "checkedAt": "2026-12-07T09:29:25.445Z",
+      "checkedAt": "2026-12-08T07:18:13.815Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -7785,7 +6407,7 @@
       "finalUrl": "https://u30.chuangqingchun.net/d109/about",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:27.494Z",
+      "checkedAt": "2026-12-08T07:18:15.723Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -7799,7 +6421,7 @@
       ]
     },
     "https://www.cainet.org.cn/fmcyj/index.html": {
-      "checkedAt": "2026-12-07T09:29:29.239Z",
+      "checkedAt": "2026-12-08T07:18:17.726Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -7811,7 +6433,7 @@
       "finalUrl": "https://tr35.mittrchina.com/",
       "etag": "W/\"6a632a72-ae2\"",
       "lastModified": "Fri, 24 Jul 2026 09:03:46 GMT",
-      "checkedAt": "2026-12-07T09:29:30.360Z",
+      "checkedAt": "2026-12-08T07:18:18.827Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -7820,7 +6442,7 @@
       "unchanged": true
     },
     "https://www.innovatorsunder35.com/regions/china/": {
-      "checkedAt": "2026-12-07T09:29:30.752Z",
+      "checkedAt": "2026-12-08T07:18:19.287Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -7832,7 +6454,7 @@
       "finalUrl": "https://35innovators.secure-platform.com/a",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:30.888Z",
+      "checkedAt": "2026-12-08T07:18:19.374Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -7844,7 +6466,7 @@
       "finalUrl": "https://35innovators.secure-platform.com/a/page/faq",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:30.888Z",
+      "checkedAt": "2026-12-08T07:18:19.374Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -7856,7 +6478,7 @@
       "finalUrl": "https://tr35.mittrasia.com/",
       "etag": "W/\"6ace076c-c97\"",
       "lastModified": "Tue, 13 Oct 2026 10:26:52 GMT",
-      "checkedAt": "2026-12-07T09:29:32.062Z",
+      "checkedAt": "2026-12-08T07:18:20.393Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -7877,7 +6499,7 @@
       "finalUrl": "https://eonetwork.org/gsea/faqs",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:32.949Z",
+      "checkedAt": "2026-12-08T07:18:20.675Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -7890,7 +6512,7 @@
       "finalUrl": "https://mba.sem.tsinghua.edu.cn/kcbs/index.html",
       "etag": "W/\"23eb8-65c9ae09760c0-gzip\"",
       "lastModified": "Tue, 29 Sep 2026 08:22:03 GMT",
-      "checkedAt": "2026-12-07T09:29:34.963Z",
+      "checkedAt": "2026-12-08T07:18:52.544Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -7912,30 +6534,25 @@
       "unchanged": true
     },
     "https://www.sieia.org/index.php/index/index/activity_details.html?id=90": {
-      "hash": "48a8bfa51719959adf69ba07d8933be325e7ef4f34b51d650b8235b00fa81753",
+      "hash": "f6aaba8f85fc49353922ffac36c5c9fc6b3ada6ca8c95f601f1fb3054cdcc9e2",
       "finalUrl": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:46.851Z",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "checkedAt": "2026-12-08T07:18:59.712Z",
+      "status": "changed",
+      "error": null,
       "awards": [
         "gbai"
       ],
-      "links": [
-        {
-          "title": "2021深港澳科创百强榜企业融资对接 广东深圳（因疫情延期举办 2022-01-18 查看详情",
-          "url": "https://www.sieia.org/index.php/index/index/activity_details.html?id=45"
-        }
-      ]
+      "links": []
     },
     "https://www.inaiawards.com/": {
-      "hash": "a10900c591c99937ad033b0cb98642e05bd99c673397e239d8f5262d18868def",
+      "hash": "c3d563e3f3d5200cc23169257f7a5af8d47a6bccefff96c3e2e03ba1c7eb03b5",
       "finalUrl": "https://www.inaiawards.com/",
-      "etag": "W/\"2898a713991864224e0fd5c603c3d525\"",
+      "etag": "W/\"ad0ca4a5a1d59827b72cb561afe641d5\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:47.080Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:18:59.871Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "inai"
@@ -7948,7 +6565,7 @@
       "finalUrl": "https://www.asme.org/about-asme/honors-awards/unit-awards/women-in-advanced-manufacturing-%28wiam%29-rising-star-award",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:47.674Z",
+      "checkedAt": "2026-12-08T07:18:25.411Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8023,7 +6640,7 @@
       "links": []
     },
     "https://www.womeninai.co/waiawards2026apac": {
-      "checkedAt": "2026-12-07T09:29:51.319Z",
+      "checkedAt": "2026-12-08T07:18:25.585Z",
       "status": "error",
       "error": "页面超过单次抓取大小上限",
       "awards": [
@@ -8031,7 +6648,7 @@
       ]
     },
     "https://www.womentech.net/women-in-tech-awards/rules": {
-      "checkedAt": "2026-12-07T09:29:51.559Z",
+      "checkedAt": "2026-12-08T07:18:25.837Z",
       "status": "error",
       "error": "官方来源 HTTP 403",
       "awards": [
@@ -8043,7 +6660,7 @@
       "finalUrl": "https://www.womeninrobotics.org/nominate",
       "etag": "W/\"b90183482e6cb3ec471e0f1a6152ab88-ssl\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:52.260Z",
+      "checkedAt": "2026-12-08T07:18:26.548Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -8055,8 +6672,8 @@
       "hash": "2cebbda4e2eda8926c0b5e621bb07dbe703b99e98da422fd3897c7858c0ef3e8",
       "finalUrl": "https://ifr.org/ifr-press-releases/women-in-robotics-2026-awarded-by-ifr",
       "etag": null,
-      "lastModified": "Mon, 07 Dec 2026 09:29:53 GMT",
-      "checkedAt": "2026-12-07T09:29:53.541Z",
+      "lastModified": "Tue, 08 Dec 2026 07:18:27 GMT",
+      "checkedAt": "2026-12-08T07:18:27.601Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8065,11 +6682,11 @@
       "links": []
     },
     "https://www.cyzone.cn/article/823439.html": {
-      "hash": "5e31658e85d56bac293f1082f8bd2677bc60bd087cadcf7160e689cbce9d8933",
+      "hash": "95397c5d10ebe477021a06627c655b5236ddb483cb53eff2df0f7d0f8215008c",
       "finalUrl": "https://www.cyzone.cn/article/823439.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:55.777Z",
+      "checkedAt": "2026-12-08T07:18:29.728Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -8103,8 +6720,8 @@
       "finalUrl": "https://www.herizonawards.com/",
       "etag": "W/\"eda816fcf27381eef412f1fdb6283578\"",
       "lastModified": "Sat, 05 Dec 2026 13:14:31 GMT",
-      "checkedAt": "2026-12-07T09:29:56.230Z",
-      "status": "changed",
+      "checkedAt": "2026-12-08T07:18:30.086Z",
+      "status": "unchanged",
       "error": null,
       "awards": [
         "women-herizon"
@@ -8117,7 +6734,7 @@
       "finalUrl": "https://www.herizonawards.com/faqs",
       "etag": "W/\"96bbee1849a3bd801358260f5bc3d300\"",
       "lastModified": "Mon, 23 Nov 2026 10:03:50 GMT",
-      "checkedAt": "2026-12-07T09:29:56.279Z",
+      "checkedAt": "2026-12-08T07:18:30.106Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -8126,12 +6743,12 @@
       "unchanged": true
     },
     "https://www.forbeschina.com/woman/72049": {
-      "hash": "60893e6ff6ae2861cc94630446f130e7a000d476c3c13ea61e3d275e31e16e27",
+      "hash": "586e1cc8cd2cfa8cb3a60f305c0ee856c0678cd1589319f38e5e4d2fc71c607b",
       "finalUrl": "https://www.forbeschina.com/woman/72049",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:29:58.164Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:18:22.581Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "women-forbes-u30"
@@ -8147,8 +6764,8 @@
       "hash": "144bd27669a5cba48ea625e3ea00cbdc5f563743702bb8991dcfe3cf6dd24fd1",
       "finalUrl": "https://wie.ieee.org/awards/inspiring-student-member-award/",
       "etag": null,
-      "lastModified": "Mon, 07 Dec 2026 09:29:59 GMT",
-      "checkedAt": "2026-12-07T09:29:59.874Z",
+      "lastModified": "Tue, 08 Dec 2026 07:18:24 GMT",
+      "checkedAt": "2026-12-08T07:18:24.996Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8158,7 +6775,7 @@
       "links": []
     },
     "https://fl.xjbt.gov.cn/c/2026-09-18/8505288.shtml": {
-      "checkedAt": "2026-12-07T09:30:01.224Z",
+      "checkedAt": "2026-12-08T07:18:36.606Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -8170,9 +6787,9 @@
       "finalUrl": "https://www.gdwomen.org.cn/zxgg/content/post_1340412.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:04.335Z",
-      "status": "read",
-      "error": null,
+      "checkedAt": "2026-12-08T07:18:43.110Z",
+      "status": "error",
+      "error": "robots.txt 访问失败",
       "awards": [
         "women-guangdong"
       ],
@@ -8196,7 +6813,7 @@
       "finalUrl": "https://www.cast.org.cn/xw/tzgg/ZZRC/art/2023/art_cd69f1bb3554497aa5f7cebd7b8fb1f6.html",
       "etag": "W/\"6b1369a8-82df\"",
       "lastModified": "Sat, 05 Dec 2026 01:32:24 GMT",
-      "checkedAt": "2026-12-07T09:30:09.044Z",
+      "checkedAt": "2026-12-08T07:18:46.313Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -8231,7 +6848,7 @@
       "links": []
     },
     "https://topic.c114.com.cn/vote/upload.php": {
-      "checkedAt": "2026-12-07T09:30:13.221Z",
+      "checkedAt": "2026-12-08T07:19:01.636Z",
       "status": "error",
       "error": "页面正文不足，可能需要浏览器读取",
       "awards": [
@@ -8243,7 +6860,7 @@
       "finalUrl": "https://robot.ofweek.com/2026-03/ART-8321202-8120-30682187.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:15.092Z",
+      "checkedAt": "2026-12-08T07:19:03.598Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8256,7 +6873,7 @@
       "finalUrl": "https://robot.ofweek.com/2026-01/ART-8321202-8120-30679082.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:15.310Z",
+      "checkedAt": "2026-12-08T07:19:03.752Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8269,7 +6886,7 @@
       "finalUrl": "https://robot.ofweek.com/2026-03/ART-898890-8120-30683323.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:15.501Z",
+      "checkedAt": "2026-12-08T07:19:03.905Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8282,7 +6899,7 @@
       "finalUrl": "https://www.leaderobot.com/news/10641",
       "etag": "\"ei467x5dfqemh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:17.703Z",
+      "checkedAt": "2026-12-08T07:19:05.559Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8295,7 +6912,7 @@
       "finalUrl": "https://leaderobot.com/news/10738",
       "etag": "\"aqrxsja0f2emh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:19.728Z",
+      "checkedAt": "2026-12-08T07:19:07.408Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8308,7 +6925,7 @@
       "finalUrl": "https://www.leaderobot.com/news/10868",
       "etag": "\"w1fswihtfdemh\"",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:19.956Z",
+      "checkedAt": "2026-12-08T07:19:07.621Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8317,7 +6934,7 @@
       "links": []
     },
     "https://f.wps.cn/g/edALEXAQ/": {
-      "checkedAt": "2026-12-07T09:30:20.921Z",
+      "checkedAt": "2026-12-08T07:19:08.405Z",
       "status": "error",
       "error": "站点 robots.txt 限制自动访问",
       "awards": [
@@ -8325,76 +6942,68 @@
       ]
     },
     "https://www.qbitai.com/2026/09/490329.html": {
-      "hash": "80ccfc7eb973861e42a053cdf9283b48c66c9e432552616fe93c7c47217fb241",
+      "hash": "264fde9829616eb79754f506f5390d2f672404827df114bf318ec54ef7e656f6",
       "finalUrl": "https://www.qbitai.com/2026/09/490329.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:22.974Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:19:12.354Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "qbit"
       ],
       "links": [
         {
+          "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！",
+          "url": "https://www.qbitai.com/2026/11/508745.html"
+        },
+        {
           "title": "报名从速｜来MEET2027！听AI前沿实践者交出“判断”",
           "url": "https://www.qbitai.com/2026/11/512329.html"
         },
         {
-          "title": "量子位「MEET2027智能未来大会」启动！年度榜单征集进行中",
-          "url": "https://www.qbitai.com/2026/09/487176.html"
-        },
-        {
-          "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
-          "url": "https://www.qbitai.com/2026/11/513091.html"
-        },
-        {
           "title": "前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位",
           "url": "https://www.qbitai.com/2026/10/506609.html"
+        },
+        {
+          "title": "量子位「MEET2027智能未来大会」启动！年度榜单征集进行中",
+          "url": "https://www.qbitai.com/2026/09/487176.html"
         }
       ]
     },
     "https://www.qbitai.com/2026/11/510382.html": {
-      "hash": "16f6bc43a395a5437f3fbe00855815aeac84369357f441aea2a280db0600f43a",
+      "hash": "7fcade0bee6c52d60747c261f2f94a2783b52618d81b2e16cff60098c08003bf",
       "finalUrl": "https://www.qbitai.com/2026/11/510382.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:23.358Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:19:12.596Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "qbit"
       ],
       "links": [
         {
-          "title": "报名从速｜来MEET2027！听AI前沿实践者交出“判断”",
-          "url": "https://www.qbitai.com/2026/11/512329.html"
-        },
-        {
-          "title": "前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位",
-          "url": "https://www.qbitai.com/2026/10/506609.html"
-        },
-        {
           "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
           "url": "https://www.qbitai.com/2026/11/513091.html"
         },
         {
-          "title": "量子位「MEET2027智能未来大会」启动！年度榜单征集进行中",
-          "url": "https://www.qbitai.com/2026/09/487176.html"
+          "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！",
+          "url": "https://www.qbitai.com/2026/11/508745.html"
         },
         {
-          "title": "量子位2026人工智能年度榜单，正式启动！",
-          "url": "https://www.qbitai.com/2026/09/490329.html"
+          "title": "量子位「MEET2027智能未来大会」启动！年度榜单征集进行中",
+          "url": "https://www.qbitai.com/2026/09/487176.html"
         }
       ]
     },
     "https://www.qbitai.com/category/huodong": {
-      "hash": "b5407ecd869003dab38b82d856a0117a9974a3afa9fcf8f3f6e317d0bd3fe41d",
+      "hash": "d68d15f74d621a442131b64da75140b4e61167275ec824e8b36fdaa9251c8c0b",
       "finalUrl": "https://www.qbitai.com/category/huodong",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:23.744Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:19:12.860Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "qbit"
@@ -8435,7 +7044,7 @@
       ]
     },
     "https://wj.qq.com/s2/27813867/cbwi/": {
-      "checkedAt": "2026-12-07T09:30:25.174Z",
+      "checkedAt": "2026-12-08T07:19:14.232Z",
       "status": "error",
       "error": "页面正文不足，可能需要浏览器读取",
       "awards": [
@@ -8447,7 +7056,7 @@
       "finalUrl": "https://www.wipo.int/en/web/awards/global/how-to-apply",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:26.177Z",
+      "checkedAt": "2026-12-08T07:19:15.581Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8456,7 +7065,7 @@
       "links": []
     },
     "https://www.wipo.int/documents/d/awards/docs-en-wipo-global-awards-rules.pdf": {
-      "checkedAt": "2026-12-07T09:30:26.204Z",
+      "checkedAt": "2026-12-08T07:19:15.608Z",
       "status": "error",
       "error": "该来源为附件；通过定期研究任务读取原文件",
       "awards": [
@@ -8468,7 +7077,7 @@
       "finalUrl": "https://www.wipo.int/en/web/awards/global",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:26.739Z",
+      "checkedAt": "2026-12-08T07:19:16.268Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8481,7 +7090,7 @@
       "finalUrl": "https://www.red-dot.org/pd/participate",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:27.566Z",
+      "checkedAt": "2026-12-08T07:19:16.856Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8494,7 +7103,7 @@
       "finalUrl": "https://www.red-dot.org/pd/dates-fees",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:27.931Z",
+      "checkedAt": "2026-12-08T07:19:17.247Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8507,7 +7116,7 @@
       "finalUrl": "https://www.red-dot.org/pd/faq",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:28.151Z",
+      "checkedAt": "2026-12-08T07:19:17.637Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8520,7 +7129,7 @@
       "finalUrl": "https://www.red-dot.org/pd/categories",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:28.343Z",
+      "checkedAt": "2026-12-08T07:19:17.999Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8533,7 +7142,7 @@
       "finalUrl": "https://www.red-dot.org/project/pudu-cc1-63830",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:28.648Z",
+      "checkedAt": "2026-12-08T07:19:18.335Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8546,7 +7155,7 @@
       "finalUrl": "https://www.ces.tech/ces-innovation-awards/innovation-awards/application-information/",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:29.320Z",
+      "checkedAt": "2026-12-08T07:19:18.885Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8559,7 +7168,7 @@
       "finalUrl": "https://www.ces.tech/ces-innovation-awards/official-rules-of-the-ces-innovation-awards-2027-program/",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:29.729Z",
+      "checkedAt": "2026-12-08T07:19:19.327Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8572,7 +7181,7 @@
       "finalUrl": "https://www.ces.tech/ces-innovation-awards/innovation-awards/innovation-awards-product-categories/",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:30.140Z",
+      "checkedAt": "2026-12-08T07:19:19.768Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8585,7 +7194,7 @@
       "finalUrl": "https://www.ces.tech/ces-innovation-awards/?category=Robotics",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:30.203Z",
+      "checkedAt": "2026-12-08T07:19:19.808Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8594,7 +7203,7 @@
       "links": []
     },
     "https://ifdesign.com/en/if-design-award-and-jury/": {
-      "checkedAt": "2026-12-07T09:30:30.267Z",
+      "checkedAt": "2026-12-08T07:19:19.866Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -8602,7 +7211,7 @@
       ]
     },
     "https://assets.ctfassets.net/9el74s703hin/ragNQSpa6eSE678BEunrx/fb2741210b6663c1df225041c44c471b/iFDA27_Registration-Guide_en.pdf": {
-      "checkedAt": "2026-12-07T09:30:30.407Z",
+      "checkedAt": "2026-12-08T07:19:20.360Z",
       "status": "error",
       "error": "该来源为附件；通过定期研究任务读取原文件",
       "awards": [
@@ -8610,7 +7219,7 @@
       ]
     },
     "https://ifdesign.com/en/faqs": {
-      "checkedAt": "2026-12-07T09:30:30.407Z",
+      "checkedAt": "2026-12-08T07:19:20.360Z",
       "status": "error",
       "error": "robots.txt 未能读取（HTTP 403）",
       "awards": [
@@ -8622,7 +7231,7 @@
       "finalUrl": "https://gausium.com/ko/news/gausiums-phantas-wins-if-design-award-2023/",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:31.107Z",
+      "checkedAt": "2026-12-08T07:19:20.820Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8631,7 +7240,7 @@
       "links": []
     },
     "https://www.linkedin.com/posts/worldaiconf_fill-2026-world-artificial-intelligence-activity-7441762116757524482-BpxB": {
-      "checkedAt": "2026-12-07T09:30:31.260Z",
+      "checkedAt": "2026-12-08T07:19:20.931Z",
       "status": "error",
       "error": "站点 robots.txt 限制自动访问",
       "awards": [
@@ -8639,7 +7248,7 @@
       ]
     },
     "https://www.linkedin.com/posts/worldaiconf_sailawards-waic2026-artificialintelligence-activity-7426514844918616064-so7d": {
-      "checkedAt": "2026-12-07T09:30:31.261Z",
+      "checkedAt": "2026-12-08T07:19:20.933Z",
       "status": "error",
       "error": "站点 robots.txt 限制自动访问",
       "awards": [
@@ -8651,7 +7260,7 @@
       "finalUrl": "https://www.shanghai.gov.cn/nw4411/20260618/3bc7e6461fbf4b3db45d581bf66aa9d6.html",
       "etag": "W/\"6a3343cd-306d\"",
       "lastModified": "Thu, 18 Jun 2026 01:03:09 GMT",
-      "checkedAt": "2026-12-07T09:30:35.481Z",
+      "checkedAt": "2026-12-08T07:19:22.318Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -8664,7 +7273,7 @@
       "finalUrl": "https://en.shio.gov.cn/TrueCMS/shxwbgs/wxdtt/content/44bee286-669a-48d3-adb0-6d046dc83fdd.htm",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:38.318Z",
+      "checkedAt": "2026-12-08T07:19:26.596Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8673,7 +7282,7 @@
       "links": []
     },
     "https://www.xuhui.gov.cn/xwzx_zwxx/20260723/575347.html": {
-      "checkedAt": "2026-12-07T09:30:39.914Z",
+      "checkedAt": "2026-12-08T07:19:28.659Z",
       "status": "error",
       "error": "robots.txt 访问失败",
       "awards": [
@@ -8685,7 +7294,7 @@
       "finalUrl": "https://news.pedaily.cn/202605/564012.shtml",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:40.867Z",
+      "checkedAt": "2026-12-08T07:19:32.006Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8703,7 +7312,7 @@
       "finalUrl": "https://news.pedaily.cn/202612/572744.shtml",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:40.890Z",
+      "checkedAt": "2026-12-08T07:19:32.054Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8716,7 +7325,7 @@
       "finalUrl": "https://events.pedaily.cn/venture50/1244/",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:42.327Z",
+      "checkedAt": "2026-12-08T07:19:33.435Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8725,11 +7334,11 @@
       "links": []
     },
     "https://www.gz-chantou.com/gsxw/gsdt/1056.html": {
-      "hash": "a492f34558937137ffd3b1b98f6a9b300a1324a60b342f406ce67db11967590b",
+      "hash": "d157e10ad8a4bc19286f0670815fa746d379a51ae1ac9b0bc4e41394194b902a",
       "finalUrl": "https://www.gz-chantou.com/gsxw/gsdt/1056.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:44.617Z",
+      "checkedAt": "2026-12-08T07:19:35.641Z",
       "status": "changed",
       "error": null,
       "awards": [
@@ -8738,12 +7347,12 @@
       "links": []
     },
     "https://www.cyzone.cn/article/848669.html": {
-      "hash": "c8f09c56f95a6bdbde94c51c392d192788bb49b7da09abe9a0f604f5bd460adf",
+      "hash": "4a86b6ffba0aebc611d0f12ccc078802f3db0b5f6cb8759fd1593cb466688cdc",
       "finalUrl": "https://www.cyzone.cn/article/848669.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:46.488Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:19:37.676Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "cyzone100"
@@ -8776,7 +7385,7 @@
       "finalUrl": "https://www.cyzone.cn/conference",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:47.011Z",
+      "checkedAt": "2026-12-08T07:19:38.159Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8798,7 +7407,7 @@
       "finalUrl": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkayqis5435692.shtml",
       "etag": "W/\"6b12a2a7-16c9e\"V=32179E4F",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:48.930Z",
+      "checkedAt": "2026-12-08T07:19:41.063Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8811,7 +7420,7 @@
       "finalUrl": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexn9419028.shtml",
       "etag": "\"6b0f8f30-166bb\"V=32179E4F",
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:30:49.340Z",
+      "checkedAt": "2026-12-08T07:19:41.521Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8820,13 +7429,13 @@
       "links": []
     },
     "https://www.forbeschina.com/fga/72308": {
-      "hash": "cf0b01b1dd07b4ae5f54261d750d74c80e25041e6971ea9664bad393a4481e5d",
+      "hash": "422b5eb74e5bed572f5d4e3286c48ea56a2bf4625d60895c238cf1583281b535",
       "finalUrl": "https://www.forbeschina.com/fga/72308",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:01.616Z",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "checkedAt": "2026-12-08T07:19:43.437Z",
+      "status": "changed",
+      "error": null,
       "awards": [
         "forbesintelligent"
       ],
@@ -8838,12 +7447,12 @@
       ]
     },
     "https://www.forbeschina.com/insights/70752": {
-      "hash": "4ce1a6d12b1c2c378623285a982b002057fc6f22a564b084f6c6a50bd5193e97",
+      "hash": "8574adde82d4d29bcf76ae9c82fb9bafb6d994a2dff1cc717f232916c21788e9",
       "finalUrl": "https://www.forbeschina.com/insights/70752",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:10.522Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:19:44.034Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "forbesintelligent"
@@ -8856,12 +7465,12 @@
       ]
     },
     "https://www.forbeschina.com/fga_wrxlspplm/70752": {
-      "hash": "22eed3ff59cd44ca8cbbe21ab5d1b44b33a8e0840d6dcffa7cd15660e9cd6393",
+      "hash": "4c90f900098fb6e9aaf493117810a34ed4a889eef63e4dfbbe64854c241a5cbd",
       "finalUrl": "https://www.forbeschina.com/fga_wrxlspplm/70752",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:15.325Z",
-      "status": "read",
+      "checkedAt": "2026-12-08T07:19:44.629Z",
+      "status": "changed",
       "error": null,
       "awards": [
         "forbesintelligent"
@@ -8878,7 +7487,7 @@
       "finalUrl": "https://www.ffcap.cn/research/20261020a0fjfc00",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:17.029Z",
+      "checkedAt": "2026-12-08T07:19:46.035Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8900,7 +7509,7 @@
       "finalUrl": "https://www.ffcap.cn/research/20261119a07o7900",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:17.282Z",
+      "checkedAt": "2026-12-08T07:19:46.266Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8922,7 +7531,7 @@
       "finalUrl": "https://www.ffcap.cn/research/20261030a0dnzz00",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:17.528Z",
+      "checkedAt": "2026-12-08T07:19:46.488Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -8994,7 +7603,7 @@
       "finalUrl": "https://www.fortunechina.com/rankings/node_13102.htm",
       "etag": "W/\"6a294390-8689\"",
       "lastModified": "Wed, 10 Jun 2026 10:59:28 GMT",
-      "checkedAt": "2026-12-07T09:29:18.738Z",
+      "checkedAt": "2026-12-08T07:18:10.536Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -9019,7 +7628,7 @@
       "finalUrl": "https://www.fortunechina.com/rankings/c/2026-01/27/content_406041.htm",
       "etag": "W/\"6a293722-70d7\"",
       "lastModified": "Wed, 10 Jun 2026 10:06:26 GMT",
-      "checkedAt": "2026-12-07T09:30:11.319Z",
+      "checkedAt": "2026-12-08T07:18:50.592Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -9038,7 +7647,7 @@
       "finalUrl": "https://ecohub.welian.com/apply",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:20.979Z",
+      "checkedAt": "2026-12-08T07:19:50.632Z",
       "status": "read",
       "error": null,
       "awards": [
@@ -9046,7 +7655,7 @@
       ]
     },
     "https://ecohub.welian.com/lists/7": {
-      "checkedAt": "2026-12-07T09:31:21.259Z",
+      "checkedAt": "2026-12-08T07:19:51.030Z",
       "status": "error",
       "error": "官方来源 HTTP 404",
       "awards": [
@@ -9068,7 +7677,7 @@
       "finalUrl": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm",
       "etag": "W/\"6a293723-7168\"",
       "lastModified": "Wed, 10 Jun 2026 10:06:27 GMT",
-      "checkedAt": "2026-12-07T09:31:22.478Z",
+      "checkedAt": "2026-12-08T07:19:52.454Z",
       "status": "unchanged",
       "error": null,
       "awards": [
@@ -9077,20 +7686,331 @@
       "unchanged": true
     },
     "https://www.163.com/dy/article/L1T9L7EP05118VIB.html": {
-      "hash": "bca83c8a5d4e392457319cfc24e41d54ab4e0807558815ba19c40e767349c30a",
-      "links": [],
+      "hash": "d82e597d19eb68c98fe75d26c73fa3cb7ebad8dfc590f2ed6ddbf76e502d224c",
+      "links": [
+        {
+          "title": "10秒57，10秒72，中国双子星领跑预赛榜单。男子百米预赛",
+          "url": "https://www.163.com/v/video/VPCHNIVDA.html?f=post2020_dy_recommends"
+        },
+        {
+          "title": "2027福建省米其林指南餐厅榜单发布，福鼎2家上榜！",
+          "url": "https://www.163.com/dy/article/LDIONGNC0514C0UE.html?f=post2020_dy_recommends"
+        },
+        {
+          "title": "前十房企狂卖409亿！海南楼市，最新榜单出炉！",
+          "url": "https://www.163.com/dy/article/LDABG62Q05158HDK.html"
+        }
+      ],
       "finalUrl": "https://www.163.com/dy/article/L1T9L7EP05118VIB.html",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-07T09:31:19.069Z",
+      "checkedAt": "2026-12-08T07:19:47.674Z",
       "status": "changed",
       "error": null,
       "awards": [
         "discovered-88de1605"
       ]
+    },
+    "https://www.sina.cn/news/detail/5368107680140316.html": {
+      "hash": "6640f0de5c27054a841072b38e22815818e8709f811a638cfadfa55863119ef8",
+      "links": [
+        {
+          "title": "#杨紫专业实力再获国际认可# 亚太青年企业家论坛选了视后杨紫这张公式照哎！好美好靓。连续两年入选亚太最具影响力青年女性！[么么哒][么么哒][么么哒] #2026亚太最具影响力青年女性TOP100# #杨紫入选2026亚太最具影响力青年女性TOP100榜单# ​",
+          "url": "https://www.sina.cn/news/detail/5368376432002815.html"
+        },
+        {
+          "title": "官宣｜李宇春入选亚太青年女性TOP100！ 👏🏻「2026 亚太最具影响力青年女性TOP100」 亚太青年领袖计划正式宣布：歌手@李宇春 入选2026亚太最具影响力青年女性TOP100榜单！ 🔍「人物介绍」 李宇春，歌手。作为华语流行音乐领域具有广泛影响力的代表性人物，她凭借鲜明的音乐风格、持续创新的舞台 ​",
+          "url": "https://www.sina.cn/news/detail/5369221246617332.html"
+        },
+        {
+          "title": "官宣｜杨幂入选亚太青年女性TOP100榜单！ 👏🏻「2026 亚太最具影响力青年女性TOP100」 亚太青年领袖计划正式宣布：演员@杨幂 入选2026亚太最具影响力青年女性TOP100榜单！ 🔍「人物介绍」 杨幂，演员。作为华语影视领域具有广泛影响力的演员，她凭借鲜明的荧屏形象、多元化的角色塑造与持续突破 ​",
+          "url": "https://www.sina.cn/news/detail/5368396440145106.html"
+        },
+        {
+          "title": "【#迪丽热巴入选亚太最具影响力青年#】11月22日，APEA亚太青年企业家论坛“亚太青年领袖计划”在中国香港正式发布“2026亚太最具影响力青年女性TOP100”与“2026亚太最具影响力青年男性TOP100”两份榜单。祝贺新疆姑娘@Dear-迪丽热巴 登上榜单[鼓掌] ​",
+          "url": "https://www.sina.cn/news/detail/5368393884762371.html"
+        },
+        {
+          "title": "【#赵丽颖入选亚太U40卓越成就领袖#】#赵丽颖专业实力获两项国际认可# 11月22日报道，亚太青年领袖计划宣布：演员@赵丽颖 入选2026亚太最具影响力青年女性TOP100榜单、2026亚太U40卓越成就领袖榜单。 从经典荧屏角色到现实主义影视作品，从电视剧重要奖项到电影表演领域的持续突破，赵丽颖以卓越的专业 ​",
+          "url": "https://www.sina.cn/news/detail/5368195630498844.html"
+        },
+        {
+          "title": "官宣｜迪丽热巴入选2026亚太U35行业先锋领袖榜单！ 👏🏻「2026 亚太U35」 亚太青年领袖计划正式宣布：演员@Dear-迪丽热巴 入选2026亚太U35行业先锋领袖榜单！ 🔍「人物介绍」 迪丽热巴·迪力木拉提，演员。作为华语影视领域具有广泛影响力的演员，她凭借鲜明的银幕形象、多元化的角色塑造与持续 ​",
+          "url": "https://www.sina.cn/news/detail/5368148956284797.html"
+        },
+        {
+          "title": "【#孙颖莎入选亚太最具影响力青年#】#全红婵入选亚太最具影响力青年#近日，APEA亚太青年企业家论坛发布“2026亚太最具影响力青年女性TOP100”榜单，乒乓球运动员孙颖莎 @孙颖莎 、跳水运动员全红婵 @全红婵 等入围。这份榜单涵盖了12个APEC经济体的100位杰出女性入选，展现商业、科技、文化、体育和学 ​",
+          "url": "https://www.sina.cn/news/detail/5368172099666409.html"
+        },
+        {
+          "title": "官宣｜樊振东入选亚太青年男性TOP100 👏🏻「2026 亚太最具影响力青年男性TOP100」 亚太青年领袖计划正式宣布：乒乓球运动员@樊振东 入选2026亚太最具影响力青年男性TOP100榜单！ 🔍「人物介绍」 樊振东，乒乓球运动员。作为世界乒坛最具代表性的运动员之一，他凭借卓越的竞技实力、坚韧的体育精 ​",
+          "url": "https://www.sina.cn/news/detail/5368139462476350.html"
+        },
+        {
+          "title": "官宣｜虞书欣入选2026亚太U35行业先锋领袖榜单！ 👏🏻「2026 亚太U35」 亚太青年领袖计划正式宣布：演员、歌手@虞书欣Esther 入选2026亚太U35行业先锋领袖榜单！ 🔍「人物介绍」 虞书欣，演员、歌手。作为华语影视与流行音乐领域具有广泛影响力的艺人，她凭借鲜明的个人风格、多元化的角色塑造 ​",
+          "url": "https://www.sina.cn/news/detail/5368150373958114.html"
+        },
+        {
+          "title": "双喜临门——🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉 ❶蔡徐坤以2315299票拿下vogue整个榜单7个模块不加任何限定的断层大第一。 ❷蔡徐坤入选APEA亚太青年企业家论坛2026亚太U30杰出青年领袖。✨ 蔡徐坤的影响力，时尚力，才华，都是国际级的。[爱你] ​",
+          "url": "https://www.sina.cn/news/detail/5368207250819035.html"
+        }
+      ],
+      "finalUrl": "https://www.sina.cn/news/detail/5368107680140316.html",
+      "etag": null,
+      "lastModified": null,
+      "checkedAt": "2026-12-08T07:18:48.221Z",
+      "status": "read",
+      "error": null,
+      "awards": [
+        "women-apea-top100"
+      ]
+    },
+    "https://www.sina.cn/news/detail/5368375528133717.html": {
+      "hash": "e11d2284c2e0f5c8c0cd90770432818ec1a31989a38a67d6cf4dbf6668b1cf8a",
+      "links": [
+        {
+          "title": "【#孙颖莎入选亚太最具影响力青年#】#全红婵入选亚太最具影响力青年#近日，APEA亚太青年企业家论坛发布“2026亚太最具影响力青年女性TOP100”榜单，乒乓球运动员孙颖莎 @孙颖莎 、跳水运动员全红婵 @全红婵 等入围。这份榜单涵盖了12个APEC经济体的100位杰出女性入选，展现商业、科技、文化、体育和学 ​",
+          "url": "https://www.sina.cn/news/detail/5368172099666409.html"
+        },
+        {
+          "title": "官宣｜恭喜蔡徐坤入选2026亚太U30杰出青年领袖榜单！ 👏🏻「2026 亚太U30」 亚太青年领袖计划正式宣布正式宣布：歌手@蔡徐坤 入选2026亚太U30杰出青年领袖榜单！ 🔍「人物介绍」 蔡徐坤，歌手、音乐制作人。作为华语流行音乐领域具有影响力的音乐人，他凭借鲜明的个人音乐风格、持续的原创探索 ​",
+          "url": "https://www.sina.cn/news/detail/5368113302343926.html"
+        },
+        {
+          "title": "官宣｜迪丽热巴入选2026亚太U35行业先锋领袖榜单！ 👏🏻「2026 亚太U35」 亚太青年领袖计划正式宣布：演员@Dear-迪丽热巴 入选2026亚太U35行业先锋领袖榜单！ 🔍「人物介绍」 迪丽热巴·迪力木拉提，演员。作为华语影视领域具有广泛影响力的演员，她凭借鲜明的银幕形象、多元化的角色塑造与持续 ​",
+          "url": "https://www.sina.cn/news/detail/5368148956284797.html"
+        },
+        {
+          "title": "双喜临门——🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉 ❶蔡徐坤以2315299票拿下vogue整个榜单7个模块不加任何限定的断层大第一。 ❷蔡徐坤入选APEA亚太青年企业家论坛2026亚太U30杰出青年领袖。✨ 蔡徐坤的影响力，时尚力，才华，都是国际级的。[爱你] ​",
+          "url": "https://www.sina.cn/news/detail/5368207250819035.html"
+        },
+        {
+          "title": "#邝玲玲入选2026行业先锋领袖# [猪头] #邝玲玲# 恭喜邝玲玲入选 2026亚太U35榜单！🏆 亚太U35聚焦亚太地区青年人才发展，面向APEC框架下21个经济体，发掘兼具专业成就、创新精神、社会贡献与国际影响力的青年行业先锋。 本届共有163位优秀人才入选，覆盖18个经济体。邝玲玲的入选，不仅是对其个 ​",
+          "url": "https://www.sina.cn/news/detail/5368146357916616.html"
+        }
+      ],
+      "finalUrl": "https://www.sina.cn/news/detail/5368375528133717.html",
+      "etag": null,
+      "lastModified": null,
+      "checkedAt": "2026-12-08T07:18:49.547Z",
+      "status": "read",
+      "error": null,
+      "awards": [
+        "women-apea-top100"
+      ]
     }
   },
   "changes": [
+    {
+      "id": "46e25167-dac9-43f1-8b23-8229c515386b",
+      "at": "2026-12-08T07:19:47.674Z",
+      "url": "https://www.163.com/dy/article/L1T9L7EP05118VIB.html",
+      "awards": [
+        "discovered-88de1605"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "41da4535-4910-4da6-bbb8-7bf787b53685",
+      "at": "2026-12-08T07:19:44.629Z",
+      "url": "https://www.forbeschina.com/fga_wrxlspplm/70752",
+      "awards": [
+        "forbesintelligent"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "4c9d5c4e-1882-458e-8785-ec7af15cffc0",
+      "at": "2026-12-08T07:19:44.034Z",
+      "url": "https://www.forbeschina.com/insights/70752",
+      "awards": [
+        "forbesintelligent"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "ffdc1a58-2499-47e8-a8a5-b8680772f681",
+      "at": "2026-12-08T07:19:43.437Z",
+      "url": "https://www.forbeschina.com/fga/72308",
+      "awards": [
+        "forbesintelligent"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "8de1b5bd-10b0-475c-b289-4fef19d49e6d",
+      "at": "2026-12-08T07:19:37.677Z",
+      "url": "https://www.cyzone.cn/article/848669.html",
+      "awards": [
+        "cyzone100"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "4baea2c3-7ca7-415d-a06a-6803d47790dc",
+      "at": "2026-12-08T07:19:35.641Z",
+      "url": "https://www.gz-chantou.com/gsxw/gsdt/1056.html",
+      "awards": [
+        "venture50"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "5dd51900-1f86-4824-8ce7-b12d568ffc1f",
+      "at": "2026-12-08T07:19:12.860Z",
+      "url": "https://www.qbitai.com/category/huodong",
+      "awards": [
+        "qbit"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "b03d96f9-f1ba-4b7f-b992-84d42b361362",
+      "at": "2026-12-08T07:19:12.596Z",
+      "url": "https://www.qbitai.com/2026/11/510382.html",
+      "awards": [
+        "qbit"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "ff0fad76-a86a-4e85-b1f5-e6157e9079be",
+      "at": "2026-12-08T07:19:12.354Z",
+      "url": "https://www.qbitai.com/2026/09/490329.html",
+      "awards": [
+        "qbit"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "5b3e515c-f910-4c65-9224-c886963165fc",
+      "at": "2026-12-08T07:18:59.871Z",
+      "url": "https://www.inaiawards.com/",
+      "awards": [
+        "inai"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "4e48c197-f09a-4eb7-8589-37da71ffd80c",
+      "at": "2026-12-08T07:18:59.712Z",
+      "url": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90",
+      "awards": [
+        "gbai"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "c68e851b-23dd-48f1-bec0-847fb6a7367d",
+      "at": "2026-12-08T07:18:49.547Z",
+      "url": "https://www.sina.cn/news/detail/5368375528133717.html",
+      "awards": [
+        "women-apea-top100"
+      ],
+      "kind": "首次读取",
+      "status": "线索"
+    },
+    {
+      "id": "600e4730-af7d-4e94-b120-bac929199a58",
+      "at": "2026-12-08T07:18:48.221Z",
+      "url": "https://www.sina.cn/news/detail/5368107680140316.html",
+      "awards": [
+        "women-apea-top100"
+      ],
+      "kind": "首次读取",
+      "status": "线索"
+    },
+    {
+      "id": "3e54cde5-01b3-4a78-a78c-98a39ed074d4",
+      "at": "2026-12-08T07:18:29.728Z",
+      "url": "https://www.cyzone.cn/article/823439.html",
+      "awards": [
+        "women-cyzone"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "7cf92478-c330-4f78-b757-dc03a1f275a1",
+      "at": "2026-12-08T07:18:22.581Z",
+      "url": "https://www.forbeschina.com/woman/72049",
+      "awards": [
+        "women-forbes-u30"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "36c0b9df-b479-4575-a95d-c363a9226b73",
+      "at": "2026-12-08T07:18:13.086Z",
+      "url": "https://www.sieia.cn/index/index/activity_details.html?id=80",
+      "awards": [
+        "gbaentrepreneur"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "7ca1774a-2c2a-46e7-b01c-1af4187496dd",
+      "at": "2026-12-08T07:18:07.847Z",
+      "url": "https://www.forbeschina.com/activity/news/72215",
+      "awards": [
+        "forbesnew"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "f9664490-cb68-44b4-934d-120687cd1649",
+      "at": "2026-12-08T07:18:01.645Z",
+      "url": "https://www.forbeschina.com/leadership/72197",
+      "awards": [
+        "forbesgba"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "2e01c40a-7868-4dcd-8689-ba536385dd15",
+      "at": "2026-12-08T07:17:58.378Z",
+      "url": "https://www.ai-club.cn/news-article/52030",
+      "awards": [
+        "netease"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "c6b145c8-a68d-4222-9da9-07b63ffc33df",
+      "at": "2026-12-08T07:17:56.389Z",
+      "url": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
+      "awards": [
+        "netease"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
+    {
+      "id": "fd7f4b30-78ea-4ebd-b81a-643a8cda6c7f",
+      "at": "2026-12-08T07:17:51.846Z",
+      "url": "https://www.iheima.com/article-402954.html",
+      "awards": [
+        "blackhorse"
+      ],
+      "kind": "正文变更",
+      "status": "线索"
+    },
     {
       "id": "decce365-a7f8-468d-bb0a-6bf3a3d2fb5e",
       "at": "2026-12-07T09:31:19.069Z",
@@ -11282,169 +10202,209 @@
       ],
       "kind": "首次读取",
       "status": "线索"
-    },
-    {
-      "id": "ee6376ff-4883-4adc-aad1-e340f6e3a958",
-      "at": "2026-12-04T04:30:36.608Z",
-      "url": "https://35innovators.secure-platform.com/a/page/faq",
-      "awards": [
-        "tr35global"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "32876c18-3d88-4118-8164-64dbb5bbd1fa",
-      "at": "2026-12-04T04:30:36.175Z",
-      "url": "https://35innovators.secure-platform.com/a",
-      "awards": [
-        "tr35global"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "e8125bce-717d-4d92-ae0e-50755cd7f895",
-      "at": "2026-12-04T04:30:35.490Z",
-      "url": "https://tr35.mittrchina.com/",
-      "awards": [
-        "tr35"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "bac5cab6-cfa6-4655-b100-b8e3309c682c",
-      "at": "2026-12-04T04:30:33.386Z",
-      "url": "https://u30.chuangqingchun.net/d109/about",
-      "awards": [
-        "u30"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "315a8c6f-6211-4fae-b417-f0ebbbe2e7cc",
-      "at": "2026-12-04T04:30:19.001Z",
-      "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm",
-      "awards": [
-        "fortune"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "adc3d69b-95ea-4d72-8ace-b3db0314c258",
-      "at": "2026-12-04T04:30:16.105Z",
-      "url": "https://www.forbeschina.com/activity/news/72215",
-      "awards": [
-        "forbesnew"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "c8b34389-bc70-4bdc-8967-43a066c2b518",
-      "at": "2026-12-04T04:30:15.019Z",
-      "url": "https://www.hurun.net/zh-CN/Info/Detail?num=DNC16FWW1484",
-      "awards": [
-        "hurun"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "379afaa3-d4da-41b2-92f2-70c3fb7d66ae",
-      "at": "2026-12-04T04:30:09.526Z",
-      "url": "https://www.36kr.com/p/3757769438609920",
-      "awards": [
-        "kr36"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "2007066f-3671-41d7-b132-3e3b7acd2cb4",
-      "at": "2026-12-04T04:30:07.794Z",
-      "url": "https://www.forbeschina.com/leadership/72197",
-      "awards": [
-        "forbesgba"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "9834dc0f-50a3-473f-9586-ce5d521b89c6",
-      "at": "2026-12-04T04:30:04.207Z",
-      "url": "https://www.ai-club.cn/news-article/52030",
-      "awards": [
-        "netease"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "91f94f63-5891-4ecd-b4c2-c3cfff146299",
-      "at": "2026-12-04T04:30:02.356Z",
-      "url": "https://m.163.com/dy/article/LANN2GCN00098IEO.html",
-      "awards": [
-        "netease"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "08b6a988-d032-439c-8cf5-838179701c7e",
-      "at": "2026-12-04T04:29:59.339Z",
-      "url": "https://www.iheima.com/article-402954.html",
-      "awards": [
-        "blackhorse"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "57c77ba6-1f7b-4eb1-b6d3-cc44cd76fe9d",
-      "at": "2026-12-04T04:29:57.309Z",
-      "url": "https://leaderobot.com/news/10641",
-      "awards": [
-        "leaderobot"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "6bb7297a-cc00-4bad-8a75-6240962656c1",
-      "at": "2026-12-04T04:29:57.111Z",
-      "url": "https://leaderobot.com/news/10690",
-      "awards": [
-        "leaderobot"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "639debf0-e593-4af3-8f97-2ee17996c2e1",
-      "at": "2026-12-04T04:29:52.550Z",
-      "url": "https://robot.ofweek.com/2026-03/ART-8321203-8120-30683361.html",
-      "awards": [
-        "ofweek"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
-    },
-    {
-      "id": "15173261-e46b-4ab6-aec4-cacdc4bde285",
-      "at": "2026-12-04T04:29:46.920Z",
-      "url": "https://capek.cn/",
-      "awards": [
-        "capek"
-      ],
-      "kind": "首次读取",
-      "status": "线索"
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-08T07:19:52.454Z",
+      "kind": "source-scan",
+      "offset": 96,
+      "checked": 3,
+      "read": 2,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:19:47.674Z",
+      "kind": "source-scan",
+      "offset": 92,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:19:44.629Z",
+      "kind": "source-scan",
+      "offset": 88,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:19:41.063Z",
+      "kind": "source-scan",
+      "offset": 84,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:19:33.435Z",
+      "kind": "source-scan",
+      "offset": 80,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:19:26.596Z",
+      "kind": "source-scan",
+      "offset": 76,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-08T07:19:20.820Z",
+      "kind": "source-scan",
+      "offset": 72,
+      "checked": 4,
+      "read": 1,
+      "errors": 3
+    },
+    {
+      "at": "2026-12-08T07:19:19.808Z",
+      "kind": "source-scan",
+      "offset": 68,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:19:18.335Z",
+      "kind": "source-scan",
+      "offset": 64,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:19:16.856Z",
+      "kind": "source-scan",
+      "offset": 60,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:19:14.232Z",
+      "kind": "source-scan",
+      "offset": 56,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:19:08.405Z",
+      "kind": "source-scan",
+      "offset": 52,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:19:03.905Z",
+      "kind": "source-scan",
+      "offset": 48,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:18:59.871Z",
+      "kind": "source-scan",
+      "offset": 44,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:18:49.547Z",
+      "kind": "source-scan",
+      "offset": 40,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:18:36.606Z",
+      "kind": "source-scan",
+      "offset": 36,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:18:27.601Z",
+      "kind": "source-scan",
+      "offset": 32,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-08T07:18:25.411Z",
+      "kind": "source-scan",
+      "offset": 28,
+      "checked": 4,
+      "read": 4,
+      "errors": 0
+    },
+    {
+      "at": "2026-12-08T07:18:20.393Z",
+      "kind": "source-scan",
+      "offset": 24,
+      "checked": 4,
+      "read": 1,
+      "errors": 3
+    },
+    {
+      "at": "2026-12-08T07:18:18.827Z",
+      "kind": "source-scan",
+      "offset": 20,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-08T07:18:13.086Z",
+      "kind": "source-scan",
+      "offset": 16,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:18:07.847Z",
+      "kind": "source-scan",
+      "offset": 12,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:17:59.476Z",
+      "kind": "source-scan",
+      "offset": 8,
+      "checked": 4,
+      "read": 2,
+      "errors": 2
+    },
+    {
+      "at": "2026-12-08T07:17:51.846Z",
+      "kind": "source-scan",
+      "offset": 4,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
+    {
+      "at": "2026-12-08T07:17:44.395Z",
+      "kind": "source-scan",
+      "offset": 0,
+      "checked": 4,
+      "read": 3,
+      "errors": 1
+    },
     {
       "at": "2026-12-07T09:31:22.478Z",
       "kind": "source-scan",
@@ -11884,216 +10844,16 @@
       "checked": 2,
       "read": 1,
       "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:27:36.522Z",
-      "kind": "source-scan",
-      "offset": 100,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:27:32.559Z",
-      "kind": "source-scan",
-      "offset": 96,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:27:28.611Z",
-      "kind": "source-scan",
-      "offset": 92,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:27:21.014Z",
-      "kind": "source-scan",
-      "offset": 88,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:27:12.352Z",
-      "kind": "source-scan",
-      "offset": 84,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
-    },
-    {
-      "at": "2026-12-07T07:27:08.137Z",
-      "kind": "source-scan",
-      "offset": 80,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
-    },
-    {
-      "at": "2026-12-07T07:27:07.567Z",
-      "kind": "source-scan",
-      "offset": 76,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:27:06.286Z",
-      "kind": "source-scan",
-      "offset": 72,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:27:04.471Z",
-      "kind": "source-scan",
-      "offset": 68,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:27:00.103Z",
-      "kind": "source-scan",
-      "offset": 64,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:26:56.388Z",
-      "kind": "source-scan",
-      "offset": 60,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:26:51.696Z",
-      "kind": "source-scan",
-      "offset": 56,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:26:47.402Z",
-      "kind": "source-scan",
-      "offset": 52,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:26:43.158Z",
-      "kind": "source-scan",
-      "offset": 48,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
-    },
-    {
-      "at": "2026-12-07T07:26:34.615Z",
-      "kind": "source-scan",
-      "offset": 44,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:26:29.913Z",
-      "kind": "source-scan",
-      "offset": 40,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-07T07:26:27.914Z",
-      "kind": "source-scan",
-      "offset": 36,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:26:24.225Z",
-      "kind": "source-scan",
-      "offset": 32,
-      "checked": 4,
-      "read": 4,
-      "errors": 0
-    },
-    {
-      "at": "2026-12-07T07:26:20.128Z",
-      "kind": "source-scan",
-      "offset": 28,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
-    },
-    {
-      "at": "2026-12-07T07:26:18.250Z",
-      "kind": "source-scan",
-      "offset": 24,
-      "checked": 4,
-      "read": 1,
-      "errors": 3
-    },
-    {
-      "at": "2026-12-07T07:26:16.768Z",
-      "kind": "source-scan",
-      "offset": 20,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-07T07:26:11.228Z",
-      "kind": "source-scan",
-      "offset": 16,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:26:06.175Z",
-      "kind": "source-scan",
-      "offset": 12,
-      "checked": 4,
-      "read": 3,
-      "errors": 1
-    },
-    {
-      "at": "2026-12-07T07:25:56.024Z",
-      "kind": "source-scan",
-      "offset": 8,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
-    },
-    {
-      "at": "2026-12-07T07:25:50.318Z",
-      "kind": "source-scan",
-      "offset": 4,
-      "checked": 4,
-      "read": 2,
-      "errors": 2
     }
   ],
   "audit": [],
-  "sourceCheckedAt": "2026-12-07T09:31:43.275Z",
+  "sourceCheckedAt": "2026-12-08T07:20:11.507Z",
   "keywordCalendarUpdates": [],
   "keywordSearch": {
     "configRevision": 3,
-    "completedAt": "2026-12-07T09:31:27.059Z",
-    "searched": 9,
-    "found": 35,
+    "completedAt": "2026-12-08T07:19:56.632Z",
+    "searched": 10,
+    "found": 38,
     "errors": 0,
     "updated": 0
   }

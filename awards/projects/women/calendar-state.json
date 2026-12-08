@@ -5,9 +5,9 @@
     "slug": "awards-women",
     "title": "女性创始人奖项榜单日历"
   },
-  "revision": 6,
-  "updatedAt": "2026-12-07T09:32:17.436Z",
-  "sourceCheckedAt": "2026-12-07T09:32:17.435Z",
+  "revision": 8,
+  "updatedAt": "2026-12-08T07:20:41.411Z",
+  "sourceCheckedAt": "2026-12-08T07:20:41.410Z",
   "data": {
     "awards": [
       {
@@ -38,163 +38,6 @@
           [
             "ASME官方规则",
             "https://www.asme.org/about-asme/honors-awards/unit-awards/women-in-advanced-manufacturing-%28wiam%29-rising-star-award"
-          ]
-        ]
-      },
-      {
-        "id": "women-mdpi-robotics",
-        "name": "Robotics Travel Award",
-        "short": "Robotics差旅奖",
-        "organizer": "MDPI《Robotics》",
-        "category": "科技与学术支持类",
-        "catalogueCategory": "科技与学术支持类",
-        "overview": [
-          "MDPI《Robotics》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-        ],
-        "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-        "window": "2026-11-30申请截止；2027-01-31公布结果。",
-        "fee": "公开规则未列申报收费。",
-        "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "具体类别、评审要求和权益见下方官方规则。"
-        ],
-        "subject": "个人／按资格参选",
-        "history": false,
-        "planMonths": [],
-        "reference": {
-          "submit": "此前调研记录：2026.11.30截止；现页已转结果安排"
-        },
-        "sources": [
-          [
-            "期刊官方规则与申请",
-            "https://www.mdpi.com/journal/robotics/awards/4116"
-          ]
-        ]
-      },
-      {
-        "id": "women-mdpi-jimaging",
-        "name": "Journal of Imaging Travel Award",
-        "short": "Journal of Imaging差旅奖",
-        "organizer": "MDPI《Journal of Imaging》",
-        "category": "科技与学术支持类",
-        "catalogueCategory": "科技与学术支持类",
-        "overview": [
-          "MDPI《Journal of Imaging》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-        ],
-        "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-        "window": "2026-12-31申请截止；2027-02-28公布结果。",
-        "fee": "公开规则未列申报收费。",
-        "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "具体类别、评审要求和权益见下方官方规则。"
-        ],
-        "subject": "个人／按资格参选",
-        "history": false,
-        "planMonths": [],
-        "reference": {},
-        "sources": [
-          [
-            "期刊官方规则与申请",
-            "https://www.mdpi.com/journal/jimaging/awards/4023"
-          ]
-        ]
-      },
-      {
-        "id": "women-mdpi-designs",
-        "name": "Designs Travel Award",
-        "short": "Designs差旅奖",
-        "organizer": "MDPI《Designs》",
-        "category": "科技与学术支持类",
-        "catalogueCategory": "科技与学术支持类",
-        "overview": [
-          "MDPI《Designs》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-        ],
-        "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-        "window": "2026-12-31申请截止；2027-02-28公布结果。",
-        "fee": "公开规则未列申报收费。",
-        "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "具体类别、评审要求和权益见下方官方规则。"
-        ],
-        "subject": "个人／按资格参选",
-        "history": false,
-        "planMonths": [],
-        "reference": {},
-        "sources": [
-          [
-            "期刊官方规则与申请",
-            "https://www.mdpi.com/journal/designs/awards/4034"
-          ]
-        ]
-      },
-      {
-        "id": "women-mdpi-electronics",
-        "name": "Electronics Travel Award",
-        "short": "Electronics差旅奖",
-        "organizer": "MDPI《Electronics》",
-        "category": "科技与学术支持类",
-        "catalogueCategory": "科技与学术支持类",
-        "overview": [
-          "MDPI《Electronics》为青年研究人员设置的年度会议差旅支持项目，用于鼓励在相关国际学术会议展示研究成果。其价值主要是参会支持、研究传播及证书，属于期刊资助项目，申请应与研究方向和会议展示计划相匹配。"
-        ],
-        "eligibility": "博士生或博士后；计划在2027年相关国际会议作口头报告或海报展示；需导师等推荐信。",
-        "window": "2027-02-28申请截止；2027-04-30公布结果。",
-        "fee": "公开规则未列申报收费。",
-        "materials": "会议及摘要信息、简历与发表目录、研究说明、确认在读或博士后身份的推荐信。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "具体类别、评审要求和权益见下方官方规则。"
-        ],
-        "subject": "个人／按资格参选",
-        "history": false,
-        "planMonths": [],
-        "reference": {},
-        "sources": [
-          [
-            "期刊官方规则与申请",
-            "https://www.mdpi.com/journal/electronics/awards/4144"
-          ]
-        ]
-      },
-      {
-        "id": "women-acmw",
-        "name": "ACM-W计算机研究会议奖学金",
-        "short": "ACM-W参会奖学金",
-        "organizer": "ACM-W",
-        "category": "科技与学术支持类",
-        "catalogueCategory": "科技与学术支持类",
-        "overview": [
-          "ACM-W为计算机及相关方向在校生提供会议参会支持，全年分批评审，不要求必须有论文录用。主要价值为差旅资助与接触学术研究社群，需将拟参加会议、申请理由和导师支持材料对应到相应批次。"
-        ],
-        "eligibility": "计算机及相关方向在校生；需导师支持信及参会计划，不要求论文录用；具体申请限制见常见问题。",
-        "window": "2026年12月15日对应2027年2—3月会议；官网每两个月15日设常设批次截止日。",
-        "fee": "公开页面未列申报收费。",
-        "materials": "个人信息、会议资料、参会理由及导师支持信。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "官网列洲内最高600美元、跨洲最高1200美元支持；具体金额按评审。"
-        ],
-        "subject": "个人／按资格参选",
-        "history": false,
-        "planMonths": [],
-        "reference": {},
-        "sources": [
-          [
-            "ACM-W官方申请与批次",
-            "https://women.acm.org/scholarships/"
           ]
         ]
       },
@@ -244,12 +87,12 @@
         "id": "capek",
         "name": "第十三届恰佩克奖",
         "short": "恰佩克奖",
-        "subject": "个人／企业／产品／项目",
+        "subject": "个人／人物奖类别",
         "organizer": "恰佩克奖委员会",
         "window": "第十三届：2026年12月1日至2027年3月15日申报。",
         "fee": "3000元人民币或500美元／申报主体；同一企业多项仅收一份费用，含3个参会名额。",
-        "eligibility": "从事机器人相关业务的个人及企事业单位。个人奖、品牌奖、产品奖和应用场景奖分别按对应申报表审核。产品及项目须满足当届销售、落地或验收要求。",
-        "fit": "闵宇恒重点评估年度新锐企业家奖；零次方可结合品牌、产品及已落地案例选择其他类别。",
+        "eligibility": "仅选择个人奖，如年度新锐企业家等；提交本人在机器人技术、经营或产业发展中的贡献。品牌、产品及应用场景类别归公司日历，不作为个人荣誉。",
+        "fit": "以本人在机器人行业的实际贡献匹配个人奖类别；企业成果可作贡献证明。",
         "materials": "按所选类别填写申报表，提交个人贡献或品牌、产品、应用证明。电子材料按官网要求发送，推荐表盖章后邮寄。",
         "caution": "同一企业申报多项只收一份费用，含3个参会名额。个人与企业同时申报能否合并计费须确认。子类别保留在详情，不重复列入日历。",
         "sources": [
@@ -270,10 +113,7 @@
         "category": "机器人行业评选",
         "evidenceDate": "2026-12-03",
         "subcategories": [
-          "个人奖：年度新锐企业家等",
-          "品牌奖：年度创新品牌、新锐品牌等",
-          "产品奖：技术创新、工业设计、质量",
-          "应用场景奖：卓越、示范、创新"
+          "个人奖：年度新锐企业家等"
         ],
         "catalogueCategory": "人工智能与科技行业类",
         "reference": {},
@@ -1065,95 +905,6 @@
         ]
       },
       {
-        "id": "gbai",
-        "name": "粤港澳大湾区科创百强评选",
-        "short": "湾区科创百强",
-        "subject": "企业",
-        "organizer": "科创榜生态联盟、湾区科创节组委会",
-        "window": "2026年10月26日至12月16日征集，12月31日在深圳揭榜。",
-        "fee": "报名免费。",
-        "eligibility": "AI应用榜：湾区注册或主营业务实质在湾区，至少有1个可核验AI落地案例。科创新锐榜：原则上湾区注册的投后或相关认定科技企业等。各子榜按其规则审核。",
-        "fit": "可围绕零次方具身智能应用案例及科技企业成长性，选择AI应用榜、新锐榜或兼报。",
-        "materials": "企业申报表、注册与投融资证明、可核验AI案例及成效数据。按选择的子榜补充材料。",
-        "caution": "AI应用与科创新锐榜可叠加，最多入榜2项。新锐与专精特新标杆榜不重复入榜。须核对申报法人、地域及案例适用条件。企业榜不记为创始人个人奖。",
-        "sources": [
-          [
-            "最新官方企业申报专题",
-            "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-          ]
-        ],
-        "code": "Z004",
-        "history": false,
-        "planMonths": [
-          10,
-          11,
-          12
-        ],
-        "action": "核对申报法人及地域，选择适用子榜，2026年12月16日前提交。下一届等待新公告。",
-        "state": "征集中，资格待核",
-        "category": "企业与技术项目评选",
-        "evidenceDate": "2026-12-03",
-        "subcategories": [
-          "人工智能应用企业百强",
-          "科创新锐企业百强"
-        ],
-        "catalogueCategory": "创业与商业人物类",
-        "reference": {},
-        "overview": [
-          "粤港澳大湾区科创百强评选面向湾区企业，本条合并列示人工智能应用企业百强与科创新锐企业百强等可选方向。评选关注企业创新和应用实绩，主要价值为区域案例展示及企业传播，获奖权益包括官方列明的电子荣誉证书等内容。"
-        ],
-        "selectionFacts": [
-          "企业可兼报AI应用榜与科创新锐榜，最多入榜2项。",
-          "AI应用初创通道不设营收硬门槛，按案例、付费或第三方证明等审核。",
-          "官方列明电子荣誉证书及大会展示权益。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "inai",
-        "name": "International AI Awards",
-        "short": "International AI Awards",
-        "subject": "个人／团队／企业项目",
-        "organizer": "Sofoly Cultural Limited",
-        "window": "2027春季赛1月30日截止，2月28日公布结果。",
-        "fee": "报名及接受奖项均免费。",
-        "eligibility": "全球个人、团队或企业提交AI项目。每季限一个项目、一个类别。",
-        "materials": "英文项目介绍、演示视频、可访问作品或佐证。",
-        "caution": "属于AI项目评选。行业认可度需独立评估，参与证书不等于获奖。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "规则与报名",
-            "https://www.inaiawards.com/"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2
-        ],
-        "code": "Z027",
-        "history": false,
-        "action": "整理英文项目和演示材料，1月30日前提交。",
-        "state": "征集中，资格待核",
-        "category": "企业与技术项目评选",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "创业与商业人物类",
-        "reference": {},
-        "overview": [
-          "International AI Awards由Sofoly Cultural Limited运营，接受全球个人、团队及企业提交AI项目，并按评分设置不同奖级。主要权益为电子证书、徽章和官网作品展示，适合作为项目展示的补充，其行业传播价值应结合评审机制及使用场景判断。"
-        ],
-        "selectionFacts": [
-          "官方按百分制评分：90—100分金奖、80—89分银奖、70—79分铜奖。",
-          "低于70分获得参与电子证书，参与证书不属于获奖证书。",
-          "获奖权益含电子证书、电子徽章与官网作品展示。"
-        ],
-        "participation": [
-          "每季限一个项目、一个类别，通过官网表单提交。"
-        ]
-      },
-      {
         "id": "women-cyzone",
         "name": "创业邦科创女性影响力大奖·值得关注的女性创业者",
         "short": "创业邦·科创女性",
@@ -1231,7 +982,7 @@
         "overview": [
           "福布斯中国30 Under 30围绕青年创业、技术及行业实践开展人物遴选，主要价值在青年创始人的商业媒体展示。可围绕个人原创贡献和企业产业化成果准备材料，是否满足年龄及重复入选规则须按当届规定判断。"
         ],
-        "eligibility": "2026届要求1996年1月1日及以后出生，企业总部、主要团队或核心业务在中国内地；可自荐或提名。",
+        "eligibility": "2026届要求1996年1月1日及以后出生，企业总部、主要团队或核心业务在中国内地；可自荐。两位创始人按2000年出生，年龄符合。未将另一位创始人2025年的入选记录视为本人的历史荣誉；其他条件按本人实际资料审核。",
         "window": "2026年8月21日启动；所附通知未列统一截止日。",
         "fee": "所附公开规则未列完整申报收费，不按免费认定。",
         "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
@@ -1241,7 +992,7 @@
         "selectionFacts": [
           "具体类别、评审要求和权益见下方官方规则。"
         ],
-        "subject": "个人／按资格参选",
+        "subject": "个人／不限性别",
         "history": false,
         "planMonths": [],
         "reference": {
@@ -1252,7 +1003,8 @@
             "福布斯中国官方征集",
             "https://www.forbeschina.com/woman/72049"
           ]
-        ]
+        ],
+        "genderRestriction": "any"
       },
       {
         "id": "u30",
@@ -1480,51 +1232,6 @@
         ]
       },
       {
-        "id": "ifstudent",
-        "name": "iF DESIGN STUDENT AWARD 2027",
-        "short": "iF DESIGN STUDENT AWARD 2027",
-        "subject": "个人／学生团队",
-        "organizer": "iF Design",
-        "window": "2027年2月3日截止。3月10—19日网评，4月23日终评，5月4日通知，6月颁奖及发布。",
-        "fee": "免费。差旅另计。",
-        "eligibility": "设计相关课程或项目的在校生，或毕业不超过2年的毕业生。团队最多4人，提交原创概念。",
-        "materials": "英文项目、两张图片、单页海报、全体成员在学或毕业证明。",
-        "caution": "机器人或AI专业不自动满足设计相关资格。先确认本人、成员及项目是否适用。截止时区未列明，应提前提交。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "官方参赛说明",
-            "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "code": "Z031",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "设计资格待核",
-        "category": "学生设计赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "青年科技与地方荣誉类",
-        "reference": {},
-        "overview": [
-          "iF DESIGN STUDENT AWARD面向设计相关学生及近年毕业生征集原创设计概念，可由个人或小型团队参与。其价值包括设计作品展示、获奖证书及优秀项目奖金机会，适合具有清晰设计问题、创新方案和社会应用意义的机器人概念项目。"
-        ],
-        "selectionFacts": [
-          "2027届有线上评审及终评两个阶段。",
-          "官方列明获奖证书、作品展示，并在最佳项目间分配奖金。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
         "id": "women-wie",
         "name": "IEEE WIE Inspiring Student Member Award",
         "short": "IEEE WIE学生贡献奖",
@@ -1534,7 +1241,7 @@
         "overview": [
           "IEEE WIE面向学生会员设置的年度社群贡献奖，重点考察志愿服务、社群参与和支持女性工程师发展的实际工作。其价值在专业组织的服务贡献认可，学术成果和创业经历需要与社群工作分别呈现。"
         ],
-        "eligibility": "IEEE学生或研究生会员；WIE连续会员满2年；未获过此奖。不以性别作唯一条件，重点考察志愿服务。",
+        "eligibility": "IEEE学生或研究生会员，连续WIE会员满2年，未获过此奖；重点为志愿服务与社群贡献，不限性别。博士在读背景不自动证明IEEE、WIE会员资格及年限。满足这些条件后才能安排申报。",
         "window": "2027届于2027年1月1日重新开放，公开页未列本届截止日。",
         "fee": "公开页未列申报费；须考虑会员资格成本。",
         "materials": "提名表及两封教授或同行会员支持信。",
@@ -1544,7 +1251,7 @@
         "selectionFacts": [
           "每年1名；官方列证书及1000美元奖励。"
         ],
-        "subject": "个人／按资格参选",
+        "subject": "个人／不限性别／会员条件",
         "history": false,
         "planMonths": [],
         "reference": {},
@@ -1553,7 +1260,8 @@
             "IEEE官方资格与日程",
             "https://wie.ieee.org/awards/inspiring-student-member-award/"
           ]
-        ]
+        ],
+        "genderRestriction": "any"
       },
       {
         "id": "women-national",
@@ -1629,7 +1337,7 @@
         "organizer": "Entrepreneurs’ Organization",
         "window": "按中国区赛季组织；现有往届资料未载具体日期。",
         "fee": "现有往届资料未载中国区报名费及差旅承担方式。",
-        "eligibility": "18—30岁，申请时在校；研究生还需满足连续就学规则，企业运行至少6个月等。",
+        "eligibility": "18—30岁，在校学生企业家；同一家公司同届只允许一位所有者或联合创始人参选。企业经营至少6个月，须达官方收入或投资标准；研究生还须满足连续就学要求。在读身份仍须符合连续学习及企业经营等条件。",
         "fit": "仅在确认闵宇恒当前学籍与连续就学要求后启动。",
         "materials": "年龄、在读及就学经历、创始人或股权、企业运行与收入或投资证明。",
         "caution": "2025年在读介绍不证明2026或2027仍在读；创业或工作中断情形需按规则审核。",
@@ -1665,130 +1373,6 @@
         ]
       },
       {
-        "id": "tsinghuakc",
-        "name": "清华“科创杯”创业大赛",
-        "short": "清华“科创杯”创业大赛",
-        "subject": "团队／项目",
-        "organizer": "清华深圳国际研究生院、清华经管学院",
-        "window": "往届参考：2026.06.14报名结束",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "科技创业项目，往届设初创期与成长期组。并非清华校友专属，按当届组别及法人条件审核。",
-        "materials": "商业计划书、团队背景、产品技术、融资及落地案例。",
-        "caution": "属于项目赛事。投资意向及资源支持不等于无偿奖金。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "经管学院赛事专题",
-            "https://mba.sem.tsinghua.edu.cn/kcbs/index.html"
-          ]
-        ],
-        "planMonths": [
-          3,
-          4,
-          5
-        ],
-        "code": "Z029",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "下一届待公布",
-        "category": "清华项目赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "清华系创新创业类",
-        "reference": {
-          "submit": "往届参考：2026.06.14报名结束",
-          "award": "往届参考：2026.09.19总决赛",
-          "summary": "往届：2026.06.14截止，09.19决赛"
-        },
-        "overview": [
-          "清华“科创杯”创业大赛由清华深圳国际研究生院与清华经管学院相关平台组织，面向科技创业项目，设置不同发展阶段的参赛组别。主要价值为项目评审、路演展示与科技创业交流，适合以具身智能技术转化和应用成果组织参赛材料。"
-        ],
-        "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "tsinghuapresident",
-        "name": "清华大学“校长杯”创新挑战赛",
-        "short": "清华大学“校长杯”创新挑战赛",
-        "subject": "团队／项目",
-        "organizer": "清华大学、清华x-lab等",
-        "window": "往届参考：2026年5月16日决赛，现有资料未载征集起止日。",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "清华创新创业团队，学生及校友身份、项目阶段和参赛成员要求须按新届公告审核。",
-        "materials": "项目介绍、团队与学籍或校友证明、原创技术及商业验证材料。",
-        "caution": "闵宇恒当前学籍未确认。不能仅凭清华背景认定满足当届学生团队要求。",
-        "fit": "作为年度储备，先完成资格及成果匹配。",
-        "sources": [
-          [
-            "清华官方赛事报道",
-            "https://www.tsinghua.edu.cn/info/1177/126260.htm"
-          ]
-        ],
-        "planMonths": [
-          1,
-          2,
-          3
-        ],
-        "code": "Z030",
-        "history": false,
-        "action": "按计划月核对新公告、资格和费用后再安排提交。",
-        "state": "下一届待公布",
-        "category": "清华项目赛事",
-        "evidenceDate": "2026-12-04",
-        "catalogueCategory": "清华系创新创业类",
-        "reference": {
-          "award": "往届参考：2026.05.16决赛",
-          "summary": "往届：2026.05.16决赛"
-        },
-        "overview": [
-          "清华大学“校长杯”创新挑战赛依托清华创新创业教育与实践体系开展，面向符合当届条件的师生及校友项目。其价值主要在校园创新创业生态中的项目验证、评审展示与交流，适合科研成果转化和早期创业团队参与。"
-        ],
-        "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
-        ],
-        "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
-      },
-      {
-        "id": "women-tsinghua-doctor",
-        "name": "清华大学博士博士后科技创新创业大赛",
-        "short": "清华博士创业大赛",
-        "organizer": "清华大学技术创新研究中心、博士后联谊会",
-        "category": "清华系创新创业类",
-        "catalogueCategory": "清华系创新创业类",
-        "overview": [
-          "清华大学博士博士后科技创新创业大赛面向科研转化与科技创业团队，覆盖人工智能、先进制造和高端装备等方向。主要价值为清华科研创业生态中的项目展示和交流，女性在读博士可按团队与身份条件参与。"
-        ],
-        "eligibility": "团队须含符合当届条件的清华在读博士、在站博士后或离校10年内博士、博士后校友等。",
-        "window": "首届于2026年8月25日至9月20日征集。",
-        "fee": "官方通知未列申报收费。",
-        "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "具体类别、评审要求和权益见下方官方规则。"
-        ],
-        "subject": "团队／项目",
-        "history": false,
-        "planMonths": [],
-        "reference": {
-          "submit": "往届参考：2026.08.25—09.20"
-        },
-        "sources": [
-          [
-            "清华官方招募与资格",
-            "https://www.innovation.tsinghua.edu.cn/info/1575/23948.htm"
-          ]
-        ]
-      },
-      {
         "id": "women-future",
         "name": "未来女科学家计划",
         "short": "未来女科学家计划",
@@ -1820,46 +1404,49 @@
         ]
       },
       {
-        "id": "women-cartier",
-        "name": "Cartier Women’s Initiative",
-        "short": "Cartier女性创业项目奖",
-        "organizer": "卡地亚",
-        "category": "女性科研资助与创始人项目奖",
-        "catalogueCategory": "女性科研资助与创始人项目奖",
-        "overview": [
-          "Cartier Women’s Initiative支持女性领导的影响力企业，设区域奖及科技先锋奖等类别，结合资金支持、培训和创业者社群交流。其价值主要为企业影响力成长及国际创业交流，两个类别的企业阶段、融资和技术条件需分别对应。"
-        ],
-        "eligibility": "女性创始领导者；区域奖2027规则为年营收5万—500万美元、5—250人团队、股权等稀释性融资不超200万美元；科技先锋奖另按技术、融资及股权规则。",
-        "window": "2027届于2026年6月16日截止，已结束。",
-        "fee": "所附公开规则未列完整申报收费，不按免费认定。",
-        "materials": "个人履历、对应成果及当届表单；按下方官方规则补充。",
-        "participation": [
-          "通过所附官方页面的表单或推荐渠道提交。"
-        ],
-        "selectionFacts": [
-          "具体类别、评审要求和权益见下方官方规则。"
-        ],
-        "subject": "个人／按资格参选",
+        "id": "women-apea-top100",
+        "name": "亚太最具影响力青年女性TOP100",
+        "short": "亚太青年女性TOP100",
+        "organizer": "APEA亚太青年企业家论坛旗下亚太青年领袖计划",
+        "subject": "女性个人／报名渠道尚未公开",
+        "genderRestriction": "women",
         "history": false,
-        "planMonths": [],
-        "reference": {
-          "submit": "往届参考：2026.06.16截止"
-        },
-        "sources": [
-          [
-            "区域奖官方规则",
-            "https://www.cartierwomensinitiative.com/regional-awards"
-          ],
-          [
-            "科技先锋奖官方规则",
-            "https://www.cartierwomensinitiative.com/science-technology-pioneer-award"
-          ]
+        "researchCandidate": true,
+        "category": "创业与商业人物类",
+        "catalogueCategory": "创业与商业人物类",
+        "overview": [
+          "亚太青年领袖计划发布的跨领域青年女性人物榜单，覆盖商业、科技、文化、体育和学术。2026届100位入选者中，商业科技领域13位；主要价值为区域人物传播与跨领域交流。它不是Enterprise Asia的同名APEA企业奖，也不能据此称为APEC官方奖。"
+        ],
+        "eligibility": "主办方介绍面向APEC经济体45岁以下女性，关注个人成就、社会贡献与国际影响力。2000年出生满足已公开的年龄范围；完整申报办法及公开自荐渠道尚未披露，不能认定已开放申请。",
+        "window": "2026年11月22日已发布结果；2027届报名起止日、报名表和评审安排尚未公布。",
+        "fee": "已读取的发布资料没有披露申请或入选后的费用，不据此认定免费。",
+        "materials": "主办方尚未公开本项目的完整申报表和材料清单。",
+        "participation": [
+          "用户指定关注项目，保留在女性日历中跟踪。正式公开报名入口公布前，不列为已开放自主申报。"
         ],
         "subcategories": [
-          "Regional Awards：东亚区域类别，须符合营收、人数、融资及股权门槛",
-          "Science & Technology Pioneer Award：科技创新类别，另按技术阶段及融资条件",
-          "同届按官方规则选择申请类别"
-        ]
+          "亚太最具影响力青年女性TOP100（跨领域人物榜）"
+        ],
+        "selectionFacts": [
+          "已核实2026届榜单和主办账号；结果公布日期不是申报日期。",
+          "报名渠道未公开，既不虚构申报窗口，也不擅自认定仅限外部提名。"
+        ],
+        "reference": {
+          "award": "2026年11月22日发布榜单"
+        },
+        "planMonths": [],
+        "sources": [
+          [
+            "主办方认证账号发布2026榜单",
+            "https://www.sina.cn/news/detail/5368107680140316.html"
+          ],
+          [
+            "主办方介绍评选范围",
+            "https://www.sina.cn/news/detail/5368375528133717.html"
+          ]
+        ],
+        "evidenceDate": "2026-12-08",
+        "discoveryTracking": true
       },
       {
         "organizer": "《财富》（中文版）编辑部",
@@ -2012,26 +1599,6 @@
         "source": "https://www.forbeschina.com/leadership/72197"
       },
       {
-        "id": "gbai-submit",
-        "award": "gbai",
-        "stage": "submit",
-        "label": "资料提交",
-        "precision": "day",
-        "start": "2026-10-26",
-        "end": "2026-12-16",
-        "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-      },
-      {
-        "id": "gbai-award",
-        "award": "gbai",
-        "stage": "award",
-        "label": "深圳科创大会揭榜",
-        "precision": "day",
-        "start": "2026-12-31",
-        "end": "2026-12-31",
-        "source": "https://www.sieia.org/index.php/index/index/activity_details.html?id=90"
-      },
-      {
         "id": "tr35global-deadline",
         "award": "tr35global",
         "stage": "submit",
@@ -2043,76 +1610,6 @@
         "source": "https://35innovators.secure-platform.com/a"
       },
       {
-        "id": "inai-deadline",
-        "award": "inai",
-        "stage": "submit",
-        "label": "春季赛截止",
-        "precision": "day",
-        "start": "2027-01-30",
-        "end": "2027-01-30",
-        "source": "https://www.inaiawards.com/"
-      },
-      {
-        "id": "inai-results",
-        "award": "inai",
-        "stage": "award",
-        "label": "结果发布",
-        "precision": "day",
-        "start": "2027-02-28",
-        "end": "2027-02-28",
-        "source": "https://www.inaiawards.com/"
-      },
-      {
-        "id": "ifstudent-deadline",
-        "award": "ifstudent",
-        "stage": "submit",
-        "label": "材料截止",
-        "precision": "day",
-        "start": "2027-02-03",
-        "end": "2027-02-03",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-online",
-        "award": "ifstudent",
-        "stage": "review",
-        "label": "线上评审",
-        "precision": "day",
-        "start": "2027-03-10",
-        "end": "2027-03-19",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-final",
-        "award": "ifstudent",
-        "stage": "review",
-        "label": "终评",
-        "precision": "day",
-        "start": "2027-04-23",
-        "end": "2027-04-23",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-inform",
-        "award": "ifstudent",
-        "stage": "award",
-        "label": "获奖者通知，非公开发布",
-        "precision": "day",
-        "start": "2027-05-04",
-        "end": "2027-05-04",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
-        "id": "ifstudent-publish",
-        "award": "ifstudent",
-        "stage": "award",
-        "label": "颁奖及公开发布",
-        "precision": "month",
-        "month": "2027-06",
-        "display": "2027年6月（公告仅到月份）",
-        "source": "https://assets.ctfassets.net/9el74s703hin/mOwfImjegWGO1Xqordk1p/9d1d8f1afd84cf763cae0f5404451a03/Here-s_how_it_works__EN.pdf"
-      },
-      {
         "id": "checked-fortune-2026-submit",
         "award": "fortune",
         "stage": "submit",
@@ -2121,146 +1618,6 @@
         "end": "2026-07-02",
         "label": "2026年度申报截止；全年候选池另见规则",
         "source": "https://www.fortunechina.com/rankings/c/2026-01/27/content_404981.htm"
-      },
-      {
-        "id": "women-mdpi-robotics-award",
-        "award": "women-mdpi-robotics",
-        "stage": "award",
-        "precision": "day",
-        "start": "2027-01-31",
-        "end": "2027-01-31",
-        "label": "结果公布",
-        "source": "https://www.mdpi.com/journal/robotics/awards/4116"
-      },
-      {
-        "id": "women-mdpi-jimaging-submit",
-        "award": "women-mdpi-jimaging",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2026-12-31",
-        "end": "2026-12-31",
-        "label": "申请截止",
-        "source": "https://www.mdpi.com/journal/jimaging/awards/4023"
-      },
-      {
-        "id": "women-mdpi-jimaging-award",
-        "award": "women-mdpi-jimaging",
-        "stage": "award",
-        "precision": "day",
-        "start": "2027-02-28",
-        "end": "2027-02-28",
-        "label": "结果公布",
-        "source": "https://www.mdpi.com/journal/jimaging/awards/4023"
-      },
-      {
-        "id": "women-mdpi-designs-submit",
-        "award": "women-mdpi-designs",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2026-12-31",
-        "end": "2026-12-31",
-        "label": "申请截止",
-        "source": "https://www.mdpi.com/journal/designs/awards/4034"
-      },
-      {
-        "id": "women-mdpi-designs-award",
-        "award": "women-mdpi-designs",
-        "stage": "award",
-        "precision": "day",
-        "start": "2027-02-28",
-        "end": "2027-02-28",
-        "label": "结果公布",
-        "source": "https://www.mdpi.com/journal/designs/awards/4034"
-      },
-      {
-        "id": "women-mdpi-electronics-submit",
-        "award": "women-mdpi-electronics",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-02-28",
-        "end": "2027-02-28",
-        "label": "申请截止",
-        "source": "https://www.mdpi.com/journal/electronics/awards/4144"
-      },
-      {
-        "id": "women-mdpi-electronics-award",
-        "award": "women-mdpi-electronics",
-        "stage": "award",
-        "precision": "day",
-        "start": "2027-04-30",
-        "end": "2027-04-30",
-        "label": "结果公布",
-        "source": "https://www.mdpi.com/journal/electronics/awards/4144"
-      },
-      {
-        "id": "women-acmw-2026-12-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2026-12-15",
-        "end": "2026-12-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
-      },
-      {
-        "id": "women-acmw-2027-02-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-02-15",
-        "end": "2027-02-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
-      },
-      {
-        "id": "women-acmw-2027-04-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-04-15",
-        "end": "2027-04-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
-      },
-      {
-        "id": "women-acmw-2027-06-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-06-15",
-        "end": "2027-06-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
-      },
-      {
-        "id": "women-acmw-2027-08-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
-      },
-      {
-        "id": "women-acmw-2027-10-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-10-15",
-        "end": "2027-10-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
-      },
-      {
-        "id": "women-acmw-2027-12-15",
-        "award": "women-acmw",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-12-15",
-        "end": "2027-12-15",
-        "label": "官网常设批次截止日",
-        "source": "https://women.acm.org/scholarships/"
       },
       {
         "id": "women-wie-open",
@@ -2283,6 +1640,16 @@
         "source": "https://www.herizonawards.com/"
       },
       {
+        "id": "women-apea-top100-2026-published",
+        "award": "women-apea-top100",
+        "stage": "award",
+        "precision": "day",
+        "start": "2026-11-22",
+        "end": "2026-11-22",
+        "label": "2026榜单发布，非申报日期",
+        "source": "https://www.sina.cn/news/detail/5368107680140316.html"
+      },
+      {
         "id": "checked-fortune-mpw-2026-submit",
         "award": "fortune-mpw",
         "stage": "submit",
@@ -2299,7 +1666,7 @@
       {
         "name": "科技与学术支持类",
         "short": "科技与学术支持",
-        "count": 6
+        "count": 1
       },
       {
         "name": "人工智能与科技行业类",
@@ -2309,12 +1676,12 @@
       {
         "name": "创业与商业人物类",
         "short": "创业与商业人物",
-        "count": 14
+        "count": 13
       },
       {
         "name": "青年科技与地方荣誉类",
         "short": "青年科技与地方荣誉",
-        "count": 6
+        "count": 5
       },
       {
         "name": "女性综合荣誉与社群贡献类",
@@ -2324,12 +1691,12 @@
       {
         "name": "清华系创新创业类",
         "short": "清华系创新创业",
-        "count": 4
+        "count": 1
       },
       {
         "name": "女性科研资助与创始人项目奖",
         "short": "女性科研资助与创始人项目奖",
-        "count": 2
+        "count": 1
       }
     ],
     "scope": "女性创始人独立日历：女性专题与条件通用项目；记录申报条件，不保证每位候选人均合格。"
