@@ -5,7 +5,9 @@ export function createCompanyCalendar(founder){
  const candidates=['capek','gbai','inai','tsinghuakc','tsinghuapresident'];
  const historical=['pastgei','pastbda','pasttop50','pasttop100','pastcup'];
  const selected=new Set([...candidates,...historical]);
- const awards=founder.awards.filter(a=>selected.has(a.id)).map(a=>structuredClone(a));
+ const priorCompany=founder.companyCalendar;
+ const base=new Map([...founder.awards.filter(a=>selected.has(a.id)),...(priorCompany?.awards||[])].filter(a=>selected.has(a.id)).map(a=>[a.id,a]));
+ const awards=[...base.values()].map(a=>structuredClone(a));
  const doctoral=founder.femaleCalendar?.awards.find(a=>a.id==='women-tsinghua-doctor');
  if(doctoral)awards.push({...structuredClone(doctoral),subject:'团队／企业项目'});
  for(const a of awards){
@@ -27,11 +29,11 @@ export function createCompanyCalendar(founder){
  for(const p of companyPrograms){const a=companyProgramRecord(p);programPhases.push(...a.phases);delete a.phases;merged.set(a.id,a);}
  for(const entry of founder.companyResearch?.programs||[]){if(validCompanyResearchName(entry.name)&&!merged.has(entry.id))merged.set(entry.id,structuredClone(entry));}
  for(const a of founder.companyCalendar?.awards||[]){if(a.researchCandidate&&validCompanyResearchName(a.name)&&!merged.has(a.id))merged.set(a.id,structuredClone(a));}
- for(const [current,prior] of [['venture50','pastventure'],['forbesintelligent','pastfamily']]){const history=founder.awards.find(a=>a.id===prior),record=merged.get(current);if(history&&record){record.selectionFacts.push('已有历史荣誉：'+history.name);record.sources=[...new Map([...record.sources,...history.sources].map(s=>[s[1],s])).values()];}}
+ for(const [current,prior] of [['venture50','pastventure'],['forbesintelligent','pastfamily']]){const history=founder.awards.find(a=>a.id===prior),record=merged.get(current),old=priorCompany?.awards.find(a=>a.id===current);if(history&&record){record.selectionFacts.push('已有历史荣誉：'+history.name);record.sources=[...new Map([...record.sources,...history.sources].map(s=>[s[1],s])).values()];}else if(old&&record){record.selectionFacts=[...new Set([...record.selectionFacts,...(old.selectionFacts||[]).filter(s=>s.startsWith('已有历史荣誉：'))])];record.sources=[...new Map([...record.sources,...old.sources].map(s=>[s[1],s])).values()];}}
  const finalAwards=[...merged.values()];
  for(const a of finalAwards)if(!a.subcategories?.length)a.subcategories=[a.name];
  const ids=new Set(finalAwards.map(a=>a.id));
- const allPhases=[...founder.phases,...(founder.femaleCalendar?.phases||[])];
+ const allPhases=[...(priorCompany?.phases||[]),...founder.phases,...(founder.femaleCalendar?.phases||[])];
  const managedIds=new Set(companyPrograms.map(p=>p.id));
  const phases=[...new Map([...allPhases.filter(p=>ids.has(p.award)&&!managedIds.has(p.award)),...programPhases,...(founder.companyResearch?.phases||[])].map(p=>[p.id,structuredClone(p)])).values()];
  for(const evidence of founder.companyResearch?.evidence||[]){const a=merged.get(evidence.award);if(a&&!a.sources.some(s=>s[1]===evidence.url))a.sources.push(['检索资料（'+evidence.publisher+'）',evidence.url]);}

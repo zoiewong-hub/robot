@@ -45,6 +45,7 @@ jobs:
           node test-keywords.mjs
           node test-notices.mjs
           node test-catalogue.mjs
+          node test-calendar-scope.mjs
           node test-directory-updates.mjs
           node test-company.mjs
           node test-research.mjs

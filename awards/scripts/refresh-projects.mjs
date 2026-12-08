@@ -13,7 +13,7 @@ for(const id of Object.keys(PROJECTS).filter(x=>!target||x===target)){
  if(state.project?.id!==id)throw Error('项目资料不一致');
  // Common researched rules may be shared; query settings, discoveries and overlays stay independent.
  if(id!=='company')state.data=projectSnapshot(master,id).data;
- applyReviewedCatalogue(state);
+ applyReviewedCatalogue(state,{peerData:id==='founder'?master.data.femaleCalendar:master.data});
  applyRecordedDeadlines(state);
  const config=JSON.parse(await fs.readFile(path.join(dir,'search-config.json'),'utf8')),sources=JSON.parse(await fs.readFile(path.join(dir,'research-sources.json'),'utf8'));
  if(config.project!==id||sources.project!==id||config.keywords.some(k=>k.calendar!==id))throw Error('项目配置范围不一致');
@@ -25,7 +25,7 @@ for(const id of Object.keys(PROJECTS).filter(x=>!target||x===target)){
   await syncCompanyResearch(engine,report,{verify:fetchSource,keywordReport:keywords});
   state.data=engine.data.companyCalendar;state.data.companyResearch=engine.data.companyResearch;applyRecordedDeadlines(state);
  }
- applyReviewedCatalogue(state);
+ applyReviewedCatalogue(state,{peerData:id==='founder'?master.data.femaleCalendar:master.data});
  state.revision++;state.updatedAt=new Date().toISOString();state.sourceCheckedAt=report.completedAt;state.settings.scheduleEnabled=true;
  for(const [file,data]of [['calendar-state.json',state],['keyword-results.json',keywords],['research-results.json',report]])await fs.writeFile(path.join(dir,file),JSON.stringify(data,null,2)+'\n');
  console.log(JSON.stringify({project:id,records:state.data.awards.length,keywords:keywords.keywords.length,sources:report.sources.length}));

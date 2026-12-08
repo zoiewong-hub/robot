@@ -14,7 +14,7 @@ export async function buildProjects(master){
   const dir=path.join('projects',id),out=path.join('public','projects',id);await fs.mkdir(dir,{recursive:true});await fs.mkdir(out,{recursive:true});
   await createJSON(path.join(dir,'calendar-state.json'),projectSnapshot(initial,id));
   const state=await readJSON(path.join(dir,'calendar-state.json'));if(state.project?.id!==id)throw Error('项目资料不匹配：'+id);
-  const previous=JSON.stringify(state);applyReviewedCatalogue(state);
+  const previous=JSON.stringify(state);applyReviewedCatalogue(state,{peerData:id==='founder'?master.data.femaleCalendar:master.data});
   if(JSON.stringify(state)!==previous){state.revision++;state.updatedAt=new Date().toISOString();await fs.writeFile(path.join(dir,'calendar-state.json'),JSON.stringify(state,null,2)+'\n');}
   await createJSON(path.join(dir,'search-config.json'),initialProjectKeywords(keywords,id,state.data));
   await createJSON(path.join(dir,'research-sources.json'),{schemaVersion:1,project:id,revision:1,updatedAt:new Date().toISOString(),lastRequestId:null,sources:structuredClone(sources.sources)});

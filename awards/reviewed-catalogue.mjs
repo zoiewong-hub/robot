@@ -1,4 +1,5 @@
 import {filterApplicationCalendar} from './research-policy.mjs';
+import {reconcilePersonalCalendar,addApeaWomen} from './calendar-scope.mjs';
 const directory='https://www.fortunechina.com/rankings/node_13102.htm';
 const root='https://www.fortunechina.com/rankings/c/2026-01/27/';
 const common={organizer:'《财富》（中文版）编辑部',history:false,researchCandidate:false,selfApplication:true,evidenceDate:'2026-12-07',planMonths:[],materials:'先填写官方预申报表；收到编辑部邮件后按正式申报表提交完整材料。预申报不等于完成正式申报。',fee:'已读取的官方申报页未列收费标准；无依据认定免费或以付费换取入选。',participation:['通过官方申报页填写预申报意向，收到邮件后提交完整材料。'],selectionFacts:['全年接受申报；年度截止后提交的信息纳入次年候选池，不代表下一届截止日已经公布。','编辑部进行遴选，接受自主申报不等于保证入选。'],reference:{},noticeTracking:true};
@@ -35,8 +36,9 @@ function updateGoGlobal(data){
  data.phases=data.phases.filter(p=>!(p.award===a.id&&(p.id?.startsWith('checked-'+a.id+'-')||p.evidenceType==='user-provided-source-screenshot')));
  for(const p of [{stage:'submit',precision:'day',start:'2026-07-15',end:'2026-07-31',label:'2026申报：原文发布之日起至7月31日'},{stage:'award',precision:'month',start:'2026-09-01',end:'2026-09-30',display:'2026年9月中下旬（征集通知中的发布计划）',label:'计划发布，仅确定月份与中下旬，非实际日期确认'}])data.phases.push({...p,id:'checked-'+a.id+'-'+p.stage+'-2026',award:a.id,source:original,evidenceType:'organizer-announcement'});
 }
-export function applyReviewedCatalogue(state){
+export function applyReviewedCatalogue(state,{peerData}={}){
+ const personalPeers=state.project?[peerData].filter(Boolean):[structuredClone(state.data),structuredClone(state.data.femaleCalendar)].filter(Boolean);
  const scopes=state.project?[[state.project.id,state.data]]:[['founder',state.data],['women',state.data.femaleCalendar],['company',state.data.companyCalendar]];
- for(const [scope,data]of scopes){if(!data)continue;if(scope==='company'){add(data,'fortune-tech50');updateGoGlobal(data);}else {add(data,'fortune');if(scope==='women')add(data,'fortune-mpw');}filterApplicationCalendar(data);}
+ for(const [scope,data]of scopes){if(!data)continue;if(scope==='company'){add(data,'fortune-tech50');updateGoGlobal(data);}else {add(data,'fortune');if(scope==='women'){add(data,'fortune-mpw');addApeaWomen(data);}reconcilePersonalCalendar(data,scope,personalPeers);}filterApplicationCalendar(data);}
  return state;
 }
