@@ -3,7 +3,7 @@ import {readDirectory} from './source-directories.mjs';
 import {readFeed} from './keyword-search.mjs';
 import {publicURL} from './worker-source-utils.mjs';
 import {createEventResearcher} from './event-research.mjs';
-const awardContext=/奖|榜单|评选|表彰|获评|入选|award|honou?r|nomination/i;
+const awardContext=/奖|榜单|(?:年度|企业|产品|人物).{0,4}名册|评选|表彰|获评|入选|award|honou?r|nomination/i;
 const sourceHost=url=>publicURL(url).hostname.toLowerCase().replace(/^www\./,'');
 const isNewsProxy=url=>{try{return new URL(url).hostname==='news.google.com';}catch{return false;}};
 const matches=(url,host)=>{try{const h=sourceHost(url);return h===host||h.endsWith('.'+host);}catch{return false;}};
@@ -14,7 +14,7 @@ export async function searchSources(config,{fetcher=fetch,verify,now=new Date(),
  let cursor=0;
  async function run(){while(cursor<sources.length){const index=cursor++,s=sources[index],host=sourceHost(s.url),key=JSON.stringify([s.url,s.kind,s.category,s.query,s.enabled,s.byName?s.name:null]),row={id:s.id,name:s.name,kind:s.kind,category:s.category,url:s.url,status:s.enabled?'searching':'disabled',checkedAt:null,searchQuery:null,results:[],providers:[],error:null};report.sources[index]=row;if(!s.enabled)continue;
   if(cache?.has(key)){report.sources[index]={...structuredClone(cache.get(key)),id:s.id,name:s.name};continue;}
-  const q=(s.byName?'"'+s.name.replaceAll('"','')+'"':'site:'+host)+' '+(s.query||(s.kind==='peer'?'(获奖 OR 入选 OR 荣誉 OR award)':(s.kind==='media'&&s.category!=='business'?'(机器人 OR 具身智能 OR AI OR 科技 OR 创业) ':'')+'(申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)'));row.searchQuery=q;
+  const q=(s.byName?'"'+s.name.replaceAll('"','')+'"':'site:'+host)+' '+(s.query||(s.kind==='peer'?'(获奖 OR 入选 OR 荣誉 OR award)':(s.kind==='media'&&s.category!=='business'?'(机器人 OR 具身智能 OR AI OR 科技 OR 创业) ':'')+'(申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)'));row.searchQuery=q;
   const bing=new URL('https://www.bing.com/search');bing.search=new URLSearchParams({q,format:'rss',setmkt:'zh-CN'});
   const google=new URL('https://news.google.com/rss/search');google.search=new URLSearchParams({q,hl:'zh-CN',gl:'CN',ceid:'CN:zh-Hans'});
   let succeeded=false,directory=[];if(!s.byName)try{directory=await readDirectory(s,verify,fetcher);if(directory.length){row.providers.push({name:'官网申报目录',status:'read',count:directory.length});succeeded=true;}}catch(e){row.providers.push({name:'官网申报目录',status:'error',error:String(e.message)});}

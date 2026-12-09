@@ -238,5 +238,250 @@
         "source": "https://cn.wicinternet.org/2026-10/19/content_39054154.htm"
       }
     ]
+  },
+  {
+    "eventKey": "sra-annual",
+    "organizer": "深圳市机器人协会、《机器人与智能系统》（2025届组织）；中国科学院深圳先进技术研究院指导",
+    "category": "机器人行业评选",
+    "catalogueCategory": "人工智能与机器人行业类",
+    "dateIdentity": "深圳机器人年度评选",
+    "window": "协会于2026年9月30日发布报名启动公告；截止日、评审和揭晓日待核实。2025届于2025年12月19日揭晓。",
+    "fee": "已核实的资料未披露完整参评费用。",
+    "reference": {
+      "submit": "2026年9月30日发布报名启动公告，截止日待核实",
+      "award": "2025年12月19日揭晓"
+    },
+    "selectionFacts": [
+      "2025年12月19日揭晓，协会公众号于12月26日发布获奖名单。",
+      "2026启动公告正文未能完整读取，各子奖的报名方式、资格和截止日以协会当届规则为准。"
+    ],
+    "id": "sra",
+    "programKey": "sra",
+    "calendars": [
+      "founder",
+      "women"
+    ],
+    "name": "深圳机器人年度评选·机器人产业新生代领袖奖",
+    "short": "深圳机器人·新生代领袖",
+    "subject": "个人",
+    "overview": [
+      "深圳机器人年度评选的人物奖。2025届赛博格机器人联合创始人兼CEO董典彪、安诺机器人创始人兼CEO黄煌获奖。"
+    ],
+    "subcategories": [
+      "机器人产业新生代领袖奖"
+    ],
+    "eligibility": "面向机器人行业领袖人物。两套个人日历均跟踪该方向，具体年龄、性别、地域、任职及个人自荐条件待核实。",
+    "materials": "可先整理个人履历、代表性技术和产业成果，材料清单以当届通知为准。",
+    "participation": [
+      "从协会报名启动公告进入，先确认人物奖的报名方式、申报主体和资格。"
+    ],
+    "sources": [
+      [
+        "协会2026报名启动原文",
+        "https://mp.weixin.qq.com/s/QgUXq7RNuc7wEjK_L3G3hA"
+      ],
+      [
+        "协会动态与公告目录",
+        "https://www.szrobotics.cn/nr.jsp?_jcp=4_13"
+      ],
+      [
+        "获奖企业佐证：赛博格机器人",
+        "https://www.cyb-org.cn/index.php?id=49"
+      ],
+      [
+        "获奖企业佐证：安诺机器人",
+        "https://robotanno.com/fazhanlicheng/"
+      ]
+    ],
+    "phases": [
+      {
+        "stage": "submit",
+        "dateRole": "opening",
+        "precision": "day",
+        "start": "2026-09-30",
+        "end": "2026-09-30",
+        "label": "2026届报名启动公告；截止日待核实",
+        "source": "https://www.szrobotics.cn/nr.jsp?_jcp=4_13"
+      },
+      {
+        "stage": "award",
+        "precision": "day",
+        "start": "2025-12-19",
+        "end": "2025-12-19",
+        "label": "2025届实际揭晓并颁奖",
+        "source": "https://www.cyb-org.cn/index.php?id=49"
+      }
+    ]
+  },
+  {
+    "eventKey": "sra-annual",
+    "organizer": "深圳市机器人协会、《机器人与智能系统》（2025届组织）；中国科学院深圳先进技术研究院指导",
+    "category": "机器人行业评选",
+    "catalogueCategory": "人工智能与机器人行业类",
+    "dateIdentity": "深圳机器人年度评选",
+    "window": "协会于2026年9月30日发布报名启动公告；截止日、评审和揭晓日待核实。2025届于2025年12月19日揭晓。",
+    "fee": "已核实的资料未披露完整参评费用。",
+    "reference": {
+      "submit": "2026年9月30日发布报名启动公告，截止日待核实",
+      "award": "2025年12月19日揭晓"
+    },
+    "selectionFacts": [
+      "2025年12月19日揭晓，协会公众号于12月26日发布获奖名单。",
+      "2026启动公告正文未能完整读取，各子奖的报名方式、资格和截止日以协会当届规则为准。"
+    ],
+    "id": "sra-company",
+    "programKey": "sra-company",
+    "calendars": [
+      "company"
+    ],
+    "name": "深圳机器人年度评选（企业类）",
+    "short": "深圳机器人年度评选",
+    "subject": "企业／技术／应用案例",
+    "overview": [
+      "深圳市机器人协会组织的行业评选，关注企业贡献、核心技术及应用案例。2025届大寰机器人获机器人核心技术创新奖。"
+    ],
+    "subcategories": [
+      "机器人产业领军企业奖",
+      "机器人核心技术创新奖",
+      "机器人应用典型案例奖"
+    ],
+    "eligibility": "按当届企业奖、核心技术或应用案例方向核对参评主体、地域和成果门槛。",
+    "materials": "可先整理企业资料、核心技术与落地应用案例，材料清单以当届通知为准。",
+    "participation": [
+      "从协会报名启动公告查看当届企业方向及报名方式。"
+    ],
+    "sources": [
+      [
+        "协会2026报名启动原文",
+        "https://mp.weixin.qq.com/s/QgUXq7RNuc7wEjK_L3G3hA"
+      ],
+      [
+        "协会动态与公告目录",
+        "https://www.szrobotics.cn/nr.jsp?_jcp=4_13"
+      ],
+      [
+        "2025届核心技术创新奖：大寰机器人获奖原文",
+        "https://www.dh-robotics.com/13206.html"
+      ],
+      [
+        "2025届应用典型案例奖：迈步机器人获奖稿",
+        "https://www.eefocus.com/article/1933287.html"
+      ],
+      [
+        "2025届产业领军企业奖：华成工控获奖原文",
+        "https://www.hc-system.com/news/1109.html"
+      ]
+    ],
+    "phases": [
+      {
+        "stage": "submit",
+        "dateRole": "opening",
+        "precision": "day",
+        "start": "2026-09-30",
+        "end": "2026-09-30",
+        "label": "2026届报名启动公告；截止日待核实",
+        "source": "https://www.szrobotics.cn/nr.jsp?_jcp=4_13"
+      },
+      {
+        "stage": "award",
+        "precision": "day",
+        "start": "2025-12-19",
+        "end": "2025-12-19",
+        "label": "2025届实际揭晓并颁奖",
+        "source": "https://www.dh-robotics.com/13206.html"
+      }
+    ]
+  },
+  {
+    "id": "wise-enterprises",
+    "programKey": "wise-enterprises",
+    "eventKey": "36kr-wise",
+    "calendars": [
+      "company"
+    ],
+    "name": "36氪 WISE 商业之王年度企业系列名册",
+    "short": "36氪 WISE·年度企业",
+    "subject": "企业／公开申报",
+    "organizer": "36氪",
+    "category": "企业榜单",
+    "catalogueCategory": "企业榜单",
+    "dateIdentity": "商业之王",
+    "overview": [
+      "36氪在 WISE 商业之王系列中发布的年度企业名册。具身智能先锋企业方向涵盖机器人本体、模型、关键部件与应用，关注技术和商业化落地。"
+    ],
+    "subcategories": [
+      "AI产业创新企业",
+      "具身智能先锋企业",
+      "半导体产业突破企业",
+      "先进制造标杆企业",
+      "产业数智化服务企业",
+      "大健康产业创新企业",
+      "消费新趋势塑造企业",
+      "出海全球化服务企业",
+      "空天产业创新企业",
+      "最具商业潜力企业"
+    ],
+    "eligibility": "企业可主动提交申报。具身智能企业可重点查看具身智能先锋企业方向，各子榜单条件请核对当届企业申报指南。",
+    "window": "2026年8月10日启动申报，10月15日关闭申报通道，11月22日线上发布年度企业名册，11月26日在大会首日发布。2027届日程待公布。",
+    "fee": "已核实的2026公告未列完整参评费用。",
+    "materials": "可先整理主营业务、核心技术、代表产品、商业化部署与量化成果。正式材料以当届企业申报指南为准。",
+    "participation": [
+      "按36氪官方调研启动页中的企业申报指南提交。新一届请使用当届企业入口。"
+    ],
+    "selectionFacts": [
+      "11月22日为官方线上发布，11月26日为大会发布，两处日期对应不同环节。"
+    ],
+    "sources": [
+      [
+        "36氪2026年度名册启动通知及申报指南",
+        "https://www.36kr.com/p/3933570306227592"
+      ],
+      [
+        "36氪官方微博确认10月15日截止",
+        "https://www.sina.cn/news/detail/5352112294201042.html"
+      ],
+      [
+        "36氪年度企业名册正式发布",
+        "https://ad.36kr.com/p/4080920403743624"
+      ],
+      [
+        "36氪 WISE 大会专题及议程",
+        "https://wise.36kr.com/wise-2026-nov"
+      ],
+      [
+        "大会首日发布确认",
+        "https://kfqgw.beijing.gov.cn/ywdt/gzdt/202611/t20261127_4959461.html"
+      ]
+    ],
+    "reference": {
+      "submit": "2026年8月10日—10月15日",
+      "award": "2026年11月22日线上发布，11月26日大会发布"
+    },
+    "phases": [
+      {
+        "stage": "submit",
+        "precision": "day",
+        "start": "2026-08-10",
+        "end": "2026-10-15",
+        "label": "2026届企业申报，10月15日关闭通道",
+        "source": "https://www.sina.cn/news/detail/5352112294201042.html"
+      },
+      {
+        "stage": "award",
+        "precision": "day",
+        "start": "2026-11-22",
+        "end": "2026-11-22",
+        "label": "2026企业名册线上发布",
+        "source": "https://ad.36kr.com/p/4080920403743624"
+      },
+      {
+        "stage": "award",
+        "precision": "day",
+        "start": "2026-11-26",
+        "end": "2026-11-26",
+        "label": "WISE大会首日企业名册发布",
+        "source": "https://wise.36kr.com/wise-2026-nov"
+      }
+    ]
   }
 ]

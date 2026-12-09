@@ -3,9 +3,21 @@ import path from 'node:path';
 import {applyReviewedCatalogue} from './reviewed-catalogue.mjs';
 import {importPeerDirectory} from './peer-directory.mjs';
 import {importMediaDirectory} from './media-directory.mjs';
+import {normalizeSources} from './research-config.mjs';
 import {PROJECTS,projectSnapshot,initialProjectKeywords,renderProjectHTML} from './projects.mjs';
 export async function readJSON(file,fallback){try{return JSON.parse(await fs.readFile(file,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;return fallback;}}
 async function createJSON(file,value){try{await fs.writeFile(file,JSON.stringify(value,null,2)+'\n',{flag:'wx'});}catch(e){if(e.code!=='EEXIST')throw e;}}
+function importShenzhenRoboticsAssociation(config){
+ const catalogue='shenzhen-robotics-association-2026-12-09',imported=config.importedCatalogues||[];
+ if(imported.includes(catalogue))return config;
+ const sources=normalizeSources(config.sources);
+ const present=sources.some(s=>s.kind==='other'&&(s.name==='深圳市机器人协会'||new URL(s.url).hostname.replace(/^www\./,'')==='szrobotics.cn'));
+ if(!present){
+  const id=sources.some(s=>s.id==='shenzhen-robotics-association')?'szrobotics-cn':'shenzhen-robotics-association';
+  sources.push({id,kind:'other',category:'association',name:'深圳市机器人协会',url:'https://www.szrobotics.cn/nr.jsp?_jcp=4_13',query:'深圳机器人年度评选',enabled:true});
+ }
+ return {...config,sources:normalizeSources(sources),revision:config.revision+1,updatedAt:new Date().toISOString(),importedCatalogues:[...imported,catalogue]};
+}
 export async function buildProjects(master){
  const initial=process.env.AWARDS_INITIAL_STATE?await readJSON(process.env.AWARDS_INITIAL_STATE,master):master;
  const keywords=await readJSON('search-config.json',{revision:1,keywords:[]}),sources=await readJSON('research-sources.json',{sources:[]});
@@ -20,7 +32,7 @@ export async function buildProjects(master){
   if(JSON.stringify(state)!==previous){state.revision++;state.updatedAt=new Date().toISOString();await fs.writeFile(path.join(dir,'calendar-state.json'),JSON.stringify(state,null,2)+'\n');}
   await createJSON(path.join(dir,'search-config.json'),initialProjectKeywords(keywords,id,state.data));
   await createJSON(path.join(dir,'research-sources.json'),{schemaVersion:1,project:id,revision:1,updatedAt:new Date().toISOString(),lastRequestId:null,sources:structuredClone(sources.sources)});
-  const sourceFile=path.join(dir,'research-sources.json'),oldSources=await readJSON(sourceFile),importedSources=importMediaDirectory(importPeerDirectory(oldSources));
+  const sourceFile=path.join(dir,'research-sources.json'),oldSources=await readJSON(sourceFile),importedSources=importShenzhenRoboticsAssociation(importMediaDirectory(importPeerDirectory(oldSources)));
   if(importedSources!==oldSources)await fs.writeFile(sourceFile,JSON.stringify(importedSources,null,2)+'\n');
   await createJSON(path.join(dir,'keyword-results.json'),{configRevision:0,completedAt:null,keywords:[],calendarUpdates:[]});
   await createJSON(path.join(dir,'research-results.json'),{configRevision:0,completedAt:null,sources:[]});
