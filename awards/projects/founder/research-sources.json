@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "project": "founder",
-  "revision": 3,
-  "updatedAt": "2026-12-09T02:54:35.588Z",
-  "lastRequestId": null,
+  "revision": 4,
+  "updatedAt": "2026-12-09T03:09:24.047Z",
+  "lastRequestId": "6c0d400c-a3b5-4cf3-9bfa-1cae3fa3ed28",
   "sources": [
     {
       "id": "ofweek",
@@ -617,5 +617,6 @@
     "at": "2026-12-09T02:54:35.584Z",
     "requested": 33,
     "pending": []
-  }
+  },
+  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/10"
 }

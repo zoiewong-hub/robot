@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T02:57:38.466Z",
-  "completedAt": "2026-12-09T02:57:43.965Z",
+  "startedAt": "2026-12-09T03:09:24.997Z",
+  "completedAt": "2026-12-09T03:09:32.342Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T02:57:38.777Z",
+      "checkedAt": "2026-12-09T03:09:25.606Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T02:57:38.950Z",
+      "checkedAt": "2026-12-09T03:09:26.047Z",
       "status": "complete",
       "results": [
         {
@@ -96,15 +96,6 @@
           "publishedAt": "2026-10-14T07:00:00.000Z",
           "publisherUrl": "https://www.shobserver.cn/",
           "publisherName": "上观新闻",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "五年近150人上榜、融资超50亿元！这张U30青年创业榜单蓄起长三角科创“一池春水” - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04c1YxODNBa3VSZEM3VTUzcEhhRURCUHE0RjA2dU1JVThqTXhzWEg5U3pRVVoyYmg0QmVSaUZQVVloYlpuazhsV3dUcEE?oc=5",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
-          "publisherUrl": "https://feng.ifeng.com/",
-          "publisherName": "凤凰网",
           "official": false,
           "verification": "检索发现"
         },
@@ -136,7 +127,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 4
+          "count": 3
         }
       ],
       "error": null,
@@ -147,7 +138,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T02:57:39.100Z",
+      "checkedAt": "2026-12-09T03:09:26.492Z",
       "status": "complete",
       "results": [
         {
@@ -196,11 +187,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "祝贺！AIR可进化AI医疗智能体入选清华2025前沿科技榜单 - 清华大学智能产业研究院",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSXMyM1NtY0NOd2xldm9uTnBuYjN2c0lHSVV6Ym1CV2VLczNlOE43VElWUjczUUNuYzhiWXZfMlZOMkgtdXBJekpGSHJocUFwY21BOG56aF9tdw?oc=5",
-          "publishedAt": "2025-11-24T08:00:00.000Z",
-          "publisherUrl": "https://air.tsinghua.edu.cn/",
-          "publisherName": "清华大学智能产业研究院",
+          "title": "全球第五 中国第一！最“壕”校友圈榜单 浙大力压耶鲁清华 - 东方财富网",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYlQwQ3hLNGZqallrWjR5b1A0Z3B6THBnXzNHQ2VXd2gxQmtfZXBYcTdQMUt4WkhEUkdzVkVpTEVRTGhWSmJjZkxSQkthN1ZtcWR4dGIxLUU5VURGSXlLNA?oc=5",
+          "publishedAt": "2026-05-15T07:00:00.000Z",
+          "publisherUrl": "https://wap.eastmoney.com/",
+          "publisherName": "东方财富网",
           "official": false,
           "verification": "检索发现"
         }
@@ -225,7 +216,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T02:57:39.243Z",
+      "checkedAt": "2026-12-09T03:09:26.970Z",
       "status": "complete",
       "results": [
         {
@@ -303,7 +294,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-09T02:57:39.243Z",
+      "checkedAt": "2026-12-09T03:09:26.970Z",
       "status": "complete",
       "results": [
         {
@@ -334,7 +325,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T02:57:40.893Z",
+      "checkedAt": "2026-12-09T03:09:29.119Z",
       "status": "complete",
       "results": [
         {
