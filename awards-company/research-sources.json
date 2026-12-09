@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
-  "updatedAt": "2026-12-09T02:54:35.611Z",
-  "lastRequestId": "4e8c675b-b5f5-4523-9381-1559758096ae",
-  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/8",
+  "revision": 6,
+  "updatedAt": "2026-12-09T05:52:44.202Z",
+  "lastRequestId": "e33fd0d0-8d14-4dff-b4db-840d4812281a",
+  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/11",
   "sources": [
     {
       "id": "ofweek",
@@ -48,7 +48,7 @@
       "name": "C114通信网",
       "url": "https://www.c114.com.cn/",
       "query": "",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "qbit",
