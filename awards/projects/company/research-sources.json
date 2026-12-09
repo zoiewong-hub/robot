@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-09T02:20:17.032Z",
-  "lastRequestId": "6794a618-ef11-46fd-a330-4a5e378939ed",
-  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/7",
+  "revision": 3,
+  "updatedAt": "2026-12-09T02:30:33.133Z",
+  "lastRequestId": "4e8c675b-b5f5-4523-9381-1559758096ae",
+  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/8",
   "sources": [
     {
       "id": "ofweek",
@@ -209,6 +209,51 @@
       "category": "startup",
       "name": "投资界",
       "url": "https://www.pedaily.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "s-96103fd0-1261-46ad-a912-3c9ece1d5fa3",
+      "kind": "peer",
+      "category": "robot",
+      "name": "逐际动力",
+      "url": "https://www.limxdynamics.com/zh",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "s-ac364d5a-cf45-4742-ae85-5b01b4bc8196",
+      "kind": "peer",
+      "category": "robot",
+      "name": "银河通用",
+      "url": "https://www.galbot.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "s-7d2a15a4-ab3f-4200-9221-08daaeddf16a",
+      "kind": "peer",
+      "category": "robot",
+      "name": "千寻智能",
+      "url": "https://www.spirit-ai.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "s-463ac48f-e0e9-48a8-b3f7-534296c06513",
+      "kind": "peer",
+      "category": "robot",
+      "name": "自变量",
+      "url": "https://x2robot.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "s-29abd5e2-cf01-4a14-834b-44de33ca3b71",
+      "kind": "peer",
+      "category": "robot",
+      "name": "众擎",
+      "url": "https://www.engineai.com.cn/?m=home&c=Lists&a=index&tid=8",
       "query": "",
       "enabled": true
     }

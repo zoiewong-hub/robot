@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T02:20:17.831Z",
-  "completedAt": "2026-12-09T02:20:21.264Z",
+  "startedAt": "2026-12-09T02:30:34.145Z",
+  "completedAt": "2026-12-09T02:30:38.158Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:20:18.616Z",
+      "checkedAt": "2026-12-09T02:30:34.950Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:20:19.093Z",
+      "checkedAt": "2026-12-09T02:30:35.576Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:20:19.588Z",
+      "checkedAt": "2026-12-09T02:30:36.254Z",
       "status": "complete",
       "results": [
         {
@@ -255,7 +255,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T02:20:19.588Z",
+      "checkedAt": "2026-12-09T02:30:36.254Z",
       "status": "complete",
       "results": [
         {
@@ -287,9 +287,9 @@
     "added": 1,
     "matched": 24,
     "updatedDates": 0,
-    "ignored": 67,
-    "at": "2026-12-09T02:20:40.376Z",
+    "ignored": 60,
+    "at": "2026-12-09T02:30:59.515Z",
     "programs": 14,
-    "totalCandidates": 25
+    "totalCandidates": 26
   }
 }
