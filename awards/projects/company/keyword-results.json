@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-09T02:33:23.114Z",
-  "completedAt": "2026-12-09T02:33:27.370Z",
+  "startedAt": "2026-12-09T02:58:23.693Z",
+  "completedAt": "2026-12-09T02:58:28.261Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:33:23.815Z",
+      "checkedAt": "2026-12-09T02:58:23.954Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:33:24.252Z",
+      "checkedAt": "2026-12-09T02:58:24.089Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:33:24.703Z",
+      "checkedAt": "2026-12-09T02:58:24.207Z",
       "status": "complete",
       "results": [
         {
@@ -255,7 +255,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:33:25.108Z",
+      "checkedAt": "2026-12-09T02:58:24.760Z",
       "status": "complete",
       "results": [
         {
@@ -295,20 +295,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "《2025胡润U35中国创业先锋》榜单发布 槟气创始人刘东原入选 - 中国日报网",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UEEyWERBUFkyT1lSU3dKbWh6OHhNRnhrWDU5bVhYdDlka3dlYjRrUnZPbkpIdlFfZTZTSXN5UVhTc3FObEZ4TUJFazc4ck9kM1lsaXhOSHJEenAzSjZtNE10Z3p5RE9wVWQwVFBxWDZmWGhKdUs1djFJakk?oc=5",
-          "publishedAt": "2026-07-22T07:00:00.000Z",
-          "publisherUrl": "https://cn.chinadaily.com.cn/",
-          "publisherName": "中国日报网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "《2025常熟昆承湖·胡润U30中国创业先锋》榜单发布，上榜企业平均估值2.8亿元 - 广州日报新花城",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFFKVVRhaHhXS3hYWlNfVTIwaGIwbEdXeExLNW12dk03V09pMHZ0bnJOaThOc0l0RHFYUzBTNURtU1ZTTl82dk5salFWdXBNeFVJNlpZZ1pSM0NyTFcwMXZ0dWg3QXNsbDlwUkVqTU85Y183enpDSGFTeENIQzJpNU9sUFMxaFl5VkE?oc=5",
           "publishedAt": "2026-07-16T07:00:00.000Z",
           "publisherUrl": "https://huacheng.gz-cmc.com/",
           "publisherName": "广州日报新花城",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "《2025胡润U35中国创业先锋》榜单发布 槟气创始人刘东原入选 - 中国日报网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UEEyWERBUFkyT1lSU3dKbWh6OHhNRnhrWDU5bVhYdDlka3dlYjRrUnZPbkpIdlFfZTZTSXN5UVhTc3FObEZ4TUJFazc4ck9kM1lsaXhOSHJEenAzSjZtNE10Z3p5RE9wVWQwVFBxWDZmWGhKdUs1djFJakk?oc=5",
+          "publishedAt": "2026-07-22T07:00:00.000Z",
+          "publisherUrl": "https://cn.chinadaily.com.cn/",
+          "publisherName": "中国日报网",
           "official": false,
           "verification": "检索发现"
         }
@@ -333,7 +333,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:33:25.628Z",
+      "checkedAt": "2026-12-09T02:58:25.230Z",
       "status": "complete",
       "results": [
         {
@@ -407,11 +407,50 @@
       "searchQuery": "00后"
     },
     {
+      "id": "discovery-company-discovered-88de1605",
+      "query": "中国AI出海未来独角兽企业TOP100",
+      "calendar": "company",
+      "award": "discovered-88de1605",
+      "checkedAt": "2026-12-09T02:58:25.473Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "中国AI出海未来独角兽企业TOP100榜单发布- 中国日报网 - China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1URVctOTY3R2NhTC1UUklWOWs0d1lVSmIxZHlPQTRLNVRYTkNkWFJSc0lDLWl1OFRROTFjYVloOWJlSVZFYTZDcnZXRExwZ1VHQjFNSWpXMDdQN3ZsZjhzY0lkQ0lianMyTHBHbjVoQUdCR2xPYk9NY08zZkU?oc=5",
+          "publishedAt": "2025-09-20T07:00:00.000Z",
+          "publisherUrl": "https://gx.chinadaily.com.cn/",
+          "publisherName": "China Daily",
+          "official": false,
+          "verification": "检索发现",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-88de1605",
+            "name": "中国AI出海未来独角兽企业TOP100",
+            "status": "已同步公司日历"
+          }
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 1
+        }
+      ],
+      "error": null,
+      "searchQuery": "中国AI出海未来独角兽企业TOP100"
+    },
+    {
       "id": "official-company-discovered-d1507f31",
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T02:33:25.628Z",
+      "checkedAt": "2026-12-09T02:58:25.473Z",
       "status": "complete",
       "results": [
         {
@@ -436,16 +475,238 @@
       ],
       "error": null,
       "searchQuery": "中国科技50强"
+    },
+    {
+      "id": "official-company-discovered-373c8b5e",
+      "query": "世界互联网大会杰出贡献奖",
+      "calendar": "company",
+      "award": "discovered-373c8b5e",
+      "checkedAt": "2026-12-09T02:58:26.261Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-04/13/content_38705461.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-05/08/content_38753702.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-06/29/content_38856911.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/node_163573.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
+          "url": "https://awards.wicinternet.org/",
+          "official": false,
+          "verification": "官方正文未读取：robots.txt 未能读取（HTTP 302）",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历",
+            "readError": "robots.txt 未能读取（HTTP 302）"
+          }
+        },
+        {
+          "title": "5位个人、14家企业获奖！世界互联网大会杰出贡献奖名单揭晓",
+          "url": "https://cn.wicinternet.org/2025-11/07/content_38406063.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "review": "申报主体方向不匹配或未明确；不更新截止日",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历",
+            "dateNote": "申报主体方向不匹配或未明确；不更新截止日"
+          }
+        },
+        {
+          "title": "“奖”述贡献！世界互联网大会杰出贡献奖名单即将揭晓",
+          "url": "https://cn.wicinternet.org/2025-10/31/content_38383814.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "review": "申报主体方向不匹配或未明确；不更新截止日",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历"
+          }
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 5
+        }
+      ],
+      "error": null,
+      "searchQuery": "世界互联网大会杰出贡献奖"
+    },
+    {
+      "id": "official-company-wic-science",
+      "query": "世界互联网大会领先科技奖",
+      "calendar": "company",
+      "award": "wic-science",
+      "checkedAt": "2026-12-09T02:58:27.187Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "世界互联网大会领先科技奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-03/20/content_38660331.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会领先科技奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-05/26/content_38791087.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会领先科技奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-06/09/content_38819845.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会领先科技奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-11/03/content_39082076.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "世界互联网大会领先科技奖 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/scitec.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "2026年世界互联网大会领先科技奖",
+          "url": "https://cn.wicinternet.org/node_171634.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "2025年世界互联网大会领先科技奖",
+          "url": "https://cn.wicinternet.org/node_166734.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "2024年世界互联网大会领先科技奖",
+          "url": "https://cn.wicinternet.org/node_160998.htm",
+          "official": true,
+          "verification": "官方正文已读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "wic-science",
+            "name": "世界互联网大会领先科技奖",
+            "status": "已同步公司日历"
+          }
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 5
+        }
+      ],
+      "error": null,
+      "searchQuery": "世界互联网大会领先科技奖"
     }
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 0,
-    "matched": 25,
+    "added": 2,
+    "matched": 43,
     "updatedDates": 0,
-    "ignored": 81,
-    "at": "2026-12-09T02:33:46.069Z",
+    "ignored": 131,
+    "at": "2026-12-09T02:58:30.907Z",
     "programs": 15,
-    "totalCandidates": 26
+    "totalCandidates": 27
   }
 }

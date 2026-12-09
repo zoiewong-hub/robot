@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-08T07:19:56.632Z",
-  "completedAt": "2026-12-08T07:20:11.494Z",
+  "startedAt": "2026-12-09T02:57:13.716Z",
+  "completedAt": "2026-12-09T02:57:34.362Z",
   "sources": [
     {
       "id": "ofweek",
@@ -11,7 +11,7 @@
       "category": "ai",
       "url": "https://robot.ofweek.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:19:58.514Z",
+      "checkedAt": "2026-12-09T02:57:15.994Z",
       "searchQuery": "site:robot.ofweek.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -152,7 +152,7 @@
       "category": "ai",
       "url": "https://www.leaderobot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:19:59.453Z",
+      "checkedAt": "2026-12-09T02:57:16.776Z",
       "searchQuery": "site:leaderobot.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -255,7 +255,7 @@
       "category": "ai",
       "url": "https://www.robot-china.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:19:59.165Z",
+      "checkedAt": "2026-12-09T02:57:16.138Z",
       "searchQuery": "site:robot-china.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -279,7 +279,7 @@
       "category": "ai",
       "url": "https://www.gg-robot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:19:58.992Z",
+      "checkedAt": "2026-12-09T02:57:16.542Z",
       "searchQuery": "site:gg-robot.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -308,7 +308,7 @@
       "category": "ai",
       "url": "https://www.c114.com.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:02.046Z",
+      "checkedAt": "2026-12-09T02:57:23.220Z",
       "searchQuery": "site:c114.com.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -384,13 +384,17 @@
           "verification": "订阅标记的来源匹配，原文尚未读取",
           "calendarSync": {
             "calendar": "company",
-            "award": "discovered-da3b1f07",
-            "name": "三家量子科技企业入选中国潜在独角兽榜单",
-            "status": "研究候选已入表"
+            "status": "不纳入申报日历",
+            "reason": "用户明确移除：量子科技企业获选报道与具身智能筛选范围关联不足，新闻标题也不是独立奖名。"
           }
         }
       ],
       "providers": [
+        {
+          "name": "官网申报目录",
+          "status": "error",
+          "error": "robots.txt 访问失败"
+        },
         {
           "name": "Bing RSS",
           "status": "read",
@@ -411,7 +415,7 @@
       "category": "ai",
       "url": "https://www.qbitai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:01.012Z",
+      "checkedAt": "2026-12-09T02:57:19.072Z",
       "searchQuery": "site:qbitai.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -495,6 +499,16 @@
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "首个AI翻译实战榜单出炉！GPT-4o稳坐天花板，Qwen擅长文化丨开源 - 量子位",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZlhXcW9xSzFjaWEwN2JRMnNoY19uUU16VXgyT0lGbHFaZk1TT0NQOXhzM2lmZXAyRVJSNHc2UWVfRm5mVF9pMW5hb1pSOFNhRDNwYg?oc=5",
+          "publishedAt": "2025-05-23T07:00:00.000Z",
+          "publisherUrl": "https://www.qbitai.com/",
+          "publisherName": "量子位",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
         }
       ],
       "providers": [
@@ -506,10 +520,26 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 7
+          "count": 9
         }
       ],
-      "error": null
+      "error": null,
+      "eventResearch": [
+        {
+          "name": "智能未来大会",
+          "relationship": "仅从新闻提取的活动名，主办关系未核实",
+          "queries": [
+            "智能未来大会 奖项设置 申报规则",
+            "智能未来大会 征集 截止 延期",
+            "智能未来大会 获奖名单 发布"
+          ],
+          "status": "活动线索，尚未核实官方主办方",
+          "pages": [],
+          "programs": [],
+          "errors": [],
+          "searchResults": []
+        }
+      ]
     },
     {
       "id": "jiqizhixin",
@@ -518,7 +548,7 @@
       "category": "ai",
       "url": "https://www.jiqizhixin.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:01.132Z",
+      "checkedAt": "2026-12-09T02:57:18.864Z",
       "searchQuery": "site:jiqizhixin.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -542,7 +572,7 @@
       "category": "ai",
       "url": "https://www.163.com/tech/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:02.663Z",
+      "checkedAt": "2026-12-09T02:57:28.071Z",
       "searchQuery": "site:163.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -565,16 +595,6 @@
           "title": "2027浙江独角兽企业系列榜单开启征集 - 网易新闻客户端",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83NHd5Si1VSXhpZHlPTXlrUGdubGE0dG9RSmNoOXdHUDFCLXhIbU9zWVR1dTdkdVdBUW5VeWFhYnc4dTdpVllRM3AycVhwT3pIeFJlVi1EdDYtZ0p1?oc=5",
           "publishedAt": "2026-10-13T07:00:00.000Z",
-          "publisherUrl": "https://c.m.163.com/",
-          "publisherName": "网易新闻客户端",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "寻找2027杭州独角兽！榜单征集开启！ - 网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Wi1aNlZ3MjNTZWVINjh3LW9zb05vU1ZXZmZWcWNYOC1GbTlQNERxYU11SUQ1MFgtWUt2SnV2VkF0MmZsOWU0RUNsSkZ3MC1ZTXpRZ0pqOS00ODNHcGRsQmdROC1aTnppNTJGZDNIejc?oc=5",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
           "publisherUrl": "https://c.m.163.com/",
           "publisherName": "网易新闻客户端",
           "status": "研究线索",
@@ -608,15 +628,15 @@
           "verification": "订阅标记的来源匹配，原文尚未读取",
           "calendarSync": {
             "calendar": "company",
-            "award": "discovered-38c5789f",
-            "name": "AI出海未来独角兽企业TOP100",
-            "status": "研究候选已入表"
+            "award": "discovered-88de1605",
+            "name": "中国AI出海未来独角兽企业TOP100",
+            "status": "已同步公司日历"
           }
         },
         {
-          "title": "2026卓越数字金融创新案例榜单揭晓，近50家金融机构参与 - 网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0pvdGVIV192QkhVcGIzVHhLUDZSeFZLYzlBUWJVcmZqOG5OT19YT1VIMDdwenQ3MFU2M2RONGUxRUVrTXVMUnJnel9OaGJuVWk1Vk5qYjRxZlh4cUVGazZDNmh4OWRnaTd6Q2JPSmsxVU5lZlFQOWN6WGRGSXNuMnhqc0t6YnV1dUdHc21lUGJDUHI4OXlwMkhXU25DT1lrcVE?oc=5",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "title": "WAIC现场直击｜数据堂入选全球AI商业落地价值洞察报告，荣登中国AI商业落地价值榜单TOP50 - 网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CVlFjSHdkcmhxMWo2T2tKbV9RYnppR3ZsSTlQRVhkazFRbjhpRGxGT0V6eWN4ZDFybGp0TXAzRGphTmppSWpWMlh0VmNWblZ5ZEFxMHNtRWhDVE9a?oc=5",
+          "publishedAt": "2026-12-03T05:57:00.000Z",
           "publisherUrl": "https://c.m.163.com/",
           "publisherName": "网易新闻客户端",
           "status": "研究线索",
@@ -624,9 +644,9 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
-          "title": "WAIC现场直击｜数据堂入选全球AI商业落地价值洞察报告，荣登中国AI商业落地价值榜单TOP50 - 网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mQUVOZmZWaHk0M1BKc2FHU3lWMldvdy1Rd29ZZmxyUmo5d0lHS3h4eFJXRmpDTGR2cUdEaXJ3Y1AtekhmZ2E5RlhndXZnd2ZqTW9qQ1dUSGpaa0Z0LWk1amRXZFFZRzdvMjBEMmk2NS0?oc=5",
-          "publishedAt": "2026-12-03T05:57:00.000Z",
+          "title": "2026卓越数字金融创新案例榜单揭晓，近50家金融机构参与 - 网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0pvdGVIV192QkhVcGIzVHhLUDZSeFZLYzlBUWJVcmZqOG5OT19YT1VIMDdwenQ3MFU2M2RONGUxRUVrTXVMUnJnel9OaGJuVWk1Vk5qYjRxZlh4cUVGazZDNmh4OWRnaTd6Q2JPSmsxVU5lZlFQOWN6WGRGSXNuMnhqc0t6YnV1dUdHc21lUGJDUHI4OXlwMkhXU25DT1lrcVE?oc=5",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
           "publisherUrl": "https://c.m.163.com/",
           "publisherName": "网易新闻客户端",
           "status": "研究线索",
@@ -642,6 +662,102 @@
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "浙大系独角兽企业 2025 年 28 家企业",
+          "url": "https://ecohub.welian.com/lists/16",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "微链榜单目录",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "目录线索，主体与公开申报入口需核实",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
+        },
+        {
+          "title": "浙大系准独角兽企业 2025 年 214 家企业",
+          "url": "https://ecohub.welian.com/lists/17",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "微链榜单目录",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "目录线索，主体与公开申报入口需核实",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
+        },
+        {
+          "title": "浙大系种子独角兽企业 2025 年 95 家企业",
+          "url": "https://ecohub.welian.com/lists/18",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "微链榜单目录",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "目录线索，主体与公开申报入口需核实",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
+        },
+        {
+          "title": "浙江独角兽企业 2026 年 58 家企业",
+          "url": "https://ecohub.welian.com/lists/1",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "微链榜单目录",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "目录线索，主体与公开申报入口需核实",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
+        },
+        {
+          "title": "浙江未来独角兽企业TOP100 2026 年 100 家企业",
+          "url": "https://ecohub.welian.com/lists/2",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "微链榜单目录",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "目录线索，主体与公开申报入口需核实",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
+        },
+        {
+          "title": "浙江种子独角兽企业TOP100 2026 年 100 家企业",
+          "url": "https://ecohub.welian.com/lists/3",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "微链榜单目录",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "目录线索，主体与公开申报入口需核实",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
         }
       ],
       "providers": [
@@ -658,10 +774,124 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 8
+          "count": 7
         }
       ],
-      "error": null
+      "error": null,
+      "eventResearch": [
+        {
+          "name": "微链榜单目录",
+          "relationship": "榜单发布、组织及报名平台；新闻平台和发布会场另记",
+          "queries": [
+            "微链榜单目录 奖项设置 申报规则",
+            "微链榜单目录 征集 截止 延期",
+            "微链榜单目录 获奖名单 发布"
+          ],
+          "status": "官方目录已追查",
+          "pages": [
+            {
+              "url": "https://ecohub.welian.com/apply",
+              "title": "微链榜单目录官方活动目录",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/",
+              "title": "微链榜单目录官方活动目录",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/lists/16",
+              "title": "浙大系独角兽企业 2025 年 28 家企业",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/lists/17",
+              "title": "浙大系准独角兽企业 2025 年 214 家企业",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/lists/18",
+              "title": "浙大系种子独角兽企业 2025 年 95 家企业",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/lists/1",
+              "title": "浙江独角兽企业 2026 年 58 家企业",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/lists/2",
+              "title": "浙江未来独角兽企业TOP100 2026 年 100 家企业",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://ecohub.welian.com/lists/3",
+              "title": "浙江种子独角兽企业TOP100 2026 年 100 家企业",
+              "status": "正文已读取"
+            }
+          ],
+          "programs": [
+            {
+              "name": "浙大系独角兽企业 2025 年 28 家企业",
+              "url": "https://ecohub.welian.com/lists/16",
+              "targetCalendar": "research",
+              "kind": "目录线索，主体与公开申报入口需核实"
+            },
+            {
+              "name": "浙大系准独角兽企业 2025 年 214 家企业",
+              "url": "https://ecohub.welian.com/lists/17",
+              "targetCalendar": "research",
+              "kind": "目录线索，主体与公开申报入口需核实"
+            },
+            {
+              "name": "浙大系种子独角兽企业 2025 年 95 家企业",
+              "url": "https://ecohub.welian.com/lists/18",
+              "targetCalendar": "research",
+              "kind": "目录线索，主体与公开申报入口需核实"
+            },
+            {
+              "name": "浙江独角兽企业 2026 年 58 家企业",
+              "url": "https://ecohub.welian.com/lists/1",
+              "targetCalendar": "research",
+              "kind": "目录线索，主体与公开申报入口需核实"
+            },
+            {
+              "name": "浙江未来独角兽企业TOP100 2026 年 100 家企业",
+              "url": "https://ecohub.welian.com/lists/2",
+              "targetCalendar": "research",
+              "kind": "目录线索，主体与公开申报入口需核实"
+            },
+            {
+              "name": "浙江种子独角兽企业TOP100 2026 年 100 家企业",
+              "url": "https://ecohub.welian.com/lists/3",
+              "targetCalendar": "research",
+              "kind": "目录线索，主体与公开申报入口需核实"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "中国—东盟博览会",
+          "relationship": "出海榜2026届发布活动的承载平台；不能据此认定全部子活动由东博会主办",
+          "queries": [
+            "中国—东盟博览会 奖项设置 申报规则",
+            "中国—东盟博览会 征集 截止 延期",
+            "中国—东盟博览会 获奖名单 发布"
+          ],
+          "status": "官方页面未读取",
+          "pages": [
+            {
+              "url": "https://www.caexpo.org/",
+              "title": "中国—东盟博览会官方活动目录",
+              "status": "未读取"
+            }
+          ],
+          "programs": [],
+          "errors": [
+            "https://www.caexpo.org/：robots.txt 访问失败"
+          ]
+        }
+      ]
     },
     {
       "id": "cyzone",
@@ -670,7 +900,7 @@
       "category": "startup",
       "url": "https://www.cyzone.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:04.025Z",
+      "checkedAt": "2026-12-09T02:57:23.101Z",
       "searchQuery": "site:cyzone.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -692,19 +922,14 @@
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "字节跳动奖学金名单公布！全球24人获奖，首次有本科生入选 - 创业邦",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSSU5OakdPNTVxdnhhY0poTDV0MkdrRDRRWVlTSEtjUXVudmliYW9YeWdxSzZKVm1SdGxNM21uWEFIYm1rTU5fQWg2bldhNTZp?oc=5",
-          "publishedAt": "2026-12-03T09:02:05.000Z",
-          "publisherUrl": "https://m.cyzone.cn/",
-          "publisherName": "创业邦",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
         }
       ],
       "providers": [
+        {
+          "name": "官网申报目录",
+          "status": "error",
+          "error": "页面超过单次抓取大小上限"
+        },
         {
           "name": "Bing RSS",
           "status": "read",
@@ -713,7 +938,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 3
+          "count": 2
         }
       ],
       "error": null
@@ -725,23 +950,13 @@
       "category": "startup",
       "url": "https://36kr.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:04.409Z",
+      "checkedAt": "2026-12-09T02:57:25.414Z",
       "searchQuery": "site:36kr.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
           "title": "2026年度36氪项目推荐卓越投资人评选开启！ - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNjlLblF3VlpxRWh1dFIwRk5RVG13c3dzWE5xNjk0RWc2MWZURzdFMzhYTXJhQk4tbV9VRlR6X3pxTmI3TThDeHJ4OHFYQQ?oc=5",
           "publishedAt": "2026-12-03T19:26:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UMmpXQUw3MzUyaFZiSXVfX09MY0EyaTlyQ3NCdHpvNHhFZDlaQ05yd0xBdWNoSU1HckpxeEhsTVlLaWNsLWI3N1RuREVndw?oc=5",
-          "publishedAt": "2026-12-03T07:52:00.000Z",
           "publisherUrl": "https://m.36kr.com/",
           "publisherName": "36Kr",
           "status": "研究线索",
@@ -773,7 +988,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 3
+          "count": 2
         }
       ],
       "error": null
@@ -785,9 +1000,96 @@
       "category": "business",
       "url": "https://www.forbeschina.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:07.277Z",
+      "checkedAt": "2026-12-09T02:57:29.826Z",
       "searchQuery": "site:forbeschina.com (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
-      "results": [],
+      "results": [
+        {
+          "title": "活动｜2026 福布斯中国出海全球化30&30系列评选申报倒计时 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLTEhVX1plSFY4dlZCLWV0a2RsNHhoYk5GYzdjUzlteDNtV1BpbVJqTVVnM3BwLTM2Y1FpWGhLeGtvRWFHdy1Uc1c1REdhdUFf?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026 福布斯中国全球化物流行业30&30系列评选报名即将收官 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JSU9ZVnNHeDlSakZjb3NlZlpLZDF1dTZZa3lhaU5lYWo3Y0F3TmRwZHJwcElLbzAtWnFlV3l2dFNsYTR3V2tENWdQYThUM19PMlk0OEttMA?oc=5",
+          "publishedAt": "2026-10-09T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动｜2026福布斯中国微短剧行业评选报名正式启动- 活动 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZktxa3hBM2xLQzFZalRsdHZDYlZPMFpKNlZmd0tUVXMxbGNlbWVEUWFGOTEwTTB6dndQNDhhUHVNVWVPMjNzTjFUZEZiNm45UFQtRTlLblFxUWs?oc=5",
+          "publishedAt": "2026-12-08T12:00:59.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "礼来、亚马逊、万事达卡因何领衔美国最具创新力大型企业榜单- 创新 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OXkwUXVSSmtRa1V6TlVoYnVwTVE4N09vdzM3TnBLSXdqYmxkcTB1S3NnWnYtRGMwVnF6d1VNajBmZEl3d2VCc2JLejRWM1JKcnNVcDdUUQ?oc=5",
+          "publishedAt": "2026-11-29T08:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026福布斯中国·福厨30评选颁奖典礼即将举行 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qRU9nZWdyMEtRSk9fQUlxNXNLc1V2RjJsVXZlLTZZSXp2cDRMbElDb2w1RmZyU3FnLXBLYzV1TDhfQ0paNFlEMjhpYXoxOU9FQWc?oc=5",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "publisherUrl": "https://forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026福布斯中国・福厨30评选官方代表团重磅亮相 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZaEtwSFZ2Vm8yb1dCVUI4UndBRXhPNmxBbFppWUJuUzlVVUtvZXhfRXBSTVp5M1R3djYwNFFZVDlwNUkxSVd6QVR2UU5IVDNFM0ZvUg?oc=5",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "publisherUrl": "https://forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | “2026 福布斯中国人机共生科技智能先锋评选”结果正式发布 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Yel9LMTJ2UkJKZXRzeHFGaU45UzNvNDJDbllsbW9rSGdZNGMwb0tSbWZNbWlMRWZfaUZ4TGIyZFlYM0k1dTlwMklMUUpISHQ5SFU3T0dtdw?oc=5",
+          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "forbesintelligent",
+            "name": "2026福布斯中国人机共生科技智能先锋评选",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "2026福布斯中国最具影响力华人精英100人评选｜福布斯中国 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aTkFZdEkzSVktbzNLVnVsWDRTZzJJLXdGN2sxcFZaRl95anl3MTZiN1Y2Vk9LLXZsWU9fVG1uTVhoSElJSlRBblFoQ01vV3c?oc=5",
+          "publishedAt": "2026-11-18T05:21:27.000Z",
+          "publisherUrl": "https://2026nachinese.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        }
+      ],
       "providers": [
         {
           "name": "Bing RSS",
@@ -796,8 +1098,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         }
       ],
       "error": null
@@ -809,7 +1111,7 @@
       "category": "business",
       "url": "https://www.fortunechina.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:07.908Z",
+      "checkedAt": "2026-12-09T02:57:29.984Z",
       "searchQuery": "site:fortunechina.com (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -929,7 +1231,7 @@
       "category": "robot",
       "url": "https://www.unitree.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:04.708Z",
+      "checkedAt": "2026-12-09T02:57:28.465Z",
       "searchQuery": "site:unitree.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -953,7 +1255,7 @@
       "category": "robot",
       "url": "https://www.agibot.com.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:05.092Z",
+      "checkedAt": "2026-12-09T02:57:28.984Z",
       "searchQuery": "site:agibot.com.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -988,7 +1290,7 @@
       "category": "robot",
       "url": "https://www.ubtrobot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:05.401Z",
+      "checkedAt": "2026-12-09T02:57:29.428Z",
       "searchQuery": "site:ubtrobot.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1012,15 +1314,15 @@
       "category": "robot",
       "url": "https://www.deeprobotics.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:05.723Z",
+      "checkedAt": "2026-12-09T02:57:31.390Z",
       "searchQuery": "site:deeprobotics.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
-          "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 云深处",
+          "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 杭州云深处科技股份有限公司",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcURlaXJWNjRJcDNkV2NMVlFJVVFneHJoNmhqZ203OTlPMUlMOEhwZ2ljczJFT2JZSlA1ckl1WnEtZGllZmFLMHBnSmFqU3M3dllPM3kwel9BcVE?oc=5",
           "publishedAt": "2026-11-03T08:00:00.000Z",
           "publisherUrl": "https://www.deeprobotics.cn/",
-          "publisherName": "云深处",
+          "publisherName": "杭州云深处科技股份有限公司",
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取",
@@ -1028,7 +1330,82 @@
             "calendar": "company",
             "award": "discovered-373c8b5e",
             "name": "世界互联网大会杰出贡献奖",
-            "status": "研究候选已入表"
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "领先科技奖",
+          "url": "https://cn.wicinternet.org/scitec.htm",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "世界互联网大会",
+          "evidenceRole": "organizer",
+          "programKey": "wic-science",
+          "targetCalendar": "company",
+          "kind": "科技成果奖"
+        },
+        {
+          "title": "全球青年领军者计划",
+          "url": "https://cn.wicinternet.org/node_158542.htm",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "世界互联网大会",
+          "evidenceRole": "organizer",
+          "programKey": "wic-youth",
+          "targetCalendar": "personal",
+          "kind": "人才遴选",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
+          }
+        },
+        {
+          "title": "领先科技奖收录成果集系列",
+          "url": "https://cn.wicinternet.org/node_158577.htm",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "世界互联网大会",
+          "evidenceRole": "organizer",
+          "programKey": "wic-science",
+          "targetCalendar": "company",
+          "kind": "科技成果奖"
+        },
+        {
+          "title": "世界互联网大会杰出贡献奖",
+          "url": "https://cn.wicinternet.org/node_163573.htm",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "世界互联网大会",
+          "evidenceRole": "organizer",
+          "programKey": "wic-contribution",
+          "targetCalendar": "company",
+          "kind": "奖项（个人方向须另核公开入口）",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "discovered-373c8b5e",
+            "name": "世界互联网大会杰出贡献奖",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "全球征集进行中！2026年世界互联网大会数智健康创新实践案例五大申报方向解读",
+          "url": "https://cn.wicinternet.org/2026-12/04/content_39139954.htm",
+          "read": true,
+          "status": "主办方资料",
+          "verification": "已核实活动目录追查；官方正文已读取",
+          "organizerEvent": "世界互联网大会",
+          "evidenceRole": "organizer",
+          "targetCalendar": "research",
+          "kind": "案例展示，不直接算获奖",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "保留研究记录",
+            "reason": "个人遴选、案例展示或会议报名与公司奖项分别核查；不直接作为企业奖入表。"
           }
         }
       ],
@@ -1044,7 +1421,100 @@
           "count": 1
         }
       ],
-      "error": null
+      "error": null,
+      "eventResearch": [
+        {
+          "name": "世界互联网大会",
+          "relationship": "国际组织及活动体系；各评选独立建档，奖项内类别合并",
+          "queries": [
+            "世界互联网大会 奖项设置 申报规则",
+            "世界互联网大会 征集 截止 延期",
+            "世界互联网大会 获奖名单 发布"
+          ],
+          "status": "目录已追查，部分页面未读取",
+          "pages": [
+            {
+              "url": "https://cn.wicinternet.org/node_163993.htm",
+              "title": "世界互联网大会官方活动目录",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/node_148759.htm",
+              "title": "世界互联网大会官方活动目录",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/scitec.htm",
+              "title": "领先科技奖",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/node_158542.htm",
+              "title": "全球青年领军者计划",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/node_158577.htm",
+              "title": "领先科技奖收录成果集系列",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/node_163573.htm",
+              "title": "世界互联网大会杰出贡献奖",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/2026-12/04/content_39139954.htm",
+              "title": "全球征集进行中！2026年世界互联网大会数智健康创新实践案例五大申报方向解读",
+              "status": "正文已读取"
+            },
+            {
+              "url": "https://cn.wicinternet.org/2026-06/01/content_38805222.htm",
+              "title": "15天倒计时｜实践案例征集方向全解析，这些都能报",
+              "status": "未读取"
+            }
+          ],
+          "programs": [
+            {
+              "name": "领先科技奖",
+              "url": "https://cn.wicinternet.org/scitec.htm",
+              "programKey": "wic-science",
+              "targetCalendar": "company",
+              "kind": "科技成果奖"
+            },
+            {
+              "name": "全球青年领军者计划",
+              "url": "https://cn.wicinternet.org/node_158542.htm",
+              "programKey": "wic-youth",
+              "targetCalendar": "personal",
+              "kind": "人才遴选"
+            },
+            {
+              "name": "领先科技奖收录成果集系列",
+              "url": "https://cn.wicinternet.org/node_158577.htm",
+              "programKey": "wic-science",
+              "targetCalendar": "company",
+              "kind": "科技成果奖"
+            },
+            {
+              "name": "世界互联网大会杰出贡献奖",
+              "url": "https://cn.wicinternet.org/node_163573.htm",
+              "programKey": "wic-contribution",
+              "targetCalendar": "company",
+              "kind": "奖项（个人方向须另核公开入口）"
+            },
+            {
+              "name": "全球征集进行中！2026年世界互联网大会数智健康创新实践案例五大申报方向解读",
+              "url": "https://cn.wicinternet.org/2026-12/04/content_39139954.htm",
+              "targetCalendar": "research",
+              "kind": "案例展示，不直接算获奖"
+            }
+          ],
+          "errors": [
+            "https://cn.wicinternet.org/2026-06/01/content_38805222.htm：本次活动扩展达到读取限额，保留下次继续查询"
+          ]
+        }
+      ]
     },
     {
       "id": "galaxea",
@@ -1053,7 +1523,7 @@
       "category": "model",
       "url": "https://www.galaxea-ai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:06.019Z",
+      "checkedAt": "2026-12-09T02:57:30.170Z",
       "searchQuery": "site:galaxea-ai.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1088,7 +1558,7 @@
       "category": "association",
       "url": "https://www.caai.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:10.628Z",
+      "checkedAt": "2026-12-09T02:57:34.362Z",
       "searchQuery": "site:caai.cn (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -1156,7 +1626,7 @@
       "category": "government",
       "url": "https://kjt.ah.gov.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:10.590Z",
+      "checkedAt": "2026-12-09T02:57:32.065Z",
       "searchQuery": "site:kjt.ah.gov.cn (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -1185,10 +1655,15 @@
       "category": "university",
       "url": "https://www.innovation.tsinghua.edu.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:10.128Z",
+      "checkedAt": "2026-12-09T02:57:32.247Z",
       "searchQuery": "site:innovation.tsinghua.edu.cn (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
+        {
+          "name": "官网申报目录",
+          "status": "error",
+          "error": "robots.txt 访问失败"
+        },
         {
           "name": "Bing RSS",
           "status": "read",
@@ -1209,9 +1684,19 @@
       "category": "international",
       "url": "https://www.wipo.int/en/web/awards/global/",
       "status": "complete",
-      "checkedAt": "2026-12-08T07:20:11.494Z",
+      "checkedAt": "2026-12-09T02:57:33.477Z",
       "searchQuery": "site:wipo.int (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
+        {
+          "title": "1. WO2020019248 - 影像评选方法、影像评选服务器及影像评选系统 - WIPO - Search International and National Patent Collections",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ1UtNnRJWnNGMzlmUnk2SFFKSUJHVnRKb3hUQ29MNnp5c2t2RVM2ZC03MmdSOTVLYXdTU0F4RDdxbmYxdmdwUURvejNIUzFKaDNiZ083OHJDajZROG9qdW1DR0gtZ3ZtR2VnMlp2Z3FnLUZ0U2hlWHVERFZMS2NmRVZ2U2Q3cUJneERzRWE2RkZpRWZocEI3Tnc2eWxvcERUTUQxZlJMVG1GeUh5WG1CZWkwVFFad3dXcGwtYm56emhfR0xjaHlTdE9wWFNlcFNidzlfeDlDMldORlVMUEdR?oc=5",
+          "publishedAt": "2026-12-08T01:50:07.000Z",
+          "publisherUrl": "https://patentscope.wipo.int/",
+          "publisherName": "WIPO - Search International and National Patent Collections",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
         {
           "title": "Apply Now: WIPO Global Awards 2026 Open for Innovative and Creative Startups and SMEs Worldwide - WIPO",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWk1PRTBCTGVYRzRLa0JlWnhLbVladWYtNmtiY0tqNnhkWm9MMzFrS1JRWWlJZDNJMnhUV1JVT0ZNRy1NTmtwc3VSYmNyWFBUdFJKY3VmTUgxUlUwb2wxVU5UZFNUS3AwbndlSEhBcnpaNC1rSDRZOWY0TnJScUd6NDlJNmtBNlJqTVB6VmFrdGtXRWNYZFE?oc=5",
@@ -1238,7 +1723,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 1
+          "count": 2
         }
       ],
       "error": null
@@ -1246,11 +1731,11 @@
   ],
   "calendarSync": {
     "added": 0,
-    "matched": 22,
+    "matched": 39,
     "updatedDates": 0,
-    "ignored": 56,
-    "at": "2026-12-08T07:20:11.494Z",
+    "ignored": 73,
+    "at": "2026-12-09T02:57:34.362Z",
     "programs": 12,
-    "totalCandidates": 24
+    "totalCandidates": 23
   }
 }

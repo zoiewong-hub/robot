@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
-  "updatedAt": "2026-12-09T02:30:33.133Z",
+  "revision": 5,
+  "updatedAt": "2026-12-09T02:54:35.611Z",
   "lastRequestId": "4e8c675b-b5f5-4523-9381-1559758096ae",
   "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/8",
   "sources": [
@@ -71,7 +71,7 @@
     {
       "id": "netease",
       "kind": "media",
-      "category": "ai",
+      "category": "portal",
       "name": "网易科技",
       "url": "https://www.163.com/tech/",
       "query": "",
@@ -256,7 +256,376 @@
       "url": "https://www.engineai.com.cn/?m=home&c=Lists&a=index&tid=8",
       "query": "",
       "enabled": true
+    },
+    {
+      "id": "peer-06",
+      "kind": "peer",
+      "category": "model",
+      "name": "穹彻智能",
+      "url": "https://www.noematrix.ai/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-07",
+      "kind": "peer",
+      "category": "robot",
+      "name": "星动纪元",
+      "url": "https://www.robotera.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-09",
+      "kind": "peer",
+      "category": "robot",
+      "name": "加速进化",
+      "url": "https://www.booster.tech/zh/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-10",
+      "kind": "peer",
+      "category": "robot",
+      "name": "松延动力",
+      "url": "https://www.noetixrobotics.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-12",
+      "kind": "peer",
+      "category": "robot",
+      "name": "维他动力",
+      "url": "https://www.vbot.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-14",
+      "kind": "peer",
+      "category": "robot",
+      "name": "普渡",
+      "url": "https://www.pudutech.com/zh-cn",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-15",
+      "kind": "peer",
+      "category": "robot",
+      "name": "乐聚",
+      "url": "https://www.lejurobot.com/zh",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-fourier",
+      "kind": "peer",
+      "category": "robot",
+      "name": "傅利叶机器人（傅里叶）",
+      "url": "https://fftai.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-dataa",
+      "kind": "peer",
+      "category": "robot",
+      "name": "达闼机器人",
+      "url": "https://www.dataarobotics.com/zh/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-io-ai",
+      "kind": "peer",
+      "category": "robot",
+      "name": "艾欧智能",
+      "url": "https://io-ai.tech/zh/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-xiaomi-robotics",
+      "kind": "peer",
+      "category": "robot",
+      "name": "小米机器人",
+      "url": "https://www.mi.com/cyberdog2",
+      "query": "(机器人 OR CyberDog OR CyberOne) (获奖 OR 入选 OR award)",
+      "enabled": true
+    },
+    {
+      "id": "peer-dreame",
+      "kind": "peer",
+      "category": "robot",
+      "name": "追觅",
+      "url": "https://www.dreame.tech/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-kepler",
+      "kind": "peer",
+      "category": "robot",
+      "name": "开普勒机器人",
+      "url": "https://www.gotokepler.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-pndbotics",
+      "kind": "peer",
+      "category": "robot",
+      "name": "PNDbotics",
+      "url": "https://www.pndbotics.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-udeer",
+      "kind": "peer",
+      "category": "robot",
+      "name": "有鹿机器人",
+      "url": "https://udeer.ai/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-astribot",
+      "kind": "peer",
+      "category": "robot",
+      "name": "星尘智能",
+      "url": "https://www.astribot.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-skild-ai",
+      "kind": "peer",
+      "category": "model",
+      "name": "Skild AI",
+      "url": "https://www.skild.ai/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-boston-dynamics",
+      "kind": "peer",
+      "category": "robot",
+      "name": "波士顿动力 Boston Dynamics",
+      "url": "https://bostondynamics.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-figure-ai",
+      "kind": "peer",
+      "category": "robot",
+      "name": "Figure AI",
+      "url": "https://www.figure.ai/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-physical-intelligence",
+      "kind": "peer",
+      "category": "model",
+      "name": "Physical Intelligence",
+      "url": "https://www.pi.website/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-world-labs",
+      "kind": "peer",
+      "category": "model",
+      "name": "World Labs（李飞飞）",
+      "url": "https://worldlabs.ai/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "peer-tesla-optimus",
+      "kind": "peer",
+      "category": "robot",
+      "name": "特斯拉 Optimus",
+      "url": "https://www.tesla.com/SI",
+      "query": "(Optimus OR TeslaBot OR 人形机器人) (获奖 OR 入选 OR award)",
+      "enabled": true
+    },
+    {
+      "id": "peer-1x-technologies",
+      "kind": "peer",
+      "category": "robot",
+      "name": "1X Technologies",
+      "url": "https://www.1x.tech/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-investors",
+      "kind": "media",
+      "category": "startup",
+      "name": "投资家",
+      "url": "https://m.sohu.com/media/457059",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-chinaventure",
+      "kind": "media",
+      "category": "startup",
+      "name": "投中网",
+      "url": "https://www.chinaventure.com.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-huxiu",
+      "kind": "media",
+      "category": "startup",
+      "name": "虎嗅",
+      "url": "https://www.huxiu.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-tmtpost",
+      "kind": "media",
+      "category": "startup",
+      "name": "钛媒体",
+      "url": "https://www.tmtpost.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-leiphone",
+      "kind": "media",
+      "category": "ai",
+      "name": "雷锋网",
+      "url": "https://www.leiphone.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-aiera",
+      "kind": "media",
+      "category": "ai",
+      "name": "新智元",
+      "url": "https://www.aiera.com.cn/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-jazzyear",
+      "kind": "media",
+      "category": "ai",
+      "name": "甲子光年",
+      "url": "https://www.jazzyear.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-aitechreview",
+      "kind": "media",
+      "category": "ai",
+      "name": "AI科技评论",
+      "url": "https://m.leiphone.com/author/AI%E7%A7%91%E6%8A%80%E8%AF%84%E8%AE%BA",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-embodied-era",
+      "kind": "media",
+      "category": "ai",
+      "name": "具身纪元",
+      "url": "https://www.jintiankansha.com/t/rReoQr5kb9",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-embodied-study",
+      "kind": "media",
+      "category": "ai",
+      "name": "具身研习社",
+      "url": "https://www.jintiankansha.me/column/Tx1YbO3nTK?type=recent",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-tiannan",
+      "kind": "media",
+      "category": "ai",
+      "name": "天南具身公园",
+      "url": "https://www.huxiu.com/member/14034161/message.html",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-robot-pro",
+      "kind": "media",
+      "category": "ai",
+      "name": "机器人前瞻",
+      "url": "https://zhidx.com/p/category/zhidongxi/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%97%A0%E4%BA%BA%E6%9C%BA",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-gg-humanoid",
+      "kind": "media",
+      "category": "ai",
+      "name": "高工人形机器人",
+      "url": "https://www.gg-robot.com/",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-tech-baolun",
+      "kind": "media",
+      "category": "ai",
+      "name": "科技暴论",
+      "url": "https://www.huxiu.com/member/14040807.html",
+      "query": "",
+      "enabled": true,
+      "byName": true
+    },
+    {
+      "id": "media-zhidx",
+      "kind": "media",
+      "category": "ai",
+      "name": "智东西",
+      "url": "https://zhidx.com/",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "media-qqtech",
+      "kind": "media",
+      "category": "portal",
+      "name": "腾讯科技",
+      "url": "https://news.qq.com/ch/tech",
+      "query": "",
+      "enabled": true
     }
   ],
-  "project": "company"
+  "project": "company",
+  "importedCatalogues": [
+    "embodied-companies-2026-12-09",
+    "award-media-2026-12-09"
+  ],
+  "catalogueImport": {
+    "id": "embodied-companies-2026-12-09",
+    "at": "2026-12-09T02:54:35.610Z",
+    "requested": 33,
+    "pending": []
+  }
 }

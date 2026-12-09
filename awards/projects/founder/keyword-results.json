@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-08T07:20:11.587Z",
-  "completedAt": "2026-12-08T07:20:13.694Z",
+  "startedAt": "2026-12-09T02:57:38.466Z",
+  "completedAt": "2026-12-09T02:57:43.965Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:11.800Z",
+      "checkedAt": "2026-12-09T02:57:38.777Z",
       "status": "complete",
       "results": [
         {
@@ -18,15 +18,6 @@
           "publishedAt": "2026-10-13T07:00:00.000Z",
           "publisherUrl": "https://www.xhby.net/",
           "publisherName": "新华报业网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
-          "publishedAt": "2026-07-30T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -40,11 +31,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
-          "publishedAt": "2026-06-29T07:00:00.000Z",
-          "publisherUrl": "https://www.leiphone.com/",
-          "publisherName": "雷峰网",
+          "title": "全球具身智能模型评测榜单揭晓：新一代AI大脑如何定义机器人未来 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSlhvTjRrM24tbkJobkNvVEFkX2NiUTZBcUVVRmJ2Rm1SeGU0R0RoNFJKZjZaN3ZEejV2Y051cFBnNm9LZFlIVURPd1NDeThjTE9TZmRhaU1KV2M?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
+          "publishedAt": "2026-07-30T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -58,11 +58,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "人均第一，具身智能榜单能信吗？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xRlFDSG43SUpPaEU5Nll2dTFLcEpQS1A0SWVYaXhHSVdBd2tJZEY1ZmZfc0hNZmIwUWNza2JldFRUTkhHNmNsekhDVDRudw?oc=5",
-          "publishedAt": "2026-07-20T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "title": "全球具身智能评测榜单解析：技术突破与产业实践双轨并行 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Na25ZUXNsNnFjS2RGOHp3YTBuWTRMSEhMM2RaeHowMkJ4N3JYTHNrdTJSb3FkeG9WRjM2V3FJTlJsWTVEcUJWcHhoTUZBeEdRZ2Rna1gzbU1pdw?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
           "official": false,
           "verification": "检索发现"
         }
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:11.890Z",
+      "checkedAt": "2026-12-09T02:57:38.950Z",
       "status": "complete",
       "results": [
         {
@@ -100,11 +100,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "2024年“科创中国”天津U30青年创业榜单入选者揭晓（图） - 天津日报",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFk4cFo2blNKVmdEX2RaMHpZQ25yVTRvVjJkeVdFOWJfXzY5VUJtWWt1TjlscmZCT1VHRnp4TE42N3dfRXp3dWR4MG5iUTIzUGxEaDJfcEZMM0RJOE9HOE1fZzFmMDhodmVUR2FzTnk1WWxwYWVTZG9zbDhfd2hRV2tB?oc=5",
-          "publishedAt": "2025-01-24T08:00:00.000Z",
-          "publisherUrl": "https://epaper.tianjinwe.com/",
-          "publisherName": "天津日报",
+          "title": "五年近150人上榜、融资超50亿元！这张U30青年创业榜单蓄起长三角科创“一池春水” - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04c1YxODNBa3VSZEM3VTUzcEhhRURCUHE0RjA2dU1JVThqTXhzWEg5U3pRVVoyYmg0QmVSaUZQVVloYlpuazhsV3dUcEE?oc=5",
+          "publishedAt": "2026-10-20T07:00:00.000Z",
+          "publisherUrl": "https://feng.ifeng.com/",
+          "publisherName": "凤凰网",
           "official": false,
           "verification": "检索发现"
         },
@@ -114,6 +114,15 @@
           "publishedAt": "2026-03-19T07:00:00.000Z",
           "publisherUrl": "https://www.jfdaily.com/",
           "publisherName": "上观新闻",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2024年“科创中国”天津U30青年创业榜单入选者揭晓（图） - 天津日报",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFk4cFo2blNKVmdEX2RaMHpZQ25yVTRvVjJkeVdFOWJfXzY5VUJtWWt1TjlscmZCT1VHRnp4TE42N3dfRXp3dWR4MG5iUTIzUGxEaDJfcEZMM0RJOE9HOE1fZzFmMDhodmVUR2FzTnk1WWxwYWVTZG9zbDhfd2hRV2tB?oc=5",
+          "publishedAt": "2025-01-24T08:00:00.000Z",
+          "publisherUrl": "https://epaper.tianjinwe.com/",
+          "publisherName": "天津日报",
           "official": false,
           "verification": "检索发现"
         }
@@ -127,7 +136,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 3
+          "count": 4
         }
       ],
       "error": null,
@@ -138,7 +147,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:12.066Z",
+      "checkedAt": "2026-12-09T02:57:39.100Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +225,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:12.200Z",
+      "checkedAt": "2026-12-09T02:57:39.243Z",
       "status": "complete",
       "results": [
         {
@@ -229,20 +238,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
-          "publishedAt": "2026-12-08T01:42:46.000Z",
-          "publisherUrl": "https://f.sdnews.com.cn/",
-          "publisherName": "泰山财经",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
           "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
           "publishedAt": "2026-12-03T19:49:54.000Z",
           "publisherUrl": "https://www.qimingvc.com/",
           "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
+          "publishedAt": "2026-12-08T01:42:46.000Z",
+          "publisherUrl": "https://f.sdnews.com.cn/",
+          "publisherName": "泰山财经",
           "official": false,
           "verification": "检索发现"
         },
@@ -265,11 +274,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
-          "publishedAt": "2026-12-02T10:02:00.000Z",
-          "publisherUrl": "https://wap.stockstar.com/",
-          "publisherName": "证券之星",
+          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "publisherUrl": "https://m.chinaventure.com.cn/",
+          "publisherName": "投中网",
           "official": false,
           "verification": "检索发现"
         }
@@ -294,7 +303,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-08T07:20:12.201Z",
+      "checkedAt": "2026-12-09T02:57:39.243Z",
       "status": "complete",
       "results": [
         {
@@ -319,6 +328,67 @@
       ],
       "error": null,
       "searchQuery": "中国40位40岁以下的商界精英"
+    },
+    {
+      "id": "official-founder-wic-youth",
+      "query": "全球青年领军者计划",
+      "calendar": "founder",
+      "award": "wic-youth",
+      "checkedAt": "2026-12-09T02:57:40.893Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "全球青年领军者计划 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-03/19/content_38658102.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "全球青年领军者计划 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/2026-10/19/content_39054154.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "全球青年领军者计划 · 官方申报资料",
+          "url": "https://cn.wicinternet.org/node_158542.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "全球青年领军者计划 · 官方申报资料",
+          "url": "https://awards.wicinternet.org/login",
+          "official": false,
+          "verification": "官方正文未读取：robots.txt 未能读取（HTTP 302）"
+        },
+        {
+          "title": "2025世界互联网大会全球青年领军者计划",
+          "url": "https://cn.wicinternet.org/node_165896.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "2024世界互联网大会全球青年领军者计划",
+          "url": "https://cn.wicinternet.org/node_162793.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        },
+        {
+          "title": "2023世界互联网大会全球青年领军者计划",
+          "url": "https://cn.wicinternet.org/node_156967.htm",
+          "official": true,
+          "verification": "官方正文已读取"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 4
+        }
+      ],
+      "error": null,
+      "searchQuery": "全球青年领军者计划"
     }
   ],
   "calendarUpdates": []

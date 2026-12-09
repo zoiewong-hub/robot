@@ -2,10 +2,10 @@ import {REPOSITORY,ACTIVE_PROJECT,checkedProject} from './keyword-config.mjs';
 import {publicURL} from './worker-source-utils.mjs';
 export const SOURCE_TITLE='[奖项来源] 保存并查询';
 export const SOURCE_KINDS={media:'媒体查奖',peer:'同行反查',other:'补充渠道'};
-export const SOURCE_CATEGORIES={media:{ai:'机器人／AI媒体',startup:'创业与投资媒体',business:'综合商业媒体'},peer:{robot:'机器人企业',model:'模型与数据企业'},other:{association:'学会／行业协会',government:'政府与群团',university:'高校与校友',scenario:'应用行业与展会',international:'国际奖项组织'}};
+export const SOURCE_CATEGORIES={media:{ai:'AI科技与具身智能',startup:'投融资',business:'综合商业媒体',portal:'综合门户科技频道'},peer:{robot:'机器人企业',model:'模型与数据企业'},other:{association:'学会／行业协会',government:'政府与群团',university:'高校与校友',scenario:'应用行业与展会',international:'国际奖项组织'}};
 const validId=id=>typeof id==='string'&&/^[a-z][a-z0-9-]{1,60}$/.test(id);
 export function normalizeSources(value){
- if(!Array.isArray(value)||value.length>60)throw Error('最多维护60个研究来源');
+ if(!Array.isArray(value)||value.length>90)throw Error('最多维护90个研究来源');
  const ids=new Set(),seen=new Set();
  return value.map(s=>{
   if(!s||typeof s!=='object'||Array.isArray(s)||!validId(s.id)||ids.has(s.id))throw Error('来源编号不正确或重复');ids.add(s.id);
@@ -14,9 +14,10 @@ export function normalizeSources(value){
   if(!name||name.length>40||/[\u0000-\u001f<>]/.test(name)||query.length>80||/[\u0000-\u001f<>]/.test(query))throw Error('名称须1—40字，补充关键词不超过80字，不能包含换行或标签');
   if(typeof s.url!=='string'||s.url.length>240)throw Error('来源网址过长或格式不正确');
   const url=publicURL(s.url).href;
-  const key=s.kind+'|'+url;if(seen.has(key))throw Error('来源网址重复，请编辑同一渠道内的原记录');seen.add(key);
+  if(s.byName!==undefined&&(s.byName!==true||s.kind!=='media'))throw Error('按媒体名称检索仅适用于媒体来源');
+  const key=s.kind+'|'+url+(s.byName?'|'+name:'');if(seen.has(key))throw Error('来源网址重复，请编辑同一渠道内的原记录');seen.add(key);
   if(s.enabled!==undefined&&typeof s.enabled!=='boolean')throw Error('启用状态不正确');
-  return {id:s.id,kind:s.kind,category:s.category,name,url,query,enabled:s.enabled!==false};
+  return {id:s.id,kind:s.kind,category:s.category,name,url,query,enabled:s.enabled!==false,...(s.byName?{byName:true}:{})};
  });
 }
 function requestValue(v){
@@ -36,5 +37,5 @@ export function acceptSourceRequest(event,repository,current){
  const m=String(issue.body||'').match(/^awards-sources:v1\s+([A-Za-z0-9_-]+)\s*$/);if(!m)throw Error('来源请求格式不正确');const v=decodeSourceRequest(m[1]);if((v.project||null)!==(current.project||null))throw Error('项目范围不一致');
  if(v.baseRevision!==current.revision)throw Error('配置版本已变化，请保留草稿并重新读取云端配置后保存');
  const map=new Map(normalizeSources(current.sources).map(s=>[s.id,s]));for(const id of v.removed)map.delete(id);for(const s of v.upserts)map.set(s.id,s);
- return {schemaVersion:1,revision:current.revision+1,updatedAt:new Date().toISOString(),lastRequestId:v.requestId,lastRequestUrl:issue.html_url,sources:normalizeSources([...map.values()]),...(v.project?{project:v.project}:{})};
+ return {...current,schemaVersion:1,revision:current.revision+1,updatedAt:new Date().toISOString(),lastRequestId:v.requestId,lastRequestUrl:issue.html_url,sources:normalizeSources([...map.values()]),...(v.project?{project:v.project}:{})};
 }
