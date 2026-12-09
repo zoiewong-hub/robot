@@ -10,7 +10,7 @@ export async function buildProjects(master){
  const initial=process.env.AWARDS_INITIAL_STATE?await readJSON(process.env.AWARDS_INITIAL_STATE,master):master;
  const keywords=await readJSON('search-config.json',{revision:1,keywords:[]}),sources=await readJSON('research-sources.json',{sources:[]});
  const fragment=await fs.readFile('calendar.html','utf8'),shell=await fs.readFile('shell.html','utf8');
- const assets=['keywords.html','keywords.css','keywords.mjs','keyword-config.mjs','research.css','research.mjs','research-config.mjs','worker-source-utils.mjs'];
+ const assets=['keywords.html','keywords.css','keywords.mjs','keyword-config.mjs','calendar-refresh.mjs','research.css','research.mjs','research-config.mjs','worker-source-utils.mjs'];
  const result=[];
  for(const [id,p]of Object.entries(PROJECTS)){
   const dir=path.join('projects',id),out=path.join('public','projects',id);await fs.mkdir(dir,{recursive:true});await fs.mkdir(out,{recursive:true});

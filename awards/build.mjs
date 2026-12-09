@@ -22,7 +22,7 @@ await fs.writeFile('dist/server/index.js',worker);
 await fs.copyFile('.openai/hosting.json','dist/.openai/hosting.json');
 await fs.mkdir('public',{recursive:true});
 await fs.writeFile('public/index.html',html);
-for(const file of ['keywords.html','keywords.css','keywords.mjs','keyword-config.mjs','search-config.json','research.css','research.mjs','research-config.mjs','research-sources.json','worker-source-utils.mjs'])await fs.copyFile(file,'public/'+file);
+for(const file of ['keywords.html','keywords.css','keywords.mjs','calendar-refresh.mjs','keyword-config.mjs','search-config.json','research.css','research.mjs','research-config.mjs','research-sources.json','worker-source-utils.mjs'])await fs.copyFile(file,'public/'+file);
 try{await fs.copyFile('research-results.json','public/research-results.json');}catch(e){if(e.code!=='ENOENT')throw e;await fs.writeFile('public/research-results.json',JSON.stringify({configRevision:0,completedAt:null,sources:[]}));}
 try{await fs.copyFile('keyword-results.json','public/keyword-results.json');}catch(e){if(e.code!=='ENOENT')throw e;await fs.writeFile('public/keyword-results.json',JSON.stringify({configRevision:0,completedAt:null,keywords:[],calendarUpdates:[]}));}
 if(staticState)await fs.writeFile('public/calendar-state.json',JSON.stringify(staticState));
