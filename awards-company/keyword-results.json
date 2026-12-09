@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-09T03:37:36.430Z",
-  "completedAt": "2026-12-09T03:37:42.274Z",
+  "startedAt": "2026-12-09T03:43:40.878Z",
+  "completedAt": "2026-12-09T03:43:47.022Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:36.564Z",
+      "checkedAt": "2026-12-09T03:43:41.090Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:36.707Z",
+      "checkedAt": "2026-12-09T03:43:41.276Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:36.830Z",
+      "checkedAt": "2026-12-09T03:43:41.455Z",
       "status": "complete",
       "results": [
         {
@@ -255,7 +255,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:37.263Z",
+      "checkedAt": "2026-12-09T03:43:41.800Z",
       "status": "complete",
       "results": [
         {
@@ -333,7 +333,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:37.749Z",
+      "checkedAt": "2026-12-09T03:43:42.185Z",
       "status": "complete",
       "results": [
         {
@@ -411,7 +411,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-09T03:37:37.880Z",
+      "checkedAt": "2026-12-09T03:43:42.371Z",
       "status": "complete",
       "results": [
         {
@@ -450,7 +450,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T03:37:38.000Z",
+      "checkedAt": "2026-12-09T03:43:42.485Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -473,7 +473,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T03:37:38.000Z",
+      "checkedAt": "2026-12-09T03:43:42.485Z",
       "status": "complete",
       "results": [
         {
@@ -504,7 +504,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-09T03:37:38.646Z",
+      "checkedAt": "2026-12-09T03:43:43.272Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -522,7 +522,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T03:37:38.646Z",
+      "checkedAt": "2026-12-09T03:43:43.272Z",
       "status": "complete",
       "results": [
         {
@@ -597,7 +597,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-09T03:37:41.607Z",
+      "checkedAt": "2026-12-09T03:43:45.960Z",
       "status": "complete",
       "results": [
         {
@@ -711,11 +711,11 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 37,
+    "matched": 35,
     "updatedDates": 0,
-    "ignored": 132,
-    "at": "2026-12-09T03:37:43.273Z",
-    "programs": 13,
+    "ignored": 124,
+    "at": "2026-12-09T03:43:47.922Z",
+    "programs": 12,
     "totalCandidates": 24
   }
 }

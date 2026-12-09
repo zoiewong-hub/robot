@@ -1,17 +1,72 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T03:36:56.085Z",
-  "completedAt": "2026-12-09T03:37:00.735Z",
+  "startedAt": "2026-12-09T03:43:03.667Z",
+  "completedAt": "2026-12-09T03:43:07.802Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:36:56.697Z",
+      "checkedAt": "2026-12-09T03:43:04.034Z",
       "status": "complete",
-      "results": [],
+      "results": [
+        {
+          "title": "江苏人形机器人企业拿下全球具身智能榜单第一，机器人从演示走向产线 - 新华报业网",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRERaM3FLMlJYZGhITmtITERveHA1ZzlwcDBaVmJXdHBITmFxZEtVYi1iUWV1WGU1czltcER3SW9pRndNNVJNZG5paDN6SUVkMmMtS0hOWWJTdWY1LTFKSFZHT2RmOE5UZU1J?oc=5",
+          "publishedAt": "2026-10-13T07:00:00.000Z",
+          "publisherUrl": "https://www.xhby.net/",
+          "publisherName": "新华报业网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0OXRkSXRlNG96YVJLcFpQM0M2RGJKTGZYSEJQWXo0cm9ob2ZDbTBlWi1wXzVuYjhtcVRiZ1BaMnhHQ1ljMzhramQtQ2xfcEsyWnFyQmx3?oc=5",
+          "publishedAt": "2026-10-14T07:00:00.000Z",
+          "publisherUrl": "https://news.pedaily.cn/",
+          "publisherName": "投资界",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "全球具身智能模型评测榜单揭晓：新一代AI大脑如何定义机器人未来 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSlhvTjRrM24tbkJobkNvVEFkX2NiUTZBcUVVRmJ2Rm1SeGU0R0RoNFJKZjZaN3ZEejV2Y051cFBnNm9LZFlIVURPd1NDeThjTE9TZmRhaU1KV2M?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
+          "publishedAt": "2026-07-30T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026具身智能企业估值50强榜单揭晓：TOP50总估值近万亿，宇树2261亿登顶 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdRdjkyd2ZSc1RKZC13ai1SYTBDRFN2djBmc2Q3WTdQaHozaEpjMFo4em13Y0xFTGZSdUllTDRUbDB0YmdhUk0yYkplTUhaQTZsVExTaUJ5TDN3djhLVjRkaWFyV3ZWNFhpUnQzU1FvUzhrZ21Hc01lVHdJbXJ6M1JQX2E4aEZO?oc=5",
+          "publishedAt": "2026-09-01T07:00:00.000Z",
+          "publisherUrl": "https://m.sohu.com/",
+          "publisherName": "Sohu",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "全球具身智能评测榜单解析：技术突破与产业实践双轨并行 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Na25ZUXNsNnFjS2RGOHp3YTBuWTRMSEhMM2RaeHowMkJ4N3JYTHNrdTJSb3FkeG9WRjM2V3FJTlJsWTVEcUJWcHhoTUZBeEdRZ2Rna1gzbU1pdw?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
       "providers": [
         {
           "name": "Bing RSS",
@@ -20,8 +75,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         }
       ],
       "error": null,
@@ -32,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:36:56.898Z",
+      "checkedAt": "2026-12-09T03:43:04.192Z",
       "status": "complete",
       "results": [
         {
@@ -41,15 +96,6 @@
           "publishedAt": "2026-10-14T07:00:00.000Z",
           "publisherUrl": "https://www.shobserver.cn/",
           "publisherName": "上观新闻",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "五年近150人上榜、融资超50亿元！这张U30青年创业榜单蓄起长三角科创“一池春水” - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04c1YxODNBa3VSZEM3VTUzcEhhRURCUHE0RjA2dU1JVThqTXhzWEg5U3pRVVoyYmg0QmVSaUZQVVloYlpuazhsV3dUcEE?oc=5",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
-          "publisherUrl": "https://feng.ifeng.com/",
-          "publisherName": "凤凰网",
           "official": false,
           "verification": "检索发现"
         },
@@ -81,7 +127,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 4
+          "count": 3
         }
       ],
       "error": null,
@@ -92,7 +138,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:36:57.088Z",
+      "checkedAt": "2026-12-09T03:43:04.367Z",
       "status": "complete",
       "results": [
         {
@@ -170,7 +216,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:36:57.235Z",
+      "checkedAt": "2026-12-09T03:43:04.517Z",
       "status": "complete",
       "results": [
         {
@@ -248,7 +294,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:36:57.235Z",
+      "checkedAt": "2026-12-09T03:43:04.517Z",
       "status": "complete",
       "results": [
         {
@@ -279,7 +325,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:36:58.560Z",
+      "checkedAt": "2026-12-09T03:43:06.264Z",
       "status": "complete",
       "results": [
         {

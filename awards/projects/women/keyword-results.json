@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T03:37:32.262Z",
-  "completedAt": "2026-12-09T03:37:36.422Z",
+  "startedAt": "2026-12-09T03:43:36.380Z",
+  "completedAt": "2026-12-09T03:43:40.863Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:32.390Z",
+      "checkedAt": "2026-12-09T03:43:36.529Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:32.565Z",
+      "checkedAt": "2026-12-09T03:43:36.656Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "清华",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:32.710Z",
+      "checkedAt": "2026-12-09T03:43:36.821Z",
       "status": "complete",
       "results": [
         {
@@ -243,7 +243,7 @@
       "query": "投资",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:37:32.837Z",
+      "checkedAt": "2026-12-09T03:43:36.962Z",
       "status": "complete",
       "results": [
         {
@@ -321,7 +321,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-09T03:37:32.974Z",
+      "checkedAt": "2026-12-09T03:43:37.087Z",
       "status": "complete",
       "results": [
         {
@@ -390,7 +390,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:37:32.974Z",
+      "checkedAt": "2026-12-09T03:43:37.087Z",
       "status": "complete",
       "results": [
         {
@@ -421,7 +421,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:37:34.266Z",
+      "checkedAt": "2026-12-09T03:43:38.829Z",
       "status": "complete",
       "results": [
         {
@@ -482,7 +482,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-09T03:37:36.098Z",
+      "checkedAt": "2026-12-09T03:43:40.470Z",
       "status": "complete",
       "results": [
         {
