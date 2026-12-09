@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "women",
-  "revision": 3,
-  "updatedAt": "2026-12-09T02:54:35.599Z",
+  "revision": 4,
+  "updatedAt": "2026-12-09T09:22:32.084Z",
   "lastRequestId": null,
   "sources": [
     {
@@ -606,11 +606,21 @@
       "url": "https://news.qq.com/ch/tech",
       "query": "",
       "enabled": true
+    },
+    {
+      "id": "shenzhen-robotics-association",
+      "kind": "other",
+      "category": "association",
+      "name": "深圳市机器人协会",
+      "url": "https://www.szrobotics.cn/nr.jsp?_jcp=4_13",
+      "query": "深圳机器人年度评选",
+      "enabled": true
     }
   ],
   "importedCatalogues": [
     "embodied-companies-2026-12-09",
-    "award-media-2026-12-09"
+    "award-media-2026-12-09",
+    "shenzhen-robotics-association-2026-12-09"
   ],
   "catalogueImport": {
     "id": "embodied-companies-2026-12-09",

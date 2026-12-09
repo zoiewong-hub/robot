@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
-  "updatedAt": "2026-12-09T06:03:08.821Z",
+  "revision": 8,
+  "updatedAt": "2026-12-09T09:22:32.093Z",
   "lastRequestId": "13434d9d-d8a3-48ed-9558-863616573771",
   "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/12",
   "sources": [
@@ -606,12 +606,22 @@
       "url": "https://news.qq.com/ch/tech",
       "query": "",
       "enabled": true
+    },
+    {
+      "id": "shenzhen-robotics-association",
+      "kind": "other",
+      "category": "association",
+      "name": "深圳市机器人协会",
+      "url": "https://www.szrobotics.cn/nr.jsp?_jcp=4_13",
+      "query": "深圳机器人年度评选",
+      "enabled": true
     }
   ],
   "project": "company",
   "importedCatalogues": [
     "embodied-companies-2026-12-09",
-    "award-media-2026-12-09"
+    "award-media-2026-12-09",
+    "shenzhen-robotics-association-2026-12-09"
   ],
   "catalogueImport": {
     "id": "embodied-companies-2026-12-09",

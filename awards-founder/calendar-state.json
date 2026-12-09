@@ -5,9 +5,9 @@
     "slug": "awards-founder",
     "title": "创始人奖项榜单日历"
   },
-  "revision": 15,
-  "updatedAt": "2026-12-09T05:40:35.164Z",
-  "sourceCheckedAt": "2026-12-09T05:40:35.164Z",
+  "revision": 17,
+  "updatedAt": "2026-12-09T09:26:35.543Z",
+  "sourceCheckedAt": "2026-12-09T09:26:35.542Z",
   "data": {
     "asOf": "2026-12-03",
     "awards": [
@@ -341,14 +341,30 @@
         "name": "深圳机器人年度评选·机器人产业新生代领袖奖",
         "short": "深圳机器人·新生代领袖",
         "subject": "个人",
-        "organizer": "深圳市机器人协会",
-        "window": "往届参考：年末颁奖，现有资料未载具体征集日。",
-        "fee": "已读取的公开资料未列完整收费标准，不按免费认定。",
-        "eligibility": "关注技术创新、市场影响和产业推动；具体资格按新届通知。",
+        "organizer": "深圳市机器人协会、《机器人与智能系统》（2025届组织）；中国科学院深圳先进技术研究院指导",
+        "window": "协会于2026年9月30日发布报名启动公告；截止日、评审和揭晓日待核实。2025届于2025年12月19日揭晓。",
+        "fee": "已核实的资料未披露完整参评费用。",
+        "eligibility": "面向机器人行业领袖人物。两套个人日历均跟踪该方向，具体年龄、性别、地域、任职及个人自荐条件待核实。",
         "fit": "安诺机器人黄煌有2025年度实际获奖记录，可参考机器人零售应用材料。",
-        "materials": "个人履历、深圳业务证明、技术及经营成果；推荐材料按通知准备。",
+        "materials": "可先整理个人履历、代表性技术和产业成果，材料清单以当届通知为准。",
         "caution": "不能据会员大会颁奖推定必须入会；也不能把参会直接视为参评。",
         "sources": [
+          [
+            "协会2026报名启动原文",
+            "https://mp.weixin.qq.com/s/QgUXq7RNuc7wEjK_L3G3hA"
+          ],
+          [
+            "协会动态与公告目录",
+            "https://www.szrobotics.cn/nr.jsp?_jcp=4_13"
+          ],
+          [
+            "获奖企业佐证：赛博格机器人",
+            "https://www.cyb-org.cn/index.php?id=49"
+          ],
+          [
+            "获奖企业佐证：安诺机器人",
+            "https://robotanno.com/fazhanlicheng/"
+          ],
           [
             "协会入口",
             "https://szrobotics.cn/"
@@ -360,28 +376,35 @@
         ],
         "code": "Z018",
         "history": false,
-        "planMonths": [
-          11
-        ],
+        "planMonths": [],
         "action": "按计划月核对新公告、资格和费用后再安排提交。",
         "state": "下一届待公布",
         "category": "机器人行业评选",
-        "evidenceDate": "2026-12-03",
+        "evidenceDate": "2026-12-09",
         "catalogueCategory": "人工智能与机器人行业类",
         "reference": {
-          "award": "往届参考：年末颁奖，现有资料未载具体日",
-          "summary": "往届：年末颁奖"
+          "submit": "2026年9月30日发布报名启动公告，截止日待核实",
+          "award": "2025年12月19日揭晓"
         },
         "overview": [
-          "深圳市机器人协会相关年度评选面向机器人产业从业者，机器人产业新生代领袖奖关注新生代产业人物。本条的价值主要在深圳机器人行业的同行认可、成果展示和协会活动交流，适合结合本地业务及产业贡献判断参与价值。"
+          "深圳机器人年度评选的人物奖。2025届赛博格机器人联合创始人兼CEO董典彪、安诺机器人创始人兼CEO黄煌获奖。"
         ],
         "selectionFacts": [
-          "现有公开材料未列完整的申请人数与获奖人数。",
-          "入选规则与获奖权益以所附主办方资料为准。"
+          "2025年12月19日揭晓，协会公众号于12月26日发布获奖名单。",
+          "2026启动公告正文未能完整读取，各子奖的报名方式、资格和截止日以协会当届规则为准。"
         ],
         "participation": [
-          "按所附主办方规则或官方项目页提交材料。"
-        ]
+          "从协会报名启动公告进入，先确认人物奖的报名方式、申报主体和资格。"
+        ],
+        "eventKey": "sra-annual",
+        "dateIdentity": "深圳机器人年度评选",
+        "programKey": "sra",
+        "subcategories": [
+          "机器人产业新生代领袖奖"
+        ],
+        "researchCandidate": false,
+        "selfApplication": true,
+        "noticeTracking": true
       },
       {
         "id": "forbesgba",
@@ -1957,6 +1980,27 @@
         "source": "https://cn.wicinternet.org/2026-10/19/content_39054154.htm",
         "id": "event-wic-youth-award-2026-10-19",
         "award": "wic-youth"
+      },
+      {
+        "stage": "submit",
+        "dateRole": "opening",
+        "precision": "day",
+        "start": "2026-09-30",
+        "end": "2026-09-30",
+        "label": "2026届报名启动公告；截止日待核实",
+        "source": "https://www.szrobotics.cn/nr.jsp?_jcp=4_13",
+        "id": "event-sra-submit-2026-09-30",
+        "award": "sra"
+      },
+      {
+        "stage": "award",
+        "precision": "day",
+        "start": "2025-12-19",
+        "end": "2025-12-19",
+        "label": "2025届实际揭晓并颁奖",
+        "source": "https://www.cyb-org.cn/index.php?id=49",
+        "id": "event-sra-award-2025-12-19",
+        "award": "sra"
       }
     ],
     "scope": "仅闵宇恒、零次方及其项目团队相关记录。女性专属和明确要求博士身份的项目未迁入。",

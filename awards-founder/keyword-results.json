@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T05:39:58.570Z",
-  "completedAt": "2026-12-09T05:40:02.454Z",
+  "startedAt": "2026-12-09T09:25:58.988Z",
+  "completedAt": "2026-12-09T09:26:04.009Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T05:39:58.864Z",
+      "checkedAt": "2026-12-09T09:25:59.148Z",
       "status": "complete",
       "results": [
         {
@@ -18,24 +18,6 @@
           "publishedAt": "2026-10-13T07:00:00.000Z",
           "publisherUrl": "https://www.xhby.net/",
           "publisherName": "新华报业网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0OXRkSXRlNG96YVJLcFpQM0M2RGJKTGZYSEJQWXo0cm9ob2ZDbTBlWi1wXzVuYjhtcVRiZ1BaMnhHQ1ljMzhramQtQ2xfcEsyWnFyQmx3?oc=5",
-          "publishedAt": "2026-10-14T07:00:00.000Z",
-          "publisherUrl": "https://news.pedaily.cn/",
-          "publisherName": "投资界",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "全球具身智能模型评测榜单揭晓：新一代AI大脑如何定义机器人未来 - Baidu AI Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSlhvTjRrM24tbkJobkNvVEFkX2NiUTZBcUVVRmJ2Rm1SeGU0R0RoNFJKZjZaN3ZEejV2Y051cFBnNm9LZFlIVURPd1NDeThjTE9TZmRhaU1KV2M?oc=5",
-          "publishedAt": "2026-10-12T07:00:00.000Z",
-          "publisherUrl": "https://intl.cloud.baidu.com/",
-          "publisherName": "Baidu AI Cloud",
           "official": false,
           "verification": "检索发现"
         },
@@ -49,20 +31,38 @@
           "verification": "检索发现"
         },
         {
+          "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0OXRkSXRlNG96YVJLcFpQM0M2RGJKTGZYSEJQWXo0cm9ob2ZDbTBlWi1wXzVuYjhtcVRiZ1BaMnhHQ1ljMzhramQtQ2xfcEsyWnFyQmx3?oc=5",
+          "publishedAt": "2026-10-14T07:00:00.000Z",
+          "publisherUrl": "https://news.pedaily.cn/",
+          "publisherName": "投资界",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
+          "publishedAt": "2026-06-29T07:00:00.000Z",
+          "publisherUrl": "https://www.leiphone.com/",
+          "publisherName": "雷峰网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "全球具身智能模型评测榜单揭晓：新一代AI大脑如何定义机器人未来 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSlhvTjRrM24tbkJobkNvVEFkX2NiUTZBcUVVRmJ2Rm1SeGU0R0RoNFJKZjZaN3ZEejV2Y051cFBnNm9LZFlIVURPd1NDeThjTE9TZmRhaU1KV2M?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "2026具身智能企业估值50强榜单揭晓：TOP50总估值近万亿，宇树2261亿登顶 - Sohu",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdRdjkyd2ZSc1RKZC13ai1SYTBDRFN2djBmc2Q3WTdQaHozaEpjMFo4em13Y0xFTGZSdUllTDRUbDB0YmdhUk0yYkplTUhaQTZsVExTaUJ5TDN3djhLVjRkaWFyV3ZWNFhpUnQzU1FvUzhrZ21Hc01lVHdJbXJ6M1JQX2E4aEZO?oc=5",
           "publishedAt": "2026-09-01T07:00:00.000Z",
           "publisherUrl": "https://m.sohu.com/",
           "publisherName": "Sohu",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "全球具身智能评测榜单解析：技术突破与产业实践双轨并行 - Baidu AI Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Na25ZUXNsNnFjS2RGOHp3YTBuWTRMSEhMM2RaeHowMkJ4N3JYTHNrdTJSb3FkeG9WRjM2V3FJTlJsWTVEcUJWcHhoTUZBeEdRZ2Rna1gzbU1pdw?oc=5",
-          "publishedAt": "2026-10-12T07:00:00.000Z",
-          "publisherUrl": "https://intl.cloud.baidu.com/",
-          "publisherName": "Baidu AI Cloud",
           "official": false,
           "verification": "检索发现"
         }
@@ -87,15 +87,15 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T05:39:59.054Z",
+      "checkedAt": "2026-12-09T09:25:59.271Z",
       "status": "complete",
       "results": [
         {
-          "title": "聚焦硬科技，2025年度长三角G60科创走廊U30青年创业榜单在沪发布 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01ejFJaEhEQVBMMlYwMmxJYzctaVFXbWZYNkd2SnNvZG1CZXAtUHE4QTUyOEhVWHFNSW9TYk9hNDAwZEtSbEt0SlNDdk50N3BsQWZsSDRGNFVtZ3Jk?oc=5",
-          "publishedAt": "2026-10-14T07:00:00.000Z",
-          "publisherUrl": "https://www.shobserver.cn/",
-          "publisherName": "上观新闻",
+          "title": "五年近150人上榜、融资超50亿元！这张U30青年创业榜单蓄起长三角科创“一池春水” - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04c1YxODNBa3VSZEM3VTUzcEhhRURCUHE0RjA2dU1JVThqTXhzWEg5U3pRVVoyYmg0QmVSaUZQVVloYlpuazhsV3dUcEE?oc=5",
+          "publishedAt": "2026-10-20T07:00:00.000Z",
+          "publisherUrl": "https://feng.ifeng.com/",
+          "publisherName": "凤凰网",
           "official": false,
           "verification": "检索发现"
         },
@@ -138,9 +138,18 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T05:39:59.310Z",
+      "checkedAt": "2026-12-09T09:25:59.352Z",
       "status": "complete",
       "results": [
+        {
+          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
+          "publishedAt": "2026-06-06T07:00:00.000Z",
+          "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
+          "publisherName": "清华大学公共管理学院",
+          "official": false,
+          "verification": "检索发现"
+        },
         {
           "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
@@ -160,6 +169,15 @@
           "verification": "检索发现"
         },
         {
+          "title": "全球第五 中国第一！最“壕”校友圈榜单 浙大力压耶鲁清华 - 东方财富网",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYlQwQ3hLNGZqallrWjR5b1A0Z3B6THBnXzNHQ2VXd2gxQmtfZXBYcTdQMUt4WkhEUkdzVkVpTEVRTGhWSmJjZkxSQkthN1ZtcWR4dGIxLUU5VURGSXlLNA?oc=5",
+          "publishedAt": "2026-05-15T07:00:00.000Z",
+          "publisherUrl": "https://wap.eastmoney.com/",
+          "publisherName": "东方财富网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
           "publishedAt": "2026-07-06T07:00:00.000Z",
@@ -169,29 +187,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "我院魏文池副教授获PMRA首届阿韦亚内达奖（Avellaneda Award） - 清华大学公共管理学院",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Qm0wZll3Y0phMmlSWUtsWGRFZWd4MDlGOUU0ekl4Q1ZRTmRKOXN5NERrR1hrMGxPZENJam9zaHpRN2hCYzhKNVRtYU1vWnFxb2dxTmpvd1RVbDY1YldLeQ?oc=5",
-          "publishedAt": "2026-06-06T07:00:00.000Z",
-          "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
-          "publisherName": "清华大学公共管理学院",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "清华大学教授黄天荫入选2024全球前0.05%顶尖学者榜单 - 清华大学",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOUppckhObkVRWGxXdWc2X0NJUjF2VGhrT0RkQnl0eUFmeENIVWc0MmJVYVZvb0xwdXYtZ2VGRGc5YTktMFVrVDJWM2U3RGRUY082ZmQ5cU1fNFI1?oc=5",
-          "publishedAt": "2025-04-30T07:00:00.000Z",
-          "publisherUrl": "https://www.tsinghua.edu.cn/",
-          "publisherName": "清华大学",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "祝贺！AIR可进化AI医疗智能体入选清华2025前沿科技榜单 - 清华大学智能产业研究院",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSXMyM1NtY0NOd2xldm9uTnBuYjN2c0lHSVV6Ym1CV2VLczNlOE43VElWUjczUUNuYzhiWXZfMlZOMkgtdXBJekpGSHJocUFwY21BOG56aF9tdw?oc=5",
-          "publishedAt": "2025-11-24T08:00:00.000Z",
-          "publisherUrl": "https://air.tsinghua.edu.cn/",
-          "publisherName": "清华大学智能产业研究院",
+          "title": "北师大发布大学海外网络传播力榜单，清华北大浙大居前三 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNZUxZbVNyV2MwcVVpU0M5T0ExNi1WWHFBZXN3X1dmbnFCZ1JIRVpmNHl4N1AwZVZ5ajB5VFA3UzFYY0dBMldHc1BZd203SVpp?oc=5",
+          "publishedAt": "2026-02-03T08:00:00.000Z",
+          "publisherUrl": "https://www.sohu.com/",
+          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
         }
@@ -216,7 +216,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T05:39:59.513Z",
+      "checkedAt": "2026-12-09T09:25:59.460Z",
       "status": "complete",
       "results": [
         {
@@ -247,20 +247,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
-          "publishedAt": "2026-12-03T19:26:00.000Z",
-          "publisherUrl": "https://eu.36kr.com/",
-          "publisherName": "36Kr",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
           "publishedAt": "2026-11-20T08:00:00.000Z",
           "publisherUrl": "https://m.chinaventure.com.cn/",
           "publisherName": "投中网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
+          "publishedAt": "2026-12-03T19:26:00.000Z",
+          "publisherUrl": "https://eu.36kr.com/",
+          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -290,11 +290,29 @@
       "searchQuery": "投资"
     },
     {
+      "id": "official-founder-sra",
+      "query": "深圳机器人年度评选",
+      "calendar": "founder",
+      "award": "sra",
+      "checkedAt": "2026-12-09T09:25:59.460Z",
+      "status": "complete",
+      "results": [],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null,
+      "searchQuery": "深圳机器人年度评选"
+    },
+    {
       "id": "official-founder-fortune",
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-09T05:39:59.513Z",
+      "checkedAt": "2026-12-09T09:25:59.460Z",
       "status": "complete",
       "results": [
         {
@@ -325,7 +343,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T05:40:01.063Z",
+      "checkedAt": "2026-12-09T09:26:01.242Z",
       "status": "complete",
       "results": [
         {
