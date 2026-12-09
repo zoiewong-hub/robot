@@ -28,7 +28,7 @@ export function createCompanyCalendar(founder){
  const programPhases=[];
  for(const p of companyPrograms){const a=companyProgramRecord(p);programPhases.push(...a.phases);delete a.phases;merged.set(a.id,a);}
  for(const entry of founder.companyResearch?.programs||[]){if(validCompanyResearchName(entry.name)&&!merged.has(entry.id))merged.set(entry.id,structuredClone(entry));}
- for(const a of founder.companyCalendar?.awards||[]){if(a.researchCandidate&&validCompanyResearchName(a.name)&&!merged.has(a.id))merged.set(a.id,structuredClone(a));}
+ for(const a of founder.companyCalendar?.awards||[]){if((a.researchCandidate||a.programKey?.startsWith('wic-'))&&validCompanyResearchName(a.name)&&!merged.has(a.id))merged.set(a.id,structuredClone(a));}
  for(const [current,prior] of [['venture50','pastventure'],['forbesintelligent','pastfamily']]){const history=founder.awards.find(a=>a.id===prior),record=merged.get(current),old=priorCompany?.awards.find(a=>a.id===current);if(history&&record){record.selectionFacts.push('已有历史荣誉：'+history.name);record.sources=[...new Map([...record.sources,...history.sources].map(s=>[s[1],s])).values()];}else if(old&&record){record.selectionFacts=[...new Set([...record.selectionFacts,...(old.selectionFacts||[]).filter(s=>s.startsWith('已有历史荣誉：'))])];record.sources=[...new Map([...record.sources,...old.sources].map(s=>[s[1],s])).values()];}}
  const finalAwards=[...merged.values()];
  for(const a of finalAwards)if(!a.subcategories?.length)a.subcategories=[a.name];
@@ -38,6 +38,6 @@ export function createCompanyCalendar(founder){
  const phases=[...new Map([...allPhases.filter(p=>ids.has(p.award)&&!managedIds.has(p.award)),...programPhases,...(founder.companyResearch?.phases||[])].map(p=>[p.id,structuredClone(p)])).values()];
  for(const evidence of founder.companyResearch?.evidence||[]){const a=merged.get(evidence.award);if(a&&!a.sources.some(s=>s[1]===evidence.url))a.sources.push(['检索资料（'+evidence.publisher+'）',evidence.url]);}
  const categories=['机器人与科技项目奖','企业榜单','国际与设计产品奖','创新创业赛事','企业评选资料线索','公司历史记录'];
- const calendar={awards:finalAwards,phases,history:finalAwards.filter(a=>a.history).map(a=>a.id),aliases:{},catalogueCategories:categories.map(name=>({name,short:name,count:finalAwards.filter(a=>a.catalogueCategory===name).length})),scope:'零次方企业、品牌、产品、技术及应用场景奖项；同一评选按子项合并展示，查询发现的企业评选自动入表，历史日期仅作参考。'};
+ const calendar={awards:finalAwards,phases,history:finalAwards.filter(a=>a.history).map(a=>a.id),aliases:structuredClone(priorCompany?.aliases||{}),catalogueCategories:categories.map(name=>({name,short:name,count:finalAwards.filter(a=>a.catalogueCategory===name).length})),scope:'零次方企业、品牌、产品、技术及应用场景奖项；同一评选按子项合并展示，查询发现的企业评选自动入表，历史日期仅作参考。'};
  applyReviewedCatalogue({project:{id:'company'},data:calendar});return calendar;
 }

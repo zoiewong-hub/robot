@@ -7,6 +7,8 @@ import {syncCompanyResearch} from '../company-sync.mjs';
 import {fetchSource} from '../dist/server/index.js';
 import {applyReviewedCatalogue} from '../reviewed-catalogue.mjs';
 const master=JSON.parse(await fs.readFile('calendar-state.json','utf8'));
+// The three independent projects may inspect the same public source in one run.
+const sourceCache=new Map();
 const target=process.env.AWARDS_PROJECT||null;if(target)projectId(target);
 for(const id of Object.keys(PROJECTS).filter(x=>!target||x===target)){
  const dir=path.join('projects',id),state=JSON.parse(await fs.readFile(path.join(dir,'calendar-state.json'),'utf8'));
@@ -18,7 +20,7 @@ for(const id of Object.keys(PROJECTS).filter(x=>!target||x===target)){
  const config=JSON.parse(await fs.readFile(path.join(dir,'search-config.json'),'utf8')),sources=JSON.parse(await fs.readFile(path.join(dir,'research-sources.json'),'utf8'));
  if(config.project!==id||sources.project!==id||config.keywords.some(k=>k.calendar!==id))throw Error('项目配置范围不一致');
  const keywords=await searchKeywords(state,config,{verify:fetchSource});
- const report=await searchSources(sources,{verify:fetchSource});
+ const report=await searchSources(sources,{verify:fetchSource,cache:sourceCache});
  if(id==='company'){
   const engine={data:structuredClone(master.data),keywordCalendarUpdates:state.keywordCalendarUpdates||[]};
   engine.data.companyCalendar=structuredClone(state.data);engine.data.companyResearch=structuredClone(state.data.companyResearch||{programs:[],phases:[],evidence:[]});

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "media-kr36",
+    "name": "36氪",
+    "url": "https://36kr.com",
+    "kind": "media",
+    "category": "startup",
+    "query": ""
+  },
+  {
+    "id": "media-pedaily",
+    "name": "投资界",
+    "url": "https://www.pedaily.cn",
+    "kind": "media",
+    "category": "startup",
+    "query": ""
+  },
+  {
+    "id": "media-investors",
+    "name": "投资家",
+    "url": "https://m.sohu.com/media/457059",
+    "kind": "media",
+    "category": "startup",
+    "query": "",
+    "byName": true,
+    "alias": "投资家网"
+  },
+  {
+    "id": "media-chinaventure",
+    "name": "投中网",
+    "url": "https://www.chinaventure.com.cn",
+    "kind": "media",
+    "category": "startup",
+    "query": ""
+  },
+  {
+    "id": "media-cyzone",
+    "name": "创业邦",
+    "url": "https://www.cyzone.cn",
+    "kind": "media",
+    "category": "startup",
+    "query": ""
+  },
+  {
+    "id": "media-huxiu",
+    "name": "虎嗅",
+    "url": "https://www.huxiu.com",
+    "kind": "media",
+    "category": "startup",
+    "query": ""
+  },
+  {
+    "id": "media-tmtpost",
+    "name": "钛媒体",
+    "url": "https://www.tmtpost.com",
+    "kind": "media",
+    "category": "startup",
+    "query": ""
+  },
+  {
+    "id": "media-leiphone",
+    "name": "雷锋网",
+    "url": "https://www.leiphone.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-qbit",
+    "name": "量子位",
+    "url": "https://www.qbitai.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-aiera",
+    "name": "新智元",
+    "url": "https://www.aiera.com.cn",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-jiqizhixin",
+    "name": "机器之心",
+    "url": "https://www.jiqizhixin.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-jazzyear",
+    "name": "甲子光年",
+    "url": "https://www.jazzyear.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-aitechreview",
+    "name": "AI科技评论",
+    "url": "https://m.leiphone.com/author/AI科技评论",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-embodied-era",
+    "name": "具身纪元",
+    "url": "https://www.jintiankansha.com/t/rReoQr5kb9",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-embodied-study",
+    "name": "具身研习社",
+    "url": "https://www.jintiankansha.me/column/Tx1YbO3nTK?type=recent",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-tiannan",
+    "name": "天南具身公园",
+    "url": "https://www.huxiu.com/member/14034161/message.html",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-robot-pro",
+    "name": "机器人前瞻",
+    "url": "https://zhidx.com/p/category/zhidongxi/机器人无人机",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-leaderobot",
+    "name": "机器人大讲堂",
+    "url": "https://www.leaderobot.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-gg-humanoid",
+    "name": "高工人形机器人",
+    "url": "https://www.gg-robot.com",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-robot-china",
+    "name": "中国机器人网",
+    "url": "https://www.robot-china.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-tech-baolun",
+    "name": "科技暴论",
+    "url": "https://www.huxiu.com/member/14040807.html",
+    "kind": "media",
+    "category": "ai",
+    "query": "",
+    "byName": true
+  },
+  {
+    "id": "media-zhidx",
+    "name": "智东西",
+    "url": "https://zhidx.com",
+    "kind": "media",
+    "category": "ai",
+    "query": ""
+  },
+  {
+    "id": "media-netease",
+    "name": "网易科技",
+    "url": "https://www.163.com/tech/",
+    "kind": "media",
+    "category": "portal",
+    "query": ""
+  },
+  {
+    "id": "media-qqtech",
+    "name": "腾讯科技",
+    "url": "https://news.qq.com/ch/tech",
+    "kind": "media",
+    "category": "portal",
+    "query": ""
+  }
+]

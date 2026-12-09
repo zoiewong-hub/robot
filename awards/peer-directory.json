@@ -1,0 +1,369 @@
+[
+  {
+    "id": "peer-01",
+    "name": "优必选",
+    "url": "https://www.ubtrobot.com/cn/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.ubtrobot.com/cn/about/company-profile",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-02",
+    "name": "宇树科技",
+    "url": "https://www.unitree.com/cn/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.unitree.com/cn/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-03",
+    "name": "智元机器人",
+    "url": "https://www.agibot.com.cn/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [
+      "agibot.com"
+    ],
+    "evidenceUrl": "https://www.agibot.com.cn/about/company",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-04",
+    "name": "千寻智能",
+    "url": "https://spirit-ai.com/",
+    "kind": "peer",
+    "category": "model",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.spirit-ai.com/about",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-05",
+    "name": "银河通用",
+    "url": "https://galbot.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.galbot.com/terms/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-06",
+    "name": "穹彻智能",
+    "url": "https://www.noematrix.ai/",
+    "kind": "peer",
+    "category": "model",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.noematrix.ai/about",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-07",
+    "name": "星动纪元",
+    "url": "https://www.robotera.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.robotera.com/policy.html",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-08",
+    "name": "星海图",
+    "url": "https://www.galaxea-ai.com/zh/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.galaxea-ai.com/zh/news.html",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-09",
+    "name": "加速进化",
+    "url": "https://www.booster.tech/zh/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.booster.tech/cn/service?target=cn",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-10",
+    "name": "松延动力",
+    "url": "https://www.noetixrobotics.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.noetixrobotics.com/about/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-11",
+    "name": "逐际动力",
+    "url": "https://www.limxdynamics.com/zh",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.limxdynamics.com/zh/about",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-12",
+    "name": "维他动力",
+    "url": "https://www.vbot.cn/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [
+      "vbot.tech"
+    ],
+    "evidenceUrl": "https://www.vbot.cn/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-13",
+    "name": "众擎机器人",
+    "url": "https://www.engineai.com.cn/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.engineai.com.cn/about-us",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-14",
+    "name": "普渡",
+    "url": "https://www.pudutech.com/zh-cn",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.pudutech.com/zh-CN/company",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-15",
+    "name": "乐聚",
+    "url": "https://www.lejurobot.com/zh",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.lejurobot.com/zh/news",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-fourier",
+    "name": "傅利叶机器人（傅里叶）",
+    "url": "https://fftai.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://fftai.com/pdf/en/Fourier_GR-3_Product_Brochure_202610.pdf",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-dataa",
+    "name": "达闼机器人",
+    "url": "https://www.dataarobotics.com/zh/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.dataarobotics.com/zh/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-io-ai",
+    "name": "艾欧智能",
+    "url": "https://io-ai.tech/zh/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://io-ai.tech/zh/about/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-xiaomi-robotics",
+    "name": "小米机器人",
+    "url": "https://www.mi.com/cyberdog2",
+    "kind": "peer",
+    "category": "robot",
+    "query": "(机器人 OR CyberDog OR CyberOne) (获奖 OR 入选 OR award)",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.mi.com/cyberdog2/specs",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-dreame",
+    "name": "追觅",
+    "url": "https://www.dreame.tech/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.dreame.tech/upload/down/1597298615.pdf",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-kepler",
+    "name": "开普勒机器人",
+    "url": "https://www.gotokepler.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.gotokepler.com/apps/mobile/pages/product/index",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-pndbotics",
+    "name": "PNDbotics",
+    "url": "https://www.pndbotics.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://wiki.pndbotics.com/en/about/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-udeer",
+    "name": "有鹿机器人",
+    "url": "https://udeer.ai/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://udeer.ai/about",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-deep-robotics",
+    "name": "云深处科技",
+    "url": "https://www.deeprobotics.cn/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.deeprobotics.cn/about.html",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-astribot",
+    "name": "星尘智能",
+    "url": "https://www.astribot.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.astribot.com/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-x-square",
+    "name": "自变量机器人",
+    "url": "https://x2robot.com/",
+    "kind": "peer",
+    "category": "model",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://x2robot.com/about",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-skild-ai",
+    "name": "Skild AI",
+    "url": "https://www.skild.ai/",
+    "kind": "peer",
+    "category": "model",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.skild.ai/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-boston-dynamics",
+    "name": "波士顿动力 Boston Dynamics",
+    "url": "https://bostondynamics.com/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://bostondynamics.com/about/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-figure-ai",
+    "name": "Figure AI",
+    "url": "https://www.figure.ai/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.figure.ai/news",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-physical-intelligence",
+    "name": "Physical Intelligence",
+    "url": "https://www.pi.website/",
+    "kind": "peer",
+    "category": "model",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.pi.website/",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-world-labs",
+    "name": "World Labs（李飞飞）",
+    "url": "https://worldlabs.ai/",
+    "kind": "peer",
+    "category": "model",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://worldlabs.ai/about",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-tesla-optimus",
+    "name": "特斯拉 Optimus",
+    "url": "https://www.tesla.com/SI",
+    "kind": "peer",
+    "category": "robot",
+    "query": "(Optimus OR TeslaBot OR 人形机器人) (获奖 OR 入选 OR award)",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.tesla.com/SI",
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "peer-1x-technologies",
+    "name": "1X Technologies",
+    "url": "https://www.1x.tech/",
+    "kind": "peer",
+    "category": "robot",
+    "query": "",
+    "hostAliases": [],
+    "evidenceUrl": "https://www.1x.tech/discover/neo-home-robot",
+    "verifiedAt": "2026-12-09"
+  }
+]

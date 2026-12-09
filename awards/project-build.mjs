@@ -1,6 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {applyReviewedCatalogue} from './reviewed-catalogue.mjs';
+import {importPeerDirectory} from './peer-directory.mjs';
+import {importMediaDirectory} from './media-directory.mjs';
 import {PROJECTS,projectSnapshot,initialProjectKeywords,renderProjectHTML} from './projects.mjs';
 export async function readJSON(file,fallback){try{return JSON.parse(await fs.readFile(file,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;return fallback;}}
 async function createJSON(file,value){try{await fs.writeFile(file,JSON.stringify(value,null,2)+'\n',{flag:'wx'});}catch(e){if(e.code!=='EEXIST')throw e;}}
@@ -18,6 +20,8 @@ export async function buildProjects(master){
   if(JSON.stringify(state)!==previous){state.revision++;state.updatedAt=new Date().toISOString();await fs.writeFile(path.join(dir,'calendar-state.json'),JSON.stringify(state,null,2)+'\n');}
   await createJSON(path.join(dir,'search-config.json'),initialProjectKeywords(keywords,id,state.data));
   await createJSON(path.join(dir,'research-sources.json'),{schemaVersion:1,project:id,revision:1,updatedAt:new Date().toISOString(),lastRequestId:null,sources:structuredClone(sources.sources)});
+  const sourceFile=path.join(dir,'research-sources.json'),oldSources=await readJSON(sourceFile),importedSources=importMediaDirectory(importPeerDirectory(oldSources));
+  if(importedSources!==oldSources)await fs.writeFile(sourceFile,JSON.stringify(importedSources,null,2)+'\n');
   await createJSON(path.join(dir,'keyword-results.json'),{configRevision:0,completedAt:null,keywords:[],calendarUpdates:[]});
   await createJSON(path.join(dir,'research-results.json'),{configRevision:0,completedAt:null,sources:[]});
   await fs.writeFile(path.join(out,'index.html'),renderProjectHTML(fragment,shell,state));

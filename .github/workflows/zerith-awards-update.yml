@@ -46,6 +46,8 @@ jobs:
           node test-notices.mjs
           node test-catalogue.mjs
           node test-calendar-scope.mjs
+          node test-event-followup.mjs
+          node test-peer-directory.mjs
           node test-directory-updates.mjs
           node test-company.mjs
           node test-research.mjs

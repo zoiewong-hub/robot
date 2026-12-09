@@ -1,6 +1,8 @@
 // Explicit award-organizer domains. Reference articles and peer award announcements
 // are deliberately not promoted to official sources. Unlisted awards remain discoveries.
 export const OFFICIAL_DOMAINS={
+ 'welian-ai-global':['ecohub.welian.com'],
+ 'wic-contribution':['cn.wicinternet.org','www.wicinternet.org','awards.wicinternet.org'],'wic-science':['cn.wicinternet.org','www.wicinternet.org','awards.wicinternet.org'],'wic-youth':['cn.wicinternet.org','www.wicinternet.org','awards.wicinternet.org'],
  'fortune-mpw':['fortunechina.com'],'fortune-tech50':['fortunechina.com'],
  qbit:['qbitai.com'],wipo:['wipo.int'],reddot:['red-dot.org'],ces:['ces.tech'],ifprofessional:['ifdesign.com'],sail:['worldaic.com.cn'],venture50:['news.pedaily.cn','events.pedaily.cn'],cyzone100:['cyzone.cn'],ggrobot:['gg-robot.com'],forbesintelligent:['forbeschina.com'],chinaai100:['ffcap.cn'],netease:['tech.163.com'],
  capek:['capek.cn'],c114:['c114.com.cn'],stif:['kejidaily.com'],ofweek:['robot.ofweek.com'],leaderobot:['leaderobot.com'],blackhorse:['iheima.com'],sra:['szrobotics.cn'],
