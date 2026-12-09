@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T03:43:03.667Z",
-  "completedAt": "2026-12-09T03:43:07.802Z",
+  "startedAt": "2026-12-09T05:39:58.570Z",
+  "completedAt": "2026-12-09T05:40:02.454Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:04.034Z",
+      "checkedAt": "2026-12-09T05:39:58.864Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:04.192Z",
+      "checkedAt": "2026-12-09T05:39:59.054Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +138,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:04.367Z",
+      "checkedAt": "2026-12-09T05:39:59.310Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +216,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:04.517Z",
+      "checkedAt": "2026-12-09T05:39:59.513Z",
       "status": "complete",
       "results": [
         {
@@ -225,15 +225,6 @@
           "publishedAt": "2026-12-07T21:26:00.000Z",
           "publisherUrl": "https://www.prnasia.com/",
           "publisherName": "美通社",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
-          "publishedAt": "2026-12-03T19:49:54.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
           "official": false,
           "verification": "检索发现"
         },
@@ -272,6 +263,15 @@
           "publisherName": "投中网",
           "official": false,
           "verification": "检索发现"
+        },
+        {
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -294,7 +294,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:43:04.517Z",
+      "checkedAt": "2026-12-09T05:39:59.513Z",
       "status": "complete",
       "results": [
         {
@@ -325,7 +325,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:43:06.264Z",
+      "checkedAt": "2026-12-09T05:40:01.063Z",
       "status": "complete",
       "results": [
         {

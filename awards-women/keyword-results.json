@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T03:43:36.380Z",
-  "completedAt": "2026-12-09T03:43:40.863Z",
+  "startedAt": "2026-12-09T05:40:35.170Z",
+  "completedAt": "2026-12-09T05:40:39.149Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:36.529Z",
+      "checkedAt": "2026-12-09T05:40:35.302Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:36.656Z",
+      "checkedAt": "2026-12-09T05:40:35.408Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "清华",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:36.821Z",
+      "checkedAt": "2026-12-09T05:40:35.509Z",
       "status": "complete",
       "results": [
         {
@@ -243,7 +243,7 @@
       "query": "投资",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:36.962Z",
+      "checkedAt": "2026-12-09T05:40:35.614Z",
       "status": "complete",
       "results": [
         {
@@ -252,15 +252,6 @@
           "publishedAt": "2026-12-07T21:26:00.000Z",
           "publisherUrl": "https://www.prnasia.com/",
           "publisherName": "美通社",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
-          "publishedAt": "2026-12-03T19:49:54.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
           "official": false,
           "verification": "检索发现"
         },
@@ -299,6 +290,15 @@
           "publisherName": "投中网",
           "official": false,
           "verification": "检索发现"
+        },
+        {
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -321,7 +321,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-09T03:43:37.087Z",
+      "checkedAt": "2026-12-09T05:40:35.759Z",
       "status": "complete",
       "results": [
         {
@@ -390,7 +390,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:43:37.087Z",
+      "checkedAt": "2026-12-09T05:40:35.760Z",
       "status": "complete",
       "results": [
         {
@@ -421,7 +421,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:43:38.829Z",
+      "checkedAt": "2026-12-09T05:40:37.413Z",
       "status": "complete",
       "results": [
         {
@@ -482,7 +482,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-09T03:43:40.470Z",
+      "checkedAt": "2026-12-09T05:40:38.759Z",
       "status": "complete",
       "results": [
         {

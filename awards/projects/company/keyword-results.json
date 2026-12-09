@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-09T03:43:40.878Z",
-  "completedAt": "2026-12-09T03:43:47.022Z",
+  "startedAt": "2026-12-09T05:40:39.156Z",
+  "completedAt": "2026-12-09T05:40:43.697Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:41.090Z",
+      "checkedAt": "2026-12-09T05:40:39.275Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:41.276Z",
+      "checkedAt": "2026-12-09T05:40:39.377Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:41.455Z",
+      "checkedAt": "2026-12-09T05:40:39.520Z",
       "status": "complete",
       "results": [
         {
@@ -176,21 +176,6 @@
           "publisherName": "美通社",
           "official": false,
           "verification": "检索发现"
-        },
-        {
-          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
-          "publishedAt": "2026-12-03T19:49:54.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
-          "official": false,
-          "verification": "检索发现",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "venture50",
-            "name": "2026 VENTURE50投资价值企业评选",
-            "status": "已同步公司日历"
-          }
         },
         {
           "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
@@ -233,6 +218,21 @@
           "publisherName": "投中网",
           "official": false,
           "verification": "检索发现"
+        },
+        {
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "venture50",
+            "name": "2026 VENTURE50投资价值企业评选",
+            "status": "已同步公司日历"
+          }
         }
       ],
       "providers": [
@@ -255,7 +255,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:41.800Z",
+      "checkedAt": "2026-12-09T05:40:39.954Z",
       "status": "complete",
       "results": [
         {
@@ -286,6 +286,15 @@
           "verification": "检索发现"
         },
         {
+          "title": "2025年度长三角G60科创走廊U30青年创业榜单和“星耀G60”创业人才榜单入榜名单公示_上观新闻 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vNzlLWmxMc2pFOThvZWN4ODJRMUJ1NXJOb2t6cFVZVG05QjNOQ3J4VWk2RUdBOExPX1N0ZHJianRCM3RJTFdIQjNYZGdFZ1F0SGVSaWZRenI?oc=5",
+          "publishedAt": "2026-03-19T07:00:00.000Z",
+          "publisherUrl": "https://www.jfdaily.com/",
+          "publisherName": "上观新闻",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "铜陵学院在2026年度发明创业奖评选中获3项殊荣 - 凤凰网安徽",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NTmlRMXJ3VVBRdzFuNE5ORUZTOVRhTkxXcHJYb2VnLThvSk5jZmJNRHAyUkt2NHcwemJJMFBqVmJ4VFVXWG5zcW9B?oc=5",
           "publishedAt": "2026-09-20T07:00:00.000Z",
@@ -300,15 +309,6 @@
           "publishedAt": "2026-07-16T07:00:00.000Z",
           "publisherUrl": "https://huacheng.gz-cmc.com/",
           "publisherName": "广州日报新花城",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "《2025胡润U35中国创业先锋》榜单发布 槟气创始人刘东原入选 - 中国日报网",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UEEyWERBUFkyT1lSU3dKbWh6OHhNRnhrWDU5bVhYdDlka3dlYjRrUnZPbkpIdlFfZTZTSXN5UVhTc3FObEZ4TUJFazc4ck9kM1lsaXhOSHJEenAzSjZtNE10Z3p5RE9wVWQwVFBxWDZmWGhKdUs1djFJakk?oc=5",
-          "publishedAt": "2026-07-22T07:00:00.000Z",
-          "publisherUrl": "https://cn.chinadaily.com.cn/",
-          "publisherName": "中国日报网",
           "official": false,
           "verification": "检索发现"
         }
@@ -333,7 +333,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T03:43:42.185Z",
+      "checkedAt": "2026-12-09T05:40:40.355Z",
       "status": "complete",
       "results": [
         {
@@ -411,7 +411,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-09T03:43:42.371Z",
+      "checkedAt": "2026-12-09T05:40:40.465Z",
       "status": "complete",
       "results": [
         {
@@ -450,7 +450,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T03:43:42.485Z",
+      "checkedAt": "2026-12-09T05:40:40.582Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -473,7 +473,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T03:43:42.485Z",
+      "checkedAt": "2026-12-09T05:40:40.582Z",
       "status": "complete",
       "results": [
         {
@@ -504,7 +504,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-09T03:43:43.272Z",
+      "checkedAt": "2026-12-09T05:40:41.363Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -522,7 +522,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T03:43:43.272Z",
+      "checkedAt": "2026-12-09T05:40:41.363Z",
       "status": "complete",
       "results": [
         {
@@ -597,7 +597,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-09T03:43:45.960Z",
+      "checkedAt": "2026-12-09T05:40:43.324Z",
       "status": "complete",
       "results": [
         {
@@ -711,11 +711,11 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 35,
+    "matched": 37,
     "updatedDates": 0,
-    "ignored": 124,
-    "at": "2026-12-09T03:43:47.922Z",
-    "programs": 12,
+    "ignored": 130,
+    "at": "2026-12-09T05:40:44.689Z",
+    "programs": 13,
     "totalCandidates": 24
   }
 }
