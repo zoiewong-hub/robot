@@ -5,9 +5,9 @@
     "slug": "awards-women",
     "title": "女性创始人奖项榜单日历"
   },
-  "revision": 10,
-  "updatedAt": "2026-12-09T02:58:23.687Z",
-  "sourceCheckedAt": "2026-12-09T02:58:23.687Z",
+  "revision": 11,
+  "updatedAt": "2026-12-09T03:23:11.519Z",
+  "sourceCheckedAt": "2026-12-09T03:23:11.519Z",
   "data": {
     "awards": [
       {
@@ -939,6 +939,63 @@
         "genderRestriction": "any"
       },
       {
+        "id": "wic-youth",
+        "programKey": "wic-youth",
+        "eventKey": "wic",
+        "name": "世界互联网大会全球青年领军者计划",
+        "short": "世界互联网大会·青年领军者",
+        "subject": "个人／不限性别／公开申请",
+        "genderRestriction": "any",
+        "catalogueCategory": "创业与商业人物类",
+        "organizer": "世界互联网大会国际组织",
+        "overview": [
+          "世界互联网大会自2023年开展的青年人才遴选，覆盖政策、商业、研究及公益，属于个人入选荣誉而非企业奖或普通参会报名。入选者可获得荣誉证书、参与乌镇峰会发言及青年交流活动。对具身智能创始人，商业或人工智能研究方向与身份相关，主要价值为国际人物展示与交流；还需以本人实际贡献和表达能力竞争遴选。"
+        ],
+        "eligibility": "45周岁以下，不限性别；可按互联网初创企业创始人／负责人或人工智能等研究成果方向申请，还要求国际视野、跨领域思维、演讲展示及参与青年社群的意愿。两位创始人按2000年出生满足年龄范围；企业及本人贡献仍须分别举证。",
+        "subcategories": [
+          "政策、商业、研究、公益四类背景的人才遴选（同一计划，不拆成四个奖）"
+        ],
+        "window": "2026公告称3月中旬开放，7月24日17:00（北京时间）截止；8月底前评审，9月底前为原定联系安排；10月19日官网实际公布20位入选者。2027安排未公布。",
+        "fee": "2026公开招募通知未列申报费。入选后可申请峰会往返机票和会议食宿支持，须按组织方安排，不等于所有费用自动获批。",
+        "materials": "个人资料，机构或有影响力人士的推荐信，研究成果与荣誉影印件；自我介绍视频、对青年领军者倡议的观点及拟开展项目，并提供文字稿。",
+        "participation": [
+          "本人通过官方申报评审平台的全球青年领军者计划专区提交申请；推荐信是材料要求，不等于仅接受外部提名。",
+          "咨询 youth@wicinternet.org。"
+        ],
+        "selectionFacts": [
+          "2026实际入选20位，官方称收到2600余人申报，属于竞争性国际遴选，不标为大概率获奖。",
+          "个人荣誉需要个人贡献材料；两位创始人分别判断，不共用另一人的获奖或推荐材料。"
+        ],
+        "dateIdentity": "全球青年领军者计划",
+        "sources": [
+          [
+            "官方2026招募条件、材料及截止时间",
+            "https://cn.wicinternet.org/2026-03/19/content_38658102.htm"
+          ],
+          [
+            "官方2026实际入选结果公告",
+            "https://cn.wicinternet.org/2026-10/19/content_39054154.htm"
+          ],
+          [
+            "官方青年计划项目入口",
+            "https://cn.wicinternet.org/node_158542.htm"
+          ],
+          [
+            "官方申请系统",
+            "https://awards.wicinternet.org/login"
+          ]
+        ],
+        "reference": {
+          "submit": "2026年3月中旬开放，7月24日17:00截止；开放日只公布至中旬，不推算为某一天"
+        },
+        "history": false,
+        "researchCandidate": false,
+        "selfApplication": true,
+        "noticeTracking": true,
+        "evidenceDate": "2026-12-09",
+        "planMonths": []
+      },
+      {
         "id": "women-cyzone",
         "name": "创业邦科创女性影响力大奖·值得关注的女性创业者",
         "short": "创业邦·科创女性",
@@ -1449,63 +1506,6 @@
         "discoveryTracking": true
       },
       {
-        "id": "wic-youth",
-        "programKey": "wic-youth",
-        "eventKey": "wic",
-        "name": "世界互联网大会全球青年领军者计划",
-        "short": "世界互联网大会·青年领军者",
-        "subject": "个人／不限性别／公开申请",
-        "genderRestriction": "any",
-        "catalogueCategory": "创业与商业人物类",
-        "organizer": "世界互联网大会国际组织",
-        "overview": [
-          "世界互联网大会自2023年开展的青年人才遴选，覆盖政策、商业、研究及公益，属于个人入选荣誉而非企业奖或普通参会报名。入选者可获得荣誉证书、参与乌镇峰会发言及青年交流活动。对具身智能创始人，商业或人工智能研究方向与身份相关，主要价值为国际人物展示与交流；还需以本人实际贡献和表达能力竞争遴选。"
-        ],
-        "eligibility": "45周岁以下，不限性别；可按互联网初创企业创始人／负责人或人工智能等研究成果方向申请，还要求国际视野、跨领域思维、演讲展示及参与青年社群的意愿。两位创始人按2000年出生满足年龄范围；企业及本人贡献仍须分别举证。",
-        "subcategories": [
-          "政策、商业、研究、公益四类背景的人才遴选（同一计划，不拆成四个奖）"
-        ],
-        "window": "2026公告称3月中旬开放，7月24日17:00（北京时间）截止；8月底前评审，9月底前为原定联系安排；10月19日官网实际公布20位入选者。2027安排未公布。",
-        "fee": "2026公开招募通知未列申报费。入选后可申请峰会往返机票和会议食宿支持，须按组织方安排，不等于所有费用自动获批。",
-        "materials": "个人资料，机构或有影响力人士的推荐信，研究成果与荣誉影印件；自我介绍视频、对青年领军者倡议的观点及拟开展项目，并提供文字稿。",
-        "participation": [
-          "本人通过官方申报评审平台的全球青年领军者计划专区提交申请；推荐信是材料要求，不等于仅接受外部提名。",
-          "咨询 youth@wicinternet.org。"
-        ],
-        "selectionFacts": [
-          "2026实际入选20位，官方称收到2600余人申报，属于竞争性国际遴选，不标为大概率获奖。",
-          "个人荣誉需要个人贡献材料；两位创始人分别判断，不共用另一人的获奖或推荐材料。"
-        ],
-        "dateIdentity": "全球青年领军者计划",
-        "sources": [
-          [
-            "官方2026招募条件、材料及截止时间",
-            "https://cn.wicinternet.org/2026-03/19/content_38658102.htm"
-          ],
-          [
-            "官方2026实际入选结果公告",
-            "https://cn.wicinternet.org/2026-10/19/content_39054154.htm"
-          ],
-          [
-            "官方青年计划项目入口",
-            "https://cn.wicinternet.org/node_158542.htm"
-          ],
-          [
-            "官方申请系统",
-            "https://awards.wicinternet.org/login"
-          ]
-        ],
-        "reference": {
-          "submit": "2026年3月中旬开放，7月24日17:00截止；开放日只公布至中旬，不推算为某一天"
-        },
-        "history": false,
-        "researchCandidate": false,
-        "selfApplication": true,
-        "noticeTracking": true,
-        "evidenceDate": "2026-12-09",
-        "planMonths": []
-      },
-      {
         "organizer": "《财富》（中文版）编辑部",
         "history": false,
         "researchCandidate": false,
@@ -1687,26 +1687,6 @@
         "source": "https://wie.ieee.org/awards/inspiring-student-member-award/"
       },
       {
-        "id": "women-herizon-deadline",
-        "award": "women-herizon",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-09-10",
-        "end": "2027-09-10",
-        "label": "提名截止",
-        "source": "https://www.herizonawards.com/"
-      },
-      {
-        "id": "women-apea-top100-2026-published",
-        "award": "women-apea-top100",
-        "stage": "award",
-        "precision": "day",
-        "start": "2026-11-22",
-        "end": "2026-11-22",
-        "label": "2026榜单发布，非申报日期",
-        "source": "https://www.sina.cn/news/detail/5368107680140316.html"
-      },
-      {
         "stage": "submit",
         "precision": "day",
         "start": "2026-07-24",
@@ -1725,6 +1705,26 @@
         "source": "https://cn.wicinternet.org/2026-10/19/content_39054154.htm",
         "id": "event-wic-youth-award-2026-10-19",
         "award": "wic-youth"
+      },
+      {
+        "id": "women-herizon-deadline",
+        "award": "women-herizon",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2027-09-10",
+        "end": "2027-09-10",
+        "label": "提名截止",
+        "source": "https://www.herizonawards.com/"
+      },
+      {
+        "id": "women-apea-top100-2026-published",
+        "award": "women-apea-top100",
+        "stage": "award",
+        "precision": "day",
+        "start": "2026-11-22",
+        "end": "2026-11-22",
+        "label": "2026榜单发布，非申报日期",
+        "source": "https://www.sina.cn/news/detail/5368107680140316.html"
       },
       {
         "id": "checked-fortune-mpw-2026-submit",

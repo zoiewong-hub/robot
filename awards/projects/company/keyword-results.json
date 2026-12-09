@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-09T02:58:23.693Z",
-  "completedAt": "2026-12-09T02:58:28.261Z",
+  "startedAt": "2026-12-09T03:23:11.524Z",
+  "completedAt": "2026-12-09T03:23:17.055Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:58:23.954Z",
+      "checkedAt": "2026-12-09T03:23:11.611Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:58:24.089Z",
+      "checkedAt": "2026-12-09T03:23:11.746Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:58:24.207Z",
+      "checkedAt": "2026-12-09T03:23:11.827Z",
       "status": "complete",
       "results": [
         {
@@ -255,7 +255,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:58:24.760Z",
+      "checkedAt": "2026-12-09T03:23:12.247Z",
       "status": "complete",
       "results": [
         {
@@ -333,7 +333,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:58:25.230Z",
+      "checkedAt": "2026-12-09T03:23:12.658Z",
       "status": "complete",
       "results": [
         {
@@ -411,7 +411,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-09T02:58:25.473Z",
+      "checkedAt": "2026-12-09T03:23:12.759Z",
       "status": "complete",
       "results": [
         {
@@ -446,11 +446,34 @@
       "searchQuery": "中国AI出海未来独角兽企业TOP100"
     },
     {
+      "id": "discovery-company-discovered-5f84d00f",
+      "query": "全球具身智能标杆企业TOP100",
+      "calendar": "company",
+      "award": "discovered-5f84d00f",
+      "checkedAt": "2026-12-09T03:23:13.200Z",
+      "status": "complete",
+      "results": [],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "error",
+          "error": "RSS HTTP 429"
+        }
+      ],
+      "error": null,
+      "searchQuery": "全球具身智能标杆企业TOP100"
+    },
+    {
       "id": "official-company-discovered-d1507f31",
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T02:58:25.473Z",
+      "checkedAt": "2026-12-09T03:23:13.200Z",
       "status": "complete",
       "results": [
         {
@@ -481,95 +504,81 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-09T02:58:26.261Z",
+      "checkedAt": "2026-12-09T03:23:13.855Z",
+      "status": "complete",
+      "results": [],
+      "providers": [
+        {
+          "name": "官方申报页与目录直读",
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "error": null,
+      "searchQuery": "世界互联网大会杰出贡献奖"
+    },
+    {
+      "id": "official-company-discovered-5f84d00f",
+      "query": "具身智能商业化TOP100榜单",
+      "calendar": "company",
+      "award": "discovered-5f84d00f",
+      "checkedAt": "2026-12-09T03:23:13.855Z",
       "status": "complete",
       "results": [
         {
-          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
-          "url": "https://cn.wicinternet.org/2026-04/13/content_38705461.htm",
-          "official": true,
-          "verification": "官方正文已读取",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
-            "status": "已同步公司日历"
-          }
-        },
-        {
-          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
-          "url": "https://cn.wicinternet.org/2026-05/08/content_38753702.htm",
-          "official": true,
-          "verification": "官方正文已读取",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
-            "status": "已同步公司日历"
-          }
-        },
-        {
-          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
-          "url": "https://cn.wicinternet.org/2026-06/29/content_38856911.htm",
-          "official": true,
-          "verification": "官方正文已读取",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
-            "status": "已同步公司日历"
-          }
-        },
-        {
-          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
-          "url": "https://cn.wicinternet.org/node_163573.htm",
-          "official": true,
-          "verification": "官方正文已读取",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
-            "status": "已同步公司日历"
-          }
-        },
-        {
-          "title": "世界互联网大会杰出贡献奖 · 官方申报资料",
-          "url": "https://awards.wicinternet.org/",
+          "title": "具身智能商业化TOP100榜单 · 官方申报资料",
+          "url": "https://www.iyiou.com/analysis/202608031136978",
           "official": false,
-          "verification": "官方正文未读取：robots.txt 未能读取（HTTP 302）",
+          "verification": "官方正文未读取：页面正文不足，可能需要浏览器读取",
           "calendarSync": {
             "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
+            "award": "discovered-5f84d00f",
+            "name": "全球具身智能标杆企业TOP100",
             "status": "已同步公司日历",
-            "readError": "robots.txt 未能读取（HTTP 302）"
+            "readError": "页面正文不足，可能需要浏览器读取",
+            "dateNote": "复查未找到可核实的截止日"
+          },
+          "followUp": {
+            "query": "site:iyiou.com \"具身智能商业化TOP100榜单\" (申报 OR 征集 OR 截止 OR 延期 OR 发布)",
+            "matches": [],
+            "status": "复查未找到可核实的截止日"
           }
         },
         {
-          "title": "5位个人、14家企业获奖！世界互联网大会杰出贡献奖名单揭晓",
-          "url": "https://cn.wicinternet.org/2025-11/07/content_38406063.htm",
-          "official": true,
-          "verification": "官方正文已读取",
-          "review": "申报主体方向不匹配或未明确；不更新截止日",
+          "title": "具身智能商业化TOP100榜单 · 官方申报资料",
+          "url": "https://www.iyiou.com/analysis/202609081139197",
+          "official": false,
+          "verification": "官方正文未读取：页面正文不足，可能需要浏览器读取",
           "calendarSync": {
             "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
+            "award": "discovered-5f84d00f",
+            "name": "全球具身智能标杆企业TOP100",
             "status": "已同步公司日历",
-            "dateNote": "申报主体方向不匹配或未明确；不更新截止日"
+            "readError": "页面正文不足，可能需要浏览器读取",
+            "dateNote": "复查未找到可核实的截止日"
+          },
+          "followUp": {
+            "query": "site:iyiou.com \"具身智能商业化TOP100榜单\" (申报 OR 征集 OR 截止 OR 延期 OR 发布)",
+            "matches": [],
+            "status": "复查未找到可核实的截止日"
           }
         },
         {
-          "title": "“奖”述贡献！世界互联网大会杰出贡献奖名单即将揭晓",
-          "url": "https://cn.wicinternet.org/2025-10/31/content_38383814.htm",
-          "official": true,
-          "verification": "官方正文已读取",
-          "review": "申报主体方向不匹配或未明确；不更新截止日",
+          "title": "具身智能商业化TOP100榜单 · 官方申报资料",
+          "url": "https://www.worldrobotconference.com/expo/event/267.html",
+          "official": false,
+          "verification": "检索发现",
           "calendarSync": {
             "calendar": "company",
-            "award": "discovered-373c8b5e",
-            "name": "世界互联网大会杰出贡献奖",
-            "status": "已同步公司日历"
+            "award": "discovered-5f84d00f",
+            "name": "全球具身智能标杆企业TOP100",
+            "status": "已同步公司日历",
+            "dateNote": "复查未找到可核实的截止日"
+          },
+          "followUp": {
+            "query": "site:iyiou.com \"具身智能商业化TOP100榜单\" (申报 OR 征集 OR 截止 OR 延期 OR 发布)",
+            "matches": [],
+            "status": "复查未找到可核实的截止日"
           }
         }
       ],
@@ -577,18 +586,18 @@
         {
           "name": "官方申报页与目录直读",
           "status": "read",
-          "count": 5
+          "count": 3
         }
       ],
       "error": null,
-      "searchQuery": "世界互联网大会杰出贡献奖"
+      "searchQuery": "具身智能商业化TOP100榜单"
     },
     {
       "id": "official-company-wic-science",
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-09T02:58:27.187Z",
+      "checkedAt": "2026-12-09T03:23:16.136Z",
       "status": "complete",
       "results": [
         {
@@ -701,12 +710,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 2,
-    "matched": 43,
+    "added": 0,
+    "matched": 37,
     "updatedDates": 0,
-    "ignored": 131,
-    "at": "2026-12-09T02:58:30.907Z",
-    "programs": 15,
-    "totalCandidates": 27
+    "ignored": 127,
+    "at": "2026-12-09T03:23:17.948Z",
+    "programs": 13,
+    "totalCandidates": 24
   }
 }
