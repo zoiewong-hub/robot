@@ -265,13 +265,15 @@
     const points=v=>Array.isArray(v)?v:String(v||'现有资料未载。').split(/[；;。\n]+/).map(t=>t.trim()).filter(Boolean);
     const pointList=v=>{const list=make('ul','zc-points');for(const text of points(v))list.append(make('li','',text));return list;};
     const restored=window.openai?.widgetState?.privateContent?.calendarV2||{};
-    const state={year:2027,month:1,selected:'c114',calendar:'founder',selections:{},...restored};
+    const today=beijingMonth(),params=new URLSearchParams(location.search);
+    const requestedYear=Number(params.get('year')),requestedMonth=Number(params.get('month'));
+    const state={selected:'c114',calendar:'founder',selections:{},...restored,
+      year:Number.isInteger(requestedYear)&&requestedYear>=2020&&requestedYear<=2100?requestedYear:today.year,
+      month:Number.isInteger(requestedMonth)&&requestedMonth>=1&&requestedMonth<=12?requestedMonth:today.month};
     const layoutStorageKey='zerith-calendar-layout'+(projectId?':'+projectId:'');let layout='stack';try{layout=localStorage.getItem(layoutStorageKey)||'stack';}catch{}
     const requestedLayout=new URLSearchParams(location.search).get('layout');if(['stack','split'].includes(requestedLayout))layout=requestedLayout;if(!['stack','split'].includes(layout))layout='stack';root.dataset.layout=layout;$('#zc-layout').value=layout;
     const requestedCalendar=new URLSearchParams(location.search).get('calendar');if(!projectId&&['founder','women','company'].includes(requestedCalendar))state.calendar=requestedCalendar;if(projectId)state.calendar=projectId;
     if(!calendars[state.calendar])state.calendar=projectId||'founder';state.selections=state.selections||{};const requestedAward=new URLSearchParams(location.search).get('award');if(requestedAward&&/^[a-z][a-z0-9-]{1,60}$/.test(requestedAward))state.selections[state.calendar]=requestedAward;
-    if(!Number.isInteger(state.year)||state.year<2020||state.year>2100)state.year=2027;
-    if(!Number.isInteger(state.month)||state.month<1||state.month>12)state.month=1;
     state.selected=data.aliases?.[state.selected]||state.selected;if(!byId.has(state.selected))state.selected=data.awards[0]?.id;
     const save=()=>{window.openai?.setWidgetState?.({privateContent:{calendarV2:{year:state.year,month:state.month,selected:state.selected,calendar:state.calendar,selections:state.selections}},modelContent:{selectedAward:byId.get(state.selected)?.name,calendarYear:state.year,calendar:state.calendar}})?.catch?.(()=>{});};
     $('#zc-data-date').textContent='资料日期 '+(serverState?.updatedAt?.slice(0,10)||'2026-12-04').replaceAll('-','.');
@@ -328,7 +330,7 @@
     for(const [id,delta]of [['zc-prev',-1],['zc-next',1]])$('#'+id).addEventListener('click',()=>{state.year+=delta;renderYear();locateMonth(state.month);save();});
     $('#zc-today').addEventListener('click',()=>{const today=beijingMonth();state.year=today.year;state.month=today.month;renderYear();locateMonth(state.month);});
     $('#zc-layout').addEventListener('change',()=>{layout=$('#zc-layout').value;root.dataset.layout=layout;try{localStorage.setItem(layoutStorageKey,layout);}catch{}const url=new URL(location.href);url.searchParams.delete('layout');history.replaceState(null,'',url);$('#zc-preview').hidden=true;renderYear();save();});
-    selectCalendar(state.calendar);setInterval(updateCurrentMonth,60000);
+    selectCalendar(state.calendar);locateMonth(state.month);setInterval(updateCurrentMonth,60000);
   })();
   </script>
 </div>

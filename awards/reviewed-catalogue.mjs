@@ -1,6 +1,7 @@
 import {filterApplicationCalendar} from './research-policy.mjs';
 import {reconcilePersonalCalendar,addApeaWomen} from './calendar-scope.mjs';
 import {applyEventPrograms} from './event-programs.mjs';
+import {applyIyiouRanking} from './iyiou-ranking.mjs';
 const directory='https://www.fortunechina.com/rankings/node_13102.htm';
 const root='https://www.fortunechina.com/rankings/c/2026-01/27/';
 const common={organizer:'《财富》（中文版）编辑部',history:false,researchCandidate:false,selfApplication:true,evidenceDate:'2026-12-07',planMonths:[],materials:'先填写官方预申报表；收到编辑部邮件后按正式申报表提交完整材料。预申报不等于完成正式申报。',fee:'已读取的官方申报页未列收费标准；无依据认定免费或以付费换取入选。',participation:['通过官方申报页填写预申报意向，收到邮件后提交完整材料。'],selectionFacts:['全年接受申报；年度截止后提交的信息纳入次年候选池，不代表下一届截止日已经公布。','编辑部进行遴选，接受自主申报不等于保证入选。'],reference:{},noticeTracking:true};
@@ -48,6 +49,6 @@ function updateGoGlobal(data){
 export function applyReviewedCatalogue(state,{peerData}={}){
  const personalPeers=state.project?[peerData].filter(Boolean):[structuredClone(state.data),structuredClone(state.data.femaleCalendar)].filter(Boolean);
  const scopes=state.project?[[state.project.id,state.data]]:[['founder',state.data],['women',state.data.femaleCalendar],['company',state.data.companyCalendar]];
- for(const [scope,data]of scopes){if(!data)continue;applyEventPrograms(data,scope);if(scope==='company'){add(data,'fortune-tech50');updateGoGlobal(data);}else {add(data,'fortune');if(scope==='women'){add(data,'fortune-mpw');addApeaWomen(data);}reconcilePersonalCalendar(data,scope,personalPeers);}filterApplicationCalendar(data);}
+ for(const [scope,data]of scopes){if(!data)continue;applyEventPrograms(data,scope);if(scope==='company'){add(data,'fortune-tech50');applyIyiouRanking(data);updateGoGlobal(data);}else {add(data,'fortune');if(scope==='women'){add(data,'fortune-mpw');addApeaWomen(data);}reconcilePersonalCalendar(data,scope,personalPeers);}filterApplicationCalendar(data);}
  return state;
 }

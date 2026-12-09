@@ -1,6 +1,7 @@
 // Explicit award-organizer domains. Reference articles and peer award announcements
 // are deliberately not promoted to official sources. Unlisted awards remain discoveries.
 export const OFFICIAL_DOMAINS={
+ 'iyiou-embodied-top100':['iyiou.com'],
  'welian-ai-global':['ecohub.welian.com'],
  'wic-contribution':['cn.wicinternet.org','www.wicinternet.org','awards.wicinternet.org'],'wic-science':['cn.wicinternet.org','www.wicinternet.org','awards.wicinternet.org'],'wic-youth':['cn.wicinternet.org','www.wicinternet.org','awards.wicinternet.org'],
  'fortune-mpw':['fortunechina.com'],'fortune-tech50':['fortunechina.com'],
