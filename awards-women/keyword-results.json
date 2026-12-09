@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-09T03:23:07.558Z",
-  "completedAt": "2026-12-09T03:23:11.518Z",
+  "startedAt": "2026-12-09T03:37:32.262Z",
+  "completedAt": "2026-12-09T03:37:36.422Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:23:07.728Z",
+      "checkedAt": "2026-12-09T03:37:32.390Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:23:07.842Z",
+      "checkedAt": "2026-12-09T03:37:32.565Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "清华",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:23:07.936Z",
+      "checkedAt": "2026-12-09T03:37:32.710Z",
       "status": "complete",
       "results": [
         {
@@ -243,9 +243,64 @@
       "query": "投资",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:23:08.257Z",
+      "checkedAt": "2026-12-09T03:37:32.837Z",
       "status": "complete",
-      "results": [],
+      "results": [
+        {
+          "title": "在《外国直接投资》（fDi）杂志的 2026 年度评选中，苏哈自贸区（SOHAR Freezone） 成功跻身全球第四位 - 美通社",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tcjRtdFRLRHJ5RHB4TGlBanhyaFZxMHQwZTEwbGgtaXlDTzNkVDJmNlptQmYxOEFEM1pFMFVuOTZkMXRFeXZ3NlBaaTJGcUQ5bmJJWlg3MA?oc=5",
+          "publishedAt": "2026-12-07T21:26:00.000Z",
+          "publisherUrl": "https://www.prnasia.com/",
+          "publisherName": "美通社",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
+          "publishedAt": "2026-12-08T01:42:46.000Z",
+          "publisherUrl": "https://f.sdnews.com.cn/",
+          "publisherName": "泰山财经",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
+          "publishedAt": "2026-12-07T05:55:05.000Z",
+          "publisherUrl": "https://m.sohu.com/",
+          "publisherName": "Sohu",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
+          "publishedAt": "2026-12-03T19:26:00.000Z",
+          "publisherUrl": "https://eu.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "publisherUrl": "https://m.chinaventure.com.cn/",
+          "publisherName": "投中网",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
       "providers": [
         {
           "name": "Bing RSS",
@@ -254,8 +309,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         }
       ],
       "error": null,
@@ -266,7 +321,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-09T03:23:08.340Z",
+      "checkedAt": "2026-12-09T03:37:32.974Z",
       "status": "complete",
       "results": [
         {
@@ -335,7 +390,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:23:08.341Z",
+      "checkedAt": "2026-12-09T03:37:32.974Z",
       "status": "complete",
       "results": [
         {
@@ -366,7 +421,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:23:09.662Z",
+      "checkedAt": "2026-12-09T03:37:34.266Z",
       "status": "complete",
       "results": [
         {
@@ -427,7 +482,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-09T03:23:11.191Z",
+      "checkedAt": "2026-12-09T03:37:36.098Z",
       "status": "complete",
       "results": [
         {

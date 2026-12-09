@@ -1,7 +1,9 @@
+import {trackCalendarRequest, registerCalendarDraftCheck} from './calendar-refresh.mjs';
 import {normalizeSources,sourceChanges,buildSourceIssueUrl,SOURCE_KINDS,SOURCE_CATEGORIES} from './research-config.mjs';
 const $=s=>document.querySelector(s),make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const descriptions={media:['媒体目录','维护媒体与官方栏目，检索奖项、榜单、年度评选及征集信息。'],peer:['同行企业','从企业官网的获奖、入选和荣誉记录发现奖项，再反查主办方规则。'],other:['补充渠道','维护协会、政府、高校、应用行业与国际组织来源，补充有自主报名路径的评选机会。']};
 let saved=null,draft=[],report=null,active='media',editing=null,pending=null,pendingSnapshot=null,poll=null,loading=false,dirty=false;
+registerCalendarDraftCheck(() => dirty && !pending);
 const status=(text,error=false)=>{ $('#source-status').textContent=text;$('#source-status').dataset.error=String(error);};
 const fmt=s=>s?new Date(s).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}):'尚无记录';
 function changed(){dirty=true;status('有未保存的来源修改；点击“保存并查询”并在确认页提交后生效。');}
@@ -16,6 +18,6 @@ async function refresh(){if(loading)return;loading=true;$('#source-refresh').dis
 document.querySelectorAll('[data-research-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.researchTab)));
 $('#source-form').addEventListener('submit',e=>{e.preventDefault();try{if(!saved)throw Error('请先等待配置读取完成');const old=draft.find(s=>s.id===editing);const item={id:editing||'s-'+crypto.randomUUID(),kind:active,category:$('#source-category').value,name:$('#source-name').value,url:$('#source-url').value,query:$('#source-query').value,enabled:old?.enabled!==false,...(old?.byName?{byName:true}:{})};draft=normalizeSources(old?draft.map(s=>s.id===editing?item:s):[...draft,item]);resetForm();changed();render();}catch(e){status(e.message,true);}});
 $('#source-cancel').addEventListener('click',resetForm);$('#source-refresh').addEventListener('click',refresh);$('#source-result-filter').addEventListener('change',renderResults);
-$('#source-save').addEventListener('click',()=>{try{if(!saved)throw Error('请先读取来源配置');const request={baseRevision:saved.revision,requestId:crypto.randomUUID(),...sourceChanges(saved.sources,draft)};const url=buildSourceIssueUrl(request);window.open(url,'_blank','noopener,noreferrer');pending=request.requestId;pendingSnapshot=structuredClone(draft);status('已打开确认页；保留标题与正文，点击绿色 Create。此处尚未保存，正在等待确认。');clearInterval(poll);poll=setInterval(refresh,20000);setTimeout(()=>{if(poll){clearInterval(poll);poll=null;if(pending)status('尚未读取到保存结果；请在确认页点击 Create，再点击“刷新状态”。');}},900000);}catch(e){status(e.message,true);}});
+$('#source-save').addEventListener('click',()=>{try{if(!saved)throw Error('请先读取来源配置');const request={baseRevision:saved.revision,requestId:crypto.randomUUID(),...sourceChanges(saved.sources,draft)};const url=buildSourceIssueUrl(request);window.open(url,'_blank','noopener,noreferrer');pending=request.requestId;trackCalendarRequest('sources', pending);pendingSnapshot=structuredClone(draft);status('已打开确认页；保留标题与正文，点击绿色 Create。此处尚未保存，正在等待确认。');clearInterval(poll);poll=setInterval(refresh,20000);setTimeout(()=>{if(poll){clearInterval(poll);poll=null;if(pending)status('尚未读取到保存结果；请在确认页点击 Create，再点击“刷新状态”。');}},900000);}catch(e){status(e.message,true);}});
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 showTab(new URLSearchParams(location.search).get('tab')||'media');await refresh();

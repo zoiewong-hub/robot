@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-09T03:22:06.405Z",
-  "completedAt": "2026-12-09T03:22:17.373Z",
+  "startedAt": "2026-12-09T03:36:20.412Z",
+  "completedAt": "2026-12-09T03:36:33.536Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-09T03:22:06.933Z",
+      "checkedAt": "2026-12-09T03:36:21.070Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T03:22:07.355Z",
+      "checkedAt": "2026-12-09T03:36:21.514Z",
       "status": "complete",
       "results": [
         {
@@ -96,6 +96,15 @@
           "publishedAt": "2026-10-14T07:00:00.000Z",
           "publisherUrl": "https://www.shobserver.cn/",
           "publisherName": "上观新闻",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "五年近150人上榜、融资超50亿元！这张U30青年创业榜单蓄起长三角科创“一池春水” - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04c1YxODNBa3VSZEM3VTUzcEhhRURCUHE0RjA2dU1JVThqTXhzWEg5U3pRVVoyYmg0QmVSaUZQVVloYlpuazhsV3dUcEE?oc=5",
+          "publishedAt": "2026-10-20T07:00:00.000Z",
+          "publisherUrl": "https://feng.ifeng.com/",
+          "publisherName": "凤凰网",
           "official": false,
           "verification": "检索发现"
         },
@@ -127,7 +136,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 3
+          "count": 4
         }
       ],
       "error": null,
@@ -138,7 +147,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T03:22:07.849Z",
+      "checkedAt": "2026-12-09T03:36:22.122Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +225,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-09T03:22:08.339Z",
+      "checkedAt": "2026-12-09T03:36:22.709Z",
       "status": "complete",
       "results": [
         {
@@ -294,7 +303,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-09T03:22:08.755Z",
+      "checkedAt": "2026-12-09T03:36:23.284Z",
       "status": "complete",
       "results": [
         {
@@ -384,7 +393,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-09T03:22:09.078Z",
+      "checkedAt": "2026-12-09T03:36:23.729Z",
       "status": "complete",
       "results": [
         {
@@ -453,7 +462,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-09T03:22:09.515Z",
+      "checkedAt": "2026-12-09T03:36:24.400Z",
       "status": "complete",
       "results": [
         {
@@ -492,7 +501,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T03:22:09.873Z",
+      "checkedAt": "2026-12-09T03:36:24.872Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -515,7 +524,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:22:09.873Z",
+      "checkedAt": "2026-12-09T03:36:24.873Z",
       "status": "complete",
       "results": [
         {
@@ -546,7 +555,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:22:11.240Z",
+      "checkedAt": "2026-12-09T03:36:26.589Z",
       "status": "complete",
       "results": [
         {
@@ -607,7 +616,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-09T03:22:13.161Z",
+      "checkedAt": "2026-12-09T03:36:28.109Z",
       "status": "complete",
       "results": [
         {
@@ -638,7 +647,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T03:22:13.161Z",
+      "checkedAt": "2026-12-09T03:36:28.109Z",
       "status": "complete",
       "results": [
         {
@@ -699,7 +708,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-09T03:22:13.387Z",
+      "checkedAt": "2026-12-09T03:36:28.364Z",
       "status": "complete",
       "results": [
         {
@@ -730,7 +739,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T03:22:13.715Z",
+      "checkedAt": "2026-12-09T03:36:28.704Z",
       "status": "complete",
       "results": [
         {
@@ -761,7 +770,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-09T03:22:14.041Z",
+      "checkedAt": "2026-12-09T03:36:29.048Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -779,7 +788,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-09T03:22:14.041Z",
+      "checkedAt": "2026-12-09T03:36:29.048Z",
       "status": "complete",
       "results": [
         {
@@ -894,7 +903,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T03:22:15.309Z",
+      "checkedAt": "2026-12-09T03:36:30.081Z",
       "status": "complete",
       "results": [
         {
@@ -969,7 +978,7 @@
     "matched": 35,
     "updatedDates": 0,
     "ignored": 73,
-    "at": "2026-12-09T03:22:33.481Z",
+    "at": "2026-12-09T03:36:51.612Z",
     "programs": 13,
     "totalCandidates": 24
   }

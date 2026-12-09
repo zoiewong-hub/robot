@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>查询设置 · 创始人奖项榜单日历</title><link rel="stylesheet" href="./keywords.css"><link rel="stylesheet" href="./research.css"><meta name="award-project" content="founder"></head>
 <body><main>
- <header><div><a class="back" href="./">← 返回奖项日历</a><h1>查询设置</h1><p>本项目：创始人奖项榜单日历。来源与关键词独立保存，不影响其他项目。</p></div><span class="schedule-label">每周一 · 09:00 自动查询</span></header>
+ <header><div><a class="back" href="./">← 返回奖项日历</a><h1>查询设置</h1><p>本项目：创始人奖项榜单日历。来源与关键词独立保存，不影响其他项目。</p></div><div class="calendar-refresh-controls"><span class="schedule-label">每周一 · 09:00 自动查询</span><button type="button" id="refresh-calendar" class="button primary">刷新日历</button></div></header>
+ <p id="calendar-refresh-status" class="muted" role="status"></p>
  <nav class="research-paths research-tabs" aria-label="查询方式">
   <button type="button" data-research-tab="media" class="path-card" aria-pressed="true" aria-controls="source-panel"><span class="path-heading"><span class="path-number">01</span><strong>媒体查奖</strong></span><span id="count-media" class="path-summary">正在读取…</span><span class="path-description">主要媒体 → 年度评选 → 奖项设置</span></button>
   <button type="button" data-research-tab="peer" class="path-card" aria-pressed="false" aria-controls="source-panel"><span class="path-heading"><span class="path-number">02</span><strong>同行反查</strong></span><span id="count-peer" class="path-summary">正在读取…</span><span class="path-description">同行企业 → 历年获奖 → 主办规则</span></button>

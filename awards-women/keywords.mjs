@@ -1,6 +1,8 @@
+import {trackCalendarRequest, registerCalendarDraftCheck} from './calendar-refresh.mjs';
 import {normalizeKeywords,buildIssueUrl,ACTIVE_PROJECT} from './keyword-config.mjs';
 const $=s=>document.querySelector(s),make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 let saved=null,draft=[],state=null,results=null,dirty=false,pending=null,poll=null,loading=false;
+registerCalendarDraftCheck(() => dirty && !pending);
 const scopes={founder:'创始人奖项',women:'女性创始人奖项',company:'公司奖项',both:'全部日历'};
 const fmt=value=>value?new Date(value).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}):'尚无查询记录';
 const status=(message,error=false)=>{$('#save-status').textContent=message;$('#save-status').dataset.error=String(error);};
@@ -21,5 +23,5 @@ async function refresh(){if(loading)return;loading=true;$('#refresh').disabled=t
 if(ACTIVE_PROJECT){options($('#calendar'),[[ACTIVE_PROJECT,scopes[ACTIVE_PROJECT]]],ACTIVE_PROJECT);}
 $('#calendar').addEventListener('change',()=>awardOptions($('#award'),$('#calendar').value));
 $('#add-form').addEventListener('submit',e=>{e.preventDefault();try{if(!saved)throw new Error('请先等待已保存配置读取完成');const entry={id:'k-'+crypto.randomUUID(),query:$('#query').value,calendar:$('#calendar').value,award:$('#award').value,enabled:true};draft=normalizeKeywords([...draft,entry]);$('#query').value='';renderEditor();changed();$('#query').focus();}catch(err){status(err.message,true);}});
-$('#save').addEventListener('click',()=>{try{if(!saved)throw new Error('请先读取已保存配置');const request={baseRevision:saved.revision,requestId:crypto.randomUUID(),keywords:normalizeKeywords(draft)};const url=buildIssueUrl(request);window.open(url,'_blank','noopener,noreferrer');pending=request.requestId;status('已打开 GitHub 确认页；请点击绿色 Create。此处尚未保存，正在等待确认。');clearInterval(poll);poll=setInterval(refresh,20000);setTimeout(()=>{if(poll){clearInterval(poll);poll=null;if(pending)status('尚未读取到保存结果；请完成 GitHub 确认后点击“刷新状态”。');}},900000);}catch(e){status(e.message,true);}});
+$('#save').addEventListener('click',()=>{try{if(!saved)throw new Error('请先读取已保存配置');const request={baseRevision:saved.revision,requestId:crypto.randomUUID(),keywords:normalizeKeywords(draft)};const url=buildIssueUrl(request);window.open(url,'_blank','noopener,noreferrer');pending=request.requestId;trackCalendarRequest('keywords', pending);status('已打开 GitHub 确认页；请点击绿色 Create。此处尚未保存，正在等待确认。');clearInterval(poll);poll=setInterval(refresh,20000);setTimeout(()=>{if(poll){clearInterval(poll);poll=null;if(pending)status('尚未读取到保存结果；请完成 GitHub 确认后点击“刷新状态”。');}},900000);}catch(e){status(e.message,true);}});
 $('#refresh').addEventListener('click',refresh);$('#result-filter').addEventListener('change',renderResults);await refresh();
