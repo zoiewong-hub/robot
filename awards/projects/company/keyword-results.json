@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-08T07:20:41.420Z",
-  "completedAt": "2026-12-08T07:20:42.460Z",
+  "startedAt": "2026-12-09T02:20:17.831Z",
+  "completedAt": "2026-12-09T02:20:21.264Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:41.527Z",
+      "checkedAt": "2026-12-09T02:20:18.616Z",
       "status": "complete",
       "results": [
         {
@@ -18,15 +18,6 @@
           "publishedAt": "2026-10-13T07:00:00.000Z",
           "publisherUrl": "https://www.xhby.net/",
           "publisherName": "新华报业网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
-          "publishedAt": "2026-07-30T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -40,11 +31,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
-          "publishedAt": "2026-06-29T07:00:00.000Z",
-          "publisherUrl": "https://www.leiphone.com/",
-          "publisherName": "雷峰网",
+          "title": "全球具身智能模型评测榜单揭晓：新一代AI大脑如何定义机器人未来 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSlhvTjRrM24tbkJobkNvVEFkX2NiUTZBcUVVRmJ2Rm1SeGU0R0RoNFJKZjZaN3ZEejV2Y051cFBnNm9LZFlIVURPd1NDeThjTE9TZmRhaU1KV2M?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
+          "publishedAt": "2026-07-30T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -58,11 +58,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "人均第一，具身智能榜单能信吗？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xRlFDSG43SUpPaEU5Nll2dTFLcEpQS1A0SWVYaXhHSVdBd2tJZEY1ZmZfc0hNZmIwUWNza2JldFRUTkhHNmNsekhDVDRudw?oc=5",
-          "publishedAt": "2026-07-20T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "title": "全球具身智能评测榜单解析：技术突破与产业实践双轨并行 - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Na25ZUXNsNnFjS2RGOHp3YTBuWTRMSEhMM2RaeHowMkJ4N3JYTHNrdTJSb3FkeG9WRjM2V3FJTlJsWTVEcUJWcHhoTUZBeEdRZ2Rna1gzbU1pdw?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://intl.cloud.baidu.com/",
+          "publisherName": "Baidu AI Cloud",
           "official": false,
           "verification": "检索发现"
         }
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:41.664Z",
+      "checkedAt": "2026-12-09T02:20:19.093Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-08T07:20:41.784Z",
+      "checkedAt": "2026-12-09T02:20:19.588Z",
       "status": "complete",
       "results": [
         {
@@ -174,15 +174,6 @@
           "publishedAt": "2026-12-07T21:26:00.000Z",
           "publisherUrl": "https://www.prnasia.com/",
           "publisherName": "美通社",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
-          "publishedAt": "2026-12-08T01:42:46.000Z",
-          "publisherUrl": "https://f.sdnews.com.cn/",
-          "publisherName": "泰山财经",
           "official": false,
           "verification": "检索发现"
         },
@@ -200,6 +191,15 @@
             "name": "2026 VENTURE50投资价值企业评选",
             "status": "已同步公司日历"
           }
+        },
+        {
+          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
+          "publishedAt": "2026-12-08T01:42:46.000Z",
+          "publisherUrl": "https://f.sdnews.com.cn/",
+          "publisherName": "泰山财经",
+          "official": false,
+          "verification": "检索发现"
         },
         {
           "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
@@ -226,11 +226,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
-          "publishedAt": "2026-12-02T10:02:00.000Z",
-          "publisherUrl": "https://wap.stockstar.com/",
-          "publisherName": "证券之星",
+          "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "publisherUrl": "https://m.chinaventure.com.cn/",
+          "publisherName": "投中网",
           "official": false,
           "verification": "检索发现"
         }
@@ -255,7 +255,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-08T07:20:41.784Z",
+      "checkedAt": "2026-12-09T02:20:19.588Z",
       "status": "complete",
       "results": [
         {
@@ -284,12 +284,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 0,
-    "matched": 23,
+    "added": 1,
+    "matched": 24,
     "updatedDates": 0,
-    "ignored": 63,
-    "at": "2026-12-08T07:20:52.729Z",
-    "programs": 13,
-    "totalCandidates": 24
+    "ignored": 67,
+    "at": "2026-12-09T02:20:40.376Z",
+    "programs": 14,
+    "totalCandidates": 25
   }
 }

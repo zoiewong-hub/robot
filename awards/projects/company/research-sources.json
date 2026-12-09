@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "project": "company",
-  "revision": 1,
-  "updatedAt": "2026-12-07T06:07:53.019Z",
-  "lastRequestId": null,
+  "revision": 2,
+  "updatedAt": "2026-12-09T02:20:17.032Z",
+  "lastRequestId": "6794a618-ef11-46fd-a330-4a5e378939ed",
+  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/7",
   "sources": [
     {
       "id": "ofweek",
@@ -193,6 +193,25 @@
       "url": "https://www.wipo.int/en/web/awards/global/",
       "query": "",
       "enabled": true
+    },
+    {
+      "id": "s-72a6314f-c5e1-4eef-9db5-27c202547f99",
+      "kind": "media",
+      "category": "ai",
+      "name": "亿欧",
+      "url": "https://www.iyiou.com/?lang=zh",
+      "query": "",
+      "enabled": true
+    },
+    {
+      "id": "s-f364847b-45a3-48b1-bfa0-5421f4222a22",
+      "kind": "media",
+      "category": "startup",
+      "name": "投资界",
+      "url": "https://www.pedaily.cn/",
+      "query": "",
+      "enabled": true
     }
-  ]
+  ],
+  "project": "company"
 }
