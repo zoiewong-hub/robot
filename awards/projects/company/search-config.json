@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "project": "company",
-  "revision": 1,
-  "updatedAt": "2026-12-07T06:07:53.018Z",
-  "lastRequestId": null,
+  "revision": 2,
+  "updatedAt": "2026-12-09T02:33:22.315Z",
+  "lastRequestId": "5413171c-3a17-4ba6-9f11-586a56236e01",
+  "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/9",
   "keywords": [
     {
       "id": "embodied",
@@ -25,6 +25,21 @@
       "calendar": "company",
       "award": "",
       "enabled": true
+    },
+    {
+      "id": "k-604f7016-8734-4197-987d-b7fe6eed2aad",
+      "query": "创业",
+      "calendar": "company",
+      "award": "",
+      "enabled": true
+    },
+    {
+      "id": "k-52b58045-4cd8-4839-a5b7-c8798be1ba8b",
+      "query": "00后",
+      "calendar": "company",
+      "award": "",
+      "enabled": true
     }
-  ]
+  ],
+  "project": "company"
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-09T02:30:38.159Z",
-  "completedAt": "2026-12-09T02:30:59.513Z",
+  "startedAt": "2026-12-09T02:33:27.370Z",
+  "completedAt": "2026-12-09T02:33:46.067Z",
   "sources": [
     {
       "id": "ofweek",
@@ -11,7 +11,7 @@
       "category": "ai",
       "url": "https://robot.ofweek.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:41.758Z",
+      "checkedAt": "2026-12-09T02:33:30.060Z",
       "searchQuery": "site:robot.ofweek.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -152,7 +152,7 @@
       "category": "ai",
       "url": "https://www.leaderobot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:41.697Z",
+      "checkedAt": "2026-12-09T02:33:30.182Z",
       "searchQuery": "site:leaderobot.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -255,7 +255,7 @@
       "category": "ai",
       "url": "https://www.robot-china.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:41.209Z",
+      "checkedAt": "2026-12-09T02:33:32.030Z",
       "searchQuery": "site:robot-china.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -279,7 +279,7 @@
       "category": "ai",
       "url": "https://www.gg-robot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:42.142Z",
+      "checkedAt": "2026-12-09T02:33:30.649Z",
       "searchQuery": "site:gg-robot.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -308,7 +308,7 @@
       "category": "ai",
       "url": "https://www.c114.com.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:48.920Z",
+      "checkedAt": "2026-12-09T02:33:32.775Z",
       "searchQuery": "site:c114.com.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -392,11 +392,6 @@
       ],
       "providers": [
         {
-          "name": "官网申报目录",
-          "status": "error",
-          "error": "robots.txt 访问失败"
-        },
-        {
           "name": "Bing RSS",
           "status": "read",
           "count": 0
@@ -416,7 +411,7 @@
       "category": "ai",
       "url": "https://www.qbitai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:44.955Z",
+      "checkedAt": "2026-12-09T02:33:33.193Z",
       "searchQuery": "site:qbitai.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -533,7 +528,7 @@
       "category": "ai",
       "url": "https://www.jiqizhixin.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:44.345Z",
+      "checkedAt": "2026-12-09T02:33:33.684Z",
       "searchQuery": "site:jiqizhixin.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -557,7 +552,7 @@
       "category": "ai",
       "url": "https://www.163.com/tech/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:46.207Z",
+      "checkedAt": "2026-12-09T02:33:34.280Z",
       "searchQuery": "site:163.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -629,9 +624,9 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
-          "title": "2026卓越数字金融创新案例榜单揭晓，近50家金融机构参与 - 网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0pvdGVIV192QkhVcGIzVHhLUDZSeFZLYzlBUWJVcmZqOG5OT19YT1VIMDdwenQ3MFU2M2RONGUxRUVrTXVMUnJnel9OaGJuVWk1Vk5qYjRxZlh4cUVGazZDNmh4OWRnaTd6Q2JPSmsxVU5lZlFQOWN6WGRGSXNuMnhqc0t6YnV1dUdHc21lUGJDUHI4OXlwMkhXU25DT1lrcVE?oc=5",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "title": "2026年度私域/全域/AI增长标杆案例与值得推荐服务商榜单，发布！ - 网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jRU8tMXQ3dnVfT3dZUl9nam9CM3luUDV0Yi1hTldvUkxSZWNteGV5RE5ZYU5hLVFTZlBZa2VJSE1QeUNmUEVLdG9YQmFVZU9EQWcwamVOWThFbDQtY0tCd2tHd1BEUTFyOE1ITjN3?oc=5",
+          "publishedAt": "2026-12-03T23:16:00.000Z",
           "publisherUrl": "https://c.m.163.com/",
           "publisherName": "网易新闻客户端",
           "status": "研究线索",
@@ -639,8 +634,8 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
-          "title": "残疾人创业先锋大赛项目网络投票活动怎么开展？线上评选活动创建办法 - 网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KWjNVOEtZWll0bmlUYTNJMVFYeEZvSkNKb1duZGw0eVVHSENlamVpR0NFcV9US08wdVY5N0dtVmVDdU1YaG1nR202N2lQQ2RMR1BCeUpIUmZRcWhJ?oc=5",
+          "title": "2026卓越数字金融创新案例榜单揭晓，近50家金融机构参与 - 网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0pvdGVIV192QkhVcGIzVHhLUDZSeFZLYzlBUWJVcmZqOG5OT19YT1VIMDdwenQ3MFU2M2RONGUxRUVrTXVMUnJnel9OaGJuVWk1Vk5qYjRxZlh4cUVGazZDNmh4OWRnaTd6Q2JPSmsxVU5lZlFQOWN6WGRGSXNuMnhqc0t6YnV1dUdHc21lUGJDUHI4OXlwMkhXU25DT1lrcVE?oc=5",
           "publishedAt": "2026-11-20T08:00:00.000Z",
           "publisherUrl": "https://c.m.163.com/",
           "publisherName": "网易新闻客户端",
@@ -675,7 +670,7 @@
       "category": "startup",
       "url": "https://www.cyzone.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:49.709Z",
+      "checkedAt": "2026-12-09T02:33:38.083Z",
       "searchQuery": "site:cyzone.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -725,7 +720,7 @@
       "category": "startup",
       "url": "https://36kr.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:48.524Z",
+      "checkedAt": "2026-12-09T02:33:36.769Z",
       "searchQuery": "site:36kr.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -791,9 +786,96 @@
       "category": "business",
       "url": "https://www.forbeschina.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:53.567Z",
+      "checkedAt": "2026-12-09T02:33:41.172Z",
       "searchQuery": "site:forbeschina.com (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
-      "results": [],
+      "results": [
+        {
+          "title": "活动｜2026 福布斯中国出海全球化30&30系列评选申报倒计时 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLTEhVX1plSFY4dlZCLWV0a2RsNHhoYk5GYzdjUzlteDNtV1BpbVJqTVVnM3BwLTM2Y1FpWGhLeGtvRWFHdy1Uc1c1REdhdUFf?oc=5",
+          "publishedAt": "2026-10-12T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026 福布斯中国全球化物流行业30&30系列评选报名即将收官 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JSU9ZVnNHeDlSakZjb3NlZlpLZDF1dTZZa3lhaU5lYWo3Y0F3TmRwZHJwcElLbzAtWnFlV3l2dFNsYTR3V2tENWdQYThUM19PMlk0OEttMA?oc=5",
+          "publishedAt": "2026-10-09T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动｜2026福布斯中国微短剧行业评选报名正式启动 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZktxa3hBM2xLQzFZalRsdHZDYlZPMFpKNlZmd0tUVXMxbGNlbWVEUWFGOTEwTTB6dndQNDhhUHVNVWVPMjNzTjFUZEZiNm45UFQtRTlLblFxUWs?oc=5",
+          "publishedAt": "2026-12-08T12:00:59.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026福布斯中国·福厨30评选颁奖典礼即将举行 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qRU9nZWdyMEtRSk9fQUlxNXNLc1V2RjJsVXZlLTZZSXp2cDRMbElDb2w1RmZyU3FnLXBLYzV1TDhfQ0paNFlEMjhpYXoxOU9FQWc?oc=5",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "publisherUrl": "https://forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026福布斯中国・福厨30评选官方代表团重磅亮相 - 福布斯中国",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZaEtwSFZ2Vm8yb1dCVUI4UndBRXhPNmxBbFppWUJuUzlVVUtvZXhfRXBSTVp5M1R3djYwNFFZVDlwNUkxSVd6QVR2UU5IVDNFM0ZvUg?oc=5",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "publisherUrl": "https://forbeschina.com/",
+          "publisherName": "福布斯中国",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "礼来、亚马逊、万事达卡因何领衔美国最具创新力大型企业榜单- 创新 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OXkwUXVSSmtRa1V6TlVoYnVwTVE4N09vdzM3TnBLSXdqYmxkcTB1S3NnWnYtRGMwVnF6d1VNajBmZEl3d2VCc2JLejRWM1JKcnNVcDdUUQ?oc=5",
+          "publishedAt": "2026-11-29T08:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | “2026 福布斯中国人机共生科技智能先锋评选”结果正式发布 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Yel9LMTJ2UkJKZXRzeHFGaU45UzNvNDJDbllsbW9rSGdZNGMwb0tSbWZNbWlMRWZfaUZ4TGIyZFlYM0k1dTlwMklMUUpISHQ5SFU3T0dtdw?oc=5",
+          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "forbesintelligent",
+            "name": "2026福布斯中国人机共生科技智能先锋评选",
+            "status": "已同步公司日历"
+          }
+        },
+        {
+          "title": "2026福布斯中国最具影响力华人精英100人评选｜福布斯中国 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aTkFZdEkzSVktbzNLVnVsWDRTZzJJLXdGN2sxcFZaRl95anl3MTZiN1Y2Vk9LLXZsWU9fVG1uTVhoSElJSlRBblFoQ01vV3c?oc=5",
+          "publishedAt": "2026-11-18T05:21:27.000Z",
+          "publisherUrl": "https://2026nachinese.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        }
+      ],
       "providers": [
         {
           "name": "Bing RSS",
@@ -802,8 +884,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         }
       ],
       "error": null
@@ -815,7 +897,7 @@
       "category": "business",
       "url": "https://www.fortunechina.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:54.203Z",
+      "checkedAt": "2026-12-09T02:33:41.077Z",
       "searchQuery": "site:fortunechina.com (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -935,7 +1017,7 @@
       "category": "robot",
       "url": "https://www.unitree.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:50.531Z",
+      "checkedAt": "2026-12-09T02:33:38.455Z",
       "searchQuery": "site:unitree.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -959,7 +1041,7 @@
       "category": "robot",
       "url": "https://www.agibot.com.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:51.115Z",
+      "checkedAt": "2026-12-09T02:33:38.924Z",
       "searchQuery": "site:agibot.com.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -994,7 +1076,7 @@
       "category": "robot",
       "url": "https://www.ubtrobot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:51.523Z",
+      "checkedAt": "2026-12-09T02:33:39.222Z",
       "searchQuery": "site:ubtrobot.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1018,7 +1100,7 @@
       "category": "robot",
       "url": "https://www.deeprobotics.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:52.121Z",
+      "checkedAt": "2026-12-09T02:33:39.482Z",
       "searchQuery": "site:deeprobotics.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1059,7 +1141,7 @@
       "category": "model",
       "url": "https://www.galaxea-ai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:52.825Z",
+      "checkedAt": "2026-12-09T02:33:39.728Z",
       "searchQuery": "site:galaxea-ai.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1094,9 +1176,24 @@
       "category": "association",
       "url": "https://www.caai.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:57.116Z",
+      "checkedAt": "2026-12-09T02:33:43.340Z",
       "searchQuery": "site:caai.cn (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
+        {
+          "title": "关于“第十一届吴文俊人工智能科学技术奖颁奖盛典暨2021中国人工智能产业年会”延期举办的第二轮通知 - 人工智能学会",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80SmJ3VE1ZUzA0Z2JQYVYyNVhKU3laNXhjdFVuYm4wNV9QemhHYTB0MmtDUF8tQnpRMTVQbWpHNmhuMzREcTVBODJ4WEFnSUdzeXFpQnVIbXpfZw?oc=5",
+          "publishedAt": "2026-12-05T11:54:41.000Z",
+          "publisherUrl": "https://wwjkjj.caai.cn/",
+          "publisherName": "人工智能学会",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取",
+          "calendarSync": {
+            "calendar": "company",
+            "status": "不纳入申报日历",
+            "reason": "官方明确不受理自荐，仅接受单位或专家提名。"
+          }
+        },
         {
           "title": "吴文俊奖提名",
           "url": "https://www.caai.cn/site/term/82.html",
@@ -1109,6 +1206,16 @@
             "status": "不纳入申报日历",
             "reason": "官方明确不受理自荐，仅接受单位或专家提名。"
           }
+        },
+        {
+          "title": "优博评选推荐表下载 - 中国人工智能学会",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkdWhEaE5VRFdsVEFtMXNJM1d2UUN2TWwzRENubk5LZTgwSWMtZ2U0NDZvQWZ0b3FvbGtWRzFrT0tQdzB2eFJHUVRqbVlhTTlmNXc?oc=5",
+          "publishedAt": "2026-01-20T05:10:21.000Z",
+          "publisherUrl": "https://www.caai.cn/",
+          "publisherName": "中国人工智能学会",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
         }
       ],
       "providers": [
@@ -1124,8 +1231,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 2
         }
       ],
       "error": null
@@ -1137,14 +1244,14 @@
       "category": "government",
       "url": "https://kjt.ah.gov.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:55.550Z",
+      "checkedAt": "2026-12-09T02:33:42.913Z",
       "searchQuery": "site:kjt.ah.gov.cn (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
         {
           "name": "官网申报目录",
           "status": "error",
-          "error": "robots.txt 访问失败"
+          "error": "robots.txt 未能读取（HTTP 403）"
         },
         {
           "name": "Bing RSS",
@@ -1153,8 +1260,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         }
       ],
       "error": null
@@ -1166,15 +1273,10 @@
       "category": "university",
       "url": "https://www.innovation.tsinghua.edu.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:55.579Z",
+      "checkedAt": "2026-12-09T02:33:44.079Z",
       "searchQuery": "site:innovation.tsinghua.edu.cn (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
-        {
-          "name": "官网申报目录",
-          "status": "error",
-          "error": "robots.txt 访问失败"
-        },
         {
           "name": "Bing RSS",
           "status": "read",
@@ -1195,7 +1297,7 @@
       "category": "international",
       "url": "https://www.wipo.int/en/web/awards/global/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:57.218Z",
+      "checkedAt": "2026-12-09T02:33:43.925Z",
       "searchQuery": "site:wipo.int (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -1246,7 +1348,7 @@
       "category": "ai",
       "url": "https://www.iyiou.com/?lang=zh",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:58.562Z",
+      "checkedAt": "2026-12-09T02:33:46.067Z",
       "searchQuery": "site:iyiou.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -1332,7 +1434,7 @@
       "category": "startup",
       "url": "https://www.pedaily.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:59.513Z",
+      "checkedAt": "2026-12-09T02:33:45.569Z",
       "searchQuery": "site:pedaily.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -1356,7 +1458,7 @@
       "category": "robot",
       "url": "https://www.limxdynamics.com/zh",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:57.737Z",
+      "checkedAt": "2026-12-09T02:33:44.442Z",
       "searchQuery": "site:limxdynamics.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1391,7 +1493,7 @@
       "category": "robot",
       "url": "https://www.galbot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:58.257Z",
+      "checkedAt": "2026-12-09T02:33:44.700Z",
       "searchQuery": "site:galbot.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1415,7 +1517,7 @@
       "category": "robot",
       "url": "https://www.spirit-ai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:58.811Z",
+      "checkedAt": "2026-12-09T02:33:45.083Z",
       "searchQuery": "site:spirit-ai.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1460,7 +1562,7 @@
       "category": "robot",
       "url": "https://x2robot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:59.081Z",
+      "checkedAt": "2026-12-09T02:33:45.586Z",
       "searchQuery": "site:x2robot.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1471,8 +1573,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         }
       ],
       "error": null
@@ -1484,7 +1586,7 @@
       "category": "robot",
       "url": "https://www.engineai.com.cn/?m=home&c=Lists&a=index&tid=8",
       "status": "complete",
-      "checkedAt": "2026-12-09T02:30:59.376Z",
+      "checkedAt": "2026-12-09T02:33:46.011Z",
       "searchQuery": "site:engineai.com.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1503,12 +1605,12 @@
     }
   ],
   "calendarSync": {
-    "added": 1,
-    "matched": 24,
+    "added": 0,
+    "matched": 25,
     "updatedDates": 0,
-    "ignored": 60,
-    "at": "2026-12-09T02:30:59.515Z",
-    "programs": 14,
+    "ignored": 81,
+    "at": "2026-12-09T02:33:46.069Z",
+    "programs": 15,
     "totalCandidates": 26
   }
 }

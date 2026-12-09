@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "configRevision": 1,
-  "startedAt": "2026-12-09T02:30:34.145Z",
-  "completedAt": "2026-12-09T02:30:38.158Z",
+  "configRevision": 2,
+  "startedAt": "2026-12-09T02:33:23.114Z",
+  "completedAt": "2026-12-09T02:33:27.370Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:30:34.950Z",
+      "checkedAt": "2026-12-09T02:33:23.815Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:30:35.576Z",
+      "checkedAt": "2026-12-09T02:33:24.252Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-09T02:30:36.254Z",
+      "checkedAt": "2026-12-09T02:33:24.703Z",
       "status": "complete",
       "results": [
         {
@@ -251,11 +251,167 @@
       "searchQuery": "投资"
     },
     {
+      "id": "k-604f7016-8734-4197-987d-b7fe6eed2aad",
+      "query": "创业",
+      "calendar": "company",
+      "award": "",
+      "checkedAt": "2026-12-09T02:33:25.108Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "拿奖项拓海外，港澳青年湾区创业有多暖 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc25PSVZNUGRkZjc2NDJ4cnVMTzJ2TERpWVNLOWdCSG9pNUYxNExsNjRYLXY0VjZXRHhGenVBUF9Janh3Ym5nTTNvX0d5cG8tOC0zRzhVd3VNX1NXM0FCdjNuZjBJY0ktZHM1MGR3bGM2V2R0TzJISHVtT3UxbEtqdGx6V3BrVU1jeTZPRVBHRQ?oc=5",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "publisherUrl": "https://www.21jingji.com/",
+          "publisherName": "21财经",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "第三届厦门大学富有转化潜力科技成果评选暨“至善杯”创新创业大赛举办 - 厦门大学新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUVZmam9IcGVHaVlxakdLd3ZxaFBpdGVyeTM1RjBMRWVzcV9mejA4dkI3Q1NEY3VVeWlTWGJ4U2hlOHVrWWRhWTg3eV9CcS1WQlZ1X3h5SQ?oc=5",
+          "publishedAt": "2026-09-09T07:00:00.000Z",
+          "publisherUrl": "https://news.xmu.edu.cn/",
+          "publisherName": "厦门大学新闻网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "当AI遇见25岁以下——25Under25 AI创业者榜单 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WSURKLVBlRVlGMmc2RmllVWtiME9ZM3FoaXJ0aTI5OGVlazl5a2lzb2tUcGFwRzVxMHlTbzVCZTFKWUR0TnRweGl4ejhuMHl2OEk0ZC1MSmRFMDR3NlRXeA?oc=5",
+          "publishedAt": "2026-10-28T07:00:00.000Z",
+          "publisherUrl": "https://www.thepaper.cn/",
+          "publisherName": "ThePaper.cn",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "铜陵学院在2026年度发明创业奖评选中获3项殊荣 - 凤凰网安徽",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NTmlRMXJ3VVBRdzFuNE5ORUZTOVRhTkxXcHJYb2VnLThvSk5jZmJNRHAyUkt2NHcwemJJMFBqVmJ4VFVXWG5zcW9B?oc=5",
+          "publishedAt": "2026-09-20T07:00:00.000Z",
+          "publisherUrl": "https://ah.ifeng.com/",
+          "publisherName": "凤凰网安徽",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "《2025胡润U35中国创业先锋》榜单发布 槟气创始人刘东原入选 - 中国日报网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UEEyWERBUFkyT1lSU3dKbWh6OHhNRnhrWDU5bVhYdDlka3dlYjRrUnZPbkpIdlFfZTZTSXN5UVhTc3FObEZ4TUJFazc4ck9kM1lsaXhOSHJEenAzSjZtNE10Z3p5RE9wVWQwVFBxWDZmWGhKdUs1djFJakk?oc=5",
+          "publishedAt": "2026-07-22T07:00:00.000Z",
+          "publisherUrl": "https://cn.chinadaily.com.cn/",
+          "publisherName": "中国日报网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "《2025常熟昆承湖·胡润U30中国创业先锋》榜单发布，上榜企业平均估值2.8亿元 - 广州日报新花城",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFFKVVRhaHhXS3hYWlNfVTIwaGIwbEdXeExLNW12dk03V09pMHZ0bnJOaThOc0l0RHFYUzBTNURtU1ZTTl82dk5salFWdXBNeFVJNlpZZ1pSM0NyTFcwMXZ0dWg3QXNsbDlwUkVqTU85Y183enpDSGFTeENIQzJpNU9sUFMxaFl5VkE?oc=5",
+          "publishedAt": "2026-07-16T07:00:00.000Z",
+          "publisherUrl": "https://huacheng.gz-cmc.com/",
+          "publisherName": "广州日报新花城",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 12
+        }
+      ],
+      "error": null,
+      "searchQuery": "创业"
+    },
+    {
+      "id": "k-52b58045-4cd8-4839-a5b7-c8798be1ba8b",
+      "query": "00后",
+      "calendar": "company",
+      "award": "",
+      "checkedAt": "2026-12-09T02:33:25.628Z",
+      "status": "complete",
+      "results": [
+        {
+          "title": "00后已身家百亿！2025 AI造富榜单：超50位亿万富翁诞生 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VcGVHa2Y5ZDBuVUhHREpqVnYyTlZaLUpGZ2Z3X2tjU1Y4U29SMXVzQVAzRE9uOC1jYkxjSnVOcEtYdnpXMnlqaDFRMU5iQQ?oc=5",
+          "publishedAt": "2025-12-31T08:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2025福布斯中国30 Under 30榜单发布，13位00后上榜 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxOFB3SGhyYThKd3d0eXYtRDNfcVcwcVpRSDd4U05EaXNyVXVhX2ViYW1MbVVlODFRQVV3aVlwRWNmc05BRVZaZ0otVkxGUGlablVkeA?oc=5",
+          "publishedAt": "2025-12-26T08:00:00.000Z",
+          "publisherUrl": "https://www.sohu.com/",
+          "publisherName": "Sohu",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "“00后”中国博士生成为这项荣誉全球唯一获奖者 - 科学网—新闻",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05dlZWdGczZ2hIZEtVSDk5ZjlWNGhMSHRmVWtlczdSWkpqdmROdXpVSmgyU2VJdXBzTWlHZ1hwMDVvMDRqUkN0YWN3eTBRamdlZG9tRWliVS0tYTdaWTIyRWh2dTk?oc=5",
+          "publishedAt": "2025-06-04T07:00:00.000Z",
+          "publisherUrl": "https://news.sciencenet.cn/",
+          "publisherName": "科学网—新闻",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "网友评选00后四小花旦胡连馨沈羽洁李宛妲鹤秋上榜 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORW1UMHUyRnVDUmlMLXk2cGVEYUNzTnpRakY1alloUk82NE00RnFwcmo2dzVEMU9yTGQ5ek5QRnE1NnJORjZLbXdpYXNBMEQzbzY0Nk1Fa3YxcXY0UHF0NXlBeVA5dE0wVnhhbWpqb1J0aENHb2RpeFNrM0VlSzRoMm12dmU2UzJfYkZyc1Q4V2FhM1Z1YXFGRHcxQ190Mm16QVE1dnp3?oc=5",
+          "publishedAt": "2026-05-26T07:00:00.000Z",
+          "publisherUrl": "https://ent.sina.cn/",
+          "publisherName": "新浪网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "谁说00后不爱NBA？这份榜单显示他们最爱为NBA买单 - 紫牛新闻",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FQktLdnZTekE4MGdBQUg3b2RFYV9LNHoya3hhMktsbkVGdHRXcE00c202TWdvaVFqQm5YQm9ueXhlMHV3VmM1QVczZ2JCZHBYVDhsdElnbHVycDF1eTEzdDZCVnZpaXN0?oc=5",
+          "publishedAt": "2025-06-20T07:00:00.000Z",
+          "publisherUrl": "https://www.yzwb.net/",
+          "publisherName": "紫牛新闻",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "上海交通大学“00后”博士生邱月淇，全球唯一获奖者！ - 光明网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKRFQ0X2Z1V0R0MU1ILXAySF9UcWdiaVlGTjRyUVhuc3RSWXVpWEZuQWhJOG5zRmQ5T3A3Z0pDUnhyX0hHR21tcTM2UlcwcW9mMUlzRXMzX3BMeGVOV2Vv?oc=5",
+          "publishedAt": "2025-06-06T07:00:00.000Z",
+          "publisherUrl": "https://m.gmw.cn/",
+          "publisherName": "光明网",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Bing RSS",
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Google News RSS",
+          "status": "read",
+          "count": 7
+        }
+      ],
+      "error": null,
+      "searchQuery": "00后"
+    },
+    {
       "id": "official-company-discovered-d1507f31",
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T02:30:36.254Z",
+      "checkedAt": "2026-12-09T02:33:25.628Z",
       "status": "complete",
       "results": [
         {
@@ -284,12 +440,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 1,
-    "matched": 24,
+    "added": 0,
+    "matched": 25,
     "updatedDates": 0,
-    "ignored": 60,
-    "at": "2026-12-09T02:30:59.515Z",
-    "programs": 14,
+    "ignored": 81,
+    "at": "2026-12-09T02:33:46.069Z",
+    "programs": 15,
     "totalCandidates": 26
   }
 }
