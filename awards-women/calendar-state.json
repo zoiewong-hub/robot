@@ -5,9 +5,9 @@
     "slug": "awards-women",
     "title": "女性创始人奖项榜单日历"
   },
-  "revision": 16,
-  "updatedAt": "2026-12-09T09:26:39.856Z",
-  "sourceCheckedAt": "2026-12-09T09:26:39.856Z",
+  "revision": 17,
+  "updatedAt": "2026-12-10T02:32:08.395Z",
+  "sourceCheckedAt": "2026-12-10T02:32:08.395Z",
   "data": {
     "awards": [
       {
@@ -1730,26 +1730,6 @@
         "award": "wic-youth"
       },
       {
-        "id": "women-herizon-deadline",
-        "award": "women-herizon",
-        "stage": "submit",
-        "precision": "day",
-        "start": "2027-09-10",
-        "end": "2027-09-10",
-        "label": "提名截止",
-        "source": "https://www.herizonawards.com/"
-      },
-      {
-        "id": "women-apea-top100-2026-published",
-        "award": "women-apea-top100",
-        "stage": "award",
-        "precision": "day",
-        "start": "2026-11-22",
-        "end": "2026-11-22",
-        "label": "2026榜单发布，非申报日期",
-        "source": "https://www.sina.cn/news/detail/5368107680140316.html"
-      },
-      {
         "stage": "submit",
         "dateRole": "opening",
         "precision": "day",
@@ -1769,6 +1749,26 @@
         "source": "https://www.cyb-org.cn/index.php?id=49",
         "id": "event-sra-award-2025-12-19",
         "award": "sra"
+      },
+      {
+        "id": "women-herizon-deadline",
+        "award": "women-herizon",
+        "stage": "submit",
+        "precision": "day",
+        "start": "2027-09-10",
+        "end": "2027-09-10",
+        "label": "提名截止",
+        "source": "https://www.herizonawards.com/"
+      },
+      {
+        "id": "women-apea-top100-2026-published",
+        "award": "women-apea-top100",
+        "stage": "award",
+        "precision": "day",
+        "start": "2026-11-22",
+        "end": "2026-11-22",
+        "label": "2026榜单发布，非申报日期",
+        "source": "https://www.sina.cn/news/detail/5368107680140316.html"
       },
       {
         "id": "checked-fortune-mpw-2026-submit",

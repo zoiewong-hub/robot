@@ -1,17 +1,26 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-09T09:25:23.154Z",
-  "completedAt": "2026-12-09T09:25:35.438Z",
+  "startedAt": "2026-12-10T02:30:44.190Z",
+  "completedAt": "2026-12-10T02:30:58.547Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-09T09:25:23.652Z",
+      "checkedAt": "2026-12-10T02:30:44.841Z",
       "status": "complete",
       "results": [
+        {
+          "title": "移动机器人双年度优质供商奖&行业优质服务商奖&具身智能物流创新TOP正式揭晓！ - 电子工程专辑EE Times China",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wT0hfNDlocHBsenMzZVFiWnFnYUhrVHRnQTd1QnlZS1hPVlZSQW5jNGgyUUZrOG1nVTlRR2pOVWtpdHBWemYxTkhvbGVxLUM2VVhn?oc=5",
+          "publishedAt": "2026-12-09T15:14:00.000Z",
+          "publisherUrl": "https://www.eet-china.com/",
+          "publisherName": "电子工程专辑EE Times China",
+          "official": false,
+          "verification": "检索发现"
+        },
         {
           "title": "江苏人形机器人企业拿下全球具身智能榜单第一，机器人从演示走向产线 - 新华报业网",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRERaM3FLMlJYZGhITmtITERveHA1ZzlwcDBaVmJXdHBITmFxZEtVYi1iUWV1WGU1czltcER3SW9pRndNNVJNZG5paDN6SUVkMmMtS0hOWWJTdWY1LTFKSFZHT2RmOE5UZU1J?oc=5",
@@ -40,29 +49,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
-          "publishedAt": "2026-06-29T07:00:00.000Z",
-          "publisherUrl": "https://www.leiphone.com/",
-          "publisherName": "雷峰网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "全球具身智能模型评测榜单揭晓：新一代AI大脑如何定义机器人未来 - Baidu AI Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSlhvTjRrM24tbkJobkNvVEFkX2NiUTZBcUVVRmJ2Rm1SeGU0R0RoNFJKZjZaN3ZEejV2Y051cFBnNm9LZFlIVURPd1NDeThjTE9TZmRhaU1KV2M?oc=5",
-          "publishedAt": "2026-10-12T07:00:00.000Z",
-          "publisherUrl": "https://intl.cloud.baidu.com/",
-          "publisherName": "Baidu AI Cloud",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "2026具身智能企业估值50强榜单揭晓：TOP50总估值近万亿，宇树2261亿登顶 - Sohu",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdRdjkyd2ZSc1RKZC13ai1SYTBDRFN2djBmc2Q3WTdQaHozaEpjMFo4em13Y0xFTGZSdUllTDRUbDB0YmdhUk0yYkplTUhaQTZsVExTaUJ5TDN3djhLVjRkaWFyV3ZWNFhpUnQzU1FvUzhrZ21Hc01lVHdJbXJ6M1JQX2E4aEZO?oc=5",
           "publishedAt": "2026-09-01T07:00:00.000Z",
           "publisherUrl": "https://m.sohu.com/",
           "publisherName": "Sohu",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
+          "publishedAt": "2026-06-29T07:00:00.000Z",
+          "publisherUrl": "https://www.leiphone.com/",
+          "publisherName": "雷峰网",
           "official": false,
           "verification": "检索发现"
         }
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-09T09:25:24.037Z",
+      "checkedAt": "2026-12-10T02:30:45.482Z",
       "status": "complete",
       "results": [
         {
@@ -138,24 +138,24 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-09T09:25:24.595Z",
+      "checkedAt": "2026-12-10T02:30:46.153Z",
       "status": "complete",
       "results": [
         {
           "title": "日首相高市登顶《福布斯》全球最具影响力女性榜单 - 共同网",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrQm9uZkxtRGNoWlA2ekxGZUNVVnpBQURkbkVZQldzNFZ0dG5ZbmxwSnctUjc0d3FGUjNYaGZXOUNweXVsS3BabF9vRkdXWUJPSzhZMjRUVQ?oc=5",
-          "publishedAt": "2026-12-08T02:08:00.000Z",
+          "publishedAt": "2026-12-10T01:29:23.000Z",
           "publisherUrl": "https://china.kyodonews.net/",
           "publisherName": "共同网",
           "official": false,
           "verification": "检索发现"
         },
         {
-          "title": "高市早苗入选《福布斯》最具影响力女性榜单 - IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZzNjanF6RmFhZFA2dmItUm1PZzRrMHpEdzdDUGVra0JoSDBzVTFfbU5QcXM2TS1GUjN2bWtKWkNndGo2MVczLTJDUS10MXgzWE5DWkROc1ZhcDRZZXBUa2pxc2NPOUloY3d5d1lHYlZXLW5XYURCR3dkTTdibk5KMk9lOWV0bWt4VThiNi1obTRyajNELUp6emNMY0tEdVhvSXNZMkNMeWt2Wmt1T3FnU0s5STN1WHJzMGhiNC1oWWRpMTRqOWlQYWdOalpRRXNydzdLRzBrRXEzQWZwYk1kSUsyTUl6ZDFLWV9xSDlIbWkyR3AzcXRUQ2JyR0RoUTNWZlNDZXhrcGQzWC1Ld0xIaXlXMC1xSVpuLV9kaW93TjFDRXdiV3RxaHRZM2xIZnc?oc=5",
-          "publishedAt": "2026-12-08T13:40:00.000Z",
-          "publisherUrl": "https://www.idnfinancials.com/",
-          "publisherName": "IDNFinancials",
+          "title": "《福布斯》全球百大最具影响力女性榜单出炉：高市早苗居首，苏姿丰升至第六 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CVXFobVVDZnF0WXBSbUpxYV93MG5WdmY3TGctaXBwT3FrcmJQTXpYeGt4bk16VnVkdkIyUDB0N3EybHZXVUhaTkhSZG4xRFZabWQtZzJB?oc=5",
+          "publishedAt": "2026-12-08T03:35:16.000Z",
+          "publisherUrl": "https://news.qq.com/",
+          "publisherName": "腾讯新闻",
           "official": false,
           "verification": "检索发现"
         },
@@ -178,20 +178,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "韩成淑总理在福布斯“全球100位最具影响力女性”榜单中排名第57……日本高市早苗居首 - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WRUM4NndjRFR6V2lwdG5GS1FONmlJa1YtMlkwNldQS3ByNWF5czh6ZjkzXzNObWlXZGJzN0dJX0xSVXRjLTZZV1Bnd2kzblk?oc=5",
-          "publishedAt": "2026-12-08T02:23:24.000Z",
-          "publisherUrl": "https://www.mk.co.kr/",
-          "publisherName": "매일경제",
+          "title": "高市早苗入选《福布斯》最具影响力女性榜单 - IDNFinancials",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZzNjanF6RmFhZFA2dmItUm1PZzRrMHpEdzdDUGVra0JoSDBzVTFfbU5QcXM2TS1GUjN2bWtKWkNndGo2MVczLTJDUS10MXgzWE5DWkROc1ZhcDRZZXBUa2pxc2NPOUloY3d5d1lHYlZXLW5XYURCR3dkTTdibk5KMk9lOWV0bWt4VThiNi1obTRyajNELUp6emNMY0tEdVhvSXNZMkNMeWt2Wmt1T3FnU0s5STN1WHJzMGhiNC1oWWRpMTRqOWlQYWdOalpRRXNydzdLRzBrRXEzQWZwYk1kSUsyTUl6ZDFLWV9xSDlIbWkyR3AzcXRUQ2JyR0RoUTNWZlNDZXhrcGQzWC1Ld0xIaXlXMC1xSVpuLV9kaW93TjFDRXdiV3RxaHRZM2xIZnc?oc=5",
+          "publishedAt": "2026-12-08T13:40:00.000Z",
+          "publisherUrl": "https://www.idnfinancials.com/",
+          "publisherName": "IDNFinancials",
           "official": false,
           "verification": "检索发现"
         },
         {
-          "title": "康方生物夏瑜入选2026年《财富》中国最具影响力的商界女性榜单 - 中山网",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnhoNUhtMDF2ZXdoUWNwUFhJSEktRkdHbkN0cFZVZzFfaUpPR1l6Z2JuUkpDSXJ5LTk3MWR4TG10eWdUSm1TT3B2anBWMWV0MWlFekRCeHd5M29VQjFubHpVTjNYSlYzT29DX1ZRcFJRTDNsaUtobHRDQ1dlcnE3OUtaUQ?oc=5",
+          "title": "康方生物夏瑜入选2026年《财富》中国最具影响力的商界女性榜单 - 中山Plus",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IUWgzOVYyVDBMNnpkQmN4WlpnM2VDMm9JSVkwaU9rZktWQnV0LVQzVU0tOU9Sc2UtUHdmTFpST0ZuMVc5b1V3X2N1clBjS2h1aERMZFV1emtFYkN6V2ZtTmRyTXdzSkR4dVBF?oc=5",
           "publishedAt": "2026-10-10T07:00:00.000Z",
-          "publisherUrl": "https://www.zsnews.cn/",
-          "publisherName": "中山网",
+          "publisherUrl": "https://zsrbapp.zsnews.cn/",
+          "publisherName": "中山Plus",
           "official": false,
           "verification": "检索发现"
         }
@@ -216,7 +216,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-09T09:25:25.119Z",
+      "checkedAt": "2026-12-10T02:30:46.684Z",
       "status": "complete",
       "results": [
         {
@@ -256,20 +256,20 @@
           "verification": "检索发现"
         },
         {
+          "title": "清华×斯坦福团队Ctrl-World世界模型登顶具身智能榜单 - 光明网",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWTNOQmpzWTkxV2kwNldoUHo0TVVrMWZHQjdHVUxNVW1fblFoY2paOFI0dlVGbWJtVU1zZGpkQk15c2N5X05Ib0wxaHQ1dURFaW5EVUQzVG1ndHhuVThTcw?oc=5",
+          "publishedAt": "2026-02-26T08:00:00.000Z",
+          "publisherUrl": "https://tech.gmw.cn/",
+          "publisherName": "光明网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
           "publishedAt": "2026-07-06T07:00:00.000Z",
           "publisherUrl": "https://m.36kr.com/",
           "publisherName": "36Kr",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "北师大发布大学海外网络传播力榜单，清华北大浙大居前三 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNZUxZbVNyV2MwcVVpU0M5T0ExNi1WWHFBZXN3X1dmbnFCZ1JIRVpmNHl4N1AwZVZ5ajB5VFA3UzFYY0dBMldHc1BZd203SVpp?oc=5",
-          "publishedAt": "2026-02-03T08:00:00.000Z",
-          "publisherUrl": "https://www.sohu.com/",
-          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
         }
@@ -294,7 +294,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-09T09:25:25.583Z",
+      "checkedAt": "2026-12-10T02:30:47.197Z",
       "status": "complete",
       "results": [
         {
@@ -349,19 +349,13 @@
           "verification": "检索发现"
         },
         {
-          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
-          "publishedAt": "2026-12-03T19:49:54.000Z",
-          "publisherUrl": "https://www.qimingvc.com/",
-          "publisherName": "启明创投",
+          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
+          "publishedAt": "2026-12-02T10:02:00.000Z",
+          "publisherUrl": "https://wap.stockstar.com/",
+          "publisherName": "证券之星",
           "official": false,
-          "verification": "检索发现",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "venture50",
-            "name": "2026 VENTURE50投资价值企业评选",
-            "status": "已同步公司日历"
-          }
+          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -384,7 +378,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-09T09:25:25.949Z",
+      "checkedAt": "2026-12-10T02:30:47.597Z",
       "status": "complete",
       "results": [
         {
@@ -415,11 +409,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "恭喜孙颖莎登上2026亚太最具影响力青年女性TOP100榜单，青年榜样实至名归😍😍 ​ - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBERF9iUFY2QUg2WkhnTkxPTVhFT0xiLW4zc3hrejlIQXRXbFNvYURLX1ZnaWl6ejV2M19PM25CREw3eFM4MV9NUnNvS3ZTY2dPYzZlSlYxYWUwM1piUWVxZ1hOaHRMZGhNM2JSUDgzdGtVRGs?oc=5",
-          "publishedAt": "2026-11-24T07:49:50.000Z",
-          "publisherUrl": "https://k.sina.com.cn/",
-          "publisherName": "手机新浪网",
+          "title": "迪丽热巴入选2026亚太最具影响力青年女性TOP100和2026亚太U35行业先锋领袖 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTkwzVVB3cEhSN01qb1EyamRVQjJaWmN6VE1zQy01QjlscFF6MzIzWVh2MW9qN0prRFY0YlRZa01iSzVfTXMtQkZyMTl0dEticlhvYTFUSXJHeDVwOVlvcXFFaw?oc=5",
+          "publishedAt": "2026-11-22T08:00:00.000Z",
+          "publisherUrl": "https://www.sina.cn/",
+          "publisherName": "新浪网",
           "official": false,
           "verification": "检索发现"
         }
@@ -444,7 +438,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-09T09:25:26.369Z",
+      "checkedAt": "2026-12-10T02:30:48.019Z",
       "status": "complete",
       "results": [
         {
@@ -483,7 +477,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T09:25:26.850Z",
+      "checkedAt": "2026-12-10T02:30:48.451Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -506,7 +500,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-09T09:25:26.850Z",
+      "checkedAt": "2026-12-10T02:30:48.452Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -524,7 +518,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-09T09:25:26.851Z",
+      "checkedAt": "2026-12-10T02:30:48.452Z",
       "status": "complete",
       "results": [
         {
@@ -555,7 +549,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T09:25:28.910Z",
+      "checkedAt": "2026-12-10T02:30:49.752Z",
       "status": "complete",
       "results": [
         {
@@ -616,7 +610,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "women",
       "award": "sra",
-      "checkedAt": "2026-12-09T09:25:30.006Z",
+      "checkedAt": "2026-12-10T02:30:52.957Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -634,7 +628,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-09T09:25:30.006Z",
+      "checkedAt": "2026-12-10T02:30:52.957Z",
       "status": "complete",
       "results": [
         {
@@ -665,7 +659,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-09T09:25:30.006Z",
+      "checkedAt": "2026-12-10T02:30:52.957Z",
       "status": "complete",
       "results": [
         {
@@ -726,7 +720,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-09T09:25:30.272Z",
+      "checkedAt": "2026-12-10T02:30:53.197Z",
       "status": "complete",
       "results": [
         {
@@ -757,7 +751,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-09T09:25:30.719Z",
+      "checkedAt": "2026-12-10T02:30:53.525Z",
       "status": "complete",
       "results": [
         {
@@ -788,7 +782,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-09T09:25:31.170Z",
+      "checkedAt": "2026-12-10T02:30:53.852Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -806,7 +800,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-09T09:25:31.170Z",
+      "checkedAt": "2026-12-10T02:30:53.853Z",
       "status": "complete",
       "results": [
         {
@@ -921,7 +915,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-09T09:25:32.989Z",
+      "checkedAt": "2026-12-10T02:30:56.175Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -939,7 +933,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-09T09:25:32.989Z",
+      "checkedAt": "2026-12-10T02:30:56.176Z",
       "status": "complete",
       "results": [
         {
@@ -964,7 +958,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-09T09:25:32.989Z",
+      "checkedAt": "2026-12-10T02:30:56.176Z",
       "status": "complete",
       "results": [
         {
@@ -1036,11 +1030,11 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 33,
+    "matched": 28,
     "updatedDates": 0,
-    "ignored": 73,
-    "at": "2026-12-09T09:25:56.746Z",
-    "programs": 12,
+    "ignored": 56,
+    "at": "2026-12-10T02:31:21.735Z",
+    "programs": 11,
     "totalCandidates": 26
   }
 }
