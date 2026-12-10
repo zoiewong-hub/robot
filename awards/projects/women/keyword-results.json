@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-10T05:07:07.039Z",
-  "completedAt": "2026-12-10T05:07:10.847Z",
+  "startedAt": "2026-12-10T05:18:35.538Z",
+  "completedAt": "2026-12-10T05:18:39.175Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T05:07:07.124Z",
+      "checkedAt": "2026-12-10T05:18:35.646Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T05:07:07.329Z",
+      "checkedAt": "2026-12-10T05:18:35.733Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "清华",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T05:07:07.416Z",
+      "checkedAt": "2026-12-10T05:18:35.934Z",
       "status": "complete",
       "results": [
         {
@@ -243,7 +243,7 @@
       "query": "投资",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T05:07:07.487Z",
+      "checkedAt": "2026-12-10T05:18:36.164Z",
       "status": "complete",
       "results": [
         {
@@ -321,7 +321,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-10T05:07:07.565Z",
+      "checkedAt": "2026-12-10T05:18:36.273Z",
       "status": "complete",
       "results": [
         {
@@ -390,7 +390,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "women",
       "award": "sra",
-      "checkedAt": "2026-12-10T05:07:07.565Z",
+      "checkedAt": "2026-12-10T05:18:36.273Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -408,7 +408,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-10T05:07:07.565Z",
+      "checkedAt": "2026-12-10T05:18:36.273Z",
       "status": "complete",
       "results": [
         {
@@ -439,7 +439,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T05:07:08.900Z",
+      "checkedAt": "2026-12-10T05:18:37.631Z",
       "status": "complete",
       "results": [
         {
@@ -500,7 +500,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-10T05:07:10.510Z",
+      "checkedAt": "2026-12-10T05:18:38.848Z",
       "status": "complete",
       "results": [
         {

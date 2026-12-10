@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-10T05:06:02.961Z",
-  "completedAt": "2026-12-10T05:06:13.842Z",
+  "startedAt": "2026-12-10T05:17:36.827Z",
+  "completedAt": "2026-12-10T05:17:47.071Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T05:06:03.548Z",
+      "checkedAt": "2026-12-10T05:17:37.346Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T05:06:03.960Z",
+      "checkedAt": "2026-12-10T05:17:37.684Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +138,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T05:06:04.414Z",
+      "checkedAt": "2026-12-10T05:17:38.197Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +216,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T05:06:04.922Z",
+      "checkedAt": "2026-12-10T05:17:38.630Z",
       "status": "complete",
       "results": [
         {
@@ -294,7 +294,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T05:06:05.318Z",
+      "checkedAt": "2026-12-10T05:17:39.092Z",
       "status": "complete",
       "results": [
         {
@@ -378,7 +378,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-10T05:06:05.672Z",
+      "checkedAt": "2026-12-10T05:17:39.571Z",
       "status": "complete",
       "results": [
         {
@@ -447,7 +447,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T05:06:06.043Z",
+      "checkedAt": "2026-12-10T05:17:40.302Z",
       "status": "complete",
       "results": [
         {
@@ -486,7 +486,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T05:06:06.398Z",
+      "checkedAt": "2026-12-10T05:17:40.677Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -509,7 +509,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-10T05:06:06.398Z",
+      "checkedAt": "2026-12-10T05:17:40.677Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -527,7 +527,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-10T05:06:06.399Z",
+      "checkedAt": "2026-12-10T05:17:40.677Z",
       "status": "complete",
       "results": [
         {
@@ -558,7 +558,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T05:06:07.988Z",
+      "checkedAt": "2026-12-10T05:17:42.055Z",
       "status": "complete",
       "results": [
         {
@@ -619,7 +619,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "women",
       "award": "sra",
-      "checkedAt": "2026-12-10T05:06:09.645Z",
+      "checkedAt": "2026-12-10T05:17:43.855Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -637,7 +637,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-10T05:06:09.645Z",
+      "checkedAt": "2026-12-10T05:17:43.855Z",
       "status": "complete",
       "results": [
         {
@@ -668,7 +668,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T05:06:09.645Z",
+      "checkedAt": "2026-12-10T05:17:43.856Z",
       "status": "complete",
       "results": [
         {
@@ -729,7 +729,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-10T05:06:09.892Z",
+      "checkedAt": "2026-12-10T05:17:44.099Z",
       "status": "complete",
       "results": [
         {
@@ -760,7 +760,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T05:06:10.227Z",
+      "checkedAt": "2026-12-10T05:17:44.424Z",
       "status": "complete",
       "results": [
         {
@@ -791,7 +791,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T05:06:10.562Z",
+      "checkedAt": "2026-12-10T05:17:44.749Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -809,7 +809,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T05:06:10.562Z",
+      "checkedAt": "2026-12-10T05:17:44.749Z",
       "status": "complete",
       "results": [
         {
@@ -924,7 +924,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T05:06:11.164Z",
+      "checkedAt": "2026-12-10T05:17:45.340Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -942,7 +942,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T05:06:11.164Z",
+      "checkedAt": "2026-12-10T05:17:45.340Z",
       "status": "complete",
       "results": [
         {
@@ -967,7 +967,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T05:06:11.164Z",
+      "checkedAt": "2026-12-10T05:17:45.340Z",
       "status": "complete",
       "results": [
         {
@@ -1042,7 +1042,7 @@
     "matched": 30,
     "updatedDates": 0,
     "ignored": 73,
-    "at": "2026-12-10T05:06:31.001Z",
+    "at": "2026-12-10T05:18:03.752Z",
     "programs": 12,
     "totalCandidates": 26
   }
