@@ -1,17 +1,72 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-10T02:31:26.290Z",
-  "completedAt": "2026-12-10T02:31:30.524Z",
+  "startedAt": "2026-12-10T02:41:57.744Z",
+  "completedAt": "2026-12-10T02:42:02.019Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T02:31:26.748Z",
+      "checkedAt": "2026-12-10T02:41:58.003Z",
       "status": "complete",
-      "results": [],
+      "results": [
+        {
+          "title": "移动机器人双年度优质供商奖&行业优质服务商奖&具身智能物流创新TOP正式揭晓！ - 电子工程专辑EE Times China",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wT0hfNDlocHBsenMzZVFiWnFnYUhrVHRnQTd1QnlZS1hPVlZSQW5jNGgyUUZrOG1nVTlRR2pOVWtpdHBWemYxTkhvbGVxLUM2VVhn?oc=5",
+          "publishedAt": "2026-12-09T15:14:00.000Z",
+          "publisherUrl": "https://www.eet-china.com/",
+          "publisherName": "电子工程专辑EE Times China",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "江苏人形机器人企业拿下全球具身智能榜单第一，机器人从演示走向产线 - 新华报业网",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRERaM3FLMlJYZGhITmtITERveHA1ZzlwcDBaVmJXdHBITmFxZEtVYi1iUWV1WGU1czltcER3SW9pRndNNVJNZG5paDN6SUVkMmMtS0hOWWJTdWY1LTFKSFZHT2RmOE5UZU1J?oc=5",
+          "publishedAt": "2026-10-13T07:00:00.000Z",
+          "publisherUrl": "https://www.xhby.net/",
+          "publisherName": "新华报业网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
+          "publishedAt": "2026-07-30T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0OXRkSXRlNG96YVJLcFpQM0M2RGJKTGZYSEJQWXo0cm9ob2ZDbTBlWi1wXzVuYjhtcVRiZ1BaMnhHQ1ljMzhramQtQ2xfcEsyWnFyQmx3?oc=5",
+          "publishedAt": "2026-10-14T07:00:00.000Z",
+          "publisherUrl": "https://news.pedaily.cn/",
+          "publisherName": "投资界",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026具身智能企业估值50强榜单揭晓：TOP50总估值近万亿，宇树2261亿登顶 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdRdjkyd2ZSc1RKZC13ai1SYTBDRFN2djBmc2Q3WTdQaHozaEpjMFo4em13Y0xFTGZSdUllTDRUbDB0YmdhUk0yYkplTUhaQTZsVExTaUJ5TDN3djhLVjRkaWFyV3ZWNFhpUnQzU1FvUzhrZ21Hc01lVHdJbXJ6M1JQX2E4aEZO?oc=5",
+          "publishedAt": "2026-09-01T07:00:00.000Z",
+          "publisherUrl": "https://m.sohu.com/",
+          "publisherName": "Sohu",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
+          "publishedAt": "2026-06-29T07:00:00.000Z",
+          "publisherUrl": "https://www.leiphone.com/",
+          "publisherName": "雷峰网",
+          "official": false,
+          "verification": "检索发现"
+        }
+      ],
       "providers": [
         {
           "name": "Bing RSS",
@@ -20,8 +75,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         }
       ],
       "error": null,
@@ -32,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T02:31:26.882Z",
+      "checkedAt": "2026-12-10T02:41:58.131Z",
       "status": "complete",
       "results": [
         {
@@ -83,7 +138,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T02:31:27.019Z",
+      "checkedAt": "2026-12-10T02:41:58.255Z",
       "status": "complete",
       "results": [
         {
@@ -161,7 +216,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T02:31:27.173Z",
+      "checkedAt": "2026-12-10T02:41:58.364Z",
       "status": "complete",
       "results": [
         {
@@ -239,7 +294,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-10T02:31:27.173Z",
+      "checkedAt": "2026-12-10T02:41:58.364Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -257,7 +312,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-10T02:31:27.173Z",
+      "checkedAt": "2026-12-10T02:41:58.364Z",
       "status": "complete",
       "results": [
         {
@@ -288,7 +343,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T02:31:28.572Z",
+      "checkedAt": "2026-12-10T02:41:59.771Z",
       "status": "complete",
       "results": [
         {
