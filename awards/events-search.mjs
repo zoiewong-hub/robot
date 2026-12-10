@@ -11,7 +11,7 @@ const dateValue=(year,month,day)=>{
 };
 
 export function extractEventDates(text,year,identity=''){
- const matches=[];
+ const matches=[],tentative=[];
  const add=(match,start,end)=>{
   if(!start||!end||start>end||start.slice(0,4)!==String(year))return;
   const before=text.slice(Math.max(0,match.index-100),match.index);
@@ -19,6 +19,9 @@ export function extractEventDates(text,year,identity=''){
   const englishName=identity.replace(/^20\d{2}\s*/, '').match(/^[A-Za-z][A-Za-z :&-]+/)?.[0]?.trim();
   if(englishName?.split(/\s+/).length>=2&&!normalized(before+match[0]+after).includes(normalized(englishName)))return;
   if(/(?:截止|投稿|报名|注册|submission|registration|deadline)[^。.!?\n]{0,35}$/i.test(before))return;
+  if(/(?:拟于?|暂定|计划于|预计于?|tentativ\w*|proposed)[^。.!?\n，,]{0,45}$/i.test(before)||/^[^。.!?\n]{0,18}(?:暂定|拟定|待确认|tentative|subject to confirmation)/i.test(after)){
+   tentative.push({start,end});return;
+  }
   if(!/(?:展览?时间|展会日期|展期|举办时间|会议时间|活动时间|大会时间|日期|时间\s*[:：]|show dates|event dates|date[s]?\s*[:：]|takes? place|will be held|将于)/i.test(before)&&!/(?:举办|举行|召开|开幕|展出|conference|exhibition|expo)/i.test(after))return;
   matches.push({start,end,quote:text.slice(Math.max(0,match.index-50),match.index+match[0].length+60)});
  };
@@ -32,7 +35,7 @@ export function extractEventDates(text,year,identity=''){
   add(match,dateValue(match[5],startMonth,match[2]),dateValue(match[5],endMonth,match[4]));
  }
  const ranges=[...new Map(matches.map(item=>[item.start+'|'+item.end,item])).values()];
- return ranges.length===1?{status:'confirmed',...ranges[0]}:{status:ranges.length?'conflict':'missing',reason:ranges.length?'正文含多个举办日期，等待人工核对':'正文未提取到带明确举办语义的当届起止日期'};
+ return ranges.length===1?{status:'confirmed',...ranges[0]}:{status:ranges.length?'conflict':tentative.length?'tentative':'missing',reason:ranges.length?'正文含多个举办日期，等待人工核对':tentative.length?'举办日期标为拟定或待确认，等待正式公告':'正文未提取到带明确举办语义的当届起止日期'};
 }
 
 function candidateName(title,year){

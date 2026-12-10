@@ -29,28 +29,14 @@
     history.replaceState(null, '', url);
   }
 
-  function populateCities() {
-    const selectedCity = $('#city').value;
-    const cities = [...new Set(catalogue.events.map(event => event.city))].sort((a,b) => a.localeCompare(b, 'zh-CN'));
-    $('#city').replaceChildren(new Option('全部城市', ''), ...cities.map(city => new Option(city, city)));
-    if (cities.includes(selectedCity)) $('#city').value = selectedCity;
-  }
-
   function matches(event) {
     const start = `${year}-01-01`, end = `${year}-12-31`;
     if (event.end < start || event.start > end) return false;
     if (!$('#sessions').checked && event.parent) return false;
     if ($('#region').value && event.region !== $('#region').value) return false;
-    if ($('#city').value && event.city !== $('#city').value) return false;
     if ($('#type').value && !(event.forms||[event.type]).includes($('#type').value)) return false;
     if ($('#topic').value && !(event.topics||[]).includes($('#topic').value)) return false;
     if ($('#upcoming').checked && event.end < today) return false;
-    if ($('#month').value) {
-      const month = Number($('#month').value);
-      const monthStart = `${year}-${String(month).padStart(2,'0')}-01`;
-      const monthEnd = `${year}-${String(month).padStart(2,'0')}-${new Date(Date.UTC(year,month,0)).getUTCDate()}`;
-      if (event.end < monthStart || event.start > monthEnd) return false;
-    }
     const query = $('#search').value.trim().toLocaleLowerCase();
     return !query || [event.name,event.city,event.venue,event.organizer,event.summary,...(event.programs || [])].join(' ').toLocaleLowerCase().includes(query);
   }
@@ -202,7 +188,6 @@
     visible = catalogue.events.filter(matches).sort((a,b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name,'zh-CN'));
     $('#rows').replaceChildren(...Array.from({length:12}, (_,index) => renderMonth(index+1)));
     $('#empty').hidden = visible.length > 0;
-    $('#export').disabled = !visible.length;
     const mainCount = visible.filter(event => !event.parent).length;
     $('#count').textContent = `${year}年 · ${mainCount} 项主活动` + (visible.length-mainCount ? ` · ${visible.length-mainCount} 场同期活动` : '');
     if (!visible.some(event => event.id === selected)) selected = (visible.find(event => event.end >= today) || visible[0])?.id;
@@ -252,10 +237,9 @@
 
   $('#previous').addEventListener('click', () => { year--; render(); });
   $('#next').addEventListener('click', () => { year++; render(); });
-  $('#today').addEventListener('click', () => { year = currentYear; selected = null; $('#month').value = ''; render(true); });
-  for (const id of ['search','region','city','type','topic','month','upcoming','sessions']) $('#'+id).addEventListener('input', () => render());
+  for (const id of ['search','region','type','topic','upcoming','sessions']) $('#'+id).addEventListener('input', () => render());
   $('#clear').addEventListener('click', () => {
-    for (const id of ['search','region','city','type','topic','month']) $('#'+id).value = '';
+    for (const id of ['search','region','type','topic']) $('#'+id).value = '';
     $('#upcoming').checked = false;
     $('#sessions').checked = false;
     render();
@@ -263,24 +247,6 @@
   $('#layout').value = params.get('layout') === 'stack' ? 'stack' : 'split';
   document.body.dataset.layout = $('#layout').value;
   $('#layout').addEventListener('change', () => { document.body.dataset.layout = $('#layout').value; syncURL(); });
-  $('#export').addEventListener('click', () => exportCalendar(visible));
-  $('#refresh').addEventListener('click', async () => {
-    $('#refresh').disabled = true;
-    $('#status').textContent = '正在读取最新已发布资料…';
-    try {
-      const response = await fetch('./events-catalogue.json?refresh='+Date.now(), {cache:'no-store',signal:AbortSignal.timeout(15000)});
-      if (!response.ok) throw Error('读取失败');
-      const next = await response.json();
-      if (next.schemaVersion !== 1 || !Array.isArray(next.events)) throw Error('资料格式不正确');
-      catalogue = next;
-      populateCities();
-      render();
-      $('#status').textContent = '已读取最新已发布资料，共 '+catalogue.events.length+' 项活动及分论坛。';
-    } catch { $('#status').textContent = '最新资料暂未读取成功，请稍后重试。'; }
-    finally { $('#refresh').disabled = false; }
-  });
-  for (let month=1; month<=12; month++) $('#month').append(new Option(month+'月',month));
   for(const topic of [...new Set(catalogue.events.flatMap(event=>event.topics||[]))]) $('#topic').append(new Option(topic,topic));
-  populateCities();
   render(true);
 })();

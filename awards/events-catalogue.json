@@ -2407,6 +2407,558 @@
       "forms": [
         "展会"
       ]
+    },
+    {
+      "id": "cfc-2026",
+      "name": "CFC第十一届中国快速消费品大会暨第六届中国快速消费品经销零售大会",
+      "start": "2026-03-16",
+      "end": "2026-03-18",
+      "city": "成都",
+      "venue": "成都世纪城国际会议中心",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "新经销、创新零售社、CFC出海；安得智联联合主办（2026届）",
+      "summary": "2026同期设第二届即时零售供给高峰论坛，讨论供应链协同、商品履约和闪电仓；2027已确认大会返场，适合零售渠道及商家对接，机器人主题未确认。",
+      "topics": [
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "参会企业海鼎：2026会期和即时零售内容",
+          "url": "https://hd123.com/resource-center/news-information/haiding-dynamics/data_737.html"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://hd123.com/resource-center/news-information/haiding-dynamics/data_737.html",
+        "quote": "2026-03-16—2026-03-18"
+      },
+      "notes": [
+        "用户3月13—18日可能包含出差/布展，官方宣传会期为3月16—18日。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "cfc-2027",
+      "name": "第12届CFC中国快速消费品大会暨首届中国快消品大商大会",
+      "start": "2027-03-21",
+      "end": "2027-03-23",
+      "city": "成都",
+      "venue": "具体场馆待主办方公布",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "新经销（大会主办品牌；完整组织机构以当届公告为准）",
+      "summary": "快消品与零售渠道合作大会，官方预告设专题论坛、选品对接会及大商与新一代商品对接展。适合即时零售渠道合作；2027机器人专题与具体分论坛仍待议程公布。",
+      "topics": [
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "主办方2027大会预告（正文末尾）",
+          "url": "https://xinjingxiao.com/article/1771.html"
+        }
+      ],
+      "dateEvidence": {
+        "quote": "2027年3月21—23日，第12届CFC中国快速消费品大会暨首届中国快消品大商大会将在成都举办。",
+        "source": "https://xinjingxiao.com/article/1771.html"
+      },
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "hainan-expo-2026",
+      "name": "第六届中国国际消费品博览会",
+      "start": "2026-04-13",
+      "end": "2026-04-18",
+      "city": "海口",
+      "venue": "海南国际会展中心",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部、海南省人民政府",
+      "summary": "商务部2026总结明确有人形机器人参展企业、消费级AI及无人机厂商；这是消费品综合展，其机器人内容为消费应用与渠道场景，不是全场具身智能专业展。",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "sources": [
+        {
+          "label": "商务部：2026会期与人形机器人参展",
+          "url": "https://dzswgf.mofcom.gov.cn/news/395/2026/4/1776924647296.html"
+        },
+        {
+          "label": "机电商会直接招展：2027拟定会期、主办与智能科技赛道",
+          "url": "https://cccme.org.cn/news/details.aspx?classid=AFDFF761F34DDD0F&id=79BB4D3B40D3410D73B3FF25F2F9D863&xgid=F868932F64EB7AAF"
+        },
+        {
+          "label": "消博会官网",
+          "url": "https://www.hainanexpo.org.cn/"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://dzswgf.mofcom.gov.cn/news/395/2026/4/1776924647296.html",
+        "quote": "2026-04-13—2026-04-18"
+      },
+      "notes": [
+        "与用户记录一致。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "icif-2026",
+      "name": "第二十二届中国（深圳）国际文化产业博览交易会",
+      "start": "2026-05-21",
+      "end": "2026-05-25",
+      "city": "深圳",
+      "venue": "深圳国际会展中心（宝安）",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中央宣传部、文化和旅游部、广电总局联合主办；深圳市政府承办（2026届）",
+      "summary": "2026官方观展攻略明确16号馆文化科技馆展示优必选机器人，发布会也列多家机器人企业。可跟踪文化、文旅、演艺服务机器人应用。",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "sources": [
+        {
+          "label": "深圳政府：2026完整会期、文化科技馆与优必选机器人",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12796606.html"
+        },
+        {
+          "label": "文旅局：2026组织机构及机器人展品",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12777669.html"
+        },
+        {
+          "label": "文博会官网（2027具体日期未成功读取）",
+          "url": "https://www.cnicif.com/index.html"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12796606.html",
+        "quote": "2026-05-21—2026-05-25"
+      },
+      "notes": [
+        "用户日期是开幕日，正式会期5天。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "cifit-2026",
+      "name": "第二十六届中国国际投资贸易洽谈会（CIFIT）",
+      "start": "2026-09-08",
+      "end": "2026-09-11",
+      "city": "厦门",
+      "venue": "厦门国际博览中心（2026首次移至新馆）",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部主办（具体联合承办单位以当届官方介绍为准）",
+      "summary": "2026福建省商务厅说明2号馆新质生产力专区有消费与商用人形机器人、AI陪伴机器人、协作机器人、无人叉车和特种具身智能设备，支持纳入机器人融资及产业合作渠道。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "商务部：2026及历年会期信息",
+          "url": "https://www.mofcom.gov.cn/zwjg/jmxw/oz/art/2026/art_48f7c5c3fc884396b1c351b8ee5d9f3f.html"
+        },
+        {
+          "label": "福建商务厅：新馆、机器人和具身智能展区",
+          "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/zsxdc/ztxw/202609/t20260916_7214406.htm"
+        },
+        {
+          "label": "福建工信厅：消费商用机器人、工业机器人及具身方案",
+          "url": "https://gxt.fujian.gov.cn/zwgk/xw/hydt/snhydt/202609/t20260903_7208889.htm"
+        },
+        {
+          "label": "投洽会官网",
+          "url": "https://www.chinafair.org.cn/"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://www.mofcom.gov.cn/zwjg/jmxw/oz/art/2026/art_48f7c5c3fc884396b1c351b8ee5d9f3f.html",
+        "quote": "2026-09-08—2026-09-11"
+      },
+      "notes": [
+        "与用户日期一致；场馆注意是厦门国际博览中心。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "ciftis-2026",
+      "name": "2026年中国国际服务贸易交易会（CIFTIS）",
+      "start": "2026-09-09",
+      "end": "2026-09-13",
+      "city": "北京",
+      "venue": "首钢园",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部、北京市人民政府",
+      "summary": "2026政府通气会资料明确运输服务展有无人车、机器狗、具身机器人及智慧物流，另有面向购买需求的服务机器人；适合服务机器人、无人配送场景对接。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "商务部：2026会期、主办与场馆",
+          "url": "https://no.mofcom.gov.cn/sqfb/art/2026/art_4d2b5567d5684638abe046b0e0088eed.html"
+        },
+        {
+          "label": "北京科委：运输服务专题展含无人车和具身机器人",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260819_4828418.html"
+        },
+        {
+          "label": "北京政府：2027服贸会已启动首场推介",
+          "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261116_4948188.html"
+        },
+        {
+          "label": "服贸会官网",
+          "url": "https://www.ciftis.org/"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://no.mofcom.gov.cn/sqfb/art/2026/art_4d2b5567d5684638abe046b0e0088eed.html",
+        "quote": "2026-09-09—2026-09-13"
+      },
+      "notes": [
+        "与用户记录一致。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "chtf-2026",
+      "name": "第二十八届中国国际高新技术成果交易会（CHTF）",
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "city": "深圳",
+      "venue": "深圳国际会展中心（宝安）",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "深圳市人民政府主办；振威国际会展集团承办",
+      "summary": "2026官网设机器人产业链展区；深圳政府说明高新技术论坛围绕AI、具身智能、机器人开展演讲与圆桌，可纳入产业链与投资交流渠道。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "sources": [
+        {
+          "label": "高交会官网：2026参观日期与场馆",
+          "url": "https://chtf.com/canguanzhiyin/ruchangxuzhiX/"
+        },
+        {
+          "label": "深圳政府：2026完整会期和主承办",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13079207.html"
+        },
+        {
+          "label": "深圳政府：AI、具身智能与机器人论坛",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13081824.html"
+        },
+        {
+          "label": "真正官网：首页2026-12-01闭幕及2027预告标题",
+          "url": "https://www.chtf.com/"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://chtf.com/canguanzhiyin/ruchangxuzhiX/",
+        "quote": "2026-11-26—2026-11-28"
+      },
+      "notes": [
+        "与用户记录一致。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "brain-ecosystem-2026",
+      "name": "人形机器人AI软硬件生态融合工作组工作推进会暨首届具身智脑技术生态大会",
+      "start": "2026-03-27",
+      "end": "2026-03-27",
+      "city": "上海",
+      "venue": "闵行大零号湾科创大厦",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "上海人工智能研究院",
+      "summary": "具身智脑端侧计算与软硬件协同、标准共建、产业链生态合作。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "上海市政府/闵行区政府报道：日期、正式名称、地址",
+          "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
+        "quote": "2026-03-27—2026-03-27"
+      },
+      "notes": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "anhui-tech-trade-2026",
+      "name": "第四届中国（安徽）科技创新成果转化交易会",
+      "start": "2026-04-26",
+      "end": "2026-04-28",
+      "city": "合肥",
+      "venue": "合肥滨湖国际会展中心",
+      "type": "展会",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府",
+      "summary": "科技成果转化、技术供需与项目对接，覆盖具身智能、机器人及未来产业培育展区。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "sources": [
+        {
+          "label": "芜湖市科技局发布新闻发布会报道，明确日期及主办",
+          "url": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html"
+        },
+        {
+          "label": "安徽省政府新闻发布会实录",
+          "url": "https://fbh.anhuinews.com/project/202604/t20260423_9234085.html"
+        },
+        {
+          "label": "合肥师范学院科研处索引搜索缓存有2026-10-15同名转发；当前页面已更新",
+          "url": "https://kyc.hfnu.edu.cn/index.htm"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html",
+        "quote": "2026-04-26—2026-04-28"
+      },
+      "notes": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "rcep-hefei-2026",
+      "name": "RCEP成员国新质生产力合作交流对接会",
+      "start": "2026-05-27",
+      "end": "2026-05-27",
+      "city": "合肥",
+      "venue": "具体场馆待核实",
+      "type": "行业交流",
+      "forms": [
+        "行业交流"
+      ],
+      "region": "国内",
+      "organizer": "2026 RCEP地方政府暨友城合作（黄山）论坛系列活动；单场完整主办名单待核",
+      "summary": "主题科启新业、智联未来，新质生产力跨境合作、海外应用场景清单与科技成果对接；合肥单场与黄山主会场应区分。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "中央广电总台国际在线现场报道：单场日期、身份及内容",
+          "url": "https://news.cri.cn/n/20260528/1fd074a3-26bf-9c58-23fa-1a2d75973576.html"
+        },
+        {
+          "label": "商务部自由贸易区服务网：母论坛主办和四市会期",
+          "url": "https://ftafkpt.mofcom.gov.cn/article/fzdongtai/202606/58472_1.html"
+        },
+        {
+          "label": "新华社丝路预告：母论坛主承办、各地活动名称",
+          "url": "https://www.imsilkroad.com/news/p/809128.html"
+        },
+        {
+          "label": "广西大学主办活动报道：安徽外办彭传武邀请参加2027黄山论坛，无日期",
+          "url": "https://sef.gxu.edu.cn/info/10837/91718.htm"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://news.cri.cn/n/20260528/1fd074a3-26bf-9c58-23fa-1a2d75973576.html",
+        "quote": "2026-05-27—2026-05-27"
+      },
+      "notes": [
+        "合肥单场与黄山主论坛分别记录，不将母活动多城市会期套到单场。"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "wuhu-robotics-2026",
+      "name": "全省机器人和具身智能产业高质量发展推进会议",
+      "start": "2026-06-11",
+      "end": "2026-06-11",
+      "city": "芜湖",
+      "venue": "芜湖宜居国际博览中心（已确认下午组成报告会场地；全体会议场地未独立核）",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府（省政府召开的产业推进会；正式主办名单未见完整）",
+      "summary": "安徽机器人和具身智能产业政策、技术底座、产业链平台与金融赋能；",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "芜湖市投资促进中心：6月11日下午报告会属于全省会议及会场",
+          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8936397.html"
+        },
+        {
+          "label": "芜湖市政府工作进展，明确市工信局承办",
+          "url": "https://www.wuhu.gov.cn/openness/public/6596211/41311276.html"
+        },
+        {
+          "label": "安徽新华学院参会原始记录：6月11日及零次方发言",
+          "url": "https://dztx.axhu.edu.cn/contents/663/2026268083.html"
+        },
+        {
+          "label": "安徽日报原文转载：省政府召开的首场产业推进会",
+          "url": "https://ahjjw.com.cn/html/shengnei/2026/0620/543050.html"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8936397.html",
+        "quote": "2026-06-11—2026-06-11"
+      },
+      "notes": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "wmc-2026",
+      "name": "2026世界制造业大会",
+      "start": "2026-09-20",
+      "end": "2026-09-23",
+      "city": "合肥",
+      "venue": "合肥滨湖国际会展中心",
+      "type": "展会",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府、国家制造强国建设战略咨询委员会、中国中小企业协会、全球中小企业联盟",
+      "summary": "制造业综合展会与产业合作平台，含人工智能、机器人和具身智能相关展示及对接。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "sources": [
+        {
+          "label": "淮北市市场监督管理局：2026正式会期及场馆",
+          "url": "https://amr.huaibei.gov.cn/gszx/tggs/58054259.html"
+        },
+        {
+          "label": "大会官网，索引可见2026开幕及共同主办名单，正文需JavaScript",
+          "url": "https://www.wmconvention.com/"
+        },
+        {
+          "label": "宣城市工信局原始参会记录：9/20—23及机器人具身展",
+          "url": "https://gxj.xuancheng.gov.cn/Content/show/1731307.html"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://amr.huaibei.gov.cn/gszx/tggs/58054259.html",
+        "quote": "2026-09-20—2026-09-23"
+      },
+      "notes": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "superlink-beijing-2026",
+      "name": "SuperLink 2026（北京；含第二十六届中国股权投资年度大会）",
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "city": "北京",
+      "venue": "国贸大酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "清科控股、投资界",
+      "summary": "创投、AI、未来产业与创业项目对接；AI大会含机器人本体+大脑、垂类机器人、机器人项目路演，适合融资及产业合作。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "清科会议官方2026日程",
+          "url": "https://events.pedaily.cn/cvcf/1273/"
+        },
+        {
+          "label": "主办方投资界官方专题：北京国贸大酒店、日期、主办及分会",
+          "url": "https://news.pedaily.cn/zt/572479.shtml"
+        },
+        {
+          "label": "主办方展后报道",
+          "url": "https://news.pedaily.cn/202612/572796.shtml"
+        }
+      ],
+      "dateEvidence": {
+        "source": "https://events.pedaily.cn/cvcf/1273/",
+        "quote": "2026-12-02—2026-12-03"
+      },
+      "notes": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "corl-2026",
+      "name": "CoRL 2026 机器人学习会议",
+      "start": "2026-11-09",
+      "end": "2026-11-12",
+      "city": "美国·奥斯汀",
+      "venue": "JW Marriott Austin、Hilton Austin、Bass Hall",
+      "type": "学术会议",
+      "forms": [
+        "学术会议"
+      ],
+      "region": "国际",
+      "organizer": "Conference on Robot Learning（CoRL）组委会",
+      "summary": "机器人学习年度学术会议，覆盖机器人与机器学习交叉研究。11月9—11日为主会，11月12日为工作坊。",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "CoRL官方日期、分日安排与会址",
+          "url": "https://www.corl.org/"
+        }
+      ],
+      "dateEvidence": {
+        "quote": "November 9-12, 2026 | Austin, Texas, US",
+        "source": "https://www.corl.org/"
+      },
+      "checkedAt": "2026-12-10"
     }
   ],
   "watchlist": [
@@ -2707,6 +3259,428 @@
       "forms": [
         "展会"
       ]
+    },
+    {
+      "id": "hainan-expo-2027-watch",
+      "name": "2027 中国国际消费品博览会",
+      "city": "海口",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部、海南省人民政府",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。中国机电产品进出口商会直接招展通知写明拟于2027年4月13—18日。可标拟定；如果日历仅允许主办政府正式确认，则留待定并保留该线索。未找到主办政府/展会官网可读取的2027具体日期文字。",
+      "sources": [
+        {
+          "label": "主办方官网",
+          "url": "https://www.hainanexpo.org.cn/"
+        },
+        {
+          "label": "商务部：2026会期与人形机器人参展",
+          "url": "https://dzswgf.mofcom.gov.cn/news/395/2026/4/1776924647296.html"
+        },
+        {
+          "label": "机电商会直接招展：2027拟定会期、主办与智能科技赛道",
+          "url": "https://cccme.org.cn/news/details.aspx?classid=AFDFF761F34DDD0F&id=79BB4D3B40D3410D73B3FF25F2F9D863&xgid=F868932F64EB7AAF"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-13",
+        "end": "2026-04-18"
+      },
+      "tentativeDates": {
+        "start": "2027-04-13",
+        "end": "2027-04-18"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "icif-2027-watch",
+      "name": "2027 中国（深圳）国际文化产业博览交易会",
+      "city": "深圳",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中央宣传部、文化和旅游部、广电总局联合主办；深圳市政府承办（2026届）",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。深圳新闻网2026-09-24有第二十三届拟2027年5月20—24日线索，但本轮未从主办/政府网页核到该具体日期，严格主源口径先待定。",
+      "sources": [
+        {
+          "label": "主办方官网",
+          "url": "https://www.cnicif.com/index.html"
+        },
+        {
+          "label": "深圳政府：2026完整会期、文化科技馆与优必选机器人",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12796606.html"
+        },
+        {
+          "label": "文旅局：2026组织机构及机器人展品",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12777669.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-05-21",
+        "end": "2026-05-25"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "cifit-2027-watch",
+      "name": "2027 中国国际投资贸易洽谈会（CIFIT）",
+      "city": "厦门",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部主办（具体联合承办单位以当届官方介绍为准）",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。商务部2026介绍说每年9月8—11日举办，但本轮未核到2027届正式日期，不自动推算填日期。",
+      "sources": [
+        {
+          "label": "主办方官网",
+          "url": "https://www.chinafair.org.cn/"
+        },
+        {
+          "label": "商务部：2026及历年会期信息",
+          "url": "https://www.mofcom.gov.cn/zwjg/jmxw/oz/art/2026/art_48f7c5c3fc884396b1c351b8ee5d9f3f.html"
+        },
+        {
+          "label": "福建商务厅：新馆、机器人和具身智能展区",
+          "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/zsxdc/ztxw/202609/t20260916_7214406.htm"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-08",
+        "end": "2026-09-11"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "ciftis-2027-watch",
+      "name": "2027年中国国际服务贸易交易会（CIFTIS）",
+      "city": "北京",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部、北京市人民政府",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。北京政府2026-11-16已报道2027首场推介；媒体2026-12-03引述事务中心领导公布2027年9月8—12日，但本轮未核到主办/政府原文具体日期，严格主源口径暂待定。",
+      "sources": [
+        {
+          "label": "主办方官网",
+          "url": "https://www.ciftis.org/"
+        },
+        {
+          "label": "商务部：2026会期、主办与场馆",
+          "url": "https://no.mofcom.gov.cn/sqfb/art/2026/art_4d2b5567d5684638abe046b0e0088eed.html"
+        },
+        {
+          "label": "北京科委：运输服务专题展含无人车和具身机器人",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260819_4828418.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-09",
+        "end": "2026-09-13"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "chtf-2027-watch",
+      "name": "2027 中国国际高新技术成果交易会（CHTF）",
+      "city": "深圳",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "深圳市人民政府主办；振威国际会展集团承办",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。真正官网chtf.com的2026-12-01闭幕标题明确2027年鹏城再相见；未核到官方具体日期。不要采纳近似域名招展站声称的2027年11月15—17日作为正式日程。",
+      "sources": [
+        {
+          "label": "主办方官网",
+          "url": "https://www.chtf.com/"
+        },
+        {
+          "label": "高交会官网：2026参观日期与场馆",
+          "url": "https://chtf.com/canguanzhiyin/ruchangxuzhiX/"
+        },
+        {
+          "label": "深圳政府：2026完整会期和主承办",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13079207.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-26",
+        "end": "2026-11-28"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "brain-ecosystem-2027-watch",
+      "name": "2027 具身智脑技术生态大会",
+      "city": "上海",
+      "venue": "待当届公告",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "上海人工智能研究院",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "sources": [
+        {
+          "label": "上海市政府/闵行区政府报道：日期、正式名称、地址",
+          "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-03-27",
+        "end": "2026-03-27"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "anhui-tech-trade-2027-watch",
+      "name": "2027 中国（安徽）科技创新成果转化交易会",
+      "city": "合肥",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。已发现拟2027年4月26—28日的省科技厅函转载，等待主办方正式公告。",
+      "sources": [
+        {
+          "label": "芜湖市科技局发布新闻发布会报道，明确日期及主办",
+          "url": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html"
+        },
+        {
+          "label": "安徽省政府新闻发布会实录",
+          "url": "https://fbh.anhuinews.com/project/202604/t20260423_9234085.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-26",
+        "end": "2026-04-28"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "rcep-hefei-2027-watch",
+      "name": "2027 RCEP地方政府暨友城合作（黄山）论坛（跟踪合肥新质生产力对接会）",
+      "city": "安徽（单场城市待定）",
+      "venue": "待当届公告",
+      "type": "行业交流",
+      "forms": [
+        "行业交流"
+      ],
+      "region": "国内",
+      "organizer": "单场完整主办名单尚未取得；中国—东盟中心参与主办（组织方新闻转录线索）",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。母论坛存在2027举办意向，合肥单场是否继续举办仍待确认。",
+      "sources": [
+        {
+          "label": "中央广电总台国际在线现场报道：单场日期、身份及内容",
+          "url": "https://news.cri.cn/n/20260528/1fd074a3-26bf-9c58-23fa-1a2d75973576.html"
+        },
+        {
+          "label": "商务部自由贸易区服务网：母论坛主办和四市会期",
+          "url": "https://ftafkpt.mofcom.gov.cn/article/fzdongtai/202606/58472_1.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "wuhu-robotics-2027-watch",
+      "name": "2027 全省机器人和具身智能产业高质量发展推进会议",
+      "city": "芜湖",
+      "venue": "待当届公告",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府（省政府召开的产业推进会；正式主办名单未见完整）",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "sources": [
+        {
+          "label": "芜湖市投资促进中心：6月11日下午报告会属于全省会议及会场",
+          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8936397.html"
+        },
+        {
+          "label": "芜湖市政府工作进展，明确市工信局承办",
+          "url": "https://www.wuhu.gov.cn/openness/public/6596211/41311276.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-06-11",
+        "end": "2026-06-11"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "wmc-2027-watch",
+      "name": "2027世界制造业大会",
+      "city": "合肥",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府、国家制造强国建设战略咨询委员会、中国中小企业协会、全球中小企业联盟",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "sources": [
+        {
+          "label": "淮北市市场监督管理局：2026正式会期及场馆",
+          "url": "https://amr.huaibei.gov.cn/gszx/tggs/58054259.html"
+        },
+        {
+          "label": "大会官网，索引可见2026开幕及共同主办名单，正文需JavaScript",
+          "url": "https://www.wmconvention.com/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-20",
+        "end": "2026-09-23"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "superlink-beijing-2027-watch",
+      "name": "SuperLink 2027（北京投资大会，待当届公告）",
+      "city": "北京",
+      "venue": "待当届公告",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "清科控股、投资界",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "sources": [
+        {
+          "label": "清科会议官方2026日程",
+          "url": "https://events.pedaily.cn/cvcf/1273/"
+        },
+        {
+          "label": "主办方投资界官方专题：北京国贸大酒店、日期、主办及分会",
+          "url": "https://news.pedaily.cn/zt/572479.shtml"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-02",
+        "end": "2026-12-03"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "checkedAt": "2026-12-10"
     }
   ]
 }

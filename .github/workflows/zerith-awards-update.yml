@@ -55,6 +55,7 @@ jobs:
           node test-projects.mjs
           node test-project-routing.mjs
           node test-events.mjs
+          node test-events-tentative.mjs
       - name: 检查官方来源
         if: steps.configuration.outputs.project == ''
         working-directory: awards

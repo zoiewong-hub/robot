@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
-  "updatedAt": "2026-12-10T04:39:23.882Z",
+  "revision": 2,
+  "updatedAt": "2026-12-10T12:00:00+08:00",
   "lastRequestId": null,
   "years": [
     2026,
@@ -513,6 +513,102 @@
       "region": "国内",
       "enabled": true,
       "query": ""
+    },
+    {
+      "id": "participated-cfc",
+      "name": "CFC中国快速消费品大会（新经销）",
+      "url": "https://xinjingxiao.com/",
+      "query": "(CFC OR 中国快速消费品大会 OR 即时零售供给)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-hainan-expo",
+      "name": "第六届中国国际消费品博览会（跟踪2027届）",
+      "url": "https://www.hainanexpo.org.cn/",
+      "query": "(中国国际消费品博览会 OR 机器人 OR 具身智能)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-icif",
+      "name": "第二十二届中国（深圳）国际文化产业博览交易会（跟踪2027届）",
+      "url": "https://www.cnicif.com/index.html",
+      "query": "(中国（深圳）国际文化产业博览交易会 OR 机器人 OR 具身智能)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-cifit",
+      "name": "第二十六届中国国际投资贸易洽谈会（CIFIT）（跟踪2027届）",
+      "url": "https://www.chinafair.org.cn/",
+      "query": "(中国国际投资贸易洽谈会（CIFIT） OR 机器人 OR 具身智能)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-ciftis",
+      "name": "2026年中国国际服务贸易交易会（CIFTIS）（跟踪2027届）",
+      "url": "https://www.ciftis.org/",
+      "query": "(年中国国际服务贸易交易会（CIFTIS） OR 机器人 OR 具身智能)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-chtf",
+      "name": "第二十八届中国国际高新技术成果交易会（CHTF）（跟踪2027届）",
+      "url": "https://www.chtf.com/",
+      "query": "(中国国际高新技术成果交易会（CHTF） OR 机器人 OR 具身智能)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-brain-ecosystem",
+      "name": "上海市政府·具身智脑生态大会",
+      "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
+      "query": "(具身智脑 OR 人形机器人 OR 生态大会)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-anhui-tech-trade",
+      "name": "安徽科交会（科技部门公开信息）",
+      "url": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html",
+      "query": "(科交会 OR 科技创新成果转化交易会)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-rcep-hefei",
+      "name": "RCEP黄山论坛（商务部公开信息）",
+      "url": "https://ftafkpt.mofcom.gov.cn/article/fzdongtai/202606/58472_1.html",
+      "query": "(RCEP OR 黄山论坛 OR 新质生产力合作)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-wuhu-robotics",
+      "name": "芜湖市投资促进中心·机器人和具身智能产业会议",
+      "url": "https://tzcjzx.wuhu.gov.cn/",
+      "query": "(机器人 OR 具身智能 OR 产业高质量发展)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-wmc",
+      "name": "世界制造业大会",
+      "url": "https://www.wmconvention.com/",
+      "query": "(世界制造业大会 OR 机器人 OR 具身智能)",
+      "region": "国内",
+      "enabled": true
+    },
+    {
+      "id": "participated-superlink-beijing",
+      "name": "清科会议·SuperLink北京及股权投资年度大会",
+      "url": "https://events.pedaily.cn/",
+      "query": "(SuperLink OR 股权投资年度大会 OR 机器人)",
+      "region": "国内",
+      "enabled": true
     }
   ],
   "overrides": []
