@@ -76,7 +76,7 @@ jobs:
           git add awards/index.html
           git add awards/search-config.json
           git add awards/research-sources.json
-          git add awards/projects awards-founder awards-women awards-company
+          git add awards/projects awards-founder awards-women awards-company embodied-events
           if [ -f awards/research-results.json ]; then git add awards/research-results.json; fi
           if [ -f awards/keyword-results.json ]; then git add awards/keyword-results.json; fi
           if [ -f awards/calendar-state.json ]; then git add awards/calendar-state.json; fi

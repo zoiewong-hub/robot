@@ -1,3 +1,4 @@
+import {buildEvents} from './events-build.mjs';
 import fs from 'node:fs/promises';
 import {enrichIntroductions} from './award-introductions.mjs';
 import {createWomenCalendar} from './women-calendar.mjs';
@@ -29,3 +30,5 @@ if(staticState)await fs.writeFile('public/calendar-state.json',JSON.stringify(st
 await fs.writeFile('public/.nojekyll','');
 await buildProjects(staticState||{data:seed,updatedAt:new Date().toISOString()});
 console.log(JSON.stringify({records:seed.awards.length,candidates:seed.awards.filter(a=>!a.history).length,bytes:Buffer.byteLength(worker)}));
+
+await buildEvents();

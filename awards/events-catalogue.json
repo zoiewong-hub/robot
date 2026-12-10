@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "title": "具身智能展会活动日历",
+  "updatedAt": "2026-12-10",
+  "coverage": "国内具身智能、机器人相关展会、大会、论坛、开发者与行业交流活动，并收录国际重点技术会议。已核实活动持续补充，临时或未公开活动仍可能缺漏。",
+  "events": [
+    {
+      "id": "ces-2026",
+      "name": "CES 2026 消费电子展",
+      "start": "2026-01-06",
+      "end": "2026-01-09",
+      "city": "拉斯维加斯",
+      "venue": "LVCC 等展馆",
+      "type": "展会",
+      "organizer": "美国消费技术协会 CTA",
+      "summary": "机器人、智能硬件与家庭应用展示，可关注人形机器人及服务机器人参展企业。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.ces.tech/press-releases/innovators-show-up-ces-2026-opens-today"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "heis-2026",
+      "name": "人形机器人与具身智能标准化年会",
+      "start": "2026-02-28",
+      "end": "2026-02-28",
+      "city": "北京",
+      "venue": "北京经济技术开发区",
+      "type": "行业交流",
+      "organizer": "人形机器人与具身智能标准化技术委员会",
+      "summary": "发布标准体系，围绕机器人标准、应用与安全开展交流。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.cie.org.cn/list_42/15632.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "access": "面向委员、企业及相关机构的行业交流，参与范围由组织方确认。"
+    },
+    {
+      "id": "awe-2026",
+      "name": "AWE 2026 中国家电及消费电子博览会",
+      "start": "2026-03-12",
+      "end": "2026-03-15",
+      "city": "上海",
+      "venue": "上海新国际博览中心、东方枢纽展区",
+      "type": "展会",
+      "organizer": "中国家用电器协会",
+      "summary": "家庭机器人、四足机器人与具身智能终端，是服务机器人场景与品牌展示渠道。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.awe.com.cn/contents/30/19753.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "gtc-2026",
+      "name": "NVIDIA GTC 2026",
+      "start": "2026-03-16",
+      "end": "2026-03-19",
+      "city": "圣何塞",
+      "venue": "San Jose McEnery Convention Center 等",
+      "type": "开发者活动",
+      "organizer": "NVIDIA",
+      "summary": "物理 AI、机器人、仿真及训练工具链。3月15日另有会前工作坊。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.nvidia.com/gtc/conference-schedule/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "ai-show-2026",
+      "name": "北京国际人工智能应用与机器人创新博览会",
+      "start": "2026-03-18",
+      "end": "2026-03-20",
+      "city": "北京",
+      "venue": "中国国际展览中心朝阳馆",
+      "type": "展会",
+      "organizer": "北京人工智能学会等，详见官方通知",
+      "summary": "人工智能应用、机器人本体、感知与终端展示。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.bjo.gov.hk/filemanager/content/pdf/enews/154_20260306.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "ites-2026",
+      "name": "ITES 深圳国际工业制造技术及设备展",
+      "start": "2026-03-31",
+      "end": "2026-04-03",
+      "city": "深圳",
+      "venue": "深圳国际会展中心（宝安）",
+      "type": "展会",
+      "organizer": "ITES 组委会",
+      "summary": "关注机器人与自动化、运动控制、精密制造及供应链。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://global-resource.iteschina.com/web-admin/download/file/ITES2025-SHOW%20REPORT-46K-1747035186641.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "ceai-2026",
+      "name": "CEAI 中国具身智能大会",
+      "start": "2026-04-10",
+      "end": "2026-04-12",
+      "city": "合肥",
+      "venue": "合肥皇冠假日酒店",
+      "type": "学术会议",
+      "organizer": "中国人工智能学会",
+      "summary": "具身感知、操作大模型、机器人系统与产业落地。4月10日含挑战赛及闭门会议，4月11日开幕。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://ceai.caai.cn/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "programs": [
+        "具身操作大模型论坛",
+        "空间认知与具身智能论坛",
+        "具身大模型与强化学习论坛",
+        "具身操作与空间智能前沿论坛",
+        "具身交互智能论坛"
+      ],
+      "access": "按大会注册渠道报名，闭门会议按组织方邀请参加。"
+    },
+    {
+      "id": "fair-2026",
+      "name": "FAIR plus 机器人全产业链接会",
+      "start": "2026-04-22",
+      "end": "2026-04-24",
+      "city": "深圳",
+      "venue": "深圳会展中心（福田）9号馆",
+      "type": "展会",
+      "organizer": "深圳市机器人协会、德国斯图加特展览公司",
+      "summary": "供应链、机器人开发制造、产融合作及供需对接。",
+      "sources": [
+        {
+          "label": "官方展后报告",
+          "url": "https://fairplus.cn/fairplus-2026/"
+        },
+        {
+          "label": "同期论坛与对接活动",
+          "url": "https://fairplus.cn/all-events/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "programs": [
+        "FIRST 学术产业论坛",
+        "POWER 产融赋能峰会",
+        "UNITE 技术生态共建",
+        "MATCH 供需对接大会"
+      ]
+    },
+    {
+      "id": "gaie-2026",
+      "name": "GAIE 全球人工智能终端展",
+      "start": "2026-05-14",
+      "end": "2026-05-16",
+      "city": "深圳",
+      "venue": "深圳会展中心（福田）",
+      "type": "展会",
+      "organizer": "深圳市人工智能行业协会、深圳会展中心管理有限责任公司",
+      "summary": "AI 终端与实体智能，结合展览、开发者活动及供需对接。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12761252.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "icra-2026",
+      "name": "ICRA 国际机器人与自动化会议",
+      "start": "2026-06-01",
+      "end": "2026-06-05",
+      "city": "维也纳",
+      "venue": "维也纳展览会议中心",
+      "type": "学术会议",
+      "organizer": "IEEE Robotics and Automation Society",
+      "summary": "机器人学习、感知、操作、控制及自动化研究。展览与会议开放时间分别见官网。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://2026.ieee-icra.org/attend/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "automate-2026",
+      "name": "Automate 自动化与机器人展",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "city": "芝加哥",
+      "venue": "McCormick Place",
+      "type": "展会",
+      "organizer": "Association for Advancing Automation (A3)",
+      "summary": "工业机器人、机器视觉、运动控制及自动化应用。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.automateshow.com/userAssets/file/AUTO26_ComingtoAutomate_FINAL.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "ciei-2026",
+      "name": "CIEI 上海国际具身智能产业博览会",
+      "start": "2026-07-02",
+      "end": "2026-07-04",
+      "city": "上海",
+      "venue": "国家会展中心（上海）",
+      "type": "展会",
+      "organizer": "中国机电一体化技术应用协会、上海市国际展览（集团）有限公司",
+      "summary": "具身智能整机、核心部件与行业应用。保留2026届官方资料，避免官网切换新届后丢失日期。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.ciei-expo.com/uploads/20260529/4f5b0505d68347972eab24090c1d8be3.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "rss-2026",
+      "name": "RSS Robotics Science and Systems",
+      "start": "2026-07-13",
+      "end": "2026-07-17",
+      "city": "悉尼",
+      "venue": "ICC Sydney、悉尼科技大学",
+      "type": "学术会议",
+      "organizer": "RSS Foundation、University of Technology Sydney",
+      "summary": "机器人学习、操作、规划等技术交流，包含研究报告和工作坊。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://roboticsconference.org/2026/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "waic-2026",
+      "name": "WAIC 世界人工智能大会",
+      "start": "2026-07-17",
+      "end": "2026-07-20",
+      "city": "上海",
+      "venue": "世博、张江、西岸三地四馆",
+      "type": "大会论坛",
+      "organizer": "上海市人民政府及国家相关部门",
+      "summary": "人工智能大会与展览，关注具身智能、机器人及产业应用。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.shanghai.gov.cn/nw12344/20260707/deee99228f02433e9b0fb8f9447e8b34.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "programs": [
+        "论坛会议",
+        "展览展示",
+        "应用体验",
+        "创新孵化"
+      ]
+    },
+    {
+      "id": "waica-2026",
+      "name": "WAIC Academic 世界人工智能大会·学术",
+      "start": "2026-07-18",
+      "end": "2026-07-20",
+      "city": "上海",
+      "venue": "具体会场见会议官网",
+      "type": "学术会议",
+      "organizer": "WAIC Academic 组委会",
+      "summary": "人工智能前沿学术交流，与WAIC关联的独立会议日程。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://waica2026.worldaic.com.cn/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "waic-2026",
+      "access": "按学术会议单独注册，票种与WAIC观展分别核对。"
+    },
+    {
+      "id": "wrc-2026",
+      "name": "WRC 世界机器人大会",
+      "start": "2026-08-19",
+      "end": "2026-08-23",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心",
+      "type": "大会论坛",
+      "organizer": "中国电子学会、世界机器人合作组织",
+      "summary": "机器人技术论坛、整机展览及应用体验，覆盖具身智能产业链。",
+      "sources": [
+        {
+          "label": "官方大会日期与主办方",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202607/t20260708_4752981.html"
+        },
+        {
+          "label": "全部同期活动及分会场",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "iros-2026",
+      "name": "IROS 智能机器人与系统会议",
+      "start": "2026-09-27",
+      "end": "2026-10-01",
+      "city": "匹兹堡",
+      "venue": "David L. Lawrence Convention Center",
+      "type": "学术会议",
+      "organizer": "IEEE / RSJ",
+      "summary": "感知、移动操作、智能系统和机器人学习，跨9月及10月。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.ieee-ras.org/ieee-ras-events-at-iros/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "ciif-rs-2026",
+      "name": "中国工博会机器人展 RS",
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "city": "上海",
+      "venue": "国家会展中心（上海）7.1H、8.1H",
+      "type": "展会",
+      "organizer": "中国工博会组委会",
+      "summary": "机器人、工业应用及系统解决方案展示。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.ciif-expo.com/match_process?code=exhibition_introduction&exhibitUuid=fb5e89622d4241d8b2cbc1ecf956aad8&headIndex=1&leftIndex=展会介绍&pageType=exhibitPage"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "gdps-2026",
+      "name": "全球开发者先锋大会暨国际具身智能技能大赛",
+      "start": "2026-10-23",
+      "end": "2026-10-25",
+      "city": "上海",
+      "venue": "张江科学会堂",
+      "type": "开发者活动",
+      "organizer": "全球开发者先锋大会组委会",
+      "summary": "真机实景、产业场景与开发者交流。本条展示大会活动日程。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.shanghai.gov.cn/nw15343/20261028/2f9fed742f714820804b9a78685aac67.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "wic-2026",
+      "name": "世界互联网大会乌镇峰会",
+      "start": "2026-11-02",
+      "end": "2026-11-05",
+      "city": "乌镇",
+      "venue": "乌镇互联网国际会展中心",
+      "type": "大会论坛",
+      "organizer": "世界互联网大会国际组织",
+      "summary": "关注具身智能相关成果、人工智能应用与产业交流。11月2日含报到和受邀活动，3日开幕。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://cn.wicinternet.org/2026-10/13/content_39044413.htm"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "access": "按官方嘉宾、特邀观众或专业观众证件范围参加。"
+    },
+    {
+      "id": "wise-2026",
+      "name": "36氪 WISE 商业之王大会",
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "city": "北京",
+      "venue": "亦庄·通明湖会展中心",
+      "type": "大会论坛",
+      "organizer": "36氪",
+      "summary": "科技创业与商业化交流，设具身智能与文商旅分会场。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://wise.36kr.com/wise-2026-nov"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "programs": [
+        "具身智能与文商旅分会场",
+        "空间智能与机器人产业对话",
+        "企业展示及商业交流"
+      ]
+    },
+    {
+      "id": "sichuan-2026",
+      "name": "四川省具身智能与机器人学术与产业大会",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "city": "成都",
+      "venue": "成都空港国际会议中心",
+      "type": "学术会议",
+      "organizer": "四川省机器人工程学会等",
+      "summary": "12月11日探企行，12日主论坛和分会场及成果展，13日闭门研讨。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://news.uestc.edu.cn/info/1015/46211.htm"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "access": "面向高校、机器人企业、金融机构及产业平台，按官方通知联系报名。"
+    },
+    {
+      "id": "tcei-2026",
+      "name": "第二届具身智能系统及应用大会",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "city": "深圳",
+      "venue": "具体会场见大会通知",
+      "type": "大会论坛",
+      "organizer": "中国指挥与控制学会",
+      "summary": "机器人系统、具身智能应用与产业展演对接。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://tcei.c2.org.cn/conference/about"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "programs": [
+        "具身教育论坛",
+        "具身智慧医疗",
+        "无人系统与具身智能技术交流"
+      ],
+      "access": "通过大会注册渠道报名，合作支持征集另见官方通知。"
+    },
+    {
+      "id": "suzhou-2026",
+      "name": "第三届中国具身智能与人形机器人创新峰会",
+      "start": "2026-12-22",
+      "end": "2026-12-23",
+      "city": "苏州",
+      "venue": "具体会场见官方通知",
+      "type": "大会论坛",
+      "organizer": "峰会组委会，详见通知",
+      "summary": "具身大脑、运动控制、核心部件与高危及商用场景的产业交流。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.chuandong.com/exhibition/exhibition1245.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "ces-2027",
+      "name": "CES 2027 消费电子展",
+      "start": "2027-01-06",
+      "end": "2027-01-09",
+      "city": "拉斯维加斯",
+      "venue": "Las Vegas Convention Center 等",
+      "type": "展会",
+      "organizer": "美国消费技术协会 CTA",
+      "summary": "机器人、消费硬件与智慧生活场景。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.ces.tech/about-ces/about-ces/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "fair-2027",
+      "name": "FAIR plus 机器人全产业链接会",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "city": "深圳",
+      "venue": "具体展馆按当届参会指南确认",
+      "type": "展会",
+      "organizer": "深圳市机器人协会等",
+      "summary": "机器人供应链、开发制造及产学研用对接，官方已公布2027届日期。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://fairplus.cn/about-fairplus/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "ciei-2027",
+      "name": "CIEI 上海国际具身智能产业博览会",
+      "start": "2027-04-23",
+      "end": "2027-05-02",
+      "city": "上海",
+      "venue": "国家会展中心（上海）",
+      "type": "展会",
+      "organizer": "中国机电一体化技术应用协会、上海市国际展览（集团）有限公司",
+      "summary": "具身智能整机、产业链与应用展示，采用官网当前2027届日期。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.ciei-expo.com/about.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内"
+    },
+    {
+      "id": "rss-2027",
+      "name": "RSS Robotics Science and Systems",
+      "start": "2027-07-06",
+      "end": "2027-07-11",
+      "city": "雅典",
+      "venue": "具体会场见新届官网",
+      "type": "学术会议",
+      "organizer": "RSS Foundation",
+      "summary": "机器人学术交流，2026官网已公布2027雅典届日期。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://roboticsconference.org/2026/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国际"
+    },
+    {
+      "id": "wrc-session-0",
+      "name": "WRC · 产融论坛暨投创之星路演",
+      "start": "2026-08-20",
+      "end": "2026-08-20",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 南会议楼 S202",
+      "type": "行业交流",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "13:30–18:00"
+    },
+    {
+      "id": "wrc-session-1",
+      "name": "WRC · AI大模型赋能机器人与具身智能",
+      "start": "2026-08-19",
+      "end": "2026-08-19",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 南会议楼 S203 A+B",
+      "type": "大会论坛",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "13:00–18:00"
+    },
+    {
+      "id": "wrc-session-2",
+      "name": "WRC · 物理AI引领者主题活动",
+      "start": "2026-08-19",
+      "end": "2026-08-19",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 南会议楼 S201 A+B",
+      "type": "大会论坛",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "14:00–17:10"
+    },
+    {
+      "id": "wrc-session-3",
+      "name": "WRC · 具身智能场景落地专题活动",
+      "start": "2026-08-19",
+      "end": "2026-08-19",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 S202",
+      "type": "大会论坛",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "14:00–17:00"
+    },
+    {
+      "id": "wrc-session-4",
+      "name": "WRC · 具身智能大模型的进化之路",
+      "start": "2026-08-19",
+      "end": "2026-08-19",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 亦智厅",
+      "type": "大会论坛",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "14:00–17:30"
+    },
+    {
+      "id": "wrc-session-5",
+      "name": "WRC · 机器人核心零部件创新发展",
+      "start": "2026-08-21",
+      "end": "2026-08-21",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 亦汇厅1+2",
+      "type": "大会论坛",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "09:00–17:30"
+    },
+    {
+      "id": "wrc-session-6",
+      "name": "WRC · 世界模型与物理AGI",
+      "start": "2026-08-20",
+      "end": "2026-08-20",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 亦智厅",
+      "type": "大会论坛",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "09:00–12:30"
+    },
+    {
+      "id": "wrc-session-7",
+      "name": "WRC · 具身智能产业生态创新活动",
+      "start": "2026-08-20",
+      "end": "2026-08-20",
+      "city": "北京",
+      "venue": "北人亦创国际会展中心 南会议楼 S203 A+B",
+      "type": "行业交流",
+      "organizer": "WRC 同期活动组织方，详见官方日程",
+      "summary": "世界机器人大会同期活动，技术主题及参会安排详见官方活动页。",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.worldrobotconference.com/symposium/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "region": "国内",
+      "parent": "wrc-2026",
+      "time": "13:30–17:00"
+    },
+    {
+      "id": "roscon-china-2026",
+      "name": "ROSCon China 中国机器人开发者大会",
+      "start": "2026-10-16",
+      "end": "2026-10-18",
+      "city": "上海",
+      "venue": "美的全球创新园区",
+      "type": "开发者活动",
+      "organizer": "ROSCon China 组委会、ROS 社区",
+      "summary": "机器人软件、ROS 2、世界模型与开发工具链，包含技术报告、工作坊和演示。",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.roscon.cn/2026/"
+        }
+      ]
+    },
+    {
+      "id": "hangzhou-2026",
+      "name": "杭州国际人形机器人与机器人技术展览会",
+      "start": "2026-05-14",
+      "end": "2026-05-16",
+      "city": "杭州",
+      "venue": "杭州大会展中心",
+      "type": "展会",
+      "organizer": "浙江省机器人产业发展协会等",
+      "summary": "机器人本体、部件、感知及场景应用。第二届杭州人形机器人大会于5月15日同期举行。",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://wrc.cie.org.cn/profile/robot/download/2025/07/11/0711材料上传版_20250711183744A069.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cmes-tianjin-2026",
+      "name": "CMES 天津国际工业自动化及机器人展",
+      "start": "2026-09-16",
+      "end": "2026-09-19",
+      "city": "天津",
+      "venue": "国家会展中心（天津）",
+      "type": "展会",
+      "organizer": "CMES 华机展组委会",
+      "summary": "机器人、视觉检测、运动控制和仓储自动化，关注京津冀制造业应用。",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://cme021.com.cn/tjaut"
+        }
+      ]
+    },
+    {
+      "id": "hangzhou-2027",
+      "name": "杭州国际人形机器人与机器人技术展览会",
+      "start": "2027-05-27",
+      "end": "2027-05-29",
+      "city": "杭州",
+      "venue": "杭州大会展中心",
+      "type": "展会",
+      "organizer": "浙江省机器人产业发展协会、高登会展集团",
+      "summary": "人形机器人整机、关键部件与产业采购对接，第三届日期已由官网公布。",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "sources": [
+        {
+          "label": "官方公告与活动资料",
+          "url": "https://www.fairrobot.cn/"
+        }
+      ]
+    }
+  ]
+}
