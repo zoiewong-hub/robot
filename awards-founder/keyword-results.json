@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-10T07:09:16.929Z",
-  "completedAt": "2026-12-10T07:09:20.350Z",
+  "startedAt": "2026-12-10T09:09:46.449Z",
+  "completedAt": "2026-12-10T09:09:53.227Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:17.129Z",
+      "checkedAt": "2026-12-10T09:09:47.008Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:17.298Z",
+      "checkedAt": "2026-12-10T09:09:47.102Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +138,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:17.402Z",
+      "checkedAt": "2026-12-10T09:09:47.188Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +216,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:17.480Z",
+      "checkedAt": "2026-12-10T09:09:47.277Z",
       "status": "complete",
       "results": [
         {
@@ -294,7 +294,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-10T07:09:17.481Z",
+      "checkedAt": "2026-12-10T09:09:47.278Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -312,7 +312,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-10T07:09:17.481Z",
+      "checkedAt": "2026-12-10T09:09:47.278Z",
       "status": "complete",
       "results": [
         {
@@ -343,7 +343,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T07:09:18.788Z",
+      "checkedAt": "2026-12-10T09:09:49.169Z",
       "status": "complete",
       "results": [
         {

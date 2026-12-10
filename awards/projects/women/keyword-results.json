@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-10T07:09:52.141Z",
-  "completedAt": "2026-12-10T07:09:55.094Z",
+  "startedAt": "2026-12-10T09:10:27.975Z",
+  "completedAt": "2026-12-10T09:10:33.297Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:52.231Z",
+      "checkedAt": "2026-12-10T09:10:28.841Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:52.296Z",
+      "checkedAt": "2026-12-10T09:10:28.996Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "清华",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:52.370Z",
+      "checkedAt": "2026-12-10T09:10:29.108Z",
       "status": "complete",
       "results": [
         {
@@ -243,7 +243,7 @@
       "query": "投资",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T07:09:52.441Z",
+      "checkedAt": "2026-12-10T09:10:29.185Z",
       "status": "complete",
       "results": [
         {
@@ -321,7 +321,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-10T07:09:52.510Z",
+      "checkedAt": "2026-12-10T09:10:29.264Z",
       "status": "complete",
       "results": [
         {
@@ -352,15 +352,6 @@
           "verification": "检索发现"
         },
         {
-          "title": "杨紫入选亚太影响力榜单，博主质疑营销捆绑|杨紫工作室|APEA|亚太最具影响力青年女性TOP100 榜单_新浪新闻 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMeUR2XzZ0VzRMM2dRRlp0R0R1OUtwaF9uUTNaUXdFcXRlRkVUYV8yV0NuLTc4and6cTY2M0tWQjFnM0NreHpyZ3A5SG9pTWF4N0RmSUhRZUFLNzFNN2owek9QRQ?oc=5",
-          "publishedAt": "2026-11-25T06:03:00.000Z",
-          "publisherUrl": "https://www.sina.cn/",
-          "publisherName": "新浪网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "迪丽热巴入选2026亚太最具影响力青年女性TOP100和2026亚太U35行业先锋领袖 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTkwzVVB3cEhSN01qb1EyamRVQjJaWmN6VE1zQy01QjlscFF6MzIzWVh2MW9qN0prRFY0YlRZa01iSzVfTXMtQkZyMTl0dEticlhvYTFUSXJHeDVwOVlvcXFFaw?oc=5",
           "publishedAt": "2026-11-22T08:00:00.000Z",
@@ -379,7 +370,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 5
+          "count": 4
         }
       ],
       "error": null,
@@ -390,7 +381,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "women",
       "award": "sra",
-      "checkedAt": "2026-12-10T07:09:52.510Z",
+      "checkedAt": "2026-12-10T09:10:29.264Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -408,7 +399,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-10T07:09:52.510Z",
+      "checkedAt": "2026-12-10T09:10:29.264Z",
       "status": "complete",
       "results": [
         {
@@ -439,7 +430,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T07:09:53.766Z",
+      "checkedAt": "2026-12-10T09:10:31.348Z",
       "status": "complete",
       "results": [
         {
@@ -500,7 +491,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-10T07:09:54.781Z",
+      "checkedAt": "2026-12-10T09:10:32.879Z",
       "status": "complete",
       "results": [
         {

@@ -2959,19 +2959,17 @@
         "source": "https://www.corl.org/"
       },
       "checkedAt": "2026-12-10"
-    }
-  ],
-  "watchlist": [
+    },
     {
-      "id": "wrc-2027-watch",
+      "id": "wrc-2027",
       "name": "WRC 2027 世界机器人大会",
-      "start": null,
-      "end": null,
+      "start": "2027-04-18",
+      "end": "2027-04-18",
       "city": "中国·北京",
       "venue": "待公布",
       "type": "展会",
       "organizer": "中国电子学会、世界机器人合作组织等",
-      "summary": "主办方已确认2027年8月18日启幕；聚展所列完整会期为8月18—22日，闭幕日仍需官方复核。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "summary": "主办方已公布当届完整会期。民政府、中央广播电视总台、中国电子学会、世界机器人合作组织主办的2027亦庄人形机器人半程马拉松将于2027年4月18日开赛，大赛在闭幕式上正式启动全球招募。 盛会有期，创新无涯。世界机器人大会将持续深耕智能科技、共拓产业蓝海，书写机器人产",
       "region": "国内",
       "topics": [
         "具身智能",
@@ -2979,17 +2977,13 @@
       ],
       "sources": [
         {
-          "label": "官方信息",
+          "label": "官方活动原文",
           "url": "https://wrc.cie.org.cn/news/3616.html"
-        },
-        {
-          "label": "2027参考排期来源",
-          "url": "https://www.jufair.com/exhibition/world-robot-conf/"
         }
       ],
       "checkedAt": "2026-12-10",
       "dateEvidence": {
-        "quote": "2027世界机器人大会的启幕时间也在闭幕式上重磅发布，2027年8月18日",
+        "quote": "民政府、中央广播电视总台、中国电子学会、世界机器人合作组织主办的2027亦庄人形机器人半程马拉松将于2027年4月18日开赛，大赛在闭幕式上正式启动全球招募。 盛会有期，创新无涯。世界机器人大会将持续深耕智能科技、共拓产业蓝海，书写机器人产",
         "source": "https://wrc.cie.org.cn/news/3616.html"
       },
       "knownOpening": "2027-08-18",
@@ -3009,8 +3003,14 @@
         "end": "2027-08-22",
         "source": "https://www.jufair.com/exhibition/world-robot-conf/",
         "kind": "secondary"
-      }
-    },
+      },
+      "dateStatus": "confirmed",
+      "sourceKind": "official",
+      "dateNotice": "",
+      "discovered": false
+    }
+  ],
+  "watchlist": [
     {
       "id": "waic-2027-watch",
       "name": "WAIC 2027 世界人工智能大会",
@@ -3292,7 +3292,8 @@
         "start": "2027-09-22",
         "end": "2027-09-24",
         "source": "https://www.cncbl.com/exhibit/show-375.html",
-        "kind": "secondary"
+        "kind": "secondary",
+        "quote": "没有登录，请登录后查看详情 展会备注 <p>展会看点：第21届中国（深圳）国际物流与供应链博览会定于2027年9月22日至24日在深圳会展中心（福田）举办，由深圳市物流与供应链管理协会主办。</p><p>看点一：以供应链为主题，覆盖港口航运、航空货"
       }
     },
     {
@@ -3530,7 +3531,8 @@
         "start": "2027-11-15",
         "end": "2027-11-17",
         "source": "https://www.sz-gjh.com.cn/",
-        "kind": "secondary"
+        "kind": "secondary",
+        "quote": "介绍您的数字活动并增加。 更多 关于高交会 第二十九届中国国际高新技术成果交易会（简称高交会）拟定于2027年11月15—17日在深圳国际会展中心（宝安）举办，目前各项筹备工作正紧密推进。作为我国高新技术领域的重要展会，高交会自1999年经国务院批"
       }
     },
     {
@@ -3610,7 +3612,8 @@
         "start": "2027-04-26",
         "end": "2027-04-28",
         "source": "https://www.keceyun.com/policy/newsdetail/765054.html",
-        "kind": "secondary"
+        "kind": "secondary",
+        "quote": "省部级展会，已成功举办四届，有效促进了科技成果、技术需求、科技金融、科技人才等对接。第五届科交会拟于2027年4月26—28日在合肥市举办，大会期间拟举办科技成果转化系列专项对接活动，汇聚国内顶级科学家、领军企业家、知名投资人等各类创新创业主体代"
       }
     },
     {

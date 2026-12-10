@@ -1,72 +1,17 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-10T07:08:47.695Z",
-  "completedAt": "2026-12-10T07:08:56.720Z",
+  "startedAt": "2026-12-10T09:09:08.436Z",
+  "completedAt": "2026-12-10T09:09:21.326Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T07:08:48.278Z",
+      "checkedAt": "2026-12-10T09:09:08.949Z",
       "status": "complete",
-      "results": [
-        {
-          "title": "移动机器人双年度优质供商奖&行业优质服务商奖&具身智能物流创新TOP正式揭晓！ - 电子工程专辑EE Times China",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wT0hfNDlocHBsenMzZVFiWnFnYUhrVHRnQTd1QnlZS1hPVlZSQW5jNGgyUUZrOG1nVTlRR2pOVWtpdHBWemYxTkhvbGVxLUM2VVhn?oc=5",
-          "publishedAt": "2026-12-09T15:14:00.000Z",
-          "publisherUrl": "https://www.eet-china.com/",
-          "publisherName": "电子工程专辑EE Times China",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "江苏人形机器人企业拿下全球具身智能榜单第一，机器人从演示走向产线 - 新华报业网",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JRERaM3FLMlJYZGhITmtITERveHA1ZzlwcDBaVmJXdHBITmFxZEtVYi1iUWV1WGU1czltcER3SW9pRndNNVJNZG5paDN6SUVkMmMtS0hOWWJTdWY1LTFKSFZHT2RmOE5UZU1J?oc=5",
-          "publishedAt": "2026-10-13T07:00:00.000Z",
-          "publisherUrl": "https://www.xhby.net/",
-          "publisherName": "新华报业网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
-          "publishedAt": "2026-07-30T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "通用大模型要「降维打击」具身智能？首个AA-Robotics榜单来了 - 投资界",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0OXRkSXRlNG96YVJLcFpQM0M2RGJKTGZYSEJQWXo0cm9ob2ZDbTBlWi1wXzVuYjhtcVRiZ1BaMnhHQ1ljMzhramQtQ2xfcEsyWnFyQmx3?oc=5",
-          "publishedAt": "2026-10-14T07:00:00.000Z",
-          "publisherUrl": "https://news.pedaily.cn/",
-          "publisherName": "投资界",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "2026具身智能企业估值50强榜单揭晓：TOP50总估值近万亿，宇树2261亿登顶 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdRdjkyd2ZSc1RKZC13ai1SYTBDRFN2djBmc2Q3WTdQaHozaEpjMFo4em13Y0xFTGZSdUllTDRUbDB0YmdhUk0yYkplTUhaQTZsVExTaUJ5TDN3djhLVjRkaWFyV3ZWNFhpUnQzU1FvUzhrZ21Hc01lVHdJbXJ6M1JQX2E4aEZO?oc=5",
-          "publishedAt": "2026-09-01T07:00:00.000Z",
-          "publisherUrl": "https://m.sohu.com/",
-          "publisherName": "Sohu",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
-          "publishedAt": "2026-06-29T07:00:00.000Z",
-          "publisherUrl": "https://www.leiphone.com/",
-          "publisherName": "雷峰网",
-          "official": false,
-          "verification": "检索发现"
-        }
-      ],
+      "results": [],
       "providers": [
         {
           "name": "Bing RSS",
@@ -75,8 +20,8 @@
         },
         {
           "name": "Google News RSS",
-          "status": "read",
-          "count": 12
+          "status": "error",
+          "error": "RSS HTTP 429"
         }
       ],
       "error": null,
@@ -87,7 +32,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T07:08:48.668Z",
+      "checkedAt": "2026-12-10T09:09:09.354Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +83,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T07:08:49.255Z",
+      "checkedAt": "2026-12-10T09:09:09.840Z",
       "status": "complete",
       "results": [
         {
@@ -216,7 +161,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T07:08:49.752Z",
+      "checkedAt": "2026-12-10T09:09:10.267Z",
       "status": "complete",
       "results": [
         {
@@ -294,7 +239,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T07:08:50.247Z",
+      "checkedAt": "2026-12-10T09:09:10.764Z",
       "status": "complete",
       "results": [
         {
@@ -378,7 +323,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-10T07:08:50.675Z",
+      "checkedAt": "2026-12-10T09:09:11.125Z",
       "status": "complete",
       "results": [
         {
@@ -409,15 +354,6 @@
           "verification": "检索发现"
         },
         {
-          "title": "杨紫入选亚太影响力榜单，博主质疑营销捆绑|杨紫工作室|APEA|亚太最具影响力青年女性TOP100 榜单_新浪新闻 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMeUR2XzZ0VzRMM2dRRlp0R0R1OUtwaF9uUTNaUXdFcXRlRkVUYV8yV0NuLTc4and6cTY2M0tWQjFnM0NreHpyZ3A5SG9pTWF4N0RmSUhRZUFLNzFNN2owek9QRQ?oc=5",
-          "publishedAt": "2026-11-25T06:03:00.000Z",
-          "publisherUrl": "https://www.sina.cn/",
-          "publisherName": "新浪网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "迪丽热巴入选2026亚太最具影响力青年女性TOP100和2026亚太U35行业先锋领袖 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTkwzVVB3cEhSN01qb1EyamRVQjJaWmN6VE1zQy01QjlscFF6MzIzWVh2MW9qN0prRFY0YlRZa01iSzVfTXMtQkZyMTl0dEticlhvYTFUSXJHeDVwOVlvcXFFaw?oc=5",
           "publishedAt": "2026-11-22T08:00:00.000Z",
@@ -436,7 +372,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 5
+          "count": 4
         }
       ],
       "error": null,
@@ -447,7 +383,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T07:08:51.062Z",
+      "checkedAt": "2026-12-10T09:09:11.568Z",
       "status": "complete",
       "results": [
         {
@@ -486,7 +422,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T07:08:51.347Z",
+      "checkedAt": "2026-12-10T09:09:11.962Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -509,7 +445,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-10T07:08:51.347Z",
+      "checkedAt": "2026-12-10T09:09:11.963Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -527,7 +463,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-10T07:08:51.347Z",
+      "checkedAt": "2026-12-10T09:09:11.963Z",
       "status": "complete",
       "results": [
         {
@@ -558,7 +494,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T07:08:52.784Z",
+      "checkedAt": "2026-12-10T09:09:13.693Z",
       "status": "complete",
       "results": [
         {
@@ -619,7 +555,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "women",
       "award": "sra",
-      "checkedAt": "2026-12-10T07:08:53.902Z",
+      "checkedAt": "2026-12-10T09:09:16.085Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -637,7 +573,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-10T07:08:53.902Z",
+      "checkedAt": "2026-12-10T09:09:16.085Z",
       "status": "complete",
       "results": [
         {
@@ -668,7 +604,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T07:08:53.902Z",
+      "checkedAt": "2026-12-10T09:09:16.085Z",
       "status": "complete",
       "results": [
         {
@@ -729,7 +665,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-10T07:08:54.130Z",
+      "checkedAt": "2026-12-10T09:09:16.384Z",
       "status": "complete",
       "results": [
         {
@@ -760,7 +696,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T07:08:54.445Z",
+      "checkedAt": "2026-12-10T09:09:16.801Z",
       "status": "complete",
       "results": [
         {
@@ -791,7 +727,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T07:08:54.759Z",
+      "checkedAt": "2026-12-10T09:09:17.220Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -809,7 +745,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T07:08:54.759Z",
+      "checkedAt": "2026-12-10T09:09:17.220Z",
       "status": "complete",
       "results": [
         {
@@ -924,7 +860,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T07:08:54.855Z",
+      "checkedAt": "2026-12-10T09:09:19.078Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -942,7 +878,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T07:08:54.855Z",
+      "checkedAt": "2026-12-10T09:09:19.078Z",
       "status": "complete",
       "results": [
         {
@@ -967,7 +903,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T07:08:54.855Z",
+      "checkedAt": "2026-12-10T09:09:19.078Z",
       "status": "complete",
       "results": [
         {
@@ -1039,11 +975,11 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 27,
+    "matched": 31,
     "updatedDates": 0,
-    "ignored": 66,
-    "at": "2026-12-10T07:09:14.878Z",
-    "programs": 11,
+    "ignored": 65,
+    "at": "2026-12-10T09:09:43.636Z",
+    "programs": 13,
     "totalCandidates": 26
   }
 }
