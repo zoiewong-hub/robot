@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-10T09:10:33.304Z",
-  "completedAt": "2026-12-10T09:10:41.311Z",
+  "startedAt": "2026-12-10T09:30:26.363Z",
+  "completedAt": "2026-12-10T09:30:32.340Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:10:33.417Z",
+      "checkedAt": "2026-12-10T09:30:26.457Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:10:33.507Z",
+      "checkedAt": "2026-12-10T09:30:26.539Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:10:33.577Z",
+      "checkedAt": "2026-12-10T09:30:26.635Z",
       "status": "complete",
       "results": [
         {
@@ -249,7 +249,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:10:34.016Z",
+      "checkedAt": "2026-12-10T09:30:27.043Z",
       "status": "complete",
       "results": [
         {
@@ -327,7 +327,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:10:34.431Z",
+      "checkedAt": "2026-12-10T09:30:27.457Z",
       "status": "complete",
       "results": [
         {
@@ -374,15 +374,6 @@
           "publisherName": "光明网",
           "official": false,
           "verification": "检索发现"
-        },
-        {
-          "title": "第 85 届普特南数赛公布：MIT 创 5 连冠神话，5 位 00 后本科生横扫榜单 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SbUl2bkxOUEc5RzZJb0lUN1RTeFR2bU5rUVN2WTR4WFVTRXNIZHRIRnNpVndIYnI1OEtPQXA4SHRuSjRZQVRPejlaTXIxMWQ2OWJkV3pLLV9qVzFZanFaa3JEbE92RUc0WEhNTlh2d1ZkX3lHUEtCb2Vza1BlT3c?oc=5",
-          "publishedAt": "2025-03-04T08:00:00.000Z",
-          "publisherUrl": "https://finance.sina.com.cn/",
-          "publisherName": "新浪财经",
-          "official": false,
-          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -394,7 +385,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 6
+          "count": 5
         }
       ],
       "error": null,
@@ -405,7 +396,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T09:10:34.567Z",
+      "checkedAt": "2026-12-10T09:30:27.568Z",
       "status": "complete",
       "results": [
         {
@@ -444,7 +435,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T09:10:34.780Z",
+      "checkedAt": "2026-12-10T09:30:27.664Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -467,7 +458,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T09:10:34.780Z",
+      "checkedAt": "2026-12-10T09:30:27.664Z",
       "status": "complete",
       "results": [
         {
@@ -498,7 +489,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T09:10:35.616Z",
+      "checkedAt": "2026-12-10T09:30:28.471Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -516,7 +507,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T09:10:35.616Z",
+      "checkedAt": "2026-12-10T09:30:28.471Z",
       "status": "complete",
       "results": [
         {
@@ -591,7 +582,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T09:10:39.246Z",
+      "checkedAt": "2026-12-10T09:30:32.236Z",
       "status": "complete",
       "results": [
         {
@@ -706,7 +697,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T09:10:41.311Z",
+      "checkedAt": "2026-12-10T09:30:32.340Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -724,7 +715,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T09:10:41.311Z",
+      "checkedAt": "2026-12-10T09:30:32.340Z",
       "status": "complete",
       "results": [
         {
@@ -748,11 +739,11 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 31,
+    "matched": 29,
     "updatedDates": 0,
-    "ignored": 124,
-    "at": "2026-12-10T09:10:42.430Z",
-    "programs": 12,
+    "ignored": 121,
+    "at": "2026-12-10T09:30:34.086Z",
+    "programs": 11,
     "totalCandidates": 26
   }
 }
