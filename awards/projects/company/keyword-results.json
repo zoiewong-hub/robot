@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-10T03:15:14.004Z",
-  "completedAt": "2026-12-10T03:15:19.160Z",
+  "startedAt": "2026-12-10T05:07:10.855Z",
+  "completedAt": "2026-12-10T05:07:15.709Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T03:15:14.146Z",
+      "checkedAt": "2026-12-10T05:07:11.096Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T03:15:14.262Z",
+      "checkedAt": "2026-12-10T05:07:11.166Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T03:15:14.424Z",
+      "checkedAt": "2026-12-10T05:07:11.240Z",
       "status": "complete",
       "results": [
         {
@@ -249,7 +249,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T03:15:14.943Z",
+      "checkedAt": "2026-12-10T05:07:11.644Z",
       "status": "complete",
       "results": [
         {
@@ -327,7 +327,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T03:15:15.500Z",
+      "checkedAt": "2026-12-10T05:07:11.983Z",
       "status": "complete",
       "results": [
         {
@@ -354,6 +354,15 @@
           "publishedAt": "2025-12-26T08:00:00.000Z",
           "publisherUrl": "https://www.sohu.com/",
           "publisherName": "Sohu",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "00后邱月淇，全球唯一获奖者！来自上海→ - 光明网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNmVkTk5COFZqMDc5Q3NrT2htUkNockoxQ1FJUHE2dnM2YS13ZEtlZ3hwVzZuTC1BZC04N2F4OTQ5ZkJYWjhZenBBV1JkN1N5UVpxanpNZTlzRmt2SjZv?oc=5",
+          "publishedAt": "2025-06-05T07:00:00.000Z",
+          "publisherUrl": "https://m.gmw.cn/",
+          "publisherName": "光明网",
           "official": false,
           "verification": "检索发现"
         },
@@ -385,7 +394,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 5
+          "count": 6
         }
       ],
       "error": null,
@@ -396,7 +405,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T03:15:15.649Z",
+      "checkedAt": "2026-12-10T05:07:12.152Z",
       "status": "complete",
       "results": [
         {
@@ -435,7 +444,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T03:15:15.784Z",
+      "checkedAt": "2026-12-10T05:07:12.234Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -458,7 +467,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T03:15:15.784Z",
+      "checkedAt": "2026-12-10T05:07:12.234Z",
       "status": "complete",
       "results": [
         {
@@ -489,7 +498,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T03:15:16.453Z",
+      "checkedAt": "2026-12-10T05:07:12.907Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -507,7 +516,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T03:15:16.453Z",
+      "checkedAt": "2026-12-10T05:07:12.907Z",
       "status": "complete",
       "results": [
         {
@@ -582,7 +591,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T03:15:18.341Z",
+      "checkedAt": "2026-12-10T05:07:14.710Z",
       "status": "complete",
       "results": [
         {
@@ -697,7 +706,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T03:15:19.160Z",
+      "checkedAt": "2026-12-10T05:07:15.709Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -715,7 +724,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T03:15:19.160Z",
+      "checkedAt": "2026-12-10T05:07:15.709Z",
       "status": "complete",
       "results": [
         {
@@ -739,10 +748,10 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 31,
+    "matched": 30,
     "updatedDates": 0,
-    "ignored": 123,
-    "at": "2026-12-10T03:15:20.100Z",
+    "ignored": 127,
+    "at": "2026-12-10T05:07:17.831Z",
     "programs": 11,
     "totalCandidates": 26
   }
