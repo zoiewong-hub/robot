@@ -16,6 +16,8 @@ export function extractEventDates(text,year,identity=''){
   if(!start||!end||start>end||start.slice(0,4)!==String(year))return;
   const before=text.slice(Math.max(0,match.index-100),match.index);
   const after=text.slice(match.index+match[0].length,match.index+match[0].length+70);
+  const chineseNames=(identity.match(/[\u3400-\u9fff]{4,}/g)||[]).filter(name=>text.includes(name));
+  if(chineseNames.length&&!chineseNames.some(name=>(before+after).includes(name)))return;
   const englishName=identity.replace(/^20\d{2}\s*/, '').match(/^[A-Za-z][A-Za-z :&-]+/)?.[0]?.trim();
   if(englishName?.split(/\s+/).length>=2&&!normalized(before+match[0]+after).includes(normalized(englishName)))return;
   if(/(?:截止|投稿|报名|注册|发布时间|发布日期|更新时间|更新日期|published|updated|submission|registration|deadline)[^。.!?\n]{0,35}$/i.test(before))return;
@@ -84,6 +86,9 @@ export async function searchEvents(catalogue,config,{verify,fetcher=fetch,now=ne
      }
      const name=candidateName(title,year)||candidateName(source.name,year);
      const watched=output.watchlist?.find(item=>item.year===year&&(item.sources.some(s=>s.url===url)||(name&&eventSeriesKey(item.name)===eventSeriesKey(name))));
+     if(watched?.knownOpening&&dates.start===dates.end){
+      const item={title:watched.name,url,year,status:'完整会期待核实',reason:dates.start===watched.knownOpening?'仅核到官方开幕日，保留完整参考窗口':'文章包含其他单日活动，日期与已知开幕日不一致，不用于本活动'};row.results.push(item);report.review.push(item);continue;
+     }
      const provisional=dates.status==='tentative'||source.kind==='secondary';
      const existing=output.events.find(event=>event.start.startsWith(String(year))&&event.sources.some(s=>s.url===url))||output.events.find(event=>event.start.startsWith(String(year))&&name&&eventSeriesKey(event.name)===eventSeriesKey(name));
      if(provisional&&watched&&!existing){

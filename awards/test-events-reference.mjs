@@ -48,4 +48,10 @@ assert.equal(extractEventDates('Conference dates: September 23, 2027',2027).end,
 assert.equal(extractEventDates('Conference dates: March 30–April 2, 2027',2027).start,'2027-03-30');
 assert.equal(extractEventDates('报名截止：2027年9月23日',2027).status,'missing');
 assert.equal(extractEventDates('发布日期：2027年9月23日',2027).status,'missing');
+const mixed='2027世界机器人大会的启幕时间在闭幕式上发布，2027年8月18日，大会将与社会各界共同见证人机协同迈向更广阔的可能，共同探索机器人服务人类美好生活的更多答案。由北京市人民政府、中央广播电视总台、中国电子学会、世界机器人合作组织主办的2027亦庄人形机器人半程马拉松将于2027年4月18日开赛。';
+assert.notEqual(extractEventDates(mixed,2027,'WRC 2027 世界机器人大会').start,'2027-04-18');
+const opening=structuredClone(raw);opening.watchlist[0].knownOpening='2027-08-18';opening.watchlist[0].sources=[{label:'官方开幕日',url:source.url}];opening.watchlist[0].tentativeDates={start:'2027-08-18',end:'2027-08-22',kind:'secondary',source:'https://secondary.example.org/2027'};
+const partial=await searchEvents(opening,officialConfig,{verify:async({url})=>({finalUrl:url,text:'2027具身智能博览会将于2027年8月18日启幕，完整展期另行公布。',links:[]}),fetcher});
+assert.equal(applyEventPolicy(partial.catalogue,config).events[0].dateStatus,'tentative');
+assert.equal(applyEventPolicy(partial.catalogue,config).events[0].end,'2027-08-22');
 console.log('Reference projection, secondary-source labels, promotion, deduplication, date edges and settings persistence passed.');

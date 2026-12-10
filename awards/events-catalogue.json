@@ -2959,55 +2959,6 @@
         "source": "https://www.corl.org/"
       },
       "checkedAt": "2026-12-10"
-    },
-    {
-      "id": "wrc-2027",
-      "name": "WRC 2027 世界机器人大会",
-      "start": "2027-04-18",
-      "end": "2027-04-18",
-      "city": "中国·北京",
-      "venue": "待公布",
-      "type": "展会",
-      "organizer": "中国电子学会、世界机器人合作组织等",
-      "summary": "主办方已公布当届完整会期。民政府、中央广播电视总台、中国电子学会、世界机器人合作组织主办的2027亦庄人形机器人半程马拉松将于2027年4月18日开赛，大赛在闭幕式上正式启动全球招募。 盛会有期，创新无涯。世界机器人大会将持续深耕智能科技、共拓产业蓝海，书写机器人产",
-      "region": "国内",
-      "topics": [
-        "具身智能",
-        "机器人与自动化"
-      ],
-      "sources": [
-        {
-          "label": "官方活动原文",
-          "url": "https://wrc.cie.org.cn/news/3616.html"
-        }
-      ],
-      "checkedAt": "2026-12-10",
-      "dateEvidence": {
-        "quote": "民政府、中央广播电视总台、中国电子学会、世界机器人合作组织主办的2027亦庄人形机器人半程马拉松将于2027年4月18日开赛，大赛在闭幕式上正式启动全球招募。 盛会有期，创新无涯。世界机器人大会将持续深耕智能科技、共拓产业蓝海，书写机器人产",
-        "source": "https://wrc.cie.org.cn/news/3616.html"
-      },
-      "knownOpening": "2027-08-18",
-      "categories": [
-        "展会",
-        "大会论坛",
-        "行业交流"
-      ],
-      "year": 2027,
-      "forms": [
-        "展会",
-        "大会论坛",
-        "行业交流"
-      ],
-      "tentativeDates": {
-        "start": "2027-08-18",
-        "end": "2027-08-22",
-        "source": "https://www.jufair.com/exhibition/world-robot-conf/",
-        "kind": "secondary"
-      },
-      "dateStatus": "confirmed",
-      "sourceKind": "official",
-      "dateNotice": "",
-      "discovered": false
     }
   ],
   "watchlist": [
@@ -4631,6 +4582,55 @@
       "region": "国内",
       "checkedAt": "2026-12-10",
       "dateStatus": "unannounced"
+    },
+    {
+      "id": "wrc-2027-watch",
+      "name": "WRC 2027 世界机器人大会",
+      "start": null,
+      "end": null,
+      "city": "中国·北京",
+      "venue": "待公布",
+      "type": "展会",
+      "organizer": "中国电子学会、世界机器人合作组织等",
+      "summary": "主办方已确认2027年8月18日启幕；聚展所列完整会期为8月18—22日，闭幕日仍需官方复核。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "region": "国内",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://wrc.cie.org.cn/news/3616.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.jufair.com/exhibition/world-robot-conf/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2027世界机器人大会的启幕时间也在闭幕式上重磅发布，2027年8月18日",
+        "source": "https://wrc.cie.org.cn/news/3616.html"
+      },
+      "knownOpening": "2027-08-18",
+      "categories": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "year": 2027,
+      "forms": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "tentativeDates": {
+        "start": "2027-08-18",
+        "end": "2027-08-22",
+        "source": "https://www.jufair.com/exhibition/world-robot-conf/",
+        "kind": "secondary"
+      }
     }
   ]
 }
