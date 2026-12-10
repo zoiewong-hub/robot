@@ -1,6 +1,36 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
+const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const eventClasses = {'展会':'exhibition','大会论坛':'conference','学术会议':'academic','开发者活动':'developer','行业交流':'exchange'};
+
+function initialCalendar(catalogue) {
+  const today = new Date(Date.now()+8*3600000).toISOString().slice(0,10);
+  const year = Number(today.slice(0,4)), currentMonth = Number(today.slice(5,7));
+  const events = catalogue.events.filter(event => !event.parent && event.start <= year+'-12-31' && event.end >= year+'-01-01')
+    .sort((a,b) => a.start.localeCompare(b.start));
+  const selected = events.find(event => event.end >= today) || events[0];
+  const months = [];
+  for (let month=1; month<=12; month++) {
+    const days = new Date(Date.UTC(year,month,0)).getUTCDate();
+    const prefix = year+'-'+String(month).padStart(2,'0');
+    const start = prefix+'-01', end = prefix+'-'+days;
+    const segments = events.filter(event => event.start<=end && event.end>=start).map(event => ({event,
+      first:event.start<start?1:Number(event.start.slice(8)),last:event.end>end?days:Number(event.end.slice(8))
+    })).sort((a,b) => a.first-b.first || b.last-a.last);
+    const laneEnds = [], buttons = [];
+    for (const {event,first,last} of segments) {
+      let lane = laneEnds.findIndex(day => day<first);
+      if (lane===-1) lane=laneEnds.length;
+      laneEnds[lane]=last;
+      buttons.push('<a class="event-row '+eventClasses[event.type]+'" href="'+escapeHTML(event.sources[0].url)+'" target="_blank" rel="noopener noreferrer" data-event="'+escapeHTML(event.id)+'" title="'+escapeHTML(event.name+' '+event.start+' — '+event.end)+'" style="left:'+((first-1)/31*100)+'%;width:'+((last-first+1)/31*100)+'%;top:'+(6+lane*30)+'px"><span>'+escapeHTML(event.name)+'</span></a>');
+    }
+    months.push('<section class="month-row" data-month="'+month+'"'+(month===currentMonth?' data-current="true"':'')+'><span class="month-name'+(month===currentMonth?' current':'')+'">'+month+'月</span><div class="month-track" style="height:'+Math.max(40,laneEnds.length*30+12)+'px"><span class="unavailable-days" style="width:'+((31-days)/31*100)+'%"></span>'+buttons.join('')+'</div></section>');
+  }
+  const detail = selected ? '<h2>'+escapeHTML(selected.name)+'</h2><div class="detail-date">'+selected.start.replaceAll('-','.')+' — '+selected.end.replaceAll('-','.')+'</div><p class="detail-place">'+escapeHTML(selected.city+' · '+selected.venue)+'</p><a class="primary-link" href="'+escapeHTML(selected.sources[0].url)+'" target="_blank" rel="noopener noreferrer">查看官方活动资料 ↗</a><section class="detail-section"><h3>活动介绍</h3><p>'+escapeHTML(selected.summary)+'</p></section><section class="detail-section"><h3>主办与组织</h3><p>'+escapeHTML(selected.organizer)+'</p></section>' : '<p>本年尚无已收录活动。</p>';
+  return {year,rows:months.join(''),detail,count:events.length};
+}
+
 export async function buildEvents() {
   const catalogue = JSON.parse(await fs.readFile('events-catalogue.json','utf8'));
   const ids = new Set();
@@ -16,7 +46,19 @@ export async function buildEvents() {
   for (const event of catalogue.events) if (event.parent && !ids.has(event.parent)) throw Error('所属活动缺失 '+event.id);
   const out = path.join('public','events');
   await fs.mkdir(out,{recursive:true});
-  const html = (await fs.readFile('events.html','utf8')).replace('__EVENTS_CATALOGUE__',()=>JSON.stringify(catalogue).replaceAll('<','\\u003c'));
+  const initial = initialCalendar(catalogue);
+  const [template,css,script] = await Promise.all(['events.html','events.css','events.js'].map(file => fs.readFile(file,'utf8')));
+  const html = template
+    .replace('<link rel="stylesheet" href="events.css">',()=>'<style>'+css+'</style>')
+    .replace('<strong id="year"></strong>',()=>'<strong id="year">'+initial.year+'年</strong>')
+    .replace('<span id="updated"></span>',()=>'<span id="updated">资料核对 '+escapeHTML(catalogue.updatedAt)+'</span>')
+    .replace('<div id="months" class="months"></div>',()=>'<div id="months" class="months"><span class="day-label">月份</span>'+Array.from({length:31},(_,index)=>'<span>'+(index+1)+'</span>').join('')+'</div>')
+    .replace('<div id="rows"></div>',()=>'<div id="rows">'+initial.rows+'</div>')
+    .replace('<span id="count"></span>',()=>'<span id="count">'+initial.year+'年 · '+initial.count+' 项主活动</span>')
+    .replace('<aside id="detail" tabindex="-1" aria-label="活动详情"></aside>',()=>'<aside id="detail" tabindex="-1" aria-label="活动详情">'+initial.detail+'</aside>')
+    .replace('<span id="coverage"></span>',()=>'<span id="coverage">'+escapeHTML(catalogue.coverage)+'</span>')
+    .replace('__EVENTS_CATALOGUE__',()=>JSON.stringify(catalogue).replaceAll('<','\\u003c'))
+    .replace('<script src="events.js" defer></script>',()=>'<script>try {\n'+script.replace(/<\/script/gi,'<\\/script')+'\n} catch (error) { document.querySelector("#status").textContent="交互功能暂未加载成功，您可以先点击活动色条查看官方资料。请重新打开页面后再试。"; console.error(error); }<\/script>\n<noscript><p>当前浏览器未启用脚本，点击活动色条可直接查看官方资料。</p></noscript>');
   await fs.writeFile(path.join(out,'index.html'),html);
   for (const file of ['events.css','events.js','events-catalogue.json']) await fs.copyFile(file,path.join(out,file));
   return {events:catalogue.events.length,mainEvents:catalogue.events.filter(e=>!e.parent).length};

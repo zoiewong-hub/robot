@@ -7,14 +7,39 @@
   <meta property="og:title" content="具身智能展会活动日历">
   <meta property="og:description" content="查看全年具身智能与机器人展会、论坛、开发者活动的时间、地点及官方资料。">
   <title>具身智能展会活动日历</title>
-  <link rel="stylesheet" href="events.css">
+  <style>:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#19385b;background:#f4f5f8;font-size:12px;--line:#e4eaf1;--muted:#758296;--exhibition:#b6dcff;--conference:#2986e9;--academic:#193fe0;--developer:#9278d4;--exchange:#52aa9a}
+*{box-sizing:border-box}body{margin:0;padding:16px}button,input,select{font:inherit}button,select{background:white;color:#244464;border:1px solid #dce3ec;border-radius:7px;min-height:32px;padding:6px 10px}button{cursor:pointer}button:hover{background:#f1f6ff}button:disabled{cursor:wait;opacity:.6}input[type=search]{border:1px solid #dce3ec;border-radius:7px;padding:8px 12px;width:240px;max-width:100%}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #245fbd;outline-offset:2px}
+#app{max-width:2000px;height:calc(100dvh - 32px);min-height:440px;margin:auto;display:flex;flex-direction:column;background:#fff;border:1px solid #dfe4eb;border-radius:18px;overflow:hidden}header{padding:20px 22px 12px;border-bottom:1px solid var(--line)}.heading{display:flex;align-items:center;justify-content:space-between;gap:16px}h1{font-size:26px;margin:0 0 14px;letter-spacing:-.7px}#updated{color:var(--muted);white-space:nowrap}.toolbar,.filters,.year-controls,.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.toolbar{margin-bottom:12px}.year-controls strong{font-size:14px;min-width:52px;text-align:center}.layout-control{display:flex;align-items:center;gap:6px;color:var(--muted)}.filters{gap:7px}.check{display:flex;gap:4px;align-items:center;white-space:nowrap;color:#4e6178}.check input{accent-color:#2864ae}.legend{justify-content:flex-end;gap:16px;margin-top:12px;color:#40546c}.legend span{display:flex;align-items:center;gap:5px}.legend span:before{content:"";width:20px;height:7px;border-radius:5px;background:var(--bar)}.exhibition{--bar:var(--exhibition)}.conference{--bar:var(--conference)}.academic{--bar:var(--academic)}.developer{--bar:var(--developer)}.exchange{--bar:var(--exchange)}
+.workspace{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);flex:1;min-height:0}.calendar{display:flex;flex-direction:column;min-width:0;min-height:0;border-right:1px solid var(--line)}.calendar-scroll{overflow:auto;flex:1;padding:0 14px;min-height:0}
+.months{display:grid;grid-template-columns:44px repeat(31,minmax(0,1fr));position:sticky;top:0;z-index:4;background:#fff;border-bottom:1px solid #dfe5ed;min-width:760px}
+.months span{text-align:center;padding:12px 0;font-size:12px}
+.months .day-label{position:sticky;left:0;background:#fff;z-index:5;color:var(--muted)}
+.month-row{display:grid;grid-template-columns:44px minmax(0,1fr);min-width:760px;border-bottom:1px solid var(--line)}
+.month-name{position:sticky;left:0;z-index:3;display:flex;align-items:center;justify-content:center;background:#fff;font-weight:600;border-right:1px solid var(--line)}
+.month-name.current{background:#fff4cc;color:#b4553d}
+.month-row[data-current=true] .month-track{background-color:#fff7df}
+.month-track{position:relative;min-width:0;background-image:linear-gradient(to right,#e7edf4 1px,transparent 1px);background-size:calc(100% / 31) 100%}
+.unavailable-days{position:absolute;right:0;top:0;bottom:0;background:#e9edf2a8;pointer-events:none}
+.today-marker{position:absolute;top:0;bottom:0;width:calc(100% / 31);background:#ffe8a5;pointer-events:none}
+.event-row{position:absolute;height:24px;min-height:24px;border:1px solid #183a591c;border-radius:4px;padding:2px 4px;background:var(--bar);color:#fff;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left;cursor:pointer;z-index:1}
+.event-row.exhibition{color:#244d74}
+.event-row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.event-row:hover{filter:brightness(.94);background:var(--bar)}
+.event-row[aria-pressed=true]{outline:2px solid #1b4e9b;outline-offset:-1px}
+.event-row.child{border-style:dashed}
+.calendar-footer{padding:11px 16px;background:#f8f9fb;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--muted)}#empty{padding:24px 10px;color:var(--muted)}
+#detail{overflow:auto;padding:26px;scroll-behavior:smooth;outline:none}h2{font-size:23px;line-height:1.45;letter-spacing:-.3px;margin:0 0 14px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}.tag{background:#edf2f8;padding:5px 8px;border-radius:5px;color:#3f5e82}.tag.state{background:#fff3d5;color:#8a6321}.detail-date{font-size:21px;margin:16px 0 7px;font-weight:600}.detail-place{color:#60748d;line-height:1.8}.detail-section{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}h3{font-size:15px;margin:0 0 12px;color:#336a9f}p{line-height:1.9;margin:7px 0}.detail-section ul{padding-left:18px;line-height:2}a{color:#2564b5;text-decoration:none}a:hover{text-decoration:underline}.links{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.primary-link{display:inline-block;border:1px solid #b9cdf0;background:#f5f8ff;border-radius:7px;padding:9px 13px;font-size:13px;margin-top:16px}.detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.parent-button{font:inherit;min-height:25px;text-align:left}.muted{color:var(--muted)}footer{padding:8px 16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.7}footer p{margin:0}#status:empty{display:none}
+body[data-layout=stack] #app{height:auto;min-height:calc(100dvh - 32px)}body[data-layout=stack] .workspace{display:block}body[data-layout=stack] .calendar{border-right:0}body[data-layout=stack] .calendar-scroll{max-height:65vh}body[data-layout=stack] #detail{overflow:visible;border-top:1px solid var(--line)}
+@media(max-width:800px){body{padding:6px}#app{height:calc(100dvh - 12px);border-radius:12px}.workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(170px,1fr) minmax(180px,1fr)}header{padding:14px 12px 10px}h1{font-size:21px}.heading{align-items:flex-start;flex-wrap:wrap;gap:0}#updated{margin-bottom:10px}.filters input[type=search]{width:100%}.filters select{flex:1;min-width:80px}.calendar{border-right:0;border-bottom:1px solid var(--line)}.legend{justify-content:flex-start;gap:9px}#detail{padding:18px}.months span{font-size:10px}.calendar-scroll{padding:0 8px}h2{font-size:20px}footer{font-size:10px}.calendar-footer{padding:7px 12px}.months span{font-size:11px}body[data-layout=stack] .workspace{display:block}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 <main id="app">
   <header>
-    <div class="heading"><h1>具身智能展会活动日历</h1><span id="updated"></span></div>
+    <div class="heading"><h1>具身智能展会活动日历</h1><span id="updated">资料核对 2026-12-10</span></div>
     <div class="toolbar">
-      <div class="year-controls"><button id="previous" aria-label="上一年">‹</button><strong id="year"></strong><button id="next" aria-label="下一年">›</button><button id="today">本年本月</button></div>
+      <div class="year-controls"><button id="previous" aria-label="上一年">‹</button><strong id="year">2026年</strong><button id="next" aria-label="下一年">›</button><button id="today">本年本月</button></div>
       <label class="layout-control">页面风格<select id="layout"><option value="split">左右工作台</option><option value="stack">上下浏览</option></select></label>
       <button id="refresh">刷新资料</button><button id="export">导出当前结果</button>
     </div>
@@ -32,14 +57,298 @@
   </header>
   <div class="workspace">
     <section class="calendar" aria-label="全年活动举办日期">
-      <div class="calendar-scroll"><div id="months" class="months"></div><div id="rows"></div><p id="empty" hidden>当前条件下暂无已收录活动，请调整年份或筛选条件。</p></div>
-      <div class="calendar-footer"><span id="count"></span><span>浅黄色行为本月</span></div>
+      <div class="calendar-scroll"><div id="months" class="months"><span class="day-label">月份</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div><div id="rows"><section class="month-row" data-month="1"><span class="month-name">1月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:0%"></span><a class="event-row exhibition" href="https://www.ces.tech/press-releases/innovators-show-up-ces-2026-opens-today" target="_blank" rel="noopener noreferrer" data-event="ces-2026" title="CES 2026 消费电子展 2026-01-06 — 2026-01-09" style="left:16.129032258064516%;width:12.903225806451612%;top:6px"><span>CES 2026 消费电子展</span></a></div></section><section class="month-row" data-month="2"><span class="month-name">2月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:9.67741935483871%"></span><a class="event-row exchange" href="https://www.cie.org.cn/list_42/15632.html" target="_blank" rel="noopener noreferrer" data-event="heis-2026" title="人形机器人与具身智能标准化年会 2026-02-28 — 2026-02-28" style="left:87.09677419354838%;width:3.225806451612903%;top:6px"><span>人形机器人与具身智能标准化年会</span></a></div></section><section class="month-row" data-month="3"><span class="month-name">3月</span><div class="month-track" style="height:72px"><span class="unavailable-days" style="width:0%"></span><a class="event-row exhibition" href="https://www.awe.com.cn/contents/30/19753.html" target="_blank" rel="noopener noreferrer" data-event="awe-2026" title="AWE 2026 中国家电及消费电子博览会 2026-03-12 — 2026-03-15" style="left:35.483870967741936%;width:12.903225806451612%;top:6px"><span>AWE 2026 中国家电及消费电子博览会</span></a><a class="event-row developer" href="https://www.nvidia.com/gtc/conference-schedule/" target="_blank" rel="noopener noreferrer" data-event="gtc-2026" title="NVIDIA GTC 2026 2026-03-16 — 2026-03-19" style="left:48.38709677419355%;width:12.903225806451612%;top:6px"><span>NVIDIA GTC 2026</span></a><a class="event-row exhibition" href="https://www.bjo.gov.hk/filemanager/content/pdf/enews/154_20260306.pdf" target="_blank" rel="noopener noreferrer" data-event="ai-show-2026" title="北京国际人工智能应用与机器人创新博览会 2026-03-18 — 2026-03-20" style="left:54.83870967741935%;width:9.67741935483871%;top:36px"><span>北京国际人工智能应用与机器人创新博览会</span></a><a class="event-row exhibition" href="https://global-resource.iteschina.com/web-admin/download/file/ITES2025-SHOW%20REPORT-46K-1747035186641.pdf" target="_blank" rel="noopener noreferrer" data-event="ites-2026" title="ITES 深圳国际工业制造技术及设备展 2026-03-31 — 2026-04-03" style="left:96.7741935483871%;width:3.225806451612903%;top:6px"><span>ITES 深圳国际工业制造技术及设备展</span></a></div></section><section class="month-row" data-month="4"><span class="month-name">4月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:3.225806451612903%"></span><a class="event-row exhibition" href="https://global-resource.iteschina.com/web-admin/download/file/ITES2025-SHOW%20REPORT-46K-1747035186641.pdf" target="_blank" rel="noopener noreferrer" data-event="ites-2026" title="ITES 深圳国际工业制造技术及设备展 2026-03-31 — 2026-04-03" style="left:0%;width:9.67741935483871%;top:6px"><span>ITES 深圳国际工业制造技术及设备展</span></a><a class="event-row academic" href="https://ceai.caai.cn/" target="_blank" rel="noopener noreferrer" data-event="ceai-2026" title="CEAI 中国具身智能大会 2026-04-10 — 2026-04-12" style="left:29.03225806451613%;width:9.67741935483871%;top:6px"><span>CEAI 中国具身智能大会</span></a><a class="event-row exhibition" href="https://fairplus.cn/fairplus-2026/" target="_blank" rel="noopener noreferrer" data-event="fair-2026" title="FAIR plus 机器人全产业链接会 2026-04-22 — 2026-04-24" style="left:67.74193548387096%;width:9.67741935483871%;top:6px"><span>FAIR plus 机器人全产业链接会</span></a></div></section><section class="month-row" data-month="5"><span class="month-name">5月</span><div class="month-track" style="height:72px"><span class="unavailable-days" style="width:0%"></span><a class="event-row exhibition" href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12761252.html" target="_blank" rel="noopener noreferrer" data-event="gaie-2026" title="GAIE 全球人工智能终端展 2026-05-14 — 2026-05-16" style="left:41.935483870967744%;width:9.67741935483871%;top:6px"><span>GAIE 全球人工智能终端展</span></a><a class="event-row exhibition" href="https://wrc.cie.org.cn/profile/robot/download/2025/07/11/0711材料上传版_20250711183744A069.pdf" target="_blank" rel="noopener noreferrer" data-event="hangzhou-2026" title="杭州国际人形机器人与机器人技术展览会 2026-05-14 — 2026-05-16" style="left:41.935483870967744%;width:9.67741935483871%;top:36px"><span>杭州国际人形机器人与机器人技术展览会</span></a></div></section><section class="month-row" data-month="6"><span class="month-name">6月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:3.225806451612903%"></span><a class="event-row academic" href="https://2026.ieee-icra.org/attend/" target="_blank" rel="noopener noreferrer" data-event="icra-2026" title="ICRA 国际机器人与自动化会议 2026-06-01 — 2026-06-05" style="left:0%;width:16.129032258064516%;top:6px"><span>ICRA 国际机器人与自动化会议</span></a><a class="event-row exhibition" href="https://www.automateshow.com/userAssets/file/AUTO26_ComingtoAutomate_FINAL.pdf" target="_blank" rel="noopener noreferrer" data-event="automate-2026" title="Automate 自动化与机器人展 2026-06-22 — 2026-06-25" style="left:67.74193548387096%;width:12.903225806451612%;top:6px"><span>Automate 自动化与机器人展</span></a></div></section><section class="month-row" data-month="7"><span class="month-name">7月</span><div class="month-track" style="height:72px"><span class="unavailable-days" style="width:0%"></span><a class="event-row exhibition" href="https://www.ciei-expo.com/uploads/20260529/4f5b0505d68347972eab24090c1d8be3.pdf" target="_blank" rel="noopener noreferrer" data-event="ciei-2026" title="CIEI 上海国际具身智能产业博览会 2026-07-02 — 2026-07-04" style="left:3.225806451612903%;width:9.67741935483871%;top:6px"><span>CIEI 上海国际具身智能产业博览会</span></a><a class="event-row academic" href="https://roboticsconference.org/2026/" target="_blank" rel="noopener noreferrer" data-event="rss-2026" title="RSS Robotics Science and Systems 2026-07-13 — 2026-07-17" style="left:38.70967741935484%;width:16.129032258064516%;top:6px"><span>RSS Robotics Science and Systems</span></a><a class="event-row conference" href="https://www.shanghai.gov.cn/nw12344/20260707/deee99228f02433e9b0fb8f9447e8b34.html" target="_blank" rel="noopener noreferrer" data-event="waic-2026" title="WAIC 世界人工智能大会 2026-07-17 — 2026-07-20" style="left:51.61290322580645%;width:12.903225806451612%;top:36px"><span>WAIC 世界人工智能大会</span></a></div></section><section class="month-row" data-month="8"><span class="month-name">8月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:0%"></span><a class="event-row conference" href="https://www.beijing.gov.cn/ywdt/gzdt/202607/t20260708_4752981.html" target="_blank" rel="noopener noreferrer" data-event="wrc-2026" title="WRC 世界机器人大会 2026-08-19 — 2026-08-23" style="left:58.06451612903226%;width:16.129032258064516%;top:6px"><span>WRC 世界机器人大会</span></a></div></section><section class="month-row" data-month="9"><span class="month-name">9月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:3.225806451612903%"></span><a class="event-row exhibition" href="https://cme021.com.cn/tjaut" target="_blank" rel="noopener noreferrer" data-event="cmes-tianjin-2026" title="CMES 天津国际工业自动化及机器人展 2026-09-16 — 2026-09-19" style="left:48.38709677419355%;width:12.903225806451612%;top:6px"><span>CMES 天津国际工业自动化及机器人展</span></a><a class="event-row academic" href="https://www.ieee-ras.org/ieee-ras-events-at-iros/" target="_blank" rel="noopener noreferrer" data-event="iros-2026" title="IROS 智能机器人与系统会议 2026-09-27 — 2026-10-01" style="left:83.87096774193549%;width:12.903225806451612%;top:6px"><span>IROS 智能机器人与系统会议</span></a></div></section><section class="month-row" data-month="10"><span class="month-name">10月</span><div class="month-track" style="height:72px"><span class="unavailable-days" style="width:0%"></span><a class="event-row academic" href="https://www.ieee-ras.org/ieee-ras-events-at-iros/" target="_blank" rel="noopener noreferrer" data-event="iros-2026" title="IROS 智能机器人与系统会议 2026-09-27 — 2026-10-01" style="left:0%;width:3.225806451612903%;top:6px"><span>IROS 智能机器人与系统会议</span></a><a class="event-row exhibition" href="https://www.ciif-expo.com/match_process?code=exhibition_introduction&amp;exhibitUuid=fb5e89622d4241d8b2cbc1ecf956aad8&amp;headIndex=1&amp;leftIndex=展会介绍&amp;pageType=exhibitPage" target="_blank" rel="noopener noreferrer" data-event="ciif-rs-2026" title="中国工博会机器人展 RS 2026-10-12 — 2026-10-16" style="left:35.483870967741936%;width:16.129032258064516%;top:6px"><span>中国工博会机器人展 RS</span></a><a class="event-row developer" href="https://www.roscon.cn/2026/" target="_blank" rel="noopener noreferrer" data-event="roscon-china-2026" title="ROSCon China 中国机器人开发者大会 2026-10-16 — 2026-10-18" style="left:48.38709677419355%;width:9.67741935483871%;top:36px"><span>ROSCon China 中国机器人开发者大会</span></a><a class="event-row developer" href="https://www.shanghai.gov.cn/nw15343/20261028/2f9fed742f714820804b9a78685aac67.html" target="_blank" rel="noopener noreferrer" data-event="gdps-2026" title="全球开发者先锋大会暨国际具身智能技能大赛 2026-10-23 — 2026-10-25" style="left:70.96774193548387%;width:9.67741935483871%;top:6px"><span>全球开发者先锋大会暨国际具身智能技能大赛</span></a></div></section><section class="month-row" data-month="11"><span class="month-name">11月</span><div class="month-track" style="height:42px"><span class="unavailable-days" style="width:3.225806451612903%"></span><a class="event-row conference" href="https://cn.wicinternet.org/2026-10/13/content_39044413.htm" target="_blank" rel="noopener noreferrer" data-event="wic-2026" title="世界互联网大会乌镇峰会 2026-11-02 — 2026-11-05" style="left:3.225806451612903%;width:12.903225806451612%;top:6px"><span>世界互联网大会乌镇峰会</span></a><a class="event-row conference" href="https://wise.36kr.com/wise-2026-nov" target="_blank" rel="noopener noreferrer" data-event="wise-2026" title="36氪 WISE 商业之王大会 2026-11-26 — 2026-11-28" style="left:80.64516129032258%;width:9.67741935483871%;top:6px"><span>36氪 WISE 商业之王大会</span></a></div></section><section class="month-row" data-month="12" data-current="true"><span class="month-name current">12月</span><div class="month-track" style="height:72px"><span class="unavailable-days" style="width:0%"></span><a class="event-row academic" href="https://news.uestc.edu.cn/info/1015/46211.htm" target="_blank" rel="noopener noreferrer" data-event="sichuan-2026" title="四川省具身智能与机器人学术与产业大会 2026-12-11 — 2026-12-13" style="left:32.25806451612903%;width:9.67741935483871%;top:6px"><span>四川省具身智能与机器人学术与产业大会</span></a><a class="event-row conference" href="https://tcei.c2.org.cn/conference/about" target="_blank" rel="noopener noreferrer" data-event="tcei-2026" title="第二届具身智能系统及应用大会 2026-12-12 — 2026-12-13" style="left:35.483870967741936%;width:6.451612903225806%;top:36px"><span>第二届具身智能系统及应用大会</span></a><a class="event-row conference" href="https://www.chuandong.com/exhibition/exhibition1245.html" target="_blank" rel="noopener noreferrer" data-event="suzhou-2026" title="第三届中国具身智能与人形机器人创新峰会 2026-12-22 — 2026-12-23" style="left:67.74193548387096%;width:6.451612903225806%;top:6px"><span>第三届中国具身智能与人形机器人创新峰会</span></a></div></section></div><p id="empty" hidden>当前条件下暂无已收录活动，请调整年份或筛选条件。</p></div>
+      <div class="calendar-footer"><span id="count">2026年 · 26 项主活动</span><span>浅黄色行为本月</span></div>
     </section>
-    <aside id="detail" tabindex="-1" aria-label="活动详情"></aside>
+    <aside id="detail" tabindex="-1" aria-label="活动详情"><h2>四川省具身智能与机器人学术与产业大会</h2><div class="detail-date">2026.12.11 — 2026.12.13</div><p class="detail-place">成都 · 成都空港国际会议中心</p><a class="primary-link" href="https://news.uestc.edu.cn/info/1015/46211.htm" target="_blank" rel="noopener noreferrer">查看官方活动资料 ↗</a><section class="detail-section"><h3>活动介绍</h3><p>12月11日探企行，12日主论坛和分会场及成果展，13日闭门研讨。</p></section><section class="detail-section"><h3>主办与组织</h3><p>四川省机器人工程学会等</p></section></aside>
   </div>
-  <footer><span id="coverage"></span><p id="status" role="status" aria-live="polite"></p></footer>
+  <footer><span id="coverage">国内具身智能、机器人相关展会、大会、论坛、开发者与行业交流活动，并收录国际重点技术会议。已核实活动持续补充，临时或未公开活动仍可能缺漏。</span><p id="status" role="status" aria-live="polite"></p></footer>
 </main>
 <script type="application/json" id="catalogue">{"schemaVersion":1,"title":"具身智能展会活动日历","updatedAt":"2026-12-10","coverage":"国内具身智能、机器人相关展会、大会、论坛、开发者与行业交流活动，并收录国际重点技术会议。已核实活动持续补充，临时或未公开活动仍可能缺漏。","events":[{"id":"ces-2026","name":"CES 2026 消费电子展","start":"2026-01-06","end":"2026-01-09","city":"拉斯维加斯","venue":"LVCC 等展馆","type":"展会","organizer":"美国消费技术协会 CTA","summary":"机器人、智能硬件与家庭应用展示，可关注人形机器人及服务机器人参展企业。","sources":[{"label":"官方公告与活动资料","url":"https://www.ces.tech/press-releases/innovators-show-up-ces-2026-opens-today"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"heis-2026","name":"人形机器人与具身智能标准化年会","start":"2026-02-28","end":"2026-02-28","city":"北京","venue":"北京经济技术开发区","type":"行业交流","organizer":"人形机器人与具身智能标准化技术委员会","summary":"发布标准体系，围绕机器人标准、应用与安全开展交流。","sources":[{"label":"官方公告与活动资料","url":"https://www.cie.org.cn/list_42/15632.html"}],"checkedAt":"2026-12-10","region":"国内","access":"面向委员、企业及相关机构的行业交流，参与范围由组织方确认。"},{"id":"awe-2026","name":"AWE 2026 中国家电及消费电子博览会","start":"2026-03-12","end":"2026-03-15","city":"上海","venue":"上海新国际博览中心、东方枢纽展区","type":"展会","organizer":"中国家用电器协会","summary":"家庭机器人、四足机器人与具身智能终端，是服务机器人场景与品牌展示渠道。","sources":[{"label":"官方公告与活动资料","url":"https://www.awe.com.cn/contents/30/19753.html"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"gtc-2026","name":"NVIDIA GTC 2026","start":"2026-03-16","end":"2026-03-19","city":"圣何塞","venue":"San Jose McEnery Convention Center 等","type":"开发者活动","organizer":"NVIDIA","summary":"物理 AI、机器人、仿真及训练工具链。3月15日另有会前工作坊。","sources":[{"label":"官方公告与活动资料","url":"https://www.nvidia.com/gtc/conference-schedule/"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"ai-show-2026","name":"北京国际人工智能应用与机器人创新博览会","start":"2026-03-18","end":"2026-03-20","city":"北京","venue":"中国国际展览中心朝阳馆","type":"展会","organizer":"北京人工智能学会等，详见官方通知","summary":"人工智能应用、机器人本体、感知与终端展示。","sources":[{"label":"官方公告与活动资料","url":"https://www.bjo.gov.hk/filemanager/content/pdf/enews/154_20260306.pdf"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"ites-2026","name":"ITES 深圳国际工业制造技术及设备展","start":"2026-03-31","end":"2026-04-03","city":"深圳","venue":"深圳国际会展中心（宝安）","type":"展会","organizer":"ITES 组委会","summary":"关注机器人与自动化、运动控制、精密制造及供应链。","sources":[{"label":"官方公告与活动资料","url":"https://global-resource.iteschina.com/web-admin/download/file/ITES2025-SHOW%20REPORT-46K-1747035186641.pdf"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"ceai-2026","name":"CEAI 中国具身智能大会","start":"2026-04-10","end":"2026-04-12","city":"合肥","venue":"合肥皇冠假日酒店","type":"学术会议","organizer":"中国人工智能学会","summary":"具身感知、操作大模型、机器人系统与产业落地。4月10日含挑战赛及闭门会议，4月11日开幕。","sources":[{"label":"官方公告与活动资料","url":"https://ceai.caai.cn/"}],"checkedAt":"2026-12-10","region":"国内","programs":["具身操作大模型论坛","空间认知与具身智能论坛","具身大模型与强化学习论坛","具身操作与空间智能前沿论坛","具身交互智能论坛"],"access":"按大会注册渠道报名，闭门会议按组织方邀请参加。"},{"id":"fair-2026","name":"FAIR plus 机器人全产业链接会","start":"2026-04-22","end":"2026-04-24","city":"深圳","venue":"深圳会展中心（福田）9号馆","type":"展会","organizer":"深圳市机器人协会、德国斯图加特展览公司","summary":"供应链、机器人开发制造、产融合作及供需对接。","sources":[{"label":"官方展后报告","url":"https://fairplus.cn/fairplus-2026/"},{"label":"同期论坛与对接活动","url":"https://fairplus.cn/all-events/"}],"checkedAt":"2026-12-10","region":"国内","programs":["FIRST 学术产业论坛","POWER 产融赋能峰会","UNITE 技术生态共建","MATCH 供需对接大会"]},{"id":"gaie-2026","name":"GAIE 全球人工智能终端展","start":"2026-05-14","end":"2026-05-16","city":"深圳","venue":"深圳会展中心（福田）","type":"展会","organizer":"深圳市人工智能行业协会、深圳会展中心管理有限责任公司","summary":"AI 终端与实体智能，结合展览、开发者活动及供需对接。","sources":[{"label":"官方公告与活动资料","url":"https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12761252.html"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"icra-2026","name":"ICRA 国际机器人与自动化会议","start":"2026-06-01","end":"2026-06-05","city":"维也纳","venue":"维也纳展览会议中心","type":"学术会议","organizer":"IEEE Robotics and Automation Society","summary":"机器人学习、感知、操作、控制及自动化研究。展览与会议开放时间分别见官网。","sources":[{"label":"官方公告与活动资料","url":"https://2026.ieee-icra.org/attend/"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"automate-2026","name":"Automate 自动化与机器人展","start":"2026-06-22","end":"2026-06-25","city":"芝加哥","venue":"McCormick Place","type":"展会","organizer":"Association for Advancing Automation (A3)","summary":"工业机器人、机器视觉、运动控制及自动化应用。","sources":[{"label":"官方公告与活动资料","url":"https://www.automateshow.com/userAssets/file/AUTO26_ComingtoAutomate_FINAL.pdf"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"ciei-2026","name":"CIEI 上海国际具身智能产业博览会","start":"2026-07-02","end":"2026-07-04","city":"上海","venue":"国家会展中心（上海）","type":"展会","organizer":"中国机电一体化技术应用协会、上海市国际展览（集团）有限公司","summary":"具身智能整机、核心部件与行业应用。保留2026届官方资料，避免官网切换新届后丢失日期。","sources":[{"label":"官方公告与活动资料","url":"https://www.ciei-expo.com/uploads/20260529/4f5b0505d68347972eab24090c1d8be3.pdf"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"rss-2026","name":"RSS Robotics Science and Systems","start":"2026-07-13","end":"2026-07-17","city":"悉尼","venue":"ICC Sydney、悉尼科技大学","type":"学术会议","organizer":"RSS Foundation、University of Technology Sydney","summary":"机器人学习、操作、规划等技术交流，包含研究报告和工作坊。","sources":[{"label":"官方公告与活动资料","url":"https://roboticsconference.org/2026/"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"waic-2026","name":"WAIC 世界人工智能大会","start":"2026-07-17","end":"2026-07-20","city":"上海","venue":"世博、张江、西岸三地四馆","type":"大会论坛","organizer":"上海市人民政府及国家相关部门","summary":"人工智能大会与展览，关注具身智能、机器人及产业应用。","sources":[{"label":"官方公告与活动资料","url":"https://www.shanghai.gov.cn/nw12344/20260707/deee99228f02433e9b0fb8f9447e8b34.html"}],"checkedAt":"2026-12-10","region":"国内","programs":["论坛会议","展览展示","应用体验","创新孵化"]},{"id":"waica-2026","name":"WAIC Academic 世界人工智能大会·学术","start":"2026-07-18","end":"2026-07-20","city":"上海","venue":"具体会场见会议官网","type":"学术会议","organizer":"WAIC Academic 组委会","summary":"人工智能前沿学术交流，与WAIC关联的独立会议日程。","sources":[{"label":"官方公告与活动资料","url":"https://waica2026.worldaic.com.cn/"}],"checkedAt":"2026-12-10","region":"国内","parent":"waic-2026","access":"按学术会议单独注册，票种与WAIC观展分别核对。"},{"id":"wrc-2026","name":"WRC 世界机器人大会","start":"2026-08-19","end":"2026-08-23","city":"北京","venue":"北人亦创国际会展中心","type":"大会论坛","organizer":"中国电子学会、世界机器人合作组织","summary":"机器人技术论坛、整机展览及应用体验，覆盖具身智能产业链。","sources":[{"label":"官方大会日期与主办方","url":"https://www.beijing.gov.cn/ywdt/gzdt/202607/t20260708_4752981.html"},{"label":"全部同期活动及分会场","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"iros-2026","name":"IROS 智能机器人与系统会议","start":"2026-09-27","end":"2026-10-01","city":"匹兹堡","venue":"David L. Lawrence Convention Center","type":"学术会议","organizer":"IEEE / RSJ","summary":"感知、移动操作、智能系统和机器人学习，跨9月及10月。","sources":[{"label":"官方公告与活动资料","url":"https://www.ieee-ras.org/ieee-ras-events-at-iros/"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"ciif-rs-2026","name":"中国工博会机器人展 RS","start":"2026-10-12","end":"2026-10-16","city":"上海","venue":"国家会展中心（上海）7.1H、8.1H","type":"展会","organizer":"中国工博会组委会","summary":"机器人、工业应用及系统解决方案展示。","sources":[{"label":"官方公告与活动资料","url":"https://www.ciif-expo.com/match_process?code=exhibition_introduction&exhibitUuid=fb5e89622d4241d8b2cbc1ecf956aad8&headIndex=1&leftIndex=展会介绍&pageType=exhibitPage"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"gdps-2026","name":"全球开发者先锋大会暨国际具身智能技能大赛","start":"2026-10-23","end":"2026-10-25","city":"上海","venue":"张江科学会堂","type":"开发者活动","organizer":"全球开发者先锋大会组委会","summary":"真机实景、产业场景与开发者交流。本条展示大会活动日程。","sources":[{"label":"官方公告与活动资料","url":"https://www.shanghai.gov.cn/nw15343/20261028/2f9fed742f714820804b9a78685aac67.html"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"wic-2026","name":"世界互联网大会乌镇峰会","start":"2026-11-02","end":"2026-11-05","city":"乌镇","venue":"乌镇互联网国际会展中心","type":"大会论坛","organizer":"世界互联网大会国际组织","summary":"关注具身智能相关成果、人工智能应用与产业交流。11月2日含报到和受邀活动，3日开幕。","sources":[{"label":"官方公告与活动资料","url":"https://cn.wicinternet.org/2026-10/13/content_39044413.htm"}],"checkedAt":"2026-12-10","region":"国内","access":"按官方嘉宾、特邀观众或专业观众证件范围参加。"},{"id":"wise-2026","name":"36氪 WISE 商业之王大会","start":"2026-11-26","end":"2026-11-28","city":"北京","venue":"亦庄·通明湖会展中心","type":"大会论坛","organizer":"36氪","summary":"科技创业与商业化交流，设具身智能与文商旅分会场。","sources":[{"label":"官方公告与活动资料","url":"https://wise.36kr.com/wise-2026-nov"}],"checkedAt":"2026-12-10","region":"国内","programs":["具身智能与文商旅分会场","空间智能与机器人产业对话","企业展示及商业交流"]},{"id":"sichuan-2026","name":"四川省具身智能与机器人学术与产业大会","start":"2026-12-11","end":"2026-12-13","city":"成都","venue":"成都空港国际会议中心","type":"学术会议","organizer":"四川省机器人工程学会等","summary":"12月11日探企行，12日主论坛和分会场及成果展，13日闭门研讨。","sources":[{"label":"官方公告与活动资料","url":"https://news.uestc.edu.cn/info/1015/46211.htm"}],"checkedAt":"2026-12-10","region":"国内","access":"面向高校、机器人企业、金融机构及产业平台，按官方通知联系报名。"},{"id":"tcei-2026","name":"第二届具身智能系统及应用大会","start":"2026-12-12","end":"2026-12-13","city":"深圳","venue":"具体会场见大会通知","type":"大会论坛","organizer":"中国指挥与控制学会","summary":"机器人系统、具身智能应用与产业展演对接。","sources":[{"label":"官方公告与活动资料","url":"https://tcei.c2.org.cn/conference/about"}],"checkedAt":"2026-12-10","region":"国内","programs":["具身教育论坛","具身智慧医疗","无人系统与具身智能技术交流"],"access":"通过大会注册渠道报名，合作支持征集另见官方通知。"},{"id":"suzhou-2026","name":"第三届中国具身智能与人形机器人创新峰会","start":"2026-12-22","end":"2026-12-23","city":"苏州","venue":"具体会场见官方通知","type":"大会论坛","organizer":"峰会组委会，详见通知","summary":"具身大脑、运动控制、核心部件与高危及商用场景的产业交流。","sources":[{"label":"官方公告与活动资料","url":"https://www.chuandong.com/exhibition/exhibition1245.html"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"ces-2027","name":"CES 2027 消费电子展","start":"2027-01-06","end":"2027-01-09","city":"拉斯维加斯","venue":"Las Vegas Convention Center 等","type":"展会","organizer":"美国消费技术协会 CTA","summary":"机器人、消费硬件与智慧生活场景。","sources":[{"label":"官方公告与活动资料","url":"https://www.ces.tech/about-ces/about-ces/"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"fair-2027","name":"FAIR plus 机器人全产业链接会","start":"2027-04-21","end":"2027-04-23","city":"深圳","venue":"具体展馆按当届参会指南确认","type":"展会","organizer":"深圳市机器人协会等","summary":"机器人供应链、开发制造及产学研用对接，官方已公布2027届日期。","sources":[{"label":"官方公告与活动资料","url":"https://fairplus.cn/about-fairplus/"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"ciei-2027","name":"CIEI 上海国际具身智能产业博览会","start":"2027-04-23","end":"2027-05-02","city":"上海","venue":"国家会展中心（上海）","type":"展会","organizer":"中国机电一体化技术应用协会、上海市国际展览（集团）有限公司","summary":"具身智能整机、产业链与应用展示，采用官网当前2027届日期。","sources":[{"label":"官方公告与活动资料","url":"https://www.ciei-expo.com/about.html"}],"checkedAt":"2026-12-10","region":"国内"},{"id":"rss-2027","name":"RSS Robotics Science and Systems","start":"2027-07-06","end":"2027-07-11","city":"雅典","venue":"具体会场见新届官网","type":"学术会议","organizer":"RSS Foundation","summary":"机器人学术交流，2026官网已公布2027雅典届日期。","sources":[{"label":"官方公告与活动资料","url":"https://roboticsconference.org/2026/"}],"checkedAt":"2026-12-10","region":"国际"},{"id":"wrc-session-0","name":"WRC · 产融论坛暨投创之星路演","start":"2026-08-20","end":"2026-08-20","city":"北京","venue":"北人亦创国际会展中心 南会议楼 S202","type":"行业交流","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"13:30–18:00"},{"id":"wrc-session-1","name":"WRC · AI大模型赋能机器人与具身智能","start":"2026-08-19","end":"2026-08-19","city":"北京","venue":"北人亦创国际会展中心 南会议楼 S203 A+B","type":"大会论坛","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"13:00–18:00"},{"id":"wrc-session-2","name":"WRC · 物理AI引领者主题活动","start":"2026-08-19","end":"2026-08-19","city":"北京","venue":"北人亦创国际会展中心 南会议楼 S201 A+B","type":"大会论坛","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"14:00–17:10"},{"id":"wrc-session-3","name":"WRC · 具身智能场景落地专题活动","start":"2026-08-19","end":"2026-08-19","city":"北京","venue":"北人亦创国际会展中心 S202","type":"大会论坛","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"14:00–17:00"},{"id":"wrc-session-4","name":"WRC · 具身智能大模型的进化之路","start":"2026-08-19","end":"2026-08-19","city":"北京","venue":"北人亦创国际会展中心 亦智厅","type":"大会论坛","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"14:00–17:30"},{"id":"wrc-session-5","name":"WRC · 机器人核心零部件创新发展","start":"2026-08-21","end":"2026-08-21","city":"北京","venue":"北人亦创国际会展中心 亦汇厅1+2","type":"大会论坛","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"09:00–17:30"},{"id":"wrc-session-6","name":"WRC · 世界模型与物理AGI","start":"2026-08-20","end":"2026-08-20","city":"北京","venue":"北人亦创国际会展中心 亦智厅","type":"大会论坛","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"09:00–12:30"},{"id":"wrc-session-7","name":"WRC · 具身智能产业生态创新活动","start":"2026-08-20","end":"2026-08-20","city":"北京","venue":"北人亦创国际会展中心 南会议楼 S203 A+B","type":"行业交流","organizer":"WRC 同期活动组织方，详见官方日程","summary":"世界机器人大会同期活动，技术主题及参会安排详见官方活动页。","sources":[{"label":"官方公告与活动资料","url":"https://www.worldrobotconference.com/symposium/"}],"checkedAt":"2026-12-10","region":"国内","parent":"wrc-2026","time":"13:30–17:00"},{"id":"roscon-china-2026","name":"ROSCon China 中国机器人开发者大会","start":"2026-10-16","end":"2026-10-18","city":"上海","venue":"美的全球创新园区","type":"开发者活动","organizer":"ROSCon China 组委会、ROS 社区","summary":"机器人软件、ROS 2、世界模型与开发工具链，包含技术报告、工作坊和演示。","region":"国内","checkedAt":"2026-12-10","sources":[{"label":"官方公告与活动资料","url":"https://www.roscon.cn/2026/"}]},{"id":"hangzhou-2026","name":"杭州国际人形机器人与机器人技术展览会","start":"2026-05-14","end":"2026-05-16","city":"杭州","venue":"杭州大会展中心","type":"展会","organizer":"浙江省机器人产业发展协会等","summary":"机器人本体、部件、感知及场景应用。第二届杭州人形机器人大会于5月15日同期举行。","region":"国内","checkedAt":"2026-12-10","sources":[{"label":"官方公告与活动资料","url":"https://wrc.cie.org.cn/profile/robot/download/2025/07/11/0711材料上传版_20250711183744A069.pdf"}]},{"id":"cmes-tianjin-2026","name":"CMES 天津国际工业自动化及机器人展","start":"2026-09-16","end":"2026-09-19","city":"天津","venue":"国家会展中心（天津）","type":"展会","organizer":"CMES 华机展组委会","summary":"机器人、视觉检测、运动控制和仓储自动化，关注京津冀制造业应用。","region":"国内","checkedAt":"2026-12-10","sources":[{"label":"官方公告与活动资料","url":"https://cme021.com.cn/tjaut"}]},{"id":"hangzhou-2027","name":"杭州国际人形机器人与机器人技术展览会","start":"2027-05-27","end":"2027-05-29","city":"杭州","venue":"杭州大会展中心","type":"展会","organizer":"浙江省机器人产业发展协会、高登会展集团","summary":"人形机器人整机、关键部件与产业采购对接，第三届日期已由官网公布。","region":"国内","checkedAt":"2026-12-10","sources":[{"label":"官方公告与活动资料","url":"https://www.fairrobot.cn/"}]}]}</script>
-<script src="events.js" defer></script>
+<script>try {
+(() => {
+  'use strict';
+  const $ = selector => document.querySelector(selector);
+  let catalogue = JSON.parse($('#catalogue').textContent);
+  const today = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+  const currentYear = Number(today.slice(0, 4));
+  const currentMonth = Number(today.slice(5, 7));
+  const params = new URLSearchParams(location.search);
+  const requestedYear = Number(params.get('year'));
+  let year = requestedYear >= 2020 && requestedYear <= 2100 ? requestedYear : currentYear;
+  let selected = params.get('event');
+  let visible = [];
+  const classes = {'展会':'exhibition','大会论坛':'conference','学术会议':'academic','开发者活动':'developer','行业交流':'exchange'};
+  const make = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  const dateLabel = event => event.start === event.end ? event.start.replaceAll('-', '.') : event.start.replaceAll('-', '.') + ' — ' + event.end.replaceAll('-', '.');
+  const eventState = event => event.end < today ? '已结束' : event.start > today ? '即将举行' : '进行中';
+
+  function syncURL() {
+    const url = new URL(location.href);
+    url.searchParams.set('year', year);
+    if (selected) url.searchParams.set('event', selected);
+    else url.searchParams.delete('event');
+    url.searchParams.set('layout', $('#layout').value);
+    history.replaceState(null, '', url);
+  }
+
+  function populateCities() {
+    const selectedCity = $('#city').value;
+    const cities = [...new Set(catalogue.events.map(event => event.city))].sort((a,b) => a.localeCompare(b, 'zh-CN'));
+    $('#city').replaceChildren(new Option('全部城市', ''), ...cities.map(city => new Option(city, city)));
+    if (cities.includes(selectedCity)) $('#city').value = selectedCity;
+  }
+
+  function matches(event) {
+    const start = `${year}-01-01`, end = `${year}-12-31`;
+    if (event.end < start || event.start > end) return false;
+    if (!$('#sessions').checked && event.parent) return false;
+    if ($('#region').value && event.region !== $('#region').value) return false;
+    if ($('#city').value && event.city !== $('#city').value) return false;
+    if ($('#type').value && event.type !== $('#type').value) return false;
+    if ($('#upcoming').checked && event.end < today) return false;
+    if ($('#month').value) {
+      const month = Number($('#month').value);
+      const monthStart = `${year}-${String(month).padStart(2,'0')}-01`;
+      const monthEnd = `${year}-${String(month).padStart(2,'0')}-${new Date(Date.UTC(year,month,0)).getUTCDate()}`;
+      if (event.end < monthStart || event.start > monthEnd) return false;
+    }
+    const query = $('#search').value.trim().toLocaleLowerCase();
+    return !query || [event.name,event.city,event.venue,event.organizer,event.summary,...(event.programs || [])].join(' ').toLocaleLowerCase().includes(query);
+  }
+
+  function renderMonth(month) {
+    const days = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    const prefix = year + '-' + String(month).padStart(2, '0');
+    const start = prefix + '-01', end = prefix + '-' + days;
+    const segments = visible.filter(event => event.start <= end && event.end >= start)
+      .map(event => ({
+        event,
+        first: event.start < start ? 1 : Number(event.start.slice(8, 10)),
+        last: event.end > end ? days : Number(event.end.slice(8, 10))
+      })).sort((a,b) => a.first - b.first || b.last - a.last);
+    const laneEnds = [];
+    const group = make('section', 'month-row');
+    group.dataset.month = month;
+    group.setAttribute('aria-label', month + '月活动');
+    const label = make('span', 'month-name', month + '月');
+    if (year === currentYear && month === currentMonth) {
+      group.dataset.current = 'true';
+      label.classList.add('current');
+      label.setAttribute('aria-current', 'date');
+    }
+    const track = make('div', 'month-track');
+    const unavailable = make('span', 'unavailable-days');
+    unavailable.style.width = (31 - days) / 31 * 100 + '%';
+    unavailable.setAttribute('aria-label', '该月没有这些日期');
+    track.append(unavailable);
+    if (year === currentYear && month === currentMonth) {
+      const marker = make('span', 'today-marker');
+      marker.style.left = (Number(today.slice(8, 10))-1) / 31 * 100 + '%';
+      track.append(marker);
+    }
+    for (const segment of segments) {
+      let lane = laneEnds.findIndex(last => last < segment.first);
+      if (lane === -1) lane = laneEnds.length;
+      laneEnds[lane] = segment.last;
+      const event = segment.event;
+      const button = make('button', 'event-row ' + classes[event.type] + (event.parent ? ' child' : ''));
+      button.type = 'button';
+      button.dataset.event = event.id;
+      button.dataset.firstDay = segment.first;
+      button.dataset.lastDay = segment.last;
+      button.dataset.lane = lane;
+      button.setAttribute('aria-label', event.name + '，' + dateLabel(event) + '，' + event.city);
+      button.title = event.name + ' · ' + dateLabel(event) + ' · ' + event.city;
+      button.style.left = (segment.first-1) / 31 * 100 + '%';
+      button.style.width = (segment.last-segment.first+1) / 31 * 100 + '%';
+      button.style.top = (6 + lane * 30) + 'px';
+      button.append(make('span', '', event.name));
+      button.addEventListener('click', () => selectEvent(event.id));
+      track.append(button);
+    }
+    track.style.height = Math.max(40, laneEnds.length * 30 + 12) + 'px';
+    group.append(label, track);
+    return group;
+  }
+
+  function selectEvent(id, scroll = false) {
+    const event = catalogue.events.find(event => event.id === id);
+    if (!event) return;
+    selected = id;
+    for (const row of document.querySelectorAll('.event-row')) row.setAttribute('aria-pressed', String(row.dataset.event === id));
+    showDetail(event);
+    syncURL();
+    if (scroll) document.querySelector('.event-row[aria-pressed=true]')?.scrollIntoView({block:'nearest'});
+  }
+
+  function section(title, text) {
+    const node = make('section', 'detail-section');
+    node.append(make('h3', '', title), make('p', '', text));
+    return node;
+  }
+
+  function safeLink(label, rawURL, className = '') {
+    const url = new URL(rawURL);
+    if (url.protocol !== 'https:') throw Error('活动来源须使用 HTTPS');
+    const link = make('a', className, label);
+    link.href = url.href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }
+
+  function showDetail(event) {
+    const detail = $('#detail');
+    const tags = make('div', 'tags');
+    for (const text of [event.type,event.region,event.city]) tags.append(make('span', 'tag', text));
+    tags.append(make('span', 'tag state', eventState(event)));
+    detail.replaceChildren(make('h2', '', event.name), tags,
+      make('div', 'detail-date', dateLabel(event)),
+      make('p', 'detail-place', (event.time ? event.time + ' · ' : '') + event.venue),
+      make('p', 'muted', '日期按活动所在地日历记录'));
+    detail.append(safeLink('查看官方活动资料 ↗', event.sources[0].url, 'primary-link'));
+    const actions = make('div', 'detail-actions');
+    const download = make('button', '', '加入我的日历');
+    download.addEventListener('click', () => exportCalendar([event]));
+    actions.append(download);
+    detail.append(actions, section('活动介绍', event.summary), section('主办与组织', event.organizer));
+    if (event.parent) {
+      const parent = catalogue.events.find(item => item.id === event.parent);
+      if (parent) {
+        const node = section('所属活动', parent.name);
+        const button = make('button', 'parent-button', '查看主活动');
+        button.addEventListener('click', () => selectEvent(parent.id));
+        node.append(button);
+        detail.append(node);
+      }
+    }
+    const children = catalogue.events.filter(item => item.parent === event.id);
+    if (event.programs?.length || children.length) {
+      const node = make('section', 'detail-section');
+      node.append(make('h3', '', '同期活动与分论坛'));
+      const list = make('ul');
+      for (const title of event.programs || []) list.append(make('li', '', title));
+      for (const child of children) {
+        const li = make('li');
+        const button = make('button', 'parent-button', child.name + ' · ' + child.start.slice(5).replace('-', '.') + (child.time ? ' ' + child.time : ''));
+        button.addEventListener('click', () => selectEvent(child.id));
+        li.append(button);
+        list.append(li);
+      }
+      node.append(list);
+      detail.append(node);
+    }
+    detail.append(section('参与方式', event.access || '通过官方活动资料页查看观众注册、参会或参展入口，按当届开放范围报名。'),
+      section('费用与报名时间', event.fee || '票种、参展报价及报名截止时间请查看当届官方报名页。'));
+    const sources = make('section', 'detail-section');
+    sources.append(make('h3', '', '资料来源'));
+    const links = make('div', 'links');
+    for (const source of event.sources) links.append(safeLink(source.label, source.url));
+    sources.append(links, make('p', 'muted', '资料核对 ' + event.checkedAt));
+    detail.append(sources);
+    detail.scrollTop = 0;
+  }
+
+  function render(scroll = false) {
+    $('#year').textContent = year + '年';
+    $('#updated').textContent = '资料核对 ' + catalogue.updatedAt.replaceAll('-', '.');
+    $('#coverage').textContent = catalogue.coverage;
+    $('#previous').disabled = year <= 2020;
+    $('#next').disabled = year >= 2100;
+    $('#months').replaceChildren(make('span', 'day-label', '月份'),
+      ...Array.from({length:31}, (_,index) => make('span', '', index+1)));
+    visible = catalogue.events.filter(matches).sort((a,b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name,'zh-CN'));
+    $('#rows').replaceChildren(...Array.from({length:12}, (_,index) => renderMonth(index+1)));
+    $('#empty').hidden = visible.length > 0;
+    $('#export').disabled = !visible.length;
+    const mainCount = visible.filter(event => !event.parent).length;
+    $('#count').textContent = `${year}年 · ${mainCount} 项主活动` + (visible.length-mainCount ? ` · ${visible.length-mainCount} 场同期活动` : '');
+    if (!visible.some(event => event.id === selected)) selected = (visible.find(event => event.end >= today) || visible[0])?.id;
+    if (selected) selectEvent(selected, scroll);
+    else { $('#detail').replaceChildren(make('p','muted','选择左侧活动查看详情')); syncURL(); }
+  }
+
+  function escapeICS(value) {
+    return String(value).replaceAll('\\','\\\\').replaceAll('\n','\\n').replaceAll(';','\\;').replaceAll(',','\\,');
+  }
+
+  function foldLine(line) {
+    const lines = [];
+    let part = '', length = 0;
+    for (const char of line) {
+      const bytes = new TextEncoder().encode(char).length;
+      if (length + bytes > 74) { lines.push(part); part = ' '; length = 1; }
+      part += char;
+      length += bytes;
+    }
+    lines.push(part);
+    return lines.join('\r\n');
+  }
+
+  function exportCalendar(events) {
+    const stamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g,'');
+    const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Embodied Events Calendar//ZH','CALSCALE:GREGORIAN'];
+    for (const event of events) {
+      const end = new Date(event.end + 'T00:00:00Z');
+      end.setUTCDate(end.getUTCDate()+1);
+      lines.push('BEGIN:VEVENT', 'UID:'+event.id+'@embodied-events-calendar', 'DTSTAMP:'+stamp,
+        'DTSTART;VALUE=DATE:'+event.start.replaceAll('-',''), 'DTEND;VALUE=DATE:'+end.toISOString().slice(0,10).replaceAll('-',''),
+        'SUMMARY:'+escapeICS(event.name), 'LOCATION:'+escapeICS(event.city+' '+event.venue),
+        'DESCRIPTION:'+escapeICS(event.summary+'\n'+(event.time || '')+'\n'+event.sources[0].url), 'URL:'+event.sources[0].url, 'END:VEVENT');
+    }
+    lines.push('END:VCALENDAR');
+    const url = URL.createObjectURL(new Blob([lines.map(foldLine).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));
+    const link = make('a');
+    link.href = url;
+    link.download = '具身智能活动-'+year+'.ics';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    $('#status').textContent = '已导出 '+events.length+' 项活动，可导入飞书、Outlook 或其他支持 ICS 的日历。';
+  }
+
+  $('#previous').addEventListener('click', () => { year--; render(); });
+  $('#next').addEventListener('click', () => { year++; render(); });
+  $('#today').addEventListener('click', () => { year = currentYear; selected = null; $('#month').value = ''; render(true); });
+  for (const id of ['search','region','city','type','month','upcoming','sessions']) $('#'+id).addEventListener('input', () => render());
+  $('#clear').addEventListener('click', () => {
+    for (const id of ['search','region','city','type','month']) $('#'+id).value = '';
+    $('#upcoming').checked = false;
+    $('#sessions').checked = false;
+    render();
+  });
+  $('#layout').value = params.get('layout') === 'stack' ? 'stack' : 'split';
+  document.body.dataset.layout = $('#layout').value;
+  $('#layout').addEventListener('change', () => { document.body.dataset.layout = $('#layout').value; syncURL(); });
+  $('#export').addEventListener('click', () => exportCalendar(visible));
+  $('#refresh').addEventListener('click', async () => {
+    $('#refresh').disabled = true;
+    $('#status').textContent = '正在读取最新已发布资料…';
+    try {
+      const response = await fetch('./events-catalogue.json?refresh='+Date.now(), {cache:'no-store',signal:AbortSignal.timeout(15000)});
+      if (!response.ok) throw Error('读取失败');
+      const next = await response.json();
+      if (next.schemaVersion !== 1 || !Array.isArray(next.events)) throw Error('资料格式不正确');
+      catalogue = next;
+      populateCities();
+      render();
+      $('#status').textContent = '已读取最新已发布资料，共 '+catalogue.events.length+' 项活动及分论坛。';
+    } catch { $('#status').textContent = '最新资料暂未读取成功，请稍后重试。'; }
+    finally { $('#refresh').disabled = false; }
+  });
+  for (let month=1; month<=12; month++) $('#month').append(new Option(month+'月',month));
+  populateCities();
+  render(true);
+})();
+
+} catch (error) { document.querySelector("#status").textContent="交互功能暂未加载成功，您可以先点击活动色条查看官方资料。请重新打开页面后再试。"; console.error(error); }</script>
+<noscript><p>当前浏览器未启用脚本，点击活动色条可直接查看官方资料。</p></noscript>
 </body>
 </html>
