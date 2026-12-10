@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import {fetchSource} from '../dist/server/index.js';
+import {searchEvents} from '../events-search.mjs';
+import {normalizeEventConfig} from '../events-policy.mjs';
+if(process.env.AWARDS_PROJECT&&process.env.AWARDS_PROJECT!=='events')process.exit(0);
+const catalogue=JSON.parse(await fs.readFile('events-catalogue.json','utf8'));
+const config=normalizeEventConfig(JSON.parse(await fs.readFile('events-config.json','utf8')));
+let checked=0;
+const result=await searchEvents(catalogue,config,{verify:fetchSource,onSource:source=>console.log(JSON.stringify({checked:++checked,total:config.sources.filter(s=>s.enabled).length,source:source.name,status:source.status,read:source.read,failed:source.failed}))});
+for(const [file,data]of [['events-catalogue.json',result.catalogue],['events-results.json',result.report]])await fs.writeFile(file,JSON.stringify(data,null,2)+'\n');
+const summary={eventCrawler:true,configRevision:config.revision,sources:result.report.sources.length,read:result.report.sources.reduce((n,s)=>n+s.read,0),failed:result.report.sources.reduce((n,s)=>n+s.failed,0),added:result.report.added,conflicts:result.report.conflicts,completedAt:result.report.completedAt};
+console.log(JSON.stringify(summary));
+if(!summary.read)throw Error('展会来源均未读取，已记录失败，本轮不记为成功');

@@ -42,7 +42,8 @@
     if (!$('#sessions').checked && event.parent) return false;
     if ($('#region').value && event.region !== $('#region').value) return false;
     if ($('#city').value && event.city !== $('#city').value) return false;
-    if ($('#type').value && event.type !== $('#type').value) return false;
+    if ($('#type').value && !(event.forms||[event.type]).includes($('#type').value)) return false;
+    if ($('#topic').value && !(event.topics||[]).includes($('#topic').value)) return false;
     if ($('#upcoming').checked && event.end < today) return false;
     if ($('#month').value) {
       const month = Number($('#month').value);
@@ -138,7 +139,7 @@
   function showDetail(event) {
     const detail = $('#detail');
     const tags = make('div', 'tags');
-    for (const text of [event.type,event.region,event.city]) tags.append(make('span', 'tag', text));
+    for (const text of [...(event.forms||[event.type]),...(event.topics||[]),event.region,event.city]) tags.append(make('span', 'tag', text));
     tags.append(make('span', 'tag state', eventState(event)));
     detail.replaceChildren(make('h2', '', event.name), tags,
       make('div', 'detail-date', dateLabel(event)),
@@ -191,6 +192,9 @@
     $('#year').textContent = year + '年';
     $('#updated').textContent = '资料核对 ' + catalogue.updatedAt.replaceAll('-', '.');
     $('#coverage').textContent = catalogue.coverage;
+    $('#watchlist-items').replaceChildren(...(catalogue.watchlist||[]).filter(event=>event.year===year).map(event=>{const row=make('div','watchlist-row');row.append(make('strong','',event.name),make('p','muted',event.summary));for(const source of event.sources)row.append(safeLink(source.label,source.url));return row;}));
+    $('#watchlist').hidden=!$('#watchlist-items').childElementCount;
+    $('#watchlist summary').textContent='待公布与待核实活动（'+$('#watchlist-items').childElementCount+'）';
     $('#previous').disabled = year <= 2020;
     $('#next').disabled = year >= 2100;
     $('#months').replaceChildren(make('span', 'day-label', '月份'),
@@ -249,9 +253,9 @@
   $('#previous').addEventListener('click', () => { year--; render(); });
   $('#next').addEventListener('click', () => { year++; render(); });
   $('#today').addEventListener('click', () => { year = currentYear; selected = null; $('#month').value = ''; render(true); });
-  for (const id of ['search','region','city','type','month','upcoming','sessions']) $('#'+id).addEventListener('input', () => render());
+  for (const id of ['search','region','city','type','topic','month','upcoming','sessions']) $('#'+id).addEventListener('input', () => render());
   $('#clear').addEventListener('click', () => {
-    for (const id of ['search','region','city','type','month']) $('#'+id).value = '';
+    for (const id of ['search','region','city','type','topic','month']) $('#'+id).value = '';
     $('#upcoming').checked = false;
     $('#sessions').checked = false;
     render();
@@ -276,6 +280,7 @@
     finally { $('#refresh').disabled = false; }
   });
   for (let month=1; month<=12; month++) $('#month').append(new Option(month+'月',month));
+  for(const topic of [...new Set(catalogue.events.flatMap(event=>event.topics||[]))]) $('#topic').append(new Option(topic,topic));
   populateCities();
   render(true);
 })();

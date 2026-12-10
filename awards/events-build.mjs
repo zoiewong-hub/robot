@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {normalizeEventConfig,applyEventPolicy} from './events-policy.mjs';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const eventClasses = {'展会':'exhibition','大会论坛':'conference','学术会议':'academic','开发者活动':'developer','行业交流':'exchange'};
@@ -32,7 +33,9 @@ function initialCalendar(catalogue) {
 }
 
 export async function buildEvents() {
-  const catalogue = JSON.parse(await fs.readFile('events-catalogue.json','utf8'));
+  const raw = JSON.parse(await fs.readFile('events-catalogue.json','utf8'));
+  const config = normalizeEventConfig(JSON.parse(await fs.readFile('events-config.json','utf8')));
+  const catalogue = applyEventPolicy(raw,config);
   const ids = new Set();
   for (const event of catalogue.events) {
     if (ids.has(event.id)) throw Error('活动编号重复 '+event.id);
@@ -60,7 +63,16 @@ export async function buildEvents() {
     .replace('__EVENTS_CATALOGUE__',()=>JSON.stringify(catalogue).replaceAll('<','\\u003c'))
     .replace('<script src="events.js" defer></script>',()=>'<script>try {\n'+script.replace(/<\/script/gi,'<\\/script')+'\n} catch (error) { document.querySelector("#status").textContent="交互功能暂未加载成功，您可以先点击活动色条查看官方资料。请重新打开页面后再试。"; console.error(error); }<\/script>\n<noscript><p>当前浏览器未启用脚本，点击活动色条可直接查看官方资料。</p></noscript>');
   await fs.writeFile(path.join(out,'index.html'),html);
-  for (const file of ['events.css','events.js','events-catalogue.json']) await fs.copyFile(file,path.join(out,file));
+  for (const file of ['events.css','events.js','events-config.json','events-results.json']) await fs.copyFile(file,path.join(out,file));
+  await fs.writeFile(path.join(out,'events-catalogue.json'),JSON.stringify(catalogue,null,2)+'\n');
+  const settings = await fs.readFile('events-settings.html','utf8');
+  const [utils,policy,settingsScript] = await Promise.all(['worker-source-utils.mjs','events-policy.mjs','events-settings.js'].map(file=>fs.readFile(file,'utf8')));
+  const bundle = utils.replaceAll('export ','')+'\n'+policy.replace(/^import .*?;\s*$/mg,'').replaceAll('export ','')+'\n'+settingsScript;
+  const report = JSON.parse(await fs.readFile('events-results.json','utf8'));
+  const settingsHTML = settings.replace('<link rel="stylesheet" href="events.css">',()=>'<style>'+css+'</style>')
+    .replace('__EVENTS_SETTINGS_DATA__',()=>JSON.stringify({config,catalogue:raw,report}).replaceAll('<','\\u003c'))
+    .replace('__EVENTS_SETTINGS_SCRIPT__',()=>bundle.replace(/<\/script/gi,'<\\/script'));
+  await fs.writeFile(path.join(out,'settings.html'),settingsHTML);
   return {events:catalogue.events.length,mainEvents:catalogue.events.filter(e=>!e.parent).length};
 }
 

@@ -1,4 +1,4 @@
-name: 零次方奖项日历定期更新
+name: 奖项与展会日历定期更新
 
 on:
   issues:
@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && (github.event.issue.title == '[奖项关键词] 保存并查询' || github.event.issue.title == '[奖项来源] 保存并查询'))
+    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && (github.event.issue.title == '[奖项关键词] 保存并查询' || github.event.issue.title == '[奖项来源] 保存并查询' || github.event.issue.title == '[展会查询] 保存并查询'))
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: 读取所有者确认的关键词
+      - name: 读取已确认的查询配置
         id: configuration
         working-directory: awards
         run: node scripts/import-keywords.mjs
@@ -54,15 +54,22 @@ jobs:
           node test-company-sync.mjs
           node test-projects.mjs
           node test-project-routing.mjs
+          node test-events.mjs
       - name: 检查官方来源
         if: steps.configuration.outputs.project == ''
         working-directory: awards
         run: node scripts/refresh-sources.mjs
       - name: 更新独立日历项目
+        if: steps.configuration.outputs.project != 'events'
         working-directory: awards
         env:
           AWARDS_PROJECT: ${{ steps.configuration.outputs.project }}
         run: node scripts/refresh-projects.mjs
+      - name: 查询具身智能展会活动
+        working-directory: awards
+        env:
+          AWARDS_PROJECT: ${{ steps.configuration.outputs.project }}
+        run: node scripts/refresh-events.mjs
       - name: 保存资料与新版网页
         if: always()
         run: |
@@ -76,6 +83,7 @@ jobs:
           git add awards/index.html
           git add awards/search-config.json
           git add awards/research-sources.json
+          git add awards/events-config.json awards/events-catalogue.json awards/events-results.json
           git add awards/projects awards-founder awards-women awards-company embodied-events
           if [ -f awards/research-results.json ]; then git add awards/research-results.json; fi
           if [ -f awards/keyword-results.json ]; then git add awards/keyword-results.json; fi

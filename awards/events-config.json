@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-10T04:39:23.882Z",
+  "lastRequestId": null,
+  "years": [
+    2026,
+    2027
+  ],
+  "regions": [
+    "国内",
+    "国际"
+  ],
+  "allowedTypes": [
+    "展会",
+    "大会论坛",
+    "学术会议",
+    "开发者活动",
+    "行业交流"
+  ],
+  "topics": [
+    {
+      "id": "embodied",
+      "label": "具身智能",
+      "enabled": true,
+      "keywords": [
+        "具身智能",
+        "人形机器人",
+        "embodied",
+        "humanoid",
+        "physical AI"
+      ]
+    },
+    {
+      "id": "robotics",
+      "label": "机器人与自动化",
+      "enabled": true,
+      "keywords": [
+        "机器人",
+        "robotics",
+        "robot",
+        "ROSCon",
+        "ICRA",
+        "IROS",
+        "自动化"
+      ]
+    },
+    {
+      "id": "retail",
+      "label": "即时零售",
+      "enabled": true,
+      "keywords": [
+        "即时零售",
+        "无人零售",
+        "智慧零售",
+        "自助售货",
+        "无人配送",
+        "vending",
+        "retail",
+        "物流装备"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "科研教育（具身相关）",
+      "enabled": true,
+      "keywords": [
+        "科研机器人",
+        "教育机器人",
+        "实验室自动化",
+        "教育装备",
+        "laboratory automation",
+        "robotics education",
+        "SLAS"
+      ]
+    },
+    {
+      "id": "technology",
+      "label": "综合科技",
+      "enabled": true,
+      "keywords": [
+        "CES",
+        "GTC",
+        "AWE",
+        "LEAP",
+        "世界人工智能大会"
+      ]
+    }
+  ],
+  "excludeTerms": [
+    "招聘会",
+    "招商加盟骗局",
+    "虚拟币"
+  ],
+  "typeRules": [
+    {
+      "type": "展会",
+      "keywords": [
+        "展览",
+        "博览",
+        "展会",
+        "Exhibition",
+        "Expo",
+        "Show",
+        "Automate",
+        "automatica",
+        "CeMAT",
+        "CHINASHOP",
+        "CES",
+        "AWE",
+        "FAIR plus"
+      ]
+    },
+    {
+      "type": "学术会议",
+      "keywords": [
+        "ICRA",
+        "IROS",
+        "RSS",
+        "Robotics: Science",
+        "IEEE",
+        "ACM",
+        "学术"
+      ]
+    },
+    {
+      "type": "开发者活动",
+      "keywords": [
+        "开发者",
+        "ROSCon",
+        "Developer",
+        "GTC"
+      ]
+    },
+    {
+      "type": "大会论坛",
+      "keywords": [
+        "大会",
+        "论坛",
+        "Summit",
+        "Forum",
+        "Conference"
+      ]
+    },
+    {
+      "type": "行业交流",
+      "keywords": [
+        "交流",
+        "对接",
+        "路演",
+        "参访",
+        "Business Forum"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "events-source-0",
+      "name": "CES 2027 国际消费电子展",
+      "url": "https://exhibit.ces.tech/exhibit2027/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-1",
+      "name": "FAIR plus 2027 机器人全产业链接会",
+      "url": "https://fairplus.cn/about-fairplus/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-2",
+      "name": "CIEI 2027 上海国际具身智能产业博览会",
+      "url": "https://www.ceirshow.com/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-3",
+      "name": "RSS 2027 Robotics: Science and Systems",
+      "url": "https://roboticsconference.org/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-4",
+      "name": "2027第三届杭州国际人形机器人与机器人技术展览会",
+      "url": "https://www.fairrobot.cn/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-5",
+      "name": "A3 Business Forum 2027",
+      "url": "https://www.automate.org/events/business-forum",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-6",
+      "name": "LogiMAT India 2027 印度物流与自动化展",
+      "url": "https://www.logimat.in/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-7",
+      "name": "ERF 2027 欧洲机器人论坛",
+      "url": "https://erf2027.eu/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-8",
+      "name": "automatica Shanghai 2027 慕尼黑上海机器人及自动化技术展览会",
+      "url": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-9",
+      "name": "HRI 2027 ACM/IEEE人机交互国际会议",
+      "url": "https://humanrobotinteraction.org/2027/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-10",
+      "name": "AWE 2027 中国家电及消费电子博览会",
+      "url": "https://www.awe.com.cn/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-11",
+      "name": "TAIREX 2027 台湾国际AI机器人展",
+      "url": "https://tairex.chanchao.com.tw/en",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-12",
+      "name": "ITES 2027 深圳国际工业制造技术及设备展览会",
+      "url": "https://global.iteschina.com/en/about/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-13",
+      "name": "HANNOVER MESSE 2027 汉诺威工业博览会",
+      "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-14",
+      "name": "LEAP 2027 国际科技展会",
+      "url": "https://onegiantleap.com/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-15",
+      "name": "Automate 2027 国际机器人与自动化展",
+      "url": "https://www.automateshow.com/attend/frequently-asked-questions",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-16",
+      "name": "ICRA 2027 IEEE机器人与自动化国际会议",
+      "url": "https://2027.ieee-icra.org/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-17",
+      "name": "automatica 2027 慕尼黑智能自动化与机器人展",
+      "url": "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-18",
+      "name": "ROSCon UK 2027 机器人操作系统开发者大会",
+      "url": "https://roscon.org.uk/2026/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-19",
+      "name": "TAIROS 2027 台湾机器人与智慧自动化展",
+      "url": "https://tairos.chanchao.com.tw/en",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-20",
+      "name": "IROS 2027 IEEE/RSJ智能机器人与系统国际会议",
+      "url": "https://2027.ieee-iros.org/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-21",
+      "name": "SPS 2027 智能生产解决方案展",
+      "url": "https://sps.mesago.com/nuernberg/en/expo/for_visitors.html",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-22",
+      "name": "iREX 2027 日本国际机器人展",
+      "url": "https://ifr.org/event/irex-2027",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-23",
+      "name": "Bett UK 2027（英国教育科技展）",
+      "url": "https://uk.bettshow.com/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-24",
+      "name": "SLAS2027国际会议暨展览",
+      "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-25",
+      "name": "EuroCIS 2027欧洲零售科技展",
+      "url": "https://www.eurocis-tradefair.com/en/Visit/Preparation/At_a_glance",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-26",
+      "name": "第十四届亚洲自助售货及智慧零售博览交易会（AVE 2027）",
+      "url": "https://www.gzhw.com/news/1982-cn.html",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-27",
+      "name": "2027CCFA全零售AI火花大会",
+      "url": "https://www.chinashop.cc/2027/buytickets/guide",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-28",
+      "name": "ProMat 2027制造与供应链技术展",
+      "url": "https://www.promatshow.com/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-29",
+      "name": "LogiMAT China 2027国际内部物流解决方案及流程管理展览会",
+      "url": "https://www.logimat.cn/about_venue",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-30",
+      "name": "第89届中国教育装备展示会",
+      "url": "https://www.ceieaexpo.org/cnt_791.html",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-31",
+      "name": "2027中国国际衡器展览会（智慧零售设备展区）",
+      "url": "https://www.weighment.com/exhi2027/apply.asp",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-32",
+      "name": "The NAMA Show 2027美国便利服务与自助零售展",
+      "url": "https://namanow.org/network/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-33",
+      "name": "第二十四届中国国际科学仪器及实验室装备展览会（CISILE 2027）",
+      "url": "https://www.cisile.com.cn/cnt_20.html",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-34",
+      "name": "2027中国（广州）国际物流装备与技术展览会（LET）",
+      "url": "https://www.chinalet.cn/home/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-35",
+      "name": "ISRE 2027第十二届国际智慧零售博览会",
+      "url": "https://www.urexpo.com.cn/HTMLIntro.aspx",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-36",
+      "name": "CeMAT ASIA 2027亚洲国际物流技术与运输系统展览会",
+      "url": "https://www.cemat-asia.com/about_us/show-cn_313.html",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-37",
+      "name": "analytica China 2027慕尼黑上海分析生化展",
+      "url": "https://www.analyticachina.com.cn/en/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-38",
+      "name": "WRC 2027 世界机器人大会",
+      "url": "https://wrc.cie.org.cn/news/3616.html",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-39",
+      "name": "WAIC 2027 世界人工智能大会",
+      "url": "https://www.worldaic.com.cn/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-40",
+      "name": "CoRL 2027 机器人学习会议",
+      "url": "https://www.corl.org/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-41",
+      "name": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
+      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-42",
+      "name": "IEEE RO-MAN 2027 人机交互通信会议",
+      "url": "https://ro-man.org/",
+      "region": "国际",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-43",
+      "name": "2027高等教育博览会（高博会）",
+      "url": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    },
+    {
+      "id": "events-source-44",
+      "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
+      "url": "https://scmfair.com/event-highlights/agenda/agenda-2026/",
+      "region": "国内",
+      "enabled": true,
+      "query": ""
+    }
+  ],
+  "overrides": []
+}

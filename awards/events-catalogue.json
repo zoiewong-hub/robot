@@ -21,7 +21,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "heis-2026",
@@ -41,7 +48,14 @@
       ],
       "checkedAt": "2026-12-10",
       "region": "国内",
-      "access": "面向委员、企业及相关机构的行业交流，参与范围由组织方确认。"
+      "access": "面向委员、企业及相关机构的行业交流，参与范围由组织方确认。",
+      "forms": [
+        "行业交流"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ]
     },
     {
       "id": "awe-2026",
@@ -60,7 +74,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "gtc-2026",
@@ -79,7 +100,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "forms": [
+        "开发者活动"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "ai-show-2026",
@@ -98,7 +126,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "ites-2026",
@@ -117,7 +152,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ]
     },
     {
       "id": "ceai-2026",
@@ -144,7 +186,13 @@
         "具身操作与空间智能前沿论坛",
         "具身交互智能论坛"
       ],
-      "access": "按大会注册渠道报名，闭门会议按组织方邀请参加。"
+      "access": "按大会注册渠道报名，闭门会议按组织方邀请参加。",
+      "forms": [
+        "学术会议"
+      ],
+      "topics": [
+        "具身智能"
+      ]
     },
     {
       "id": "fair-2026",
@@ -173,6 +221,13 @@
         "POWER 产融赋能峰会",
         "UNITE 技术生态共建",
         "MATCH 供需对接大会"
+      ],
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
       ]
     },
     {
@@ -192,7 +247,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "icra-2026",
@@ -211,7 +273,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "forms": [
+        "学术会议"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ]
     },
     {
       "id": "automate-2026",
@@ -230,7 +299,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "ciei-2026",
@@ -249,7 +325,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "rss-2026",
@@ -268,7 +351,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "forms": [
+        "学术会议"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ]
     },
     {
       "id": "waic-2026",
@@ -277,7 +367,7 @@
       "end": "2026-07-20",
       "city": "上海",
       "venue": "世博、张江、西岸三地四馆",
-      "type": "大会论坛",
+      "type": "展会",
       "organizer": "上海市人民政府及国家相关部门",
       "summary": "人工智能大会与展览，关注具身智能、机器人及产业应用。",
       "sources": [
@@ -293,6 +383,14 @@
         "展览展示",
         "应用体验",
         "创新孵化"
+      ],
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
       ]
     },
     {
@@ -314,7 +412,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "waic-2026",
-      "access": "按学术会议单独注册，票种与WAIC观展分别核对。"
+      "access": "按学术会议单独注册，票种与WAIC观展分别核对。",
+      "forms": [
+        "学术会议"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-2026",
@@ -323,7 +428,7 @@
       "end": "2026-08-23",
       "city": "北京",
       "venue": "北人亦创国际会展中心",
-      "type": "大会论坛",
+      "type": "展会",
       "organizer": "中国电子学会、世界机器人合作组织",
       "summary": "机器人技术论坛、整机展览及应用体验，覆盖具身智能产业链。",
       "sources": [
@@ -337,7 +442,15 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "iros-2026",
@@ -356,7 +469,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "forms": [
+        "学术会议"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ]
     },
     {
       "id": "ciif-rs-2026",
@@ -375,7 +495,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ]
     },
     {
       "id": "gdps-2026",
@@ -394,7 +521,14 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "开发者活动"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wic-2026",
@@ -414,7 +548,14 @@
       ],
       "checkedAt": "2026-12-10",
       "region": "国内",
-      "access": "按官方嘉宾、特邀观众或专业观众证件范围参加。"
+      "access": "按官方嘉宾、特邀观众或专业观众证件范围参加。",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wise-2026",
@@ -438,6 +579,13 @@
         "具身智能与文商旅分会场",
         "空间智能与机器人产业对话",
         "企业展示及商业交流"
+      ],
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
       ]
     },
     {
@@ -458,7 +606,13 @@
       ],
       "checkedAt": "2026-12-10",
       "region": "国内",
-      "access": "面向高校、机器人企业、金融机构及产业平台，按官方通知联系报名。"
+      "access": "面向高校、机器人企业、金融机构及产业平台，按官方通知联系报名。",
+      "forms": [
+        "学术会议"
+      ],
+      "topics": [
+        "具身智能"
+      ]
     },
     {
       "id": "tcei-2026",
@@ -483,7 +637,13 @@
         "具身智慧医疗",
         "无人系统与具身智能技术交流"
       ],
-      "access": "通过大会注册渠道报名，合作支持征集另见官方通知。"
+      "access": "通过大会注册渠道报名，合作支持征集另见官方通知。",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能"
+      ]
     },
     {
       "id": "suzhou-2026",
@@ -502,83 +662,158 @@
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能"
+      ]
     },
     {
       "id": "ces-2027",
-      "name": "CES 2027 消费电子展",
+      "name": "CES 2027 国际消费电子展",
       "start": "2027-01-06",
       "end": "2027-01-09",
       "city": "拉斯维加斯",
-      "venue": "Las Vegas Convention Center 等",
+      "venue": "Las Vegas Convention Center 等多会场",
       "type": "展会",
-      "organizer": "美国消费技术协会 CTA",
-      "summary": "机器人、消费硬件与智慧生活场景。",
+      "organizer": "Consumer Technology Association（CTA）",
+      "summary": "全球消费科技展，适合机器人、具身智能、AI终端的产品展示与合作对接。",
       "sources": [
         {
-          "label": "官方公告与活动资料",
-          "url": "https://www.ces.tech/about-ces/about-ces/"
+          "label": "官方信息",
+          "url": "https://exhibit.ces.tech/exhibit2027/"
+        },
+        {
+          "label": "主办方新闻",
+          "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "topics": [
+        "综合科技",
+        "具身智能"
+      ],
+      "dateEvidence": {
+        "quote": "JAN 6-9, 2027",
+        "source": "https://exhibit.ces.tech/exhibit2027/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
     },
     {
       "id": "fair-2027",
-      "name": "FAIR plus 机器人全产业链接会",
+      "name": "FAIR plus 2027 机器人全产业链接会",
       "start": "2027-04-21",
       "end": "2027-04-23",
       "city": "深圳",
-      "venue": "具体展馆按当届参会指南确认",
+      "venue": "深圳会展中心（福田）1号馆",
       "type": "展会",
       "organizer": "深圳市机器人协会等",
-      "summary": "机器人供应链、开发制造及产学研用对接，官方已公布2027届日期。",
+      "summary": "机器人全链展示，涵盖核心零部件、整机及具身智能，配套FIRST学术产业论坛、POWER大会及供需对接。",
       "sources": [
         {
-          "label": "官方公告与活动资料",
+          "label": "官方信息",
           "url": "https://fairplus.cn/about-fairplus/"
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "categories": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "dateEvidence": {
+        "quote": "活动时间：2027年4月21-23日",
+        "source": "https://fairplus.cn/about-fairplus/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ]
     },
     {
       "id": "ciei-2027",
-      "name": "CIEI 上海国际具身智能产业博览会",
+      "name": "CIEI 2027 上海国际具身智能产业博览会",
       "start": "2027-04-23",
       "end": "2027-05-02",
       "city": "上海",
       "venue": "国家会展中心（上海）",
       "type": "展会",
-      "organizer": "中国机电一体化技术应用协会、上海市国际展览（集团）有限公司",
-      "summary": "具身智能整机、产业链与应用展示，采用官网当前2027届日期。",
+      "organizer": "中国机电一体化技术应用协会、上海国际展览管理有限公司",
+      "summary": "聚焦具身智能全产业链、关键技术、核心部件、系统集成与场景落地；与上海车展同期。",
       "sources": [
         {
-          "label": "官方公告与活动资料",
-          "url": "https://www.ciei-expo.com/about.html"
+          "label": "官方信息",
+          "url": "https://www.ceirshow.com/"
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国内"
+      "region": "国内",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "dateEvidence": {
+        "quote": "将于2027年4月23日~5月2日，在国家会展中心(上海)隆重举行",
+        "source": "https://www.ceirshow.com/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
     },
     {
       "id": "rss-2027",
-      "name": "RSS Robotics Science and Systems",
+      "name": "RSS 2027 Robotics: Science and Systems",
       "start": "2027-07-06",
       "end": "2027-07-11",
       "city": "雅典",
-      "venue": "具体会场见新届官网",
+      "venue": "Megaron Athens International Conference Centre（MAICC）",
       "type": "学术会议",
-      "organizer": "RSS Foundation",
-      "summary": "机器人学术交流，2026官网已公布2027雅典届日期。",
+      "organizer": "Robotics: Science and Systems Foundation / RSS组织委员会",
+      "summary": "机器人科学与系统国际学术会议，面向前沿机器人研究、系统方法与跨学科交流。",
       "sources": [
         {
-          "label": "官方公告与活动资料",
-          "url": "https://roboticsconference.org/2026/"
+          "label": "官方信息",
+          "url": "https://roboticsconference.org/"
+        },
+        {
+          "label": "官方会场说明",
+          "url": "https://roboticsconference.org/attending/travel/"
         }
       ],
       "checkedAt": "2026-12-10",
-      "region": "国际"
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "dateEvidence": {
+        "quote": "July 6–11, 2027",
+        "source": "https://roboticsconference.org/"
+      },
+      "forms": [
+        "学术会议"
+      ]
     },
     {
       "id": "wrc-session-0",
@@ -599,7 +834,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "13:30–18:00"
+      "time": "13:30–18:00",
+      "forms": [
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-1",
@@ -620,7 +862,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "13:00–18:00"
+      "time": "13:00–18:00",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-2",
@@ -641,7 +890,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "14:00–17:10"
+      "time": "14:00–17:10",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-3",
@@ -662,7 +918,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "14:00–17:00"
+      "time": "14:00–17:00",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-4",
@@ -683,7 +946,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "14:00–17:30"
+      "time": "14:00–17:30",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-5",
@@ -704,7 +974,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "09:00–17:30"
+      "time": "09:00–17:30",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-6",
@@ -725,7 +1002,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "09:00–12:30"
+      "time": "09:00–12:30",
+      "forms": [
+        "大会论坛"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "wrc-session-7",
@@ -746,7 +1030,14 @@
       "checkedAt": "2026-12-10",
       "region": "国内",
       "parent": "wrc-2026",
-      "time": "13:30–17:00"
+      "time": "13:30–17:00",
+      "forms": [
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ]
     },
     {
       "id": "roscon-china-2026",
@@ -765,6 +1056,13 @@
           "label": "官方公告与活动资料",
           "url": "https://www.roscon.cn/2026/"
         }
+      ],
+      "forms": [
+        "开发者活动"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
       ]
     },
     {
@@ -784,6 +1082,13 @@
           "label": "官方公告与活动资料",
           "url": "https://wrc.cie.org.cn/profile/robot/download/2025/07/11/0711材料上传版_20250711183744A069.pdf"
         }
+      ],
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
       ]
     },
     {
@@ -803,25 +1108,1604 @@
           "label": "官方公告与活动资料",
           "url": "https://cme021.com.cn/tjaut"
         }
+      ],
+      "forms": [
+        "展会"
+      ],
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
       ]
     },
     {
       "id": "hangzhou-2027",
-      "name": "杭州国际人形机器人与机器人技术展览会",
+      "name": "2027第三届杭州国际人形机器人与机器人技术展览会",
       "start": "2027-05-27",
       "end": "2027-05-29",
       "city": "杭州",
       "venue": "杭州大会展中心",
       "type": "展会",
       "organizer": "浙江省机器人产业发展协会、高登会展集团",
-      "summary": "人形机器人整机、关键部件与产业采购对接，第三届日期已由官网公布。",
+      "summary": "人形机器人全产业链专业展，配套人形机器人发展大会与产业供需对接，覆盖感知、算法、执行及应用。",
       "region": "国内",
       "checkedAt": "2026-12-10",
       "sources": [
         {
-          "label": "官方公告与活动资料",
+          "label": "官方信息",
           "url": "https://www.fairrobot.cn/"
         }
+      ],
+      "categories": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "dateEvidence": {
+        "quote": "2027年05月27-29日杭州大会展中心",
+        "source": "https://www.fairrobot.cn/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "a3-business-forum-2027",
+      "name": "A3 Business Forum 2027",
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "city": "奥兰多",
+      "venue": "Signia by Hilton Orlando Bonnet Creek",
+      "type": "行业交流",
+      "organizer": "Association for Advancing Automation（A3）",
+      "summary": "机器人、机器视觉、运动控制和AI产业高管交流；仅限A3会员企业员工参加。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.automate.org/events/business-forum"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "Jan. 18-20, 2027",
+        "source": "https://www.automate.org/events/business-forum"
+      },
+      "forms": [
+        "行业交流"
+      ]
+    },
+    {
+      "id": "logimat-india-2027",
+      "name": "LogiMAT India 2027 印度物流与自动化展",
+      "start": "2027-02-08",
+      "end": "2027-02-10",
+      "city": "孟买",
+      "venue": "Bombay Exhibition Centre",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "Messe Stuttgart India Pvt. Ltd.",
+      "summary": "内部物流、仓储自动化、AMR及物流无人机等应用展示，设会议和开放论坛。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.logimat.in/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "08 FEB - 10 FEB 2027",
+        "source": "https://www.logimat.in/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "erf-2027",
+      "name": "ERF 2027 欧洲机器人论坛",
+      "start": "2027-03-02",
+      "end": "2027-03-04",
+      "city": "伯明翰",
+      "venue": "International Convention Centre（ICC）",
+      "type": "大会论坛",
+      "categories": [
+        "大会论坛",
+        "学术会议",
+        "行业交流"
+      ],
+      "organizer": "Manufacturing Technology Centre、University of Birmingham、euRobotics",
+      "summary": "机器人与AI产业、学术及公共部门交流，包含工作坊、科学论文、展商与技术参访。主论坛3月2–4日，实验室参访另为3月1日和5日。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://erf2027.eu/"
+        },
+        {
+          "label": "主办机构公告",
+          "url": "https://erf2027.eu/2026/03/25/news-release-european-robotics-forum-heads-to-birmingham-in-2027/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "Dates: 2 – 4 March 2027 (including side events)",
+        "source": "https://erf2027.eu/"
+      },
+      "forms": [
+        "大会论坛",
+        "学术会议",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "automatica-shanghai-2027",
+      "name": "automatica Shanghai 2027 慕尼黑上海机器人及自动化技术展览会",
+      "start": "2027-03-08",
+      "end": "2027-03-10",
+      "city": "上海",
+      "venue": "上海新国际博览中心",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "慕尼黑展览（上海）有限公司、VDMA上海代表处、中国机械工业联合会机器人分会、CCPIT机械行业分会",
+      "summary": "首届上海展，聚焦具身智能、工业AI、核心零部件、工业与服务机器人，配套同期会议。",
+      "region": "国内",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "将于2027年3月8-10日在上海新国际博览中心举行",
+        "source": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "hri-2027",
+      "name": "HRI 2027 ACM/IEEE人机交互国际会议",
+      "start": "2027-03-08",
+      "end": "2027-03-12",
+      "city": "圣克拉拉",
+      "venue": "具体场馆待官方公布",
+      "type": "学术会议",
+      "categories": [
+        "学术会议",
+        "行业交流"
+      ],
+      "organizer": "ACM、IEEE",
+      "summary": "以Innovative HRI为主题，涵盖机器人、人机交互、AI及行为科学，安排产业报告与Industry Day。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://humanrobotinteraction.org/2027/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "March 8–12, 2027 in Santa Clara, CA",
+        "source": "https://humanrobotinteraction.org/2027/"
+      },
+      "forms": [
+        "学术会议",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "logimat-stuttgart-2027",
+      "name": "LogiMAT 2027国际内部物流解决方案及流程管理展",
+      "start": "2027-03-16",
+      "end": "2027-03-18",
+      "city": "斯图加特，德国",
+      "venue": "Messe Stuttgart",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "行业交流"
+      ],
+      "organizer": "EUROEXPO Messe- und Kongress-GmbH",
+      "summary": "聚焦内部物流、物料流和配送流程技术，适合仓储搬运、拣选分拣与移动机器人方案对接。与即时零售的关联在仓配履约自动化环节。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.logimat-messe.de/sites/default/files/Downloads/logimat-exhibition_terms_and_conditions_2027_en.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "March 16 – 18, 2027",
+        "source": "https://www.logimat-messe.de/sites/default/files/Downloads/logimat-exhibition_terms_and_conditions_2027_en.pdf"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "awe-2027",
+      "name": "AWE 2027 中国家电及消费电子博览会",
+      "start": "2027-03-17",
+      "end": "2027-03-20",
+      "city": "上海",
+      "venue": "上海新国际博览中心",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "中国家用电器协会",
+      "summary": "以AI+，智融万象为主题，覆盖智慧生活、AI终端、具身智能及家用服务机器人等。",
+      "region": "国内",
+      "topics": [
+        "综合科技",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.awe.com.cn/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "将于2027年3月17-20日在上海新国际博览中心举办",
+        "source": "https://www.awe.com.cn/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "tairex-2027",
+      "name": "TAIREX 2027 台湾国际AI机器人展",
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "city": "台北",
+      "venue": "台北南港展览馆1馆",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "行业交流"
+      ],
+      "organizer": "台湾智慧自动化与机器人协会（TAIROA）、展昭国际企业",
+      "summary": "AI机器人应用展，覆盖商业服务、居家、移动物流、医疗辅助及互动娱乐。主办官网日期为3月18–21日；IFR目录仍写2月18–21日，采用主办官网。",
+      "region": "国内",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://tairex.chanchao.com.tw/en"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "18 – 21 MAR 2027",
+        "source": "https://tairex.chanchao.com.tw/en"
+      },
+      "forms": [
+        "展会",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "ites-2027",
+      "name": "ITES 2027 深圳国际工业制造技术及设备展览会",
+      "start": "2027-03-24",
+      "end": "2027-03-27",
+      "city": "深圳",
+      "venue": "深圳国际会展中心（宝安）",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "深圳市协广会议展览有限公司、深圳市环悦会议展览有限公司、环盛展览（深圳）有限公司",
+      "summary": "工业制造专业展，覆盖高端装备、机器人与自动化、精密零组件和柔性生产方案，采用展会与会议结合模式。",
+      "region": "国内",
+      "topics": [
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://global.iteschina.com/en/about/"
+        },
+        {
+          "label": "中文展会介绍",
+          "url": "https://global.iteschina.com/zh-cn/about"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "Date | 2027.3.24-3.27",
+        "source": "https://global.iteschina.com/en/about/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "hannover-messe-2027",
+      "name": "HANNOVER MESSE 2027 汉诺威工业博览会",
+      "start": "2027-04-05",
+      "end": "2027-04-08",
+      "city": "汉诺威",
+      "venue": "Hannover Messegelände",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "Deutsche Messe AG",
+      "summary": "工业技术展，聚焦自动化、智能制造和AI与实体机器融合，含机器人应用及会议交流。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/"
+        },
+        {
+          "label": "官方2027展期公告",
+          "url": "https://www.hannovermesse.de/en/news/hannover-messe-industry-points-the-way-to-a-competitive-future"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "HANNOVER MESSE 2027 / 5 - 8 April",
+        "source": "https://www.hannovermesse.de/en/services/dates-opening-hours/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "leap-2027",
+      "name": "LEAP 2027 国际科技展会",
+      "start": "2027-04-12",
+      "end": "2027-04-15",
+      "city": "利雅得（Malham）",
+      "venue": "Riyadh Exhibition & Convention Centre（RECC Malham）",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "Tahaluf 等联合主办",
+      "summary": "综合科技展会，同期DeepFest及Tech Arena面向AI、机器人、原型和商业合作；官网称2027 Tech Arena将展示人形机器人等。",
+      "region": "国际",
+      "topics": [
+        "综合科技",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://onegiantleap.com/"
+        },
+        {
+          "label": "官方Tech Arena机器人内容",
+          "url": "https://onegiantleap.com/kn/node/5122"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "12th - 15th April 2027, RECC Malham, Saudi Arabia",
+        "source": "https://onegiantleap.com/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "automate-2027",
+      "name": "Automate 2027 国际机器人与自动化展",
+      "start": "2027-05-10",
+      "end": "2027-05-13",
+      "city": "拉斯维加斯",
+      "venue": "Las Vegas Convention Center",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "Association for Advancing Automation（A3）",
+      "summary": "机器人、机器视觉、运动控制、软件及AI现场展示，同期自动化会议和人形机器人论坛。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.automateshow.com/attend/frequently-asked-questions"
+        },
+        {
+          "label": "官方2027预告与人形论坛",
+          "url": "https://www.automateshow.com/blog/automate-news/automate-2027-save-the-date"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "May 10-13, 2027",
+        "source": "https://www.automateshow.com/attend/frequently-asked-questions"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "icra-2027",
+      "name": "ICRA 2027 IEEE机器人与自动化国际会议",
+      "start": "2027-05-24",
+      "end": "2027-05-28",
+      "city": "首尔",
+      "venue": "Coex Convention & Exhibition Center",
+      "type": "学术会议",
+      "categories": [
+        "学术会议",
+        "行业交流"
+      ],
+      "organizer": "IEEE Robotics and Automation Society",
+      "summary": "IEEE机器人与自动化旗舰学术会议，含论文、工作坊、教程、竞赛与产业展示，适合研发合作和前沿趋势调研。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://2027.ieee-icra.org/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "May 24–28, 2027",
+        "source": "https://2027.ieee-icra.org/"
+      },
+      "forms": [
+        "学术会议",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "automatica-munich-2027",
+      "name": "automatica 2027 慕尼黑智能自动化与机器人展",
+      "start": "2027-06-22",
+      "end": "2027-06-25",
+      "city": "慕尼黑",
+      "venue": "Messe München（East Entrance）",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "Messe München GmbH",
+      "summary": "智能自动化与机器人专业展，面向工业机器人、服务机器人、机器视觉及自动化集成。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "June 22-25, 2027 in Munich",
+        "source": "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "roscon-uk-2027",
+      "name": "ROSCon UK 2027 机器人操作系统开发者大会",
+      "start": "2027-07-05",
+      "end": "2027-07-07",
+      "city": "布里斯托",
+      "venue": "Bristol Robotics Laboratory",
+      "type": "开发者活动",
+      "categories": [
+        "开发者活动",
+        "行业交流"
+      ],
+      "organizer": "ROSCon UK组织团队",
+      "summary": "ROS社区技术交流活动，面向机器人开发者的技术报告、教程、工作坊与社区合作；2027详细议程待公布。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://roscon.org.uk/2026/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "5-7 July 2027 at the Bristol Robotics Laboratory",
+        "source": "https://roscon.org.uk/2026/"
+      },
+      "forms": [
+        "开发者活动",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "tairos-2027",
+      "name": "TAIROS 2027 台湾机器人与智慧自动化展",
+      "start": "2027-08-04",
+      "end": "2027-08-07",
+      "city": "台北",
+      "venue": "台北南港展览馆1、2馆",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "行业交流"
+      ],
+      "organizer": "台湾智慧自动化与机器人协会（TAIROA）、展昭国际企业",
+      "summary": "工业机器人与智能制造展，展示机械臂、AMR、AI视觉及生产自动化解决方案。",
+      "region": "国内",
+      "topics": [
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://tairos.chanchao.com.tw/en"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "4 – 7 AUG 2027",
+        "source": "https://tairos.chanchao.com.tw/en"
+      },
+      "forms": [
+        "展会",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "iros-2027",
+      "name": "IROS 2027 IEEE/RSJ智能机器人与系统国际会议",
+      "start": "2027-09-27",
+      "end": "2027-10-01",
+      "city": "佛罗伦萨",
+      "venue": "Fortezza da Basso",
+      "type": "学术会议",
+      "categories": [
+        "学术会议",
+        "行业交流"
+      ],
+      "organizer": "IEEE、Robotics Society of Japan（RSJ）及IROS组委会",
+      "summary": "主题Human-Centric Robots for Sustainable Life，研究人本机器人、数字化与可持续应用，配套产业赞助和展示。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://2027.ieee-iros.org/"
+        },
+        {
+          "label": "IEEE RAS历届与未来会址",
+          "url": "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "September 27 – October 1, 2027",
+        "source": "https://2027.ieee-iros.org/"
+      },
+      "forms": [
+        "学术会议",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "irsc-2027",
+      "name": "IRSC 2027 国际机器人安全会议",
+      "start": "2027-11-02",
+      "end": "2027-11-04",
+      "city": "印第安纳波利斯",
+      "venue": "The Westin Indianapolis",
+      "type": "大会论坛",
+      "categories": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "organizer": "Association for Advancing Automation（A3）",
+      "summary": "机器人安全标准、风险评估、系统设计及新兴技术的专业交流。2027议程待公布，官网列出协作、移动及AI机器人等关注领域。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.automate.org/events/international-robot-safety-conference/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "November 2-4, 2027",
+        "source": "https://www.automate.org/events/international-robot-safety-conference/"
+      },
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "sps-2027",
+      "name": "SPS 2027 智能生产解决方案展",
+      "start": "2027-11-23",
+      "end": "2027-11-25",
+      "city": "纽伦堡",
+      "venue": "NürnbergMesse",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "行业交流"
+      ],
+      "organizer": "Mesago Messe Frankfurt GmbH",
+      "summary": "工业自动化专业展，覆盖控制、驱动、传感、软件与智能生产系统，可用于机器人产业链配套调研。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://sps.mesago.com/nuernberg/en/expo/for_visitors.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "23 – 25 November 2027",
+        "source": "https://sps.mesago.com/nuernberg/en/expo/for_visitors.html"
+      },
+      "forms": [
+        "展会",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "irex-2027",
+      "name": "iREX 2027 日本国际机器人展",
+      "start": "2027-12-01",
+      "end": "2027-12-04",
+      "city": "东京",
+      "venue": "Tokyo Big Sight 东1–8馆、西3–4馆（计划）",
+      "type": "展会",
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "organizer": "Japan Robot Association（JARA）、The Nikkan Kogyo Shimbun",
+      "summary": "双年制机器人专业展，覆盖工业与服务机器人及核心技术。JARA官方事业计划明确2027年12月1–4日。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.jara.jp/about/img/release/jigyo_keikaku/jara_jigyo_keikaku_2026.pdf"
+        },
+        {
+          "label": "IFR官方活动日历",
+          "url": "https://ifr.org/event/irex-2027"
+        },
+        {
+          "label": "展会官网",
+          "url": "https://irex.nikkan.co.jp/?lang=en"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "会期：2027年12月1日（水）～12月4日（土）",
+        "source": "https://www.jara.jp/about/img/release/jigyo_keikaku/jara_jigyo_keikaku_2026.pdf"
+      },
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "bett-uk-2027",
+      "name": "Bett UK 2027（英国教育科技展）",
+      "start": "2027-01-20",
+      "end": "2027-01-22",
+      "city": "伦敦，英国",
+      "venue": "ExCeL London",
+      "type": "展会",
+      "organizer": "Hyve Group",
+      "summary": "设STEAM & Robotics Zone，展示机器人、编程和动手教学方案。适合机器人教育产品、学校实验实训装备对接；仅将机器人相关展区纳入关注。",
+      "region": "国际",
+      "topics": [
+        "科研教育（具身相关）"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://uk.bettshow.com/"
+        },
+        {
+          "label": "官方机器人教育展区说明",
+          "url": "https://uk.bettshow.com/visit"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "20-22 January 2027",
+        "source": "https://uk.bettshow.com/"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "slas-2027",
+      "name": "SLAS2027国际会议暨展览",
+      "start": "2027-01-30",
+      "end": "2027-02-03",
+      "city": "圣迭戈，美国",
+      "venue": "San Diego Convention Center",
+      "type": "展会",
+      "organizer": "Society for Laboratory Automation and Screening (SLAS)",
+      "summary": "实验室自动化与筛选学会旗舰活动，面向科研人员和实验室自动化用户。关注自动化实验平台、样本处理与机器人实验工作流；展览开放日期为2月1—3日。",
+      "region": "国际",
+      "topics": [
+        "科研教育（具身相关）",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/"
+        },
+        {
+          "label": "官方日程与展览开放时间",
+          "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/schedule-at-a-glance/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "January 30 - February 3, 2027",
+        "source": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/"
+      },
+      "forms": [
+        "展会",
+        "学术会议"
+      ]
+    },
+    {
+      "id": "eurocis-2027",
+      "name": "EuroCIS 2027欧洲零售科技展",
+      "start": "2027-02-16",
+      "end": "2027-02-18",
+      "city": "杜塞尔多夫，德国",
+      "venue": "Messe Düsseldorf",
+      "type": "展会",
+      "organizer": "Messe Düsseldorf GmbH",
+      "summary": "零售技术专业展，Food Service Innovation Hub明确覆盖智能售货机、自提柜、烹饪机器人、咖啡机器人和服务机器人，适合无人零售及门店自动化场景合作。",
+      "region": "国际",
+      "topics": [
+        "即时零售",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.eurocis-tradefair.com/en/Visit/Preparation/At_a_glance"
+        },
+        {
+          "label": "官方餐饮零售机器人专题",
+          "url": "https://www.eurocis-tradefair.com/en/visit/special-areas/food-service-innovation-hub"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "16-18 February 2027",
+        "source": "https://www.eurocis-tradefair.com/en/Visit/Preparation/At_a_glance"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "ave-2027",
+      "name": "第十四届亚洲自助售货及智慧零售博览交易会（AVE 2027）",
+      "start": "2027-03-04",
+      "end": "2027-03-06",
+      "city": "广州",
+      "venue": "中国进出口商品交易会展馆",
+      "type": "展会",
+      "organizer": "广东鸿威国际会展集团有限公司",
+      "summary": "展品明确覆盖自动售货机、智能货柜、无人便利店、零售机器人及自助结算系统，直接面向无人零售落地与设备采购。采用2026年11月官宣场馆；旧产品介绍正文曾出现保利世贸场馆信息。",
+      "region": "国内",
+      "topics": [
+        "即时零售",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.gzhw.com/news/1982-cn.html"
+        },
+        {
+          "label": "主办方展会产品页",
+          "url": "https://www.gzhw.com/products/99-cn.html"
+        },
+        {
+          "label": "广交会展馆官方档期",
+          "url": "https://www.ciefc.com/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "展会时间：2027年3月4-6日",
+        "source": "https://www.gzhw.com/news/1982-cn.html"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "ccfa-ai-spark-2027",
+      "name": "2027CCFA全零售AI火花大会",
+      "start": "2027-04-13",
+      "end": "2027-04-14",
+      "city": "郑州",
+      "venue": "中原国际会展中心",
+      "type": "大会论坛",
+      "organizer": "中国连锁经营协会、北京智合联创展览有限公司",
+      "summary": "CHINASHOP同期零售AI行业大会，适合对接商超数字化及门店智能应用客户。属于零售应用渠道活动；具体机器人专题及演讲安排待官方进一步发布。",
+      "region": "国内",
+      "topics": [
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.chinashop.cc/2027/buytickets/guide"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2027CCFA全零售AI火花大会；2027年4月13-14日",
+        "source": "https://www.chinashop.cc/2027/buytickets/guide"
+      },
+      "forms": [
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "chinashop-2027",
+      "name": "第二十七届中国零售业博览会（CHINASHOP 2027）",
+      "start": "2027-04-14",
+      "end": "2027-04-16",
+      "city": "郑州",
+      "venue": "中原国际会展中心",
+      "type": "展会",
+      "organizer": "中国连锁经营协会、北京智合联创展览有限公司",
+      "summary": "覆盖零售AI、物联网、门店设备以及仓储分拣自动化，适合商超无人化、机器人门店应用及履约设备合作。属于即时零售产业链相关展会。",
+      "region": "国内",
+      "topics": [
+        "即时零售",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.chinashop.cc/2027/buytickets/guide"
+        },
+        {
+          "label": "官方展品与物流自动化范围",
+          "url": "https://global.chinashop.cc/overview"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "举办时间：2027年4月14-16日（3天）",
+        "source": "https://www.chinashop.cc/2027/buytickets/guide"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "promat-2027",
+      "name": "ProMat 2027制造与供应链技术展",
+      "start": "2027-04-19",
+      "end": "2027-04-21",
+      "city": "芝加哥，美国",
+      "venue": "McCormick Place",
+      "type": "展会",
+      "organizer": "MHI",
+      "summary": "制造、物料搬运和供应链专业展，适合智能仓储及订单履约自动化方案对接。具身关联集中在仓内移动、搬运、拣选及机器人系统集成。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.promatshow.com/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "McCormick Place - Chicago, IL | April 19-21, 2027",
+        "source": "https://www.promatshow.com/"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "logimat-china-2027",
+      "name": "LogiMAT China 2027国际内部物流解决方案及流程管理展览会",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "city": "深圳",
+      "venue": "深圳会展中心（福田）",
+      "type": "展会",
+      "organizer": "斯图加特展览（南京）有限公司",
+      "summary": "聚焦仓储、搬运、拣选、分拣等内部物流自动化，与机器人产业链活动FAIR plus同期。适合AMR、物流机器人和零售仓配履约解决方案对接。",
+      "region": "国内",
+      "topics": [
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.logimat.cn/about_venue"
+        },
+        {
+          "label": "德国母展官方确认中国届日期",
+          "url": "https://www.logimat-messe.de/de/node/68197"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2027年4月21-23日深圳会展中心（福田）",
+        "source": "https://www.logimat.cn/about_venue"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "china-education-equipment-89-2027",
+      "name": "第89届中国教育装备展示会",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "city": "郑州",
+      "venue": "中原国际会展中心",
+      "type": "展会",
+      "organizer": "中国教育装备行业协会",
+      "summary": "本届主题为人工智能引领教育装备高质量发展，集中展示实验实训装备；展示范围明确列有创客教育、机器人和VR技术，适合机器人教育及教学实验平台采购对接。",
+      "region": "国内",
+      "topics": [
+        "科研教育（具身相关）"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.ceieaexpo.org/cnt_791.html"
+        },
+        {
+          "label": "官方展品范围含机器人",
+          "url": "https://www.ceieaexpo.org/cnt_30.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "展出时间：2027年4月23日至25日",
+        "source": "https://www.ceieaexpo.org/cnt_791.html"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "interweighing-2027",
+      "name": "2027中国国际衡器展览会（智慧零售设备展区）",
+      "start": "2027-04-26",
+      "end": "2027-04-28",
+      "city": "上海",
+      "venue": "上海新国际博览中心W3、W4、W5馆",
+      "type": "展会",
+      "organizer": "中国衡器协会",
+      "summary": "衡器行业展增设智慧零售设备展区，官方范围含自动售货柜、智能店铺和售货亭等。适合无人门店称重感知与智能货柜合作；具身关联为末端感知和零售终端配套。",
+      "region": "国内",
+      "topics": [
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.weighment.com/exhi2027/apply.asp"
+        },
+        {
+          "label": "协会2027办展通知与智慧零售范围",
+          "url": "https://www.weighment.com/exhi2027/2027.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "展览日期：2027年4月26日 - 28日",
+        "source": "https://www.weighment.com/exhi2027/apply.asp"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "nama-show-2027",
+      "name": "The NAMA Show 2027美国便利服务与自助零售展",
+      "start": "2027-05-05",
+      "end": "2027-05-07",
+      "city": "新奥尔良，美国",
+      "venue": "New Orleans Ernest N. Morial Convention Center",
+      "type": "展会",
+      "organizer": "National Automatic Merchandising Association (NAMA)",
+      "summary": "面向便利服务、自助零售及售货设备，展示推动自助零售体验的技术与设备创新。适合自动售货、微型无人店和智能零售终端商业合作。",
+      "region": "国际",
+      "topics": [
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://namanow.org/network/"
+        },
+        {
+          "label": "2027官方展会日程与自助零售说明",
+          "url": "https://thenamashow.org/schedule-at-a-glance-2027/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "May 5-7, 2027",
+        "source": "https://namanow.org/network/"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "cisile-2027",
+      "name": "第二十四届中国国际科学仪器及实验室装备展览会（CISILE 2027）",
+      "start": "2027-05-26",
+      "end": "2027-05-28",
+      "city": "北京",
+      "venue": "国家会议中心（二期）",
+      "type": "展会",
+      "organizer": "中国仪器仪表行业协会、世信国际会展集团",
+      "summary": "官方明确规划全自动实验室专题展区，展品范围列有实验室机器人、全自动化实验室仪器及智慧实验室系统，适合科研机器人与自动化实验平台供应商。",
+      "region": "国内",
+      "topics": [
+        "科研教育（具身相关）",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.cisile.com.cn/cnt_20.html"
+        },
+        {
+          "label": "官方展品范围含实验室机器人",
+          "url": "https://www.cisile.com.cn/cnt_21.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "展出时间：2027 年 5 月 26-28 日",
+        "source": "https://www.cisile.com.cn/cnt_20.html"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "let-guangzhou-2027",
+      "name": "2027中国（广州）国际物流装备与技术展览会（LET）",
+      "start": "2027-06-02",
+      "end": "2027-06-04",
+      "city": "广州",
+      "venue": "中国进出口商品交易会展馆A区",
+      "type": "展会",
+      "organizer": "汉诺威米兰佰特展览（广州）有限公司",
+      "summary": "官方2027展会介绍明确突出AI与具身智能在物流中的应用，覆盖AGV/AMR、物流机器人、无人配送车及仓储分拣。适合零售仓配自动化、物流机器人供需对接。",
+      "region": "国内",
+      "topics": [
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.chinalet.cn/home/"
+        },
+        {
+          "label": "德国汉诺威主办集团官方2027档期",
+          "url": "https://www.messe.de/de/messen/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "举办时间：2027年6月2-4日",
+        "source": "https://www.chinalet.cn/home/"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "isre-2027",
+      "name": "ISRE 2027第十二届国际智慧零售博览会",
+      "start": "2027-09-01",
+      "end": "2027-09-03",
+      "city": "深圳",
+      "venue": "深圳国际会展中心（宝安新馆）",
+      "type": "展会",
+      "organizer": "深圳市物联网产业协会；承办：深圳市物联传媒有限公司",
+      "summary": "智慧零售和无人零售专业展，智慧门店范围包括智能货架、智能购物车、导购机器人及AI识客系统，适合零售终端机器人及无人店方案合作。",
+      "region": "国内",
+      "topics": [
+        "即时零售",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.urexpo.com.cn/HTMLIntro.aspx"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "时 间：2027年09月1-3日",
+        "source": "https://www.urexpo.com.cn/HTMLIntro.aspx"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "cemat-asia-2027",
+      "name": "CeMAT ASIA 2027亚洲国际物流技术与运输系统展览会",
+      "start": "2027-10-27",
+      "end": "2027-10-30",
+      "city": "上海",
+      "venue": "上海新国际博览中心",
+      "type": "展会",
+      "organizer": "德国汉诺威展览公司、汉诺威米兰展览（上海）有限公司、中国物流与采购联合会、中国机械工程学会",
+      "summary": "展品覆盖系统集成、AGV与物流机器人、输送分拣等，适合智能仓储与零售履约自动化采购、物流机器人技术合作。",
+      "region": "国内",
+      "topics": [
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.cemat-asia.com/about_us/show-cn_313.html"
+        },
+        {
+          "label": "主办集团官方日期及组织机构",
+          "url": "https://www.hmf-china.com/En/Events/Information/?CID=14&EID=52"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "日期：2027年10月27-30日",
+        "source": "https://www.cemat-asia.com/about_us/show-cn_313.html"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "analytica-china-2027",
+      "name": "analytica China 2027慕尼黑上海分析生化展",
+      "start": "2027-11-03",
+      "end": "2027-11-05",
+      "city": "上海",
+      "venue": "上海新国际博览中心",
+      "type": "展会",
+      "organizer": "慕尼黑博览集团、慕尼黑展览（上海）有限公司",
+      "summary": "官方主题板块包含实验室自动化与数字化，适合自动化实验设备、样本处理和科研机器人工作流对接。以实验室自动化场景纳入，具体机器人展商以当届名单为准。",
+      "region": "国内",
+      "topics": [
+        "科研教育（具身相关）",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2027届信息",
+          "url": "https://www.analyticachina.com.cn/en/"
+        },
+        {
+          "label": "2027官方开放日期",
+          "url": "https://www.analyticachina.com.cn/en/analytica-china-2027/Plan-Your-Visit/Opening-Hours"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "November 3-5, 2027",
+        "source": "https://www.analyticachina.com.cn/en/"
+      },
+      "forms": [
+        "展会"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "wrc-2027-watch",
+      "name": "WRC 2027 世界机器人大会",
+      "start": null,
+      "end": null,
+      "city": "中国·北京",
+      "venue": "待公布",
+      "type": "展会",
+      "organizer": "中国电子学会、世界机器人合作组织等",
+      "summary": "主办方已宣布2027年8月18日启幕，完整展期、会场及2027报名细节待公布。仅记录已官宣开幕日，不采用第三方推定8月22日闭幕。",
+      "region": "国内",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://wrc.cie.org.cn/news/3616.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2027世界机器人大会的启幕时间也在闭幕式上重磅发布，2027年8月18日",
+        "source": "https://wrc.cie.org.cn/news/3616.html"
+      },
+      "knownOpening": "2027-08-18",
+      "categories": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "year": 2027,
+      "forms": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ]
+    },
+    {
+      "id": "waic-2027-watch",
+      "name": "WAIC 2027 世界人工智能大会",
+      "start": null,
+      "end": null,
+      "city": "中国·上海（上届）",
+      "venue": "待公布",
+      "type": "展会",
+      "organizer": "以官方更新为准",
+      "summary": "尚未核到2027完整日期。已核官方2026年活动为7月17–20日、上海世博展览馆；该日期只作上一届证据，不移用于2027。",
+      "region": "国内",
+      "topics": [
+        "综合科技",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "大会官网",
+          "url": "https://www.worldaic.com.cn/"
+        },
+        {
+          "label": "国家科技创新中心活动信息（来源为承办单位东浩兰生）",
+          "url": "https://www.ncsti.gov.cn/kcfw/hy/202606/t20260630_250518.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2026年7月17-20日",
+        "source": "https://www.ncsti.gov.cn/kcfw/hy/202606/t20260630_250518.html"
+      },
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-07-17",
+        "end": "2026-07-20",
+        "venue": "上海世博展览馆"
+      },
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "year": 2027,
+      "forms": [
+        "展会",
+        "大会论坛"
+      ]
+    },
+    {
+      "id": "roscon-global-2027-watch",
+      "name": "ROSCon Global 2027",
+      "start": null,
+      "end": null,
+      "city": "待公布",
+      "venue": "待公布",
+      "type": "开发者活动",
+      "organizer": "Open Robotics / ROSCon组织委员会",
+      "summary": "未核到2027日期和城市。官方2026赞助手册记载上届为9月22–24日多伦多，不据此推算2027。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://roscon.ros.org/2026/img/ROSCon2026SponsorProspectus.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "September 22–24, 2026 | Sheraton Centre Downtown Toronto",
+        "source": "https://roscon.ros.org/2026/img/ROSCon2026SponsorProspectus.pdf"
+      },
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-22",
+        "end": "2026-09-24",
+        "city": "加拿大·多伦多"
+      },
+      "year": 2027,
+      "forms": [
+        "开发者活动"
+      ]
+    },
+    {
+      "id": "corl-2027-watch",
+      "name": "CoRL 2027 机器人学习会议",
+      "start": null,
+      "end": null,
+      "city": "待公布",
+      "venue": "待公布",
+      "type": "学术会议",
+      "organizer": "以官方更新为准",
+      "summary": "官方仍为CoRL2026页面，未核到2027日期和地点。上届11月9–12日于奥斯汀举行。",
+      "region": "国际",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.corl.org/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "November 9-12, 2026 | Austin, Texas, US",
+        "source": "https://www.corl.org/"
+      },
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-09",
+        "end": "2026-11-12",
+        "city": "美国·奥斯汀"
+      },
+      "year": 2027,
+      "forms": [
+        "学术会议"
+      ]
+    },
+    {
+      "id": "humanoids-2027-watch",
+      "name": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
+      "start": null,
+      "end": null,
+      "city": "待公布",
+      "venue": "待公布",
+      "type": "学术会议",
+      "organizer": "IEEE Robotics and Automation Society",
+      "summary": "IEEE RAS于2026年11月发布2027承办征集，候选区域为欧洲、中东与非洲；尚未核到正式日期和会址。",
+      "region": "国际",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "invites proposals to organize and host Humanoids 2027",
+        "source": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/"
+      },
+      "year": 2027,
+      "forms": [
+        "学术会议"
+      ]
+    },
+    {
+      "id": "roman-2027-watch",
+      "name": "IEEE RO-MAN 2027 人机交互通信会议",
+      "start": null,
+      "end": null,
+      "city": "加拿大·滑铁卢",
+      "venue": "待公布",
+      "type": "学术会议",
+      "organizer": "IEEE RO-MAN组织委员会",
+      "summary": "官方已公布2027会址为加拿大安大略省滑铁卢，尚未核到2027日期。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://ro-man.org/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "RO-MAN2027 will be held in Waterloo, Ontario, Canada.",
+        "source": "https://ro-man.org/"
+      },
+      "year": 2027,
+      "forms": [
+        "学术会议"
+      ]
+    },
+    {
+      "id": "heec-2027-watch",
+      "name": "2027高等教育博览会（高博会）",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "city": "天津（官方预告）",
+      "venue": "待官方公布",
+      "type": "展会",
+      "organizer": "中国高等教育学会",
+      "summary": "官方第64届展后报道预告明年5月相约天津，但未见可核验的2027具体起止日，列为待定。上届展示高端实训机器人、实验室装备及AI教育方案，具备科研教育机器人关联。",
+      "region": "国内",
+      "topics": [
+        "科研教育（具身相关）"
+      ],
+      "sources": [
+        {
+          "label": "官方第64届总结及次年5月天津预告",
+          "url": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": null,
+      "lastEdition": {
+        "year": 2026,
+        "start": "2026-05-22",
+        "end": "2026-05-24",
+        "quote": "5月24日，为期三天的第64届高等教育博览会在南昌圆满落下帷幕。",
+        "source": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+      },
+      "nextEditionEvidence": {
+        "quote": "明年5月，相约天津！",
+        "source": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+      },
+      "forms": [
+        "展会"
+      ]
+    },
+    {
+      "id": "cilf-2027-watch",
+      "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "city": "深圳",
+      "venue": "待官方公布",
+      "type": "展会",
+      "organizer": "深圳市物流与供应链管理协会等（2027届以正式通知为准）",
+      "summary": "已发现第三方声称2027年9月22—24日，但所核验的官方网站仍为2026届议程，故不填入2027日历。上届明确设无人物流产业发展大会及智能驾驶产业论坛，适合无人配送与物流机器人合作。",
+      "region": "国内",
+      "topics": [
+        "即时零售",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方2026届完整议程",
+          "url": "https://scmfair.com/event-highlights/agenda/agenda-2026/"
+        },
+        {
+          "label": "官方展会主页",
+          "url": "https://scmfair.com/zh/homepage/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": null,
+      "lastEdition": {
+        "year": 2026,
+        "start": "2026-12-02",
+        "end": "2026-12-04",
+        "quote": "Wednesday, 2 December 2026; Friday, 4 December 2026",
+        "source": "https://scmfair.com/event-highlights/agenda/agenda-2026/"
+      },
+      "forms": [
+        "展会"
       ]
     }
   ]
