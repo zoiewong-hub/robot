@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 3,
-  "startedAt": "2026-12-10T05:17:36.827Z",
-  "completedAt": "2026-12-10T05:17:47.071Z",
+  "startedAt": "2026-12-10T07:08:47.695Z",
+  "completedAt": "2026-12-10T07:08:56.720Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T05:17:37.346Z",
+      "checkedAt": "2026-12-10T07:08:48.278Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-10T05:17:37.684Z",
+      "checkedAt": "2026-12-10T07:08:48.668Z",
       "status": "complete",
       "results": [
         {
@@ -138,7 +138,7 @@
       "query": "女性",
       "calendar": "women",
       "award": "",
-      "checkedAt": "2026-12-10T05:17:38.197Z",
+      "checkedAt": "2026-12-10T07:08:49.255Z",
       "status": "complete",
       "results": [
         {
@@ -147,6 +147,15 @@
           "publishedAt": "2026-12-10T01:29:23.000Z",
           "publisherUrl": "https://china.kyodonews.net/",
           "publisherName": "共同网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "高市早苗被列为《福布斯》“全球最具影响力女性”榜单榜首，欧盟委员会主席第二，意总理第三；日媒讽刺：她的“负面影响”确实大得惊人 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92ZHNDdFZIQUxmWUNEZWhrN19Lb3AxdVp0Y3NlU1JCV19ld0NZdDBWTUNNaGRIbE1UQWhObU1UVHZfZWk5RFJ0RnFFLVJBNldxQ0NXY3o1Wkp2X0N1Z05QTw?oc=5",
+          "publishedAt": "2026-12-10T05:21:45.000Z",
+          "publisherUrl": "https://www.thepaper.cn/",
+          "publisherName": "ThePaper.cn",
           "official": false,
           "verification": "检索发现"
         },
@@ -185,15 +194,6 @@
           "publisherName": "IDNFinancials",
           "official": false,
           "verification": "检索发现"
-        },
-        {
-          "title": "康方生物夏瑜入选2026年《财富》中国最具影响力的商界女性榜单 - 中山Plus",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IUWgzOVYyVDBMNnpkQmN4WlpnM2VDMm9JSVkwaU9rZktWQnV0LVQzVU0tOU9Sc2UtUHdmTFpST0ZuMVc5b1V3X2N1clBjS2h1aERMZFV1emtFYkN6V2ZtTmRyTXdzSkR4dVBF?oc=5",
-          "publishedAt": "2026-10-10T07:00:00.000Z",
-          "publisherUrl": "https://zsrbapp.zsnews.cn/",
-          "publisherName": "中山Plus",
-          "official": false,
-          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -216,7 +216,7 @@
       "query": "清华",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T05:17:38.630Z",
+      "checkedAt": "2026-12-10T07:08:49.752Z",
       "status": "complete",
       "results": [
         {
@@ -294,7 +294,7 @@
       "query": "投资",
       "calendar": "both",
       "award": "",
-      "checkedAt": "2026-12-10T05:17:39.092Z",
+      "checkedAt": "2026-12-10T07:08:50.247Z",
       "status": "complete",
       "results": [
         {
@@ -378,7 +378,7 @@
       "query": "亚太最具影响力青年女性TOP100",
       "calendar": "women",
       "award": "women-apea-top100",
-      "checkedAt": "2026-12-10T05:17:39.571Z",
+      "checkedAt": "2026-12-10T07:08:50.675Z",
       "status": "complete",
       "results": [
         {
@@ -409,18 +409,18 @@
           "verification": "检索发现"
         },
         {
-          "title": "迪丽热巴入选2026亚太最具影响力青年女性TOP100和2026亚太U35行业先锋领袖 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTkwzVVB3cEhSN01qb1EyamRVQjJaWmN6VE1zQy01QjlscFF6MzIzWVh2MW9qN0prRFY0YlRZa01iSzVfTXMtQkZyMTl0dEticlhvYTFUSXJHeDVwOVlvcXFFaw?oc=5",
-          "publishedAt": "2026-11-22T08:00:00.000Z",
+          "title": "杨紫入选亚太影响力榜单，博主质疑营销捆绑|杨紫工作室|APEA|亚太最具影响力青年女性TOP100 榜单_新浪新闻 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMeUR2XzZ0VzRMM2dRRlp0R0R1OUtwaF9uUTNaUXdFcXRlRkVUYV8yV0NuLTc4and6cTY2M0tWQjFnM0NreHpyZ3A5SG9pTWF4N0RmSUhRZUFLNzFNN2owek9QRQ?oc=5",
+          "publishedAt": "2026-11-25T06:03:00.000Z",
           "publisherUrl": "https://www.sina.cn/",
           "publisherName": "新浪网",
           "official": false,
           "verification": "检索发现"
         },
         {
-          "title": "杨紫入选亚太影响力榜单，博主质疑营销捆绑|杨紫工作室|APEA|亚太最具影响力青年女性TOP100 榜单_新浪新闻 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMeUR2XzZ0VzRMM2dRRlp0R0R1OUtwaF9uUTNaUXdFcXRlRkVUYV8yV0NuLTc4and6cTY2M0tWQjFnM0NreHpyZ3A5SG9pTWF4N0RmSUhRZUFLNzFNN2owek9QRQ?oc=5",
-          "publishedAt": "2026-11-25T06:03:00.000Z",
+          "title": "迪丽热巴入选2026亚太最具影响力青年女性TOP100和2026亚太U35行业先锋领袖 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTkwzVVB3cEhSN01qb1EyamRVQjJaWmN6VE1zQy01QjlscFF6MzIzWVh2MW9qN0prRFY0YlRZa01iSzVfTXMtQkZyMTl0dEticlhvYTFUSXJHeDVwOVlvcXFFaw?oc=5",
+          "publishedAt": "2026-11-22T08:00:00.000Z",
           "publisherUrl": "https://www.sina.cn/",
           "publisherName": "新浪网",
           "official": false,
@@ -447,7 +447,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T05:17:40.302Z",
+      "checkedAt": "2026-12-10T07:08:51.062Z",
       "status": "complete",
       "results": [
         {
@@ -486,7 +486,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T05:17:40.677Z",
+      "checkedAt": "2026-12-10T07:08:51.347Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -509,7 +509,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-10T05:17:40.677Z",
+      "checkedAt": "2026-12-10T07:08:51.347Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -527,7 +527,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-10T05:17:40.677Z",
+      "checkedAt": "2026-12-10T07:08:51.347Z",
       "status": "complete",
       "results": [
         {
@@ -558,7 +558,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T05:17:42.055Z",
+      "checkedAt": "2026-12-10T07:08:52.784Z",
       "status": "complete",
       "results": [
         {
@@ -619,7 +619,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "women",
       "award": "sra",
-      "checkedAt": "2026-12-10T05:17:43.855Z",
+      "checkedAt": "2026-12-10T07:08:53.902Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -637,7 +637,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "women",
       "award": "fortune",
-      "checkedAt": "2026-12-10T05:17:43.855Z",
+      "checkedAt": "2026-12-10T07:08:53.902Z",
       "status": "complete",
       "results": [
         {
@@ -668,7 +668,7 @@
       "query": "全球青年领军者计划",
       "calendar": "women",
       "award": "wic-youth",
-      "checkedAt": "2026-12-10T05:17:43.856Z",
+      "checkedAt": "2026-12-10T07:08:53.902Z",
       "status": "complete",
       "results": [
         {
@@ -729,7 +729,7 @@
       "query": "中国最具影响力的商界女性",
       "calendar": "women",
       "award": "fortune-mpw",
-      "checkedAt": "2026-12-10T05:17:44.099Z",
+      "checkedAt": "2026-12-10T07:08:54.130Z",
       "status": "complete",
       "results": [
         {
@@ -760,7 +760,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T05:17:44.424Z",
+      "checkedAt": "2026-12-10T07:08:54.445Z",
       "status": "complete",
       "results": [
         {
@@ -791,7 +791,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T05:17:44.749Z",
+      "checkedAt": "2026-12-10T07:08:54.759Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -809,7 +809,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T05:17:44.749Z",
+      "checkedAt": "2026-12-10T07:08:54.759Z",
       "status": "complete",
       "results": [
         {
@@ -924,7 +924,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T05:17:45.340Z",
+      "checkedAt": "2026-12-10T07:08:54.855Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -942,7 +942,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T05:17:45.340Z",
+      "checkedAt": "2026-12-10T07:08:54.855Z",
       "status": "complete",
       "results": [
         {
@@ -967,7 +967,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T05:17:45.340Z",
+      "checkedAt": "2026-12-10T07:08:54.855Z",
       "status": "complete",
       "results": [
         {
@@ -1039,11 +1039,11 @@
   "calendarUpdates": [],
   "calendarSync": {
     "added": 0,
-    "matched": 30,
+    "matched": 27,
     "updatedDates": 0,
-    "ignored": 73,
-    "at": "2026-12-10T05:18:03.752Z",
-    "programs": 12,
+    "ignored": 66,
+    "at": "2026-12-10T07:09:14.878Z",
+    "programs": 11,
     "totalCandidates": 26
   }
 }

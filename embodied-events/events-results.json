@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "configRevision": 1,
-  "startedAt": "2026-12-10T05:18:46.434Z",
-  "completedAt": "2026-12-10T05:19:24.801Z",
+  "configRevision": 2,
+  "startedAt": "2026-12-10T07:10:05.090Z",
+  "completedAt": "2026-12-10T07:10:53.600Z",
   "sources": [
     {
       "id": "events-source-0",
@@ -52,7 +52,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 0
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -61,7 +61,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:47.328Z"
+      "checkedAt": "2026-12-10T07:10:06.225Z"
     },
     {
       "id": "events-source-1",
@@ -146,14 +146,14 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "read",
-          "count": 12
+          "status": "error",
+          "error": "RSS HTTP 429"
         },
         {
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 8
         },
         {
           "name": "Google News RSS",
@@ -162,7 +162,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T05:18:53.029Z"
+      "checkedAt": "2026-12-10T07:10:11.779Z"
     },
     {
       "id": "events-source-2",
@@ -256,7 +256,7 @@
           "count": 8
         }
       ],
-      "checkedAt": "2026-12-10T05:18:50.124Z"
+      "checkedAt": "2026-12-10T07:10:09.189Z"
     },
     {
       "id": "events-source-3",
@@ -315,7 +315,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:47.393Z"
+      "checkedAt": "2026-12-10T07:10:06.409Z"
     },
     {
       "id": "events-source-4",
@@ -412,11 +412,11 @@
         {
           "name": "Google News RSS",
           "year": 2027,
-          "status": "read",
-          "count": 12
+          "status": "error",
+          "error": "RSS HTTP 429"
         }
       ],
-      "checkedAt": "2026-12-10T05:18:50.378Z"
+      "checkedAt": "2026-12-10T07:10:09.519Z"
     },
     {
       "id": "events-source-5",
@@ -468,7 +468,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:48.008Z"
+      "checkedAt": "2026-12-10T07:10:07.351Z"
     },
     {
       "id": "events-source-6",
@@ -511,7 +511,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 3
         },
         {
           "name": "Google News RSS",
@@ -520,32 +520,39 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:48.726Z"
+      "checkedAt": "2026-12-10T07:10:08.153Z"
     },
     {
       "id": "events-source-7",
       "name": "ERF 2027 欧洲机器人论坛",
       "url": "https://erf2027.eu/",
-      "status": "error",
+      "status": "complete",
       "queries": [
         "site:erf2027.eu 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
         "site:erf2027.eu 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 0,
-      "failed": 2,
+      "read": 1,
+      "failed": 0,
       "results": [
         {
           "title": "ERF 2027 欧洲机器人论坛",
           "url": "https://erf2027.eu/",
-          "status": "正文未读取",
-          "reason": "robots.txt 访问失败"
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        },
+        {
+          "title": "ERF 2027 欧洲机器人论坛",
+          "url": "https://erf2027.eu/",
+          "year": 2027,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
         }
       ],
       "providers": [
         {
           "name": "官网直接读取",
-          "status": "error",
-          "error": "robots.txt 访问失败"
+          "status": "read"
         },
         {
           "name": "Bing RSS",
@@ -572,7 +579,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:55.857Z"
+      "checkedAt": "2026-12-10T07:10:12.185Z"
     },
     {
       "id": "events-source-8",
@@ -659,7 +666,7 @@
           "count": 6
         }
       ],
-      "checkedAt": "2026-12-10T05:18:53.167Z"
+      "checkedAt": "2026-12-10T07:10:12.221Z"
     },
     {
       "id": "events-source-9",
@@ -718,7 +725,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:51.725Z"
+      "checkedAt": "2026-12-10T07:10:10.801Z"
     },
     {
       "id": "events-source-10",
@@ -798,7 +805,7 @@
           "count": 5
         }
       ],
-      "checkedAt": "2026-12-10T05:18:55.091Z"
+      "checkedAt": "2026-12-10T07:10:13.838Z"
     },
     {
       "id": "events-source-11",
@@ -850,7 +857,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:54.902Z"
+      "checkedAt": "2026-12-10T07:10:13.493Z"
     },
     {
       "id": "events-source-12",
@@ -893,8 +900,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "read",
-          "count": 7
+          "status": "error",
+          "error": "RSS HTTP 429"
         },
         {
           "name": "Bing RSS",
@@ -909,7 +916,7 @@
           "count": 6
         }
       ],
-      "checkedAt": "2026-12-10T05:18:55.676Z"
+      "checkedAt": "2026-12-10T07:10:14.432Z"
     },
     {
       "id": "events-source-13",
@@ -959,7 +966,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 8
         },
         {
           "name": "Google News RSS",
@@ -968,7 +975,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:57.363Z"
+      "checkedAt": "2026-12-10T07:10:14.936Z"
     },
     {
       "id": "events-source-14",
@@ -1011,7 +1018,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 7
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -1020,7 +1027,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:56.253Z"
+      "checkedAt": "2026-12-10T07:10:14.357Z"
     },
     {
       "id": "events-source-15",
@@ -1063,7 +1070,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1072,7 +1079,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:56.823Z"
+      "checkedAt": "2026-12-10T07:10:14.572Z"
     },
     {
       "id": "events-source-16",
@@ -1150,7 +1157,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 8
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -1159,7 +1166,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:57.068Z"
+      "checkedAt": "2026-12-10T07:10:15.465Z"
     },
     {
       "id": "events-source-17",
@@ -1225,7 +1232,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:58.206Z"
+      "checkedAt": "2026-12-10T07:10:16.415Z"
     },
     {
       "id": "events-source-18",
@@ -1289,7 +1296,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1298,7 +1305,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:00.056Z"
+      "checkedAt": "2026-12-10T07:10:17.446Z"
     },
     {
       "id": "events-source-19",
@@ -1334,8 +1341,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         },
         {
           "name": "Bing RSS",
@@ -1350,7 +1357,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:59.091Z"
+      "checkedAt": "2026-12-10T07:10:16.739Z"
     },
     {
       "id": "events-source-20",
@@ -1409,7 +1416,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:18:59.982Z"
+      "checkedAt": "2026-12-10T07:10:17.739Z"
     },
     {
       "id": "events-source-21",
@@ -1480,7 +1487,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 8
         },
         {
           "name": "Google News RSS",
@@ -1489,7 +1496,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:00.868Z"
+      "checkedAt": "2026-12-10T07:10:19.694Z"
     },
     {
       "id": "events-source-22",
@@ -1546,7 +1553,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 7
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1555,7 +1562,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:00.954Z"
+      "checkedAt": "2026-12-10T07:10:17.792Z"
     },
     {
       "id": "events-source-23",
@@ -1590,7 +1597,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 6
         },
         {
           "name": "Google News RSS",
@@ -1599,7 +1606,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:01.581Z"
+      "checkedAt": "2026-12-10T07:10:18.878Z"
     },
     {
       "id": "events-source-24",
@@ -1683,7 +1690,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1692,7 +1699,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:23.270Z"
+      "checkedAt": "2026-12-10T07:10:23.942Z"
     },
     {
       "id": "events-source-25",
@@ -1736,7 +1743,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:02.516Z"
+      "checkedAt": "2026-12-10T07:10:19.272Z"
     },
     {
       "id": "events-source-26",
@@ -1820,7 +1827,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1829,7 +1836,7 @@
           "count": 2
         }
       ],
-      "checkedAt": "2026-12-10T05:19:04.327Z"
+      "checkedAt": "2026-12-10T07:10:22.031Z"
     },
     {
       "id": "events-source-27",
@@ -1886,7 +1893,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1895,7 +1902,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T05:19:04.711Z"
+      "checkedAt": "2026-12-10T07:10:22.366Z"
     },
     {
       "id": "events-source-28",
@@ -1939,7 +1946,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:03.478Z"
+      "checkedAt": "2026-12-10T07:10:20.543Z"
     },
     {
       "id": "events-source-29",
@@ -1991,7 +1998,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:10.481Z"
+      "checkedAt": "2026-12-10T07:10:27.587Z"
     },
     {
       "id": "events-source-30",
@@ -2057,7 +2064,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:07.986Z"
+      "checkedAt": "2026-12-10T07:10:25.607Z"
     },
     {
       "id": "events-source-31",
@@ -2133,7 +2140,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 4
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -2142,7 +2149,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:08.769Z"
+      "checkedAt": "2026-12-10T07:10:26.488Z"
     },
     {
       "id": "events-source-32",
@@ -2186,7 +2193,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:08.606Z"
+      "checkedAt": "2026-12-10T07:10:24.613Z"
     },
     {
       "id": "events-source-33",
@@ -2245,7 +2252,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:11.113Z"
+      "checkedAt": "2026-12-10T07:10:27.933Z"
     },
     {
       "id": "events-source-34",
@@ -2289,7 +2296,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T05:19:14.130Z"
+      "checkedAt": "2026-12-10T07:10:29.134Z"
     },
     {
       "id": "events-source-35",
@@ -2341,7 +2348,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:14.845Z"
+      "checkedAt": "2026-12-10T07:10:30.637Z"
     },
     {
       "id": "events-source-36",
@@ -2384,7 +2391,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -2393,7 +2400,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:14.340Z"
+      "checkedAt": "2026-12-10T07:10:30.447Z"
     },
     {
       "id": "events-source-37",
@@ -2443,7 +2450,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 7
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -2452,7 +2459,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:17.068Z"
+      "checkedAt": "2026-12-10T07:10:30.796Z"
     },
     {
       "id": "events-source-38",
@@ -2510,7 +2517,7 @@
           "name": "Google News RSS",
           "year": 2026,
           "status": "read",
-          "count": 8
+          "count": 9
         },
         {
           "name": "Bing RSS",
@@ -2525,7 +2532,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:18.512Z"
+      "checkedAt": "2026-12-10T07:10:33.129Z"
     },
     {
       "id": "events-source-39",
@@ -2560,7 +2567,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 7
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -2569,7 +2576,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T05:19:18.975Z"
+      "checkedAt": "2026-12-10T07:10:35.125Z"
     },
     {
       "id": "events-source-40",
@@ -2621,7 +2628,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:18.189Z"
+      "checkedAt": "2026-12-10T07:10:31.768Z"
     },
     {
       "id": "events-source-41",
@@ -2708,7 +2715,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:20.883Z"
+      "checkedAt": "2026-12-10T07:10:35.413Z"
     },
     {
       "id": "events-source-42",
@@ -2767,7 +2774,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:19.214Z"
+      "checkedAt": "2026-12-10T07:10:32.523Z"
     },
     {
       "id": "events-source-43",
@@ -2809,7 +2816,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 0
         },
         {
           "name": "Google News RSS",
@@ -2818,7 +2825,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:22.786Z"
+      "checkedAt": "2026-12-10T07:10:36.884Z"
     },
     {
       "id": "events-source-44",
@@ -2884,7 +2891,598 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T05:19:24.800Z"
+      "checkedAt": "2026-12-10T07:10:38.709Z"
+    },
+    {
+      "id": "participated-cfc",
+      "name": "CFC中国快速消费品大会（新经销）",
+      "url": "https://xinjingxiao.com/",
+      "status": "complete",
+      "queries": [
+        "site:xinjingxiao.com 2026 (CFC OR 中国快速消费品大会 OR 即时零售供给) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:xinjingxiao.com 2027 (CFC OR 中国快速消费品大会 OR 即时零售供给) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 1,
+      "failed": 0,
+      "results": [],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 2
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 1
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:37.518Z"
+    },
+    {
+      "id": "participated-hainan-expo",
+      "name": "第六届中国国际消费品博览会（跟踪2027届）",
+      "url": "https://www.hainanexpo.org.cn/",
+      "status": "error",
+      "queries": [
+        "site:hainanexpo.org.cn 2026 (中国国际消费品博览会 OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:hainanexpo.org.cn 2027 (中国国际消费品博览会 OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 0,
+      "failed": 2,
+      "results": [
+        {
+          "title": "第六届中国国际消费品博览会（跟踪2027届）",
+          "url": "https://www.hainanexpo.org.cn/",
+          "status": "正文未读取",
+          "reason": "robots.txt 访问失败"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "error",
+          "error": "robots.txt 访问失败"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 7
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:42.377Z"
+    },
+    {
+      "id": "participated-icif",
+      "name": "第二十二届中国（深圳）国际文化产业博览交易会（跟踪2027届）",
+      "url": "https://www.cnicif.com/index.html",
+      "status": "complete",
+      "queries": [
+        "site:cnicif.com 2026 (中国（深圳）国际文化产业博览交易会 OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:cnicif.com 2027 (中国（深圳）国际文化产业博览交易会 OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 1,
+      "failed": 0,
+      "results": [],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 8
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:41.769Z"
+    },
+    {
+      "id": "participated-cifit",
+      "name": "第二十六届中国国际投资贸易洽谈会（CIFIT）（跟踪2027届）",
+      "url": "https://www.chinafair.org.cn/",
+      "status": "complete",
+      "queries": [
+        "site:chinafair.org.cn 2026 (中国国际投资贸易洽谈会（CIFIT） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:chinafair.org.cn 2027 (中国国际投资贸易洽谈会（CIFIT） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 1,
+      "failed": 0,
+      "results": [],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:46.537Z"
+    },
+    {
+      "id": "participated-ciftis",
+      "name": "2026年中国国际服务贸易交易会（CIFTIS）（跟踪2027届）",
+      "url": "https://www.ciftis.org/",
+      "status": "error",
+      "queries": [
+        "site:ciftis.org 2026 (年中国国际服务贸易交易会（CIFTIS） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ciftis.org 2027 (年中国国际服务贸易交易会（CIFTIS） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 0,
+      "failed": 2,
+      "results": [
+        {
+          "title": "2026年中国国际服务贸易交易会（CIFTIS）（跟踪2027届）",
+          "url": "https://www.ciftis.org/",
+          "status": "正文未读取",
+          "reason": "robots.txt 访问失败"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "error",
+          "error": "robots.txt 访问失败"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:45.853Z"
+    },
+    {
+      "id": "participated-chtf",
+      "name": "第二十八届中国国际高新技术成果交易会（CHTF）（跟踪2027届）",
+      "url": "https://www.chtf.com/",
+      "status": "complete",
+      "queries": [
+        "site:chtf.com 2026 (中国国际高新技术成果交易会（CHTF） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:chtf.com 2027 (中国国际高新技术成果交易会（CHTF） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 4,
+      "failed": 0,
+      "results": [
+        {
+          "title": "论坛及活动",
+          "url": "https://www.chtf.com/meet",
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        },
+        {
+          "title": "智慧城市发展论坛",
+          "url": "https://www.chtf.com/luntanjihuodong/zhcsluntan",
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        },
+        {
+          "title": "中国低空经济产业高峰论坛",
+          "url": "https://www.chtf.com/luntanjihuodong/dikongluntan",
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 12
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 1
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:48.708Z"
+    },
+    {
+      "id": "participated-brain-ecosystem",
+      "name": "上海市政府·具身智脑生态大会",
+      "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
+      "status": "error",
+      "queries": [
+        "site:shanghai.gov.cn 2026 (具身智脑 OR 人形机器人 OR 生态大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:shanghai.gov.cn 2027 (具身智脑 OR 人形机器人 OR 生态大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 0,
+      "failed": 1,
+      "results": [
+        {
+          "title": "上海市政府·具身智脑生态大会",
+          "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "error",
+          "error": "fetch failed"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 12
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 3
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:44.037Z"
+    },
+    {
+      "id": "participated-anhui-tech-trade",
+      "name": "安徽科交会（科技部门公开信息）",
+      "url": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html",
+      "status": "complete",
+      "queries": [
+        "site:kjj.wuhu.gov.cn 2026 (科交会 OR 科技创新成果转化交易会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:kjj.wuhu.gov.cn 2027 (科交会 OR 科技创新成果转化交易会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 1,
+      "failed": 0,
+      "results": [],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 8
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:47.061Z"
+    },
+    {
+      "id": "participated-rcep-hefei",
+      "name": "RCEP黄山论坛（商务部公开信息）",
+      "url": "https://ftafkpt.mofcom.gov.cn/article/fzdongtai/202606/58472_1.html",
+      "status": "error",
+      "queries": [
+        "site:ftafkpt.mofcom.gov.cn 2026 (RCEP OR 黄山论坛 OR 新质生产力合作) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ftafkpt.mofcom.gov.cn 2027 (RCEP OR 黄山论坛 OR 新质生产力合作) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 0,
+      "failed": 2,
+      "results": [
+        {
+          "title": "RCEP黄山论坛（商务部公开信息）",
+          "url": "https://ftafkpt.mofcom.gov.cn/article/fzdongtai/202606/58472_1.html",
+          "status": "正文未读取",
+          "reason": "robots.txt 访问失败"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "error",
+          "error": "robots.txt 访问失败"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:52.837Z"
+    },
+    {
+      "id": "participated-wuhu-robotics",
+      "name": "芜湖市投资促进中心·机器人和具身智能产业会议",
+      "url": "https://tzcjzx.wuhu.gov.cn/",
+      "status": "error",
+      "queries": [
+        "site:tzcjzx.wuhu.gov.cn 2026 (机器人 OR 具身智能 OR 产业高质量发展) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:tzcjzx.wuhu.gov.cn 2027 (机器人 OR 具身智能 OR 产业高质量发展) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 0,
+      "failed": 2,
+      "results": [
+        {
+          "title": "芜湖市投资促进中心·机器人和具身智能产业会议",
+          "url": "https://tzcjzx.wuhu.gov.cn/",
+          "status": "正文未读取",
+          "reason": "robots.txt 访问失败"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "error",
+          "error": "robots.txt 访问失败"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 2
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:53.600Z"
+    },
+    {
+      "id": "participated-wmc",
+      "name": "世界制造业大会",
+      "url": "https://www.wmconvention.com/",
+      "status": "complete",
+      "queries": [
+        "site:wmconvention.com 2026 (世界制造业大会 OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:wmconvention.com 2027 (世界制造业大会 OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 1,
+      "failed": 0,
+      "results": [],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 0
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:49.389Z"
+    },
+    {
+      "id": "participated-superlink-beijing",
+      "name": "清科会议·SuperLink北京及股权投资年度大会",
+      "url": "https://events.pedaily.cn/",
+      "status": "complete",
+      "queries": [
+        "site:events.pedaily.cn 2026 (SuperLink OR 股权投资年度大会 OR 机器人) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:events.pedaily.cn 2027 (SuperLink OR 股权投资年度大会 OR 机器人) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 2,
+      "failed": 0,
+      "results": [],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "read"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 8
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 8
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 0
+        }
+      ],
+      "checkedAt": "2026-12-10T07:10:51.135Z"
     }
   ],
   "added": 0,
@@ -2948,13 +3546,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "展会信息",
-      "url": "https://www.fairrobot.cn/about_1/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "展会动态",
       "url": "https://www.ceirshow.com/zhanhuidongtai/",
       "year": 2026,
@@ -2965,6 +3556,13 @@
       "title": "展会动态",
       "url": "https://www.ceirshow.com/zhanhuidongtai/",
       "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "展会信息",
+      "url": "https://www.fairrobot.cn/about_1/",
+      "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
@@ -3011,13 +3609,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "automatica Shanghai 2027 慕尼黑上海机器人及自动化技术展览会",
-      "url": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "往届展会",
       "url": "https://fairplus.cn/fairplus-2026/",
       "year": 2026,
@@ -3032,6 +3623,27 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
+      "title": "automatica Shanghai 2027 慕尼黑上海机器人及自动化技术展览会",
+      "url": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "行业论坛",
+      "url": "https://fairplus.cn/industry-forum/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "行业论坛",
+      "url": "https://fairplus.cn/industry-forum/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
       "title": "展会新闻",
       "url": "https://www.automatica-sh.com.cn/exhibition-news",
       "year": 2026,
@@ -3039,15 +3651,15 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "行业论坛",
-      "url": "https://fairplus.cn/industry-forum/",
+      "title": "ERF 2027 欧洲机器人论坛",
+      "url": "https://erf2027.eu/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "行业论坛",
-      "url": "https://fairplus.cn/industry-forum/",
+      "title": "ERF 2027 欧洲机器人论坛",
+      "url": "https://erf2027.eu/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3077,6 +3689,20 @@
       "title": "未来家高峰论坛",
       "url": "https://www.awe.com.cn/channels/351.html",
       "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "HANNOVER MESSE 2027 汉诺威工业博览会",
+      "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "HANNOVER MESSE 2027 汉诺威工业博览会",
+      "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+      "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
@@ -3116,29 +3742,29 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "HANNOVER MESSE 2027 汉诺威工业博览会",
-      "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+      "title": "Exhibition sectors",
+      "url": "https://automatica-munich.com/en/trade-fair/exhibition-sectors/overview/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "HANNOVER MESSE 2027 汉诺威工业博览会",
-      "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+      "title": "Exhibition sectors",
+      "url": "https://automatica-munich.com/en/trade-fair/exhibition-sectors/overview/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Exhibition sectors",
-      "url": "https://automatica-munich.com/en/trade-fair/exhibition-sectors/overview/",
+      "title": "ROSCon UK 2026",
+      "url": "https://roscon.org.uk/2026/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Exhibition sectors",
-      "url": "https://automatica-munich.com/en/trade-fair/exhibition-sectors/overview/",
+      "title": "ROSCon UK 2026",
+      "url": "https://roscon.org.uk/2026/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3151,15 +3777,15 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "ROSCon UK 2026",
-      "url": "https://roscon.org.uk/2026/",
+      "title": "Conference Welcome @ JMCC Pentland",
+      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "ROSCon UK 2026",
-      "url": "https://roscon.org.uk/2026/",
+      "title": "Conference Welcome @ JMCC Pentland",
+      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3172,15 +3798,15 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Conference Welcome @ JMCC Pentland",
-      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
+      "title": "International Robot Safety Conference",
+      "url": "https://ifr.org/event/international-robot-safety-conference",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Conference Welcome @ JMCC Pentland",
-      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
+      "title": "International Robot Safety Conference",
+      "url": "https://ifr.org/event/international-robot-safety-conference",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3207,29 +3833,29 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Year-round offerings & advertising formats Digital & live: mailings, webinars, conferences & at the Expo",
-      "url": "https://sps.mesago.com/nuernberg/en/marketing.html",
+      "title": "SLAS2027国际会议暨展览",
+      "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Year-round offerings & advertising formats Digital & live: mailings, webinars, conferences & at the Expo",
-      "url": "https://sps.mesago.com/nuernberg/en/marketing.html",
+      "title": "SLAS2027国际会议暨展览",
+      "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "International Robot Safety Conference",
-      "url": "https://ifr.org/event/international-robot-safety-conference",
+      "title": "Year-round offerings & advertising formats Digital & live: mailings, webinars, conferences & at the Expo",
+      "url": "https://sps.mesago.com/nuernberg/en/marketing.html",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "International Robot Safety Conference",
-      "url": "https://ifr.org/event/international-robot-safety-conference",
+      "title": "Year-round offerings & advertising formats Digital & live: mailings, webinars, conferences & at the Expo",
+      "url": "https://sps.mesago.com/nuernberg/en/marketing.html",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3244,6 +3870,20 @@
     {
       "title": "展览工程",
       "url": "https://www.gzhw.com/zlzsgc/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "SLAS2027 International Conference & Exhibition",
+      "url": "https://www.slas.org/events/slas2027-international-conference-exhibition/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "SLAS2027 International Conference & Exhibition",
+      "url": "https://www.slas.org/events/slas2027-international-conference-exhibition/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3291,15 +3931,15 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "SLAS2027国际会议暨展览",
-      "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/",
+      "title": "Conferences",
+      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "SLAS2027国际会议暨展览",
-      "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/",
+      "title": "Conferences",
+      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3368,20 +4008,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "SLAS2027 International Conference & Exhibition",
-      "url": "https://www.slas.org/events/slas2027-international-conference-exhibition/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "SLAS2027 International Conference & Exhibition",
-      "url": "https://www.slas.org/events/slas2027-international-conference-exhibition/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "analytica China 2027慕尼黑上海分析生化展",
       "url": "https://www.analyticachina.com.cn/en/",
       "year": 2027,
@@ -3403,6 +4029,13 @@
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
     },
     {
+      "title": "CoRL 2027 机器人学习会议",
+      "url": "https://www.corl.org/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
       "title": "WRC 2027 世界机器人大会",
       "url": "https://wrc.cie.org.cn/news/3616.html",
       "year": 2026,
@@ -3412,6 +4045,20 @@
     {
       "title": "WRC 2027 世界机器人大会",
       "url": "https://wrc.cie.org.cn/news/3616.html",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "IEEE RO-MAN 2027 人机交互通信会议",
+      "url": "https://ro-man.org/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "IEEE RO-MAN 2027 人机交互通信会议",
+      "url": "https://ro-man.org/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -3424,30 +4071,9 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "CoRL 2027 机器人学习会议",
-      "url": "https://www.corl.org/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "世界机器人博览会",
       "url": "https://wrc.cie.org.cn/expo/",
       "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "IEEE RO-MAN 2027 人机交互通信会议",
-      "url": "https://ro-man.org/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "IEEE RO-MAN 2027 人机交互通信会议",
-      "url": "https://ro-man.org/",
-      "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
@@ -3501,20 +4127,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Conferences",
-      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "Conferences",
-      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "Conference",
       "url": "https://scmfair.com/event-highlights/conference/",
       "year": 2026,
@@ -3524,6 +4136,34 @@
     {
       "title": "EXHIBITION CATEGORIES",
       "url": "https://scmfair.com/event-highlights/agenda/agenda-2026/#",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "上海市政府·具身智脑生态大会",
+      "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "论坛及活动",
+      "url": "https://www.chtf.com/meet",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "智慧城市发展论坛",
+      "url": "https://www.chtf.com/luntanjihuodong/zhcsluntan",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "中国低空经济产业高峰论坛",
+      "url": "https://www.chtf.com/luntanjihuodong/dikongluntan",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
