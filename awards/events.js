@@ -54,12 +54,59 @@
     return !query || [event.name,event.city,event.venue,event.organizer,event.summary,...(event.programs || [])].join(' ').toLocaleLowerCase().includes(query);
   }
 
-  function position(date) {
-    const [eventYear, month, day] = date.split('-').map(Number);
-    if (eventYear < year) return 0;
-    if (eventYear > year) return 100;
+  function renderMonth(month) {
     const days = new Date(Date.UTC(year, month, 0)).getUTCDate();
-    return ((month - 1) + (day - 1) / days) / 12 * 100;
+    const prefix = year + '-' + String(month).padStart(2, '0');
+    const start = prefix + '-01', end = prefix + '-' + days;
+    const segments = visible.filter(event => event.start <= end && event.end >= start)
+      .map(event => ({
+        event,
+        first: event.start < start ? 1 : Number(event.start.slice(8, 10)),
+        last: event.end > end ? days : Number(event.end.slice(8, 10))
+      })).sort((a,b) => a.first - b.first || b.last - a.last);
+    const laneEnds = [];
+    const group = make('section', 'month-row');
+    group.dataset.month = month;
+    group.setAttribute('aria-label', month + '月活动');
+    const label = make('span', 'month-name', month + '月');
+    if (year === currentYear && month === currentMonth) {
+      group.dataset.current = 'true';
+      label.classList.add('current');
+      label.setAttribute('aria-current', 'date');
+    }
+    const track = make('div', 'month-track');
+    const unavailable = make('span', 'unavailable-days');
+    unavailable.style.width = (31 - days) / 31 * 100 + '%';
+    unavailable.setAttribute('aria-label', '该月没有这些日期');
+    track.append(unavailable);
+    if (year === currentYear && month === currentMonth) {
+      const marker = make('span', 'today-marker');
+      marker.style.left = (Number(today.slice(8, 10))-1) / 31 * 100 + '%';
+      track.append(marker);
+    }
+    for (const segment of segments) {
+      let lane = laneEnds.findIndex(last => last < segment.first);
+      if (lane === -1) lane = laneEnds.length;
+      laneEnds[lane] = segment.last;
+      const event = segment.event;
+      const button = make('button', 'event-row ' + classes[event.type] + (event.parent ? ' child' : ''));
+      button.type = 'button';
+      button.dataset.event = event.id;
+      button.dataset.firstDay = segment.first;
+      button.dataset.lastDay = segment.last;
+      button.dataset.lane = lane;
+      button.setAttribute('aria-label', event.name + '，' + dateLabel(event) + '，' + event.city);
+      button.title = event.name + ' · ' + dateLabel(event) + ' · ' + event.city;
+      button.style.left = (segment.first-1) / 31 * 100 + '%';
+      button.style.width = (segment.last-segment.first+1) / 31 * 100 + '%';
+      button.style.top = (6 + lane * 30) + 'px';
+      button.append(make('span', '', event.name));
+      button.addEventListener('click', () => selectEvent(event.id));
+      track.append(button);
+    }
+    track.style.height = Math.max(40, laneEnds.length * 30 + 12) + 'px';
+    group.append(label, track);
+    return group;
   }
 
   function selectEvent(id, scroll = false) {
@@ -146,33 +193,10 @@
     $('#coverage').textContent = catalogue.coverage;
     $('#previous').disabled = year <= 2020;
     $('#next').disabled = year >= 2100;
-    const background = year === currentYear ? `linear-gradient(to right, transparent ${(currentMonth-1)/12*100}%, #fff6d8 ${(currentMonth-1)/12*100}%, #fff6d8 ${currentMonth/12*100}%, transparent ${currentMonth/12*100}%)` : 'none';
-    $('#rows').style.setProperty('--month-background', background);
-    $('#months').replaceChildren(...Array.from({length:12}, (_,index) => {
-      const node = make('span', '', (index+1) + '月');
-      if (year === currentYear && index+1 === currentMonth) {
-        node.classList.add('current');
-        node.setAttribute('aria-current','date');
-      }
-      return node;
-    }));
+    $('#months').replaceChildren(make('span', 'day-label', '月份'),
+      ...Array.from({length:31}, (_,index) => make('span', '', index+1)));
     visible = catalogue.events.filter(matches).sort((a,b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name,'zh-CN'));
-    $('#rows').replaceChildren(...visible.map(event => {
-      const row = make('button', 'event-row ' + classes[event.type] + (event.parent ? ' child' : ''));
-      row.type = 'button';
-      row.dataset.event = event.id;
-      row.setAttribute('aria-label', `${event.name}，${dateLabel(event)}，${event.city}`);
-      row.title = event.name + ' · ' + dateLabel(event) + ' · ' + event.city;
-      row.append(make('strong', '', event.name), make('span', 'city', event.city));
-      const bar = make('span', 'bar');
-      const end = new Date(event.end + 'T00:00:00Z');
-      end.setUTCDate(end.getUTCDate()+1);
-      bar.style.setProperty('--start', position(event.start) + '%');
-      bar.style.setProperty('--width', Math.max(0,position(end.toISOString().slice(0,10))-position(event.start)) + '%');
-      row.append(bar);
-      row.addEventListener('click', () => selectEvent(event.id));
-      return row;
-    }));
+    $('#rows').replaceChildren(...Array.from({length:12}, (_,index) => renderMonth(index+1)));
     $('#empty').hidden = visible.length > 0;
     $('#export').disabled = !visible.length;
     const mainCount = visible.filter(event => !event.parent).length;
