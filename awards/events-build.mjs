@@ -25,7 +25,7 @@ function initialCalendar(catalogue) {
       if (lane===-1) lane=laneEnds.length;
       laneEnds[lane]=last;
       const label=event.dateStatus==='reference'?'往届参考':event.dateStatus==='tentative'?'待核实排期':'';
-      buttons.push('<a class="event-row '+eventClasses[event.type]+(label?' unconfirmed':'')+'" href="'+escapeHTML(event.sources[0].url)+'" target="_blank" rel="noopener noreferrer" data-event="'+escapeHTML(event.id)+'" title="'+escapeHTML(event.name+' '+event.start+' — '+event.end+' '+(event.dateNotice||''))+'" style="left:'+((first-1)/31*100)+'%;width:'+((last-first+1)/31*100)+'%;top:'+(6+lane*30)+'px"><span>'+escapeHTML((event.dateStatus==='reference'?'参·':event.dateStatus==='tentative'?'待·':'')+event.name)+'</span></a>');
+      buttons.push('<a class="event-row '+eventClasses[event.type]+(label?' unconfirmed':'')+'" href="'+escapeHTML(event.sources[0].url)+'" target="_blank" rel="noopener noreferrer" data-event="'+escapeHTML(event.id)+'" title="'+escapeHTML(event.name+' '+event.start+' — '+event.end+' '+(event.dateNotice||''))+'" style="left:'+((first-1)/31*100)+'%;width:'+((last-first+1)/31*100)+'%;top:'+(6+lane*30)+'px"><span>'+escapeHTML((event.dateStatus==='tentative'?'待·':'')+event.name)+'</span></a>');
     }
     months.push('<section class="month-row" data-month="'+month+'"'+(month===currentMonth?' data-current="true"':'')+'><span class="month-name'+(month===currentMonth?' current':'')+'">'+month+'月</span><div class="month-track" style="height:'+Math.max(40,laneEnds.length*30+12)+'px"><span class="unavailable-days" style="width:'+((31-days)/31*100)+'%"></span>'+buttons.join('')+'</div></section>');
   }
@@ -58,11 +58,10 @@ export async function buildEvents() {
     .replace('<span id="updated"></span>',()=>'<span id="updated">资料核对 '+escapeHTML(catalogue.updatedAt)+'</span>')
     .replace('<div id="months" class="months"></div>',()=>'<div id="months" class="months"><span class="day-label">月份</span>'+Array.from({length:31},(_,index)=>'<span>'+(index+1)+'</span>').join('')+'</div>')
     .replace('<div id="rows"></div>',()=>'<div id="rows">'+initial.rows+'</div>')
-    .replace('<span id="count"></span>',()=>'<span id="count">'+initial.year+'年 · '+initial.count+' 项主活动</span>')
+    .replace('<span id="count"></span>',()=>'<span id="count">'+initial.year+'年 · '+initial.count+' 项活动</span>')
     .replace('<aside id="detail" tabindex="-1" aria-label="活动详情"></aside>',()=>'<aside id="detail" tabindex="-1" aria-label="活动详情">'+initial.detail+'</aside>')
-    .replace('<span id="coverage"></span>',()=>'<span id="coverage">'+escapeHTML(catalogue.coverage)+'</span>')
     .replace('__EVENTS_CATALOGUE__',()=>JSON.stringify(catalogue).replaceAll('<','\\u003c'))
-    .replace('<script src="events.js" defer></script>',()=>'<script>try {\n'+script.replace(/<\/script/gi,'<\\/script')+'\n} catch (error) { document.querySelector("#status").textContent="交互功能暂未加载成功，您可以先点击活动色条查看官方资料。请重新打开页面后再试。"; console.error(error); }<\/script>\n<noscript><p>当前浏览器未启用脚本，点击活动色条可直接查看官方资料。</p></noscript>');
+    .replace('<script src="events.js" defer></script>',()=>'<script>try {\n'+script.replace(/<\/script/gi,'<\\/script')+'\n} catch (error) { document.querySelector("#status").textContent="交互功能暂未加载成功，您可以先点击活动色条查看官方资料。请重新打开页面后再试。"; console.error(error); }<\/script>\n<noscript><style>body[data-layout=split] #app{height:auto}body[data-layout=split] .workspace{display:block}body[data-layout=split] .calendar-scroll{display:block;overflow:auto;max-height:70vh}body[data-layout=split] #rows{display:block}body[data-layout=split] .month-row{overflow:visible}body[data-layout=split] #detail{overflow:visible}</style><p>当前浏览器未启用脚本，点击活动色条可直接查看官方资料。</p></noscript>');
   await fs.writeFile(path.join(out,'index.html'),html);
   for (const file of ['events.css','events.js','events-config.json','events-results.json']) await fs.copyFile(file,path.join(out,file));
   await fs.writeFile(path.join(out,'events-catalogue.json'),JSON.stringify(catalogue,null,2)+'\n');

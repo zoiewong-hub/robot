@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {eventTopics,normalizeEventConfig,applyEventPolicy} from './events-policy.mjs';
+const original=JSON.parse(await fs.readFile('events-config.json','utf8'));
+const config=normalizeEventConfig({...original,topics:[{id:'robotics',label:'具身智能与机器人',enabled:true,keywords:['具身智能','机器人','robotics','自动化']},{id:'general',label:'综合性展会',enabled:true,keywords:['进博会','高交会','文博会','消博会']},...original.topics.filter(t=>['retail','education'].includes(t.id))]});
+const logistics={name:'2027中国（广州）国际物流装备与技术展览会（LET）',summary:'具身智能在物流中的应用',topics:['机器人与自动化','即时零售'],type:'展会'};
+assert.deepEqual(eventTopics(logistics,config),['具身智能与机器人','即时零售']);
+for(const name of ['中国（深圳）国际文化产业博览交易会','中国国际高新技术成果交易会','中国国际进口博览会','中国国际服务贸易交易会'])assert.deepEqual(eventTopics({name,type:'展会',summary:'设有机器人与具身智能展示',topics:['具身智能','机器人与自动化','综合科技']},config),['综合性展会']);
+for(const name of ['2027进博会','2027高交会','2027文博会'])assert.deepEqual(eventTopics({name,type:'展会',summary:'设有机器人展区，展示具身智能应用',discovered:true},config),['综合性展会']);
+assert(!eventTopics({name:'2027物流装备展',summary:'介绍机器人与具身智能应用',discovered:true},config).includes('具身智能与机器人'));
+assert.deepEqual(eventTopics({name:'中国具身智能产业大会',summary:'技术交流',topics:['具身智能','机器人与自动化','综合科技'],type:'大会论坛'},config),['具身智能与机器人']);
+const data=JSON.parse(await fs.readFile('events-catalogue.json','utf8'));
+const published=applyEventPolicy(data,config);
+assert(!published.events.some(e=>e.topics.some(t=>['具身智能','综合科技','机器人与自动化'].includes(t))));
+console.log('Merged technical topics and separate comprehensive exhibitions passed.');

@@ -9,7 +9,7 @@
   <title>具身智能展会活动日历</title>
   <link rel="stylesheet" href="events.css">
 </head>
-<body>
+<body data-layout="split">
 <main id="app">
   <header>
     <div class="heading"><h1>具身智能展会活动日历</h1><span id="updated"></span></div>
@@ -27,17 +27,16 @@
       <label class="check"><input id="sessions" type="checkbox">展开分论坛</label>
       <button id="clear">清除筛选</button>
     </div>
-    <div class="legend" aria-label="活动类型图例"><span class="exhibition">展会</span><span class="conference">大会论坛</span><span class="academic">学术会议</span><span class="developer">开发者活动</span><span class="exchange">行业交流</span><span class="date-key">虚线：参＝往届参考，待＝待核实</span></div>
+    <div class="legend" aria-label="活动类型图例"><span class="exhibition">展会</span><span class="conference">大会论坛</span><span class="academic">学术会议</span><span class="developer">开发者活动</span><span class="exchange">行业交流</span><span class="date-key">虚线：待核实／往届参考</span></div>
   </header>
   <div class="workspace">
     <section class="calendar" aria-label="全年活动举办日期">
       <div class="calendar-scroll"><div id="months" class="months"></div><div id="rows"></div><p id="empty" hidden>当前条件下暂无已收录活动，请调整年份或筛选条件。</p></div>
-      <details id="watchlist" class="watchlist"><summary>待公布与待核实活动</summary><div id="watchlist-items"></div></details>
-      <div class="calendar-footer"><span id="count"></span><span>浅黄色行为本月</span></div>
+      <div class="calendar-footer"><span id="count"></span></div>
     </section>
     <aside id="detail" tabindex="-1" aria-label="活动详情"></aside>
   </div>
-  <footer><span id="coverage"></span><p id="status" role="status" aria-live="polite"></p></footer>
+  <p id="status" class="sr-only" role="status" aria-live="polite"></p>
 </main>
 <script type="application/json" id="catalogue">__EVENTS_CATALOGUE__</script>
 <script src="events.js" defer></script>

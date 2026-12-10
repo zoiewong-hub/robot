@@ -23,7 +23,12 @@ function renderSources(){
 }
 function renderEntries(){
  const query=$('#entry-search').value.trim().toLowerCase();
- const entries=[...catalogue.events,...applyEventPolicy(catalogue,{...draft,overrides:[]}).events.filter(event=>event.projectedFromWatchlist)];
+ const resolved=applyEventPolicy(catalogue,{...draft,overrides:[]});
+ const entries=[...catalogue.events,...resolved.events.filter(event=>event.projectedFromWatchlist)];
+ const placed=new Set(resolved.events.map(event=>event.id));
+ const unplaced=(resolved.watchlist||[]).filter(event=>!placed.has(event.id.replace(/-watch$/,'')));
+ $('#unplaced-section').hidden=!unplaced.length;
+ $('#unplaced-events').replaceChildren(...unplaced.map(event=>{const row=make('div','log-row');row.append(make('strong','',event.name),make('p','muted',event.summary));for(const source of event.sources||[]){const link=make('a','',source.label);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';row.append(link,document.createTextNode(' '));}return row;}));
  $('#entries').replaceChildren(...entries.filter(event=>!query||event.name.toLowerCase().includes(query)).map(event=>{
   const row=make('div','entry-setting'),name=make('div','',event.name);name.append(make('small','',event.start+' · '+event.city+' · '+(event.forms||[event.type]).join('／')));
   const choice=make('select');choice.setAttribute('aria-label','修正 '+event.name+' 的活动形式');choice.append(new Option('按规则自动判断',''));for(const type of EVENT_TYPES)choice.append(new Option(type,type));const previous=draft.overrides.find(rule=>rule.id===event.id);choice.value=previous?.type||'';

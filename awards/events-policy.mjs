@@ -53,10 +53,15 @@ export function eventForms(event,config){
 }
 
 export function eventTopics(event,config){
+ const merged=config.topics.some(topic=>topic.label==='具身智能与机器人');
+ const labels=values=>[...new Set(values.map(label=>merged&&['具身智能','机器人与自动化','综合科技'].includes(label)?'具身智能与机器人':label))];
  const override=config.overrides.find(rule=>rule.id===event.id);
- if(override?.topics.length)return override.topics;
+ if(override?.topics.length)return labels(override.topics);
+ const broad=(/文化产业博览|高新技术成果交易|国际进口博览|国际消费品博览|国际服务贸易交易|国际投资贸易洽谈|世界制造业大会|科技创新成果转化交易|消费电子展|家电及消费电子|\bCES\b|\bAWE\b|\bLEAP\b|HANNOVER MESSE|世界人工智能大会/i.test(event.name)&&(event.type==='展会'||event.forms?.includes('展会')))||(/进博会|高交会|文博会|消博会|服贸会|投洽会|科交会/.test(event.name)&&!/分论坛|专题|专场/.test(event.name));
+ if(merged&&broad&&config.topics.some(topic=>topic.label==='综合性展会'))return ['综合性展会'];
+ if(!event.discovered&&event.topics?.length)return labels(event.topics);
  const text=[event.name,event.summary,event.organizer,...(event.programs||[])].join(' ').toLowerCase();
- return [...new Set([...(event.topics||[]),...config.topics.filter(topic=>topic.keywords.some(word=>text.includes(word.toLowerCase()))).map(topic=>topic.label)])];
+ return labels([...(event.topics||[]).filter(label=>label!=='具身智能'),...config.topics.filter(topic=>topic.keywords.some(word=>(topic.id==='embodied'||(merged&&topic.id==='robotics')?event.name.toLowerCase():text).includes(word.toLowerCase()))).map(topic=>topic.label)]);
 }
 
 export function eventSeriesKey(name){return String(name).normalize('NFKC').toLowerCase().replace(/\([^)]*(?:待|上届|参考|最近可核)[^)]*\)/g,'').replace(/20\d{2}|第[一二三四五六七八九十百\d]+届|[\s\p{P}]/gu,'');}

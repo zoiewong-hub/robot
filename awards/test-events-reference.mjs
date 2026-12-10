@@ -1,9 +1,14 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {normalizeEventConfig,applyEventPolicy,eventConfigChanges,acceptEventRequest,buildEventRequestURL,EVENTS_REQUEST_TITLE} from './events-policy.mjs';
+import {normalizeEventConfig,applyEventPolicy,eventTopics,eventConfigChanges,acceptEventRequest,buildEventRequestURL,EVENTS_REQUEST_TITLE} from './events-policy.mjs';
 import {searchEvents,extractEventDates} from './events-search.mjs';
 const config=normalizeEventConfig(JSON.parse(await fs.readFile('events-config.json','utf8')));
-const watch={id:'test-expo-2027-watch',name:'2027具身智能博览会',year:2027,region:'国内',city:'待公布',venue:'待公布',organizer:'测试主办方',summary:'机器人展会',type:'展会',forms:['展会'],topics:['具身智能'],sources:[{label:'上届信息',url:'https://expo.example.org/2026'}],previousEdition:{year:2026,start:'2026-07-17',end:'2026-07-20'}};
+const technical=config.topics.find(topic=>topic.id==='robotics').label;
+const logistics={name:'2027物流装备展',summary:'物流中的具身智能和机器人应用',topics:[technical,'即时零售']};
+assert.deepEqual(eventTopics(logistics,config),logistics.topics,'do not overwrite audited topics from incidental summary words');
+assert(!eventTopics({...logistics,topics:[],discovered:true},config).includes('具身智能'),'a logistics application mention is not an embodied theme');
+assert(eventTopics({name:'2027具身智能产业大会',summary:'技术与产业交流',discovered:true},config).includes(config.topics.some(topic=>topic.id==='embodied')?'具身智能':technical));
+const watch={id:'test-expo-2027-watch',name:'2027具身智能博览会',year:2027,region:'国内',city:'待公布',venue:'待公布',organizer:'测试主办方',summary:'机器人展会',type:'展会',forms:['展会'],topics:[technical],sources:[{label:'上届信息',url:'https://expo.example.org/2026'}],previousEdition:{year:2026,start:'2026-07-17',end:'2026-07-20'}};
 const raw={events:[],watchlist:[watch]};
 const projected=applyEventPolicy(raw,config);
 assert.equal(projected.events.length,1);

@@ -9,7 +9,9 @@
   const requestedYear = Number(params.get('year'));
   let year = requestedYear >= 2020 && requestedYear <= 2100 ? requestedYear : currentYear;
   let selected = params.get('event');
+  let selectedMonth = null;
   let visible = [];
+  let compact = {enabled:true, lanes:1, barHeight:14, pitch:16};
   const classes = {'展会':'exhibition','大会论坛':'conference','学术会议':'academic','开发者活动':'developer','行业交流':'exchange'};
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -42,21 +44,31 @@
     return !query || [event.name,event.city,event.venue,event.organizer,event.summary,...(event.programs || [])].join(' ').toLocaleLowerCase().includes(query);
   }
 
-  function renderMonth(month) {
+  function monthSegments(month) {
     const days = new Date(Date.UTC(year, month, 0)).getUTCDate();
     const prefix = year + '-' + String(month).padStart(2, '0');
     const start = prefix + '-01', end = prefix + '-' + days;
-    const segments = visible.filter(event => event.start <= end && event.end >= start)
+    return visible.filter(event => event.start <= end && event.end >= start)
       .map(event => ({
         event,
         first: event.start < start ? 1 : Number(event.start.slice(8, 10)),
         last: event.end > end ? days : Number(event.end.slice(8, 10))
       })).sort((a,b) => a.first - b.first || b.last - a.last);
+  }
+
+  function renderMonth(month) {
+    const days = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    const segments = monthSegments(month);
+    // Reserve a track for the selected event, including selections from an overflow list.
+    const ordered = compact.enabled ? [...segments].sort((a,b) => Number(b.event.id===selected)-Number(a.event.id===selected)) : segments;
     const laneEnds = [];
     const group = make('section', 'month-row');
     group.dataset.month = month;
     group.setAttribute('aria-label', month + '月活动');
-    const label = make('span', 'month-name', month + '月');
+    const label = make('button', 'month-name');
+    label.type = 'button';
+    label.append(make('span','',month+'月'));
+    label.addEventListener('click', () => showMonthDetail(month));
     if (year === currentYear && month === currentMonth) {
       group.dataset.current = 'true';
       label.classList.add('current');
@@ -72,10 +84,12 @@
       marker.style.left = (Number(today.slice(8, 10))-1) / 31 * 100 + '%';
       track.append(marker);
     }
-    for (const segment of segments) {
+    let hiddenCount = 0;
+    for (const segment of ordered) {
       let lane = laneEnds.findIndex(last => last < segment.first);
       if (lane === -1) lane = laneEnds.length;
       laneEnds[lane] = segment.last;
+      if (compact.enabled && lane >= compact.lanes) { hiddenCount++; continue; }
       const event = segment.event;
       const button = make('button', 'event-row ' + classes[event.type] + (event.parent ? ' child' : ''));
       if(certainty(event))button.classList.add('unconfirmed');
@@ -89,21 +103,59 @@
       button.title = event.name + ' · ' + dateLabel(event) + ' · ' + (event.dateNotice||event.city);
       button.style.left = (segment.first-1) / 31 * 100 + '%';
       button.style.width = (segment.last-segment.first+1) / 31 * 100 + '%';
-      button.style.top = (6 + lane * 30) + 'px';
-      button.append(make('span', '', (event.dateStatus==='reference'?'参·':event.dateStatus==='tentative'?'待·':'')+event.name));
+      button.style.top = (compact.enabled ? 2 + lane * compact.pitch : 6 + lane * 30) + 'px';
+      if (compact.enabled) { button.style.height = compact.barHeight+'px'; button.style.minHeight = compact.barHeight+'px'; }
+      button.append(make('span', '', (event.dateStatus==='tentative'?'待·':'')+event.name));
       button.addEventListener('click', () => selectEvent(event.id));
       track.append(button);
     }
-    track.style.height = Math.max(40, laneEnds.length * 30 + 12) + 'px';
+    if (!compact.enabled) track.style.height = Math.max(40, laneEnds.length * 30 + 12) + 'px';
+    label.title = `${month}月共 ${segments.length} 项活动，点击查看完整列表` + (hiddenCount ? `；另有 ${hiddenCount} 项未在概览展开` : '');
+    label.setAttribute('aria-label',label.title);
+    if (hiddenCount) {
+      label.dataset.hiddenCount = hiddenCount;
+      label.append(make('span','month-overflow','+'+hiddenCount));
+    }
+    if (selectedMonth === month) label.setAttribute('aria-pressed','true');
     group.append(label, track);
     return group;
+  }
+
+  function refreshCalendar() {
+    const rowHeight = $('#rows').getBoundingClientRect().height / 12;
+    const barHeight = Math.min(16,Math.max(12,Math.floor(rowHeight-5)));
+    compact = {enabled:$('#layout').value==='split',barHeight,pitch:barHeight+2,lanes:Math.max(1,Math.floor((rowHeight-3)/(barHeight+2)))};
+    $('#rows').replaceChildren(...Array.from({length:12}, (_,index) => renderMonth(index+1)));
+    for (const row of document.querySelectorAll('.event-row')) row.setAttribute('aria-pressed',String(row.dataset.event===selected));
+  }
+
+  function showMonthDetail(month, focus = true) {
+    selectedMonth = month;
+    const detail = $('#detail'), segments = monthSegments(month);
+    detail.replaceChildren(make('h2','',`${year}年${month}月活动`),make('p','muted',`${segments.length} 项活动 · 按举办日期排列`));
+    const list = make('div','month-event-list');
+    for (const {event} of segments) {
+      const button = make('button','month-event '+classes[event.type]);
+      button.type = 'button';
+      button.dataset.event = event.id;
+      button.append(make('strong','',event.name),make('span','',dateLabel(event)+' · '+event.city));
+      if (certainty(event)) button.append(make('span','month-event-state',certainty(event)));
+      button.addEventListener('click',()=>selectEvent(event.id));
+      list.append(button);
+    }
+    detail.append(list);
+    if (!segments.length) detail.append(make('p','muted','本月暂无符合筛选条件的活动。'));
+    detail.scrollTop = 0;
+    refreshCalendar();
+    if (focus) detail.focus({preventScroll:true});
   }
 
   function selectEvent(id, scroll = false) {
     const event = catalogue.events.find(event => event.id === id);
     if (!event) return;
     selected = id;
-    for (const row of document.querySelectorAll('.event-row')) row.setAttribute('aria-pressed', String(row.dataset.event === id));
+    selectedMonth = null;
+    refreshCalendar();
     showDetail(event);
     syncURL();
     if (scroll) document.querySelector('.event-row[aria-pressed=true]')?.scrollIntoView({block:'nearest'});
@@ -134,6 +186,9 @@
       make('div', 'detail-date', dateLabel(event)),
       make('p', 'detail-place', (event.time ? event.time + ' · ' : '') + event.venue),
       make('p', 'muted', '日期按活动所在地日历记录'));
+    const monthButton = make('button','month-back',`查看${Number(event.start.slice(5,7))}月全部活动`);
+    monthButton.addEventListener('click',()=>showMonthDetail(Number(event.start.slice(5,7))));
+    detail.prepend(monthButton);
     if(event.dateNotice)detail.insertBefore(make('p','date-notice',event.dateNotice),detail.querySelector('.detail-place'));
     detail.append(safeLink(certainty(event)?'查看日期参考来源 ↗':'查看官方活动资料 ↗', event.sources[0].url, 'primary-link'));
     const actions = make('div', 'detail-actions');
@@ -181,23 +236,18 @@
   function render(scroll = false) {
     $('#year').textContent = year + '年';
     $('#updated').textContent = '资料核对 ' + catalogue.updatedAt.replaceAll('-', '.');
-    $('#coverage').textContent = catalogue.coverage;
-    $('#watchlist-items').replaceChildren(...(catalogue.watchlist||[]).filter(event=>event.year===year).map(event=>{const row=make('div','watchlist-row');row.append(make('strong','',event.name),make('p','muted',event.summary));for(const source of event.sources)row.append(safeLink(source.label,source.url));return row;}));
-    $('#watchlist').hidden=!$('#watchlist-items').childElementCount;
-    $('#watchlist summary').textContent='参考日期依据与待核实活动（'+$('#watchlist-items').childElementCount+'）';
     $('#previous').disabled = year <= 2020;
     $('#next').disabled = year >= 2100;
     $('#months').replaceChildren(make('span', 'day-label', '月份'),
       ...Array.from({length:31}, (_,index) => make('span', '', index+1)));
     visible = catalogue.events.filter(matches).sort((a,b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name,'zh-CN'));
-    $('#rows').replaceChildren(...Array.from({length:12}, (_,index) => renderMonth(index+1)));
     $('#empty').hidden = visible.length > 0;
     const mainCount = visible.filter(event => !event.parent).length;
-    const references=visible.filter(event=>!event.parent&&event.dateStatus==='reference').length,pending=visible.filter(event=>!event.parent&&event.dateStatus==='tentative').length;
-    $('#count').textContent = `${year}年 · ${mainCount} 项主活动` + (pending||references?`（已确认${mainCount-pending-references} · 待核实${pending} · 往届参考${references}）`:'')+(visible.length-mainCount ? ` · ${visible.length-mainCount} 场同期活动` : '');
+    $('#count').textContent = `${year}年 · ${mainCount} 项活动`+(visible.length-mainCount ? ` · ${visible.length-mainCount} 场同期活动` : '');
     if (!visible.some(event => event.id === selected)) selected = (visible.find(event => event.end >= today) || visible[0])?.id;
-    if (selected) selectEvent(selected, scroll);
-    else { $('#detail').replaceChildren(make('p','muted','选择左侧活动查看详情')); syncURL(); }
+    if (selectedMonth !== null) showMonthDetail(selectedMonth, false);
+    else if (selected) selectEvent(selected, scroll);
+    else { refreshCalendar(); $('#detail').replaceChildren(make('p','muted','选择左侧活动查看详情')); syncURL(); }
   }
 
   function escapeICS(value) {
@@ -240,8 +290,8 @@
     $('#status').textContent = '已导出 '+events.length+' 项活动，可导入飞书、Outlook 或其他支持 ICS 的日历。';
   }
 
-  $('#previous').addEventListener('click', () => { year--; render(); });
-  $('#next').addEventListener('click', () => { year++; render(); });
+  $('#previous').addEventListener('click', () => { year--; selectedMonth=null; render(); });
+  $('#next').addEventListener('click', () => { year++; selectedMonth=null; render(); });
   for (const id of ['search','region','type','topic','upcoming','sessions']) $('#'+id).addEventListener('input', () => render());
   $('#clear').addEventListener('click', () => {
     for (const id of ['search','region','type','topic']) $('#'+id).value = '';
@@ -251,7 +301,13 @@
   });
   $('#layout').value = params.get('layout') === 'stack' ? 'stack' : 'split';
   document.body.dataset.layout = $('#layout').value;
-  $('#layout').addEventListener('change', () => { document.body.dataset.layout = $('#layout').value; syncURL(); });
+  $('#layout').addEventListener('change', () => { document.body.dataset.layout = $('#layout').value; refreshCalendar(); syncURL(); });
   for(const topic of [...new Set(catalogue.events.flatMap(event=>event.topics||[]))]) $('#topic').append(new Option(topic,topic));
   render(true);
+  let resizeFrame = 0;
+  const resizeObserver = new ResizeObserver(() => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(refreshCalendar);
+  });
+  resizeObserver.observe($('#rows'));
 })();

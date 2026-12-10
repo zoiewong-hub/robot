@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
-  "updatedAt": "2026-12-10T08:47:18.557Z",
+  "revision": 4,
+  "updatedAt": "2026-12-10T10:05:14.883Z",
   "lastRequestId": null,
   "years": [
     2026,
@@ -20,29 +20,47 @@
   ],
   "topics": [
     {
-      "id": "embodied",
-      "label": "具身智能",
+      "id": "robotics",
+      "label": "具身智能与机器人",
       "enabled": true,
       "keywords": [
         "具身智能",
         "人形机器人",
         "embodied",
         "humanoid",
-        "physical AI"
-      ]
-    },
-    {
-      "id": "robotics",
-      "label": "机器人与自动化",
-      "enabled": true,
-      "keywords": [
+        "physical AI",
         "机器人",
         "robotics",
         "robot",
         "ROSCon",
         "ICRA",
         "IROS",
-        "自动化"
+        "自动化",
+        "GTC"
+      ]
+    },
+    {
+      "id": "general",
+      "label": "综合性展会",
+      "enabled": true,
+      "keywords": [
+        "CES",
+        "AWE",
+        "LEAP",
+        "进博会",
+        "高交会",
+        "文博会",
+        "消博会",
+        "服贸会",
+        "投洽会",
+        "世界制造业大会",
+        "科交会",
+        "国际进口博览会",
+        "高新技术成果交易会",
+        "文化产业博览交易会",
+        "国际消费品博览会",
+        "国际服务贸易交易会",
+        "国际投资贸易洽谈会"
       ]
     },
     {
@@ -72,18 +90,6 @@
         "laboratory automation",
         "robotics education",
         "SLAS"
-      ]
-    },
-    {
-      "id": "technology",
-      "label": "综合科技",
-      "enabled": true,
-      "keywords": [
-        "CES",
-        "GTC",
-        "AWE",
-        "LEAP",
-        "世界人工智能大会"
       ]
     }
   ],
@@ -900,6 +906,15 @@
       "kind": "official",
       "region": "国内",
       "query": "(智东西·中国具身智能机器人大会 EAIRCon OR 具身智能)"
+    },
+    {
+      "id": "ciie-official",
+      "name": "中国国际进口博览会（CIIE）",
+      "url": "https://www.ciie.org/",
+      "enabled": true,
+      "kind": "official",
+      "region": "国内",
+      "query": "(中国国际进口博览会 OR 进博会 OR 举办时间)"
     }
   ],
   "overrides": [],
