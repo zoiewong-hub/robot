@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "configRevision": 3,
-  "startedAt": "2026-12-10T09:30:37.257Z",
-  "completedAt": "2026-12-10T09:31:56.249Z",
+  "configRevision": 4,
+  "startedAt": "2026-12-10T10:26:20.234Z",
+  "completedAt": "2026-12-10T10:27:36.440Z",
   "sources": [
     {
       "id": "events-source-0",
@@ -10,8 +10,8 @@
       "url": "https://exhibit.ces.tech/exhibit2027/",
       "status": "complete",
       "queries": [
-        "site:exhibit.ces.tech 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:exhibit.ces.tech 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:exhibit.ces.tech 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:exhibit.ces.tech 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -52,7 +52,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 0
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -61,7 +61,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:38.445Z"
+      "checkedAt": "2026-12-10T10:26:21.362Z"
     },
     {
       "id": "events-source-1",
@@ -69,8 +69,8 @@
       "url": "https://fairplus.cn/about-fairplus/",
       "status": "complete",
       "queries": [
-        "site:fairplus.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:fairplus.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:fairplus.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:fairplus.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -162,7 +162,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:07.087Z"
+      "checkedAt": "2026-12-10T10:26:32.235Z"
     },
     {
       "id": "events-source-2",
@@ -170,8 +170,8 @@
       "url": "https://www.ceirshow.com/",
       "status": "complete",
       "queries": [
-        "site:ceirshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:ceirshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:ceirshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ceirshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -240,7 +240,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 7
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -249,7 +249,7 @@
           "count": 8
         }
       ],
-      "checkedAt": "2026-12-10T09:30:42.369Z"
+      "checkedAt": "2026-12-10T10:26:24.974Z"
     },
     {
       "id": "events-source-3",
@@ -257,8 +257,8 @@
       "url": "https://roboticsconference.org/",
       "status": "complete",
       "queries": [
-        "site:roboticsconference.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:roboticsconference.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:roboticsconference.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:roboticsconference.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -299,7 +299,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -308,7 +308,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:38.694Z"
+      "checkedAt": "2026-12-10T10:26:21.382Z"
     },
     {
       "id": "events-source-4",
@@ -316,8 +316,8 @@
       "url": "https://www.fairrobot.cn/",
       "status": "complete",
       "queries": [
-        "site:fairrobot.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:fairrobot.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:fairrobot.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:fairrobot.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -395,7 +395,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:30:41.837Z"
+      "checkedAt": "2026-12-10T10:26:24.410Z"
     },
     {
       "id": "events-source-5",
@@ -403,8 +403,8 @@
       "url": "https://www.automate.org/events/business-forum",
       "status": "error",
       "queries": [
-        "site:automate.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:automate.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:automate.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:automate.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -438,7 +438,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 8
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -447,7 +447,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:39.652Z"
+      "checkedAt": "2026-12-10T10:26:22.234Z"
     },
     {
       "id": "events-source-6",
@@ -455,8 +455,8 @@
       "url": "https://www.logimat.in/",
       "status": "error",
       "queries": [
-        "site:logimat.in 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:logimat.in 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:logimat.in 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:logimat.in 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -499,7 +499,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:40.560Z"
+      "checkedAt": "2026-12-10T10:26:22.990Z"
     },
     {
       "id": "events-source-7",
@@ -507,8 +507,8 @@
       "url": "https://erf2027.eu/",
       "status": "complete",
       "queries": [
-        "site:erf2027.eu 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:erf2027.eu 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:erf2027.eu 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:erf2027.eu 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -558,7 +558,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:43.802Z"
+      "checkedAt": "2026-12-10T10:26:26.529Z"
     },
     {
       "id": "events-source-8",
@@ -566,8 +566,8 @@
       "url": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration",
       "status": "complete",
       "queries": [
-        "site:automatica-sh.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:automatica-sh.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:automatica-sh.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:automatica-sh.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 3,
       "failed": 0,
@@ -638,7 +638,7 @@
           "count": 6
         }
       ],
-      "checkedAt": "2026-12-10T09:30:45.478Z"
+      "checkedAt": "2026-12-10T10:26:27.895Z"
     },
     {
       "id": "events-source-9",
@@ -646,8 +646,8 @@
       "url": "https://humanrobotinteraction.org/2027/",
       "status": "complete",
       "queries": [
-        "site:humanrobotinteraction.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:humanrobotinteraction.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:humanrobotinteraction.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:humanrobotinteraction.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -688,7 +688,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -697,7 +697,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:43.391Z"
+      "checkedAt": "2026-12-10T10:26:26.068Z"
     },
     {
       "id": "events-source-10",
@@ -705,8 +705,8 @@
       "url": "https://www.awe.com.cn/",
       "status": "complete",
       "queries": [
-        "site:awe.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:awe.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:awe.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:awe.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -770,7 +770,7 @@
           "count": 6
         }
       ],
-      "checkedAt": "2026-12-10T09:30:46.805Z"
+      "checkedAt": "2026-12-10T10:26:29.696Z"
     },
     {
       "id": "events-source-11",
@@ -778,8 +778,8 @@
       "url": "https://tairex.chanchao.com.tw/en",
       "status": "error",
       "queries": [
-        "site:tairex.chanchao.com.tw 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:tairex.chanchao.com.tw 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:tairex.chanchao.com.tw 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:tairex.chanchao.com.tw 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -822,7 +822,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:45.564Z"
+      "checkedAt": "2026-12-10T10:26:28.345Z"
     },
     {
       "id": "events-source-12",
@@ -830,8 +830,8 @@
       "url": "https://global.iteschina.com/en/about/",
       "status": "complete",
       "queries": [
-        "site:global.iteschina.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:global.iteschina.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:global.iteschina.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:global.iteschina.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -872,16 +872,16 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 0
         },
         {
           "name": "Google News RSS",
           "year": 2027,
           "status": "read",
-          "count": 5
+          "count": 6
         }
       ],
-      "checkedAt": "2026-12-10T09:30:48.056Z"
+      "checkedAt": "2026-12-10T10:26:30.831Z"
     },
     {
       "id": "events-source-13",
@@ -889,8 +889,8 @@
       "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
       "status": "complete",
       "queries": [
-        "site:hannovermesse.de 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:hannovermesse.de 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:hannovermesse.de 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:hannovermesse.de 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -931,7 +931,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 8
         },
         {
           "name": "Google News RSS",
@@ -940,7 +940,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:46.946Z"
+      "checkedAt": "2026-12-10T10:26:30.158Z"
     },
     {
       "id": "events-source-14",
@@ -948,8 +948,8 @@
       "url": "https://onegiantleap.com/",
       "status": "error",
       "queries": [
-        "site:onegiantleap.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:onegiantleap.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:onegiantleap.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:onegiantleap.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -992,7 +992,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:47.844Z"
+      "checkedAt": "2026-12-10T10:26:30.592Z"
     },
     {
       "id": "events-source-15",
@@ -1000,8 +1000,8 @@
       "url": "https://www.automateshow.com/attend/frequently-asked-questions",
       "status": "error",
       "queries": [
-        "site:automateshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:automateshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:automateshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:automateshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -1044,7 +1044,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:47.767Z"
+      "checkedAt": "2026-12-10T10:26:30.756Z"
     },
     {
       "id": "events-source-16",
@@ -1052,8 +1052,8 @@
       "url": "https://2027.ieee-icra.org/",
       "status": "complete",
       "queries": [
-        "site:2027.ieee-icra.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:2027.ieee-icra.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:2027.ieee-icra.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:2027.ieee-icra.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 3,
       "failed": 0,
@@ -1131,7 +1131,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:50.435Z"
+      "checkedAt": "2026-12-10T10:26:32.706Z"
     },
     {
       "id": "events-source-17",
@@ -1139,8 +1139,8 @@
       "url": "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/",
       "status": "complete",
       "queries": [
-        "site:automatica-munich.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:automatica-munich.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:automatica-munich.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:automatica-munich.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -1188,7 +1188,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 6
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -1197,7 +1197,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:49.375Z"
+      "checkedAt": "2026-12-10T10:26:32.218Z"
     },
     {
       "id": "events-source-18",
@@ -1205,8 +1205,8 @@
       "url": "https://roscon.org.uk/2026/",
       "status": "complete",
       "queries": [
-        "site:roscon.org.uk 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:roscon.org.uk 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:roscon.org.uk 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:roscon.org.uk 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -1270,7 +1270,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:50.133Z"
+      "checkedAt": "2026-12-10T10:26:32.871Z"
     },
     {
       "id": "events-source-19",
@@ -1278,8 +1278,8 @@
       "url": "https://tairos.chanchao.com.tw/en",
       "status": "error",
       "queries": [
-        "site:tairos.chanchao.com.tw 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:tairos.chanchao.com.tw 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:tairos.chanchao.com.tw 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:tairos.chanchao.com.tw 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -1322,7 +1322,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:51.022Z"
+      "checkedAt": "2026-12-10T10:26:34.025Z"
     },
     {
       "id": "events-source-20",
@@ -1330,8 +1330,8 @@
       "url": "https://2027.ieee-iros.org/",
       "status": "complete",
       "queries": [
-        "site:2027.ieee-iros.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:2027.ieee-iros.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:2027.ieee-iros.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:2027.ieee-iros.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -1372,7 +1372,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -1381,7 +1381,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:52.028Z"
+      "checkedAt": "2026-12-10T10:26:34.214Z"
     },
     {
       "id": "events-source-21",
@@ -1389,8 +1389,8 @@
       "url": "https://sps.mesago.com/nuernberg/en/expo/for_visitors.html",
       "status": "complete",
       "queries": [
-        "site:sps.mesago.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:sps.mesago.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:sps.mesago.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:sps.mesago.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -1461,7 +1461,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:54.804Z"
+      "checkedAt": "2026-12-10T10:26:36.078Z"
     },
     {
       "id": "events-source-22",
@@ -1469,8 +1469,8 @@
       "url": "https://ifr.org/event/irex-2027",
       "status": "complete",
       "queries": [
-        "site:ifr.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:ifr.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:ifr.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ifr.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -1527,7 +1527,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:52.486Z"
+      "checkedAt": "2026-12-10T10:26:34.143Z"
     },
     {
       "id": "events-source-23",
@@ -1535,8 +1535,8 @@
       "url": "https://uk.bettshow.com/",
       "status": "complete",
       "queries": [
-        "site:uk.bettshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:uk.bettshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:uk.bettshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:uk.bettshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -1571,7 +1571,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:53.473Z"
+      "checkedAt": "2026-12-10T10:26:35.151Z"
     },
     {
       "id": "events-source-24",
@@ -1579,8 +1579,8 @@
       "url": "https://www.slas.org/events-calendar/slas2027-international-conference-exhibition/",
       "status": "complete",
       "queries": [
-        "site:slas.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:slas.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:slas.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:slas.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 3,
       "failed": 1,
@@ -1657,7 +1657,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:57.764Z"
+      "checkedAt": "2026-12-10T10:26:39.428Z"
     },
     {
       "id": "events-source-25",
@@ -1665,8 +1665,8 @@
       "url": "https://www.eurocis-tradefair.com/en/Visit/Preparation/At_a_glance",
       "status": "complete",
       "queries": [
-        "site:eurocis-tradefair.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:eurocis-tradefair.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:eurocis-tradefair.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:eurocis-tradefair.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -1692,7 +1692,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -1701,7 +1701,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:55.339Z"
+      "checkedAt": "2026-12-10T10:26:35.549Z"
     },
     {
       "id": "events-source-26",
@@ -1709,8 +1709,8 @@
       "url": "https://www.gzhw.com/news/1982-cn.html",
       "status": "complete",
       "queries": [
-        "site:gzhw.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:gzhw.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:gzhw.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:gzhw.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -1788,7 +1788,7 @@
           "count": 2
         }
       ],
-      "checkedAt": "2026-12-10T09:30:58.616Z"
+      "checkedAt": "2026-12-10T10:26:38.915Z"
     },
     {
       "id": "events-source-27",
@@ -1796,8 +1796,8 @@
       "url": "https://www.chinashop.cc/2027/buytickets/guide",
       "status": "complete",
       "queries": [
-        "site:chinashop.cc 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:chinashop.cc 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:chinashop.cc 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:chinashop.cc 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -1845,7 +1845,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -1854,7 +1854,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:00.613Z"
+      "checkedAt": "2026-12-10T10:26:39.609Z"
     },
     {
       "id": "events-source-28",
@@ -1862,8 +1862,8 @@
       "url": "https://www.promatshow.com/",
       "status": "complete",
       "queries": [
-        "site:promatshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:promatshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:promatshow.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:promatshow.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -1898,7 +1898,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:30:58.697Z"
+      "checkedAt": "2026-12-10T10:26:36.859Z"
     },
     {
       "id": "events-source-29",
@@ -1906,8 +1906,8 @@
       "url": "https://www.logimat.cn/about_venue",
       "status": "error",
       "queries": [
-        "site:logimat.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:logimat.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:logimat.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:logimat.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -1941,7 +1941,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -1950,7 +1950,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:05.801Z"
+      "checkedAt": "2026-12-10T10:26:43.892Z"
     },
     {
       "id": "events-source-30",
@@ -1958,8 +1958,8 @@
       "url": "https://www.ceieaexpo.org/cnt_791.html",
       "status": "complete",
       "queries": [
-        "site:ceieaexpo.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:ceieaexpo.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:ceieaexpo.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ceieaexpo.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -2016,7 +2016,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:02.601Z"
+      "checkedAt": "2026-12-10T10:26:43.244Z"
     },
     {
       "id": "events-source-31",
@@ -2024,8 +2024,8 @@
       "url": "https://www.weighment.com/exhi2027/apply.asp",
       "status": "complete",
       "queries": [
-        "site:weighment.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:weighment.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:weighment.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:weighment.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 2,
@@ -2093,7 +2093,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:05.125Z"
+      "checkedAt": "2026-12-10T10:26:44.253Z"
     },
     {
       "id": "events-source-32",
@@ -2101,8 +2101,8 @@
       "url": "https://namanow.org/network/",
       "status": "complete",
       "queries": [
-        "site:namanow.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:namanow.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:namanow.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:namanow.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -2137,7 +2137,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:03.316Z"
+      "checkedAt": "2026-12-10T10:26:40.291Z"
     },
     {
       "id": "events-source-33",
@@ -2145,8 +2145,8 @@
       "url": "https://www.cisile.com.cn/cnt_20.html",
       "status": "complete",
       "queries": [
-        "site:cisile.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:cisile.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:cisile.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:cisile.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -2180,8 +2180,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         },
         {
           "name": "Bing RSS",
@@ -2196,7 +2196,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:07.004Z"
+      "checkedAt": "2026-12-10T10:26:43.561Z"
     },
     {
       "id": "events-source-34",
@@ -2204,8 +2204,8 @@
       "url": "https://www.chinalet.cn/home/",
       "status": "complete",
       "queries": [
-        "site:chinalet.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:chinalet.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:chinalet.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:chinalet.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -2240,7 +2240,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:09.280Z"
+      "checkedAt": "2026-12-10T10:26:52.463Z"
     },
     {
       "id": "events-source-35",
@@ -2248,8 +2248,8 @@
       "url": "https://www.urexpo.com.cn/HTMLIntro.aspx",
       "status": "complete",
       "queries": [
-        "site:urexpo.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:urexpo.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:urexpo.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:urexpo.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -2276,8 +2276,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         },
         {
           "name": "Bing RSS",
@@ -2292,7 +2292,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:10.243Z"
+      "checkedAt": "2026-12-10T10:26:47.894Z"
     },
     {
       "id": "events-source-36",
@@ -2300,8 +2300,8 @@
       "url": "https://www.cemat-asia.com/about_us/show-cn_313.html",
       "status": "complete",
       "queries": [
-        "site:cemat-asia.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:cemat-asia.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:cemat-asia.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:cemat-asia.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -2344,7 +2344,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:10.280Z"
+      "checkedAt": "2026-12-10T10:26:47.426Z"
     },
     {
       "id": "events-source-37",
@@ -2352,8 +2352,8 @@
       "url": "https://www.analyticachina.com.cn/en/",
       "status": "complete",
       "queries": [
-        "site:analyticachina.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:analyticachina.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:analyticachina.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:analyticachina.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 2,
       "failed": 0,
@@ -2403,7 +2403,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:10.666Z"
+      "checkedAt": "2026-12-10T10:26:47.453Z"
     },
     {
       "id": "events-source-38",
@@ -2411,8 +2411,8 @@
       "url": "https://wrc.cie.org.cn/news/3616.html",
       "status": "complete",
       "queries": [
-        "site:wrc.cie.org.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:wrc.cie.org.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:wrc.cie.org.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:wrc.cie.org.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 3,
       "failed": 0,
@@ -2453,8 +2453,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 9
         },
         {
           "name": "Bing RSS",
@@ -2469,24 +2469,32 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:13.728Z"
+      "checkedAt": "2026-12-10T10:26:52.531Z"
     },
     {
       "id": "events-source-39",
       "name": "WAIC 2027 世界人工智能大会",
       "url": "https://www.worldaic.com.cn/",
-      "status": "complete",
+      "status": "error",
       "queries": [
-        "site:worldaic.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:worldaic.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:worldaic.com.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:worldaic.com.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 1,
-      "failed": 0,
-      "results": [],
+      "read": 0,
+      "failed": 2,
+      "results": [
+        {
+          "title": "WAIC 2027 世界人工智能大会",
+          "url": "https://www.worldaic.com.cn/",
+          "status": "正文未读取",
+          "reason": "robots.txt 访问失败"
+        }
+      ],
       "providers": [
         {
           "name": "官网直接读取",
-          "status": "read"
+          "status": "error",
+          "error": "robots.txt 访问失败"
         },
         {
           "name": "Bing RSS",
@@ -2513,7 +2521,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:15.800Z"
+      "checkedAt": "2026-12-10T10:26:54.639Z"
     },
     {
       "id": "events-source-40",
@@ -2521,8 +2529,8 @@
       "url": "https://www.corl.org/",
       "status": "complete",
       "queries": [
-        "site:corl.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:corl.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:corl.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:corl.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -2565,7 +2573,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:11.174Z"
+      "checkedAt": "2026-12-10T10:26:49.570Z"
     },
     {
       "id": "events-source-41",
@@ -2573,8 +2581,8 @@
       "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
       "status": "complete",
       "queries": [
-        "site:ieee-ras.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:ieee-ras.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:ieee-ras.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ieee-ras.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 4,
       "failed": 0,
@@ -2652,7 +2660,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:12.993Z"
+      "checkedAt": "2026-12-10T10:26:52.347Z"
     },
     {
       "id": "events-source-42",
@@ -2660,8 +2668,8 @@
       "url": "https://ro-man.org/",
       "status": "complete",
       "queries": [
-        "site:ro-man.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:ro-man.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:ro-man.org 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ro-man.org 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 0,
@@ -2711,7 +2719,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:12.044Z"
+      "checkedAt": "2026-12-10T10:26:53.120Z"
     },
     {
       "id": "events-source-43",
@@ -2719,8 +2727,8 @@
       "url": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html",
       "status": "complete",
       "queries": [
-        "site:heec.cahe.edu.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:heec.cahe.edu.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:heec.cahe.edu.cn 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:heec.cahe.edu.cn 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 1,
       "failed": 1,
@@ -2753,7 +2761,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -2762,7 +2770,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:16.369Z"
+      "checkedAt": "2026-12-10T10:26:59.062Z"
     },
     {
       "id": "events-source-44",
@@ -2770,8 +2778,8 @@
       "url": "https://www.scmfair.com/",
       "status": "error",
       "queries": [
-        "site:scmfair.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
-        "site:scmfair.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS OR CES OR GTC OR AWE OR LEAP OR 世界人工智能大会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+        "site:scmfair.com 2026 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:scmfair.com 2027 (具身智能 OR 人形机器人 OR embodied OR humanoid OR physical AI OR 机器人 OR robotics OR robot OR ROSCon OR ICRA OR IROS OR 自动化 OR GTC OR CES OR AWE OR LEAP OR 进博会 OR 高交会 OR 文博会 OR 消博会 OR 服贸会 OR 投洽会 OR 世界制造业大会 OR 科交会 OR 国际进口博览会 OR 高新技术成果交易会 OR 文化产业博览交易会 OR 国际消费品博览会 OR 国际服务贸易交易会 OR 国际投资贸易洽谈会 OR 即时零售 OR 无人零售 OR 智慧零售 OR 自助售货 OR 无人配送 OR vending OR retail OR 物流装备 OR 科研机器人 OR 教育机器人 OR 实验室自动化 OR 教育装备 OR laboratory automation OR robotics education OR SLAS) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
       "failed": 2,
@@ -2814,7 +2822,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:14.875Z"
+      "checkedAt": "2026-12-10T10:26:54.468Z"
     },
     {
       "id": "participated-cfc",
@@ -2849,7 +2857,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 0
+          "count": 11
         },
         {
           "name": "Google News RSS",
@@ -2858,7 +2866,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:16.172Z"
+      "checkedAt": "2026-12-10T10:26:55.982Z"
     },
     {
       "id": "participated-hainan-expo",
@@ -2894,8 +2902,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         },
         {
           "name": "Bing RSS",
@@ -2910,7 +2918,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:17.477Z"
+      "checkedAt": "2026-12-10T10:26:58.355Z"
     },
     {
       "id": "participated-icif",
@@ -2954,32 +2962,24 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:20.133Z"
+      "checkedAt": "2026-12-10T10:26:57.620Z"
     },
     {
       "id": "participated-cifit",
       "name": "第二十六届中国国际投资贸易洽谈会（CIFIT）（跟踪2027届）",
       "url": "https://www.chinafair.org.cn/",
-      "status": "error",
+      "status": "complete",
       "queries": [
         "site:chinafair.org.cn 2026 (中国国际投资贸易洽谈会（CIFIT） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
         "site:chinafair.org.cn 2027 (中国国际投资贸易洽谈会（CIFIT） OR 机器人 OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 0,
-      "failed": 2,
-      "results": [
-        {
-          "title": "第二十六届中国国际投资贸易洽谈会（CIFIT）（跟踪2027届）",
-          "url": "https://www.chinafair.org.cn/",
-          "status": "正文未读取",
-          "reason": "robots.txt 访问失败"
-        }
-      ],
+      "read": 1,
+      "failed": 0,
+      "results": [],
       "providers": [
         {
           "name": "官网直接读取",
-          "status": "error",
-          "error": "robots.txt 访问失败"
+          "status": "read"
         },
         {
           "name": "Bing RSS",
@@ -2997,16 +2997,16 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 0
         },
         {
           "name": "Google News RSS",
           "year": 2027,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:24.604Z"
+      "checkedAt": "2026-12-10T10:27:01.364Z"
     },
     {
       "id": "participated-ciftis",
@@ -3024,14 +3024,14 @@
           "title": "2026年中国国际服务贸易交易会（CIFTIS）（跟踪2027届）",
           "url": "https://www.ciftis.org/",
           "status": "正文未读取",
-          "reason": "robots.txt 访问失败"
+          "reason": "页面正文不足，可能需要浏览器读取"
         }
       ],
       "providers": [
         {
           "name": "官网直接读取",
           "status": "error",
-          "error": "robots.txt 访问失败"
+          "error": "页面正文不足，可能需要浏览器读取"
         },
         {
           "name": "Bing RSS",
@@ -3049,7 +3049,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -3058,7 +3058,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:23.561Z"
+      "checkedAt": "2026-12-10T10:27:08.369Z"
     },
     {
       "id": "participated-chtf",
@@ -3117,7 +3117,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:22.383Z"
+      "checkedAt": "2026-12-10T10:27:03.017Z"
     },
     {
       "id": "participated-brain-ecosystem",
@@ -3166,10 +3166,10 @@
           "name": "Google News RSS",
           "year": 2027,
           "status": "read",
-          "count": 3
+          "count": 4
         }
       ],
-      "checkedAt": "2026-12-10T09:31:22.560Z"
+      "checkedAt": "2026-12-10T10:27:01.032Z"
     },
     {
       "id": "participated-anhui-tech-trade",
@@ -3181,20 +3181,13 @@
         "site:kjj.wuhu.gov.cn 2027 (科交会 OR 科技创新成果转化交易会) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
       "read": 0,
-      "failed": 2,
-      "results": [
-        {
-          "title": "安徽科交会（科技部门公开信息）",
-          "url": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html",
-          "status": "正文未读取",
-          "reason": "robots.txt 访问失败"
-        }
-      ],
+      "failed": 1,
+      "results": [],
       "providers": [
         {
           "name": "官网直接读取",
           "status": "error",
-          "error": "robots.txt 访问失败"
+          "error": "The operation was aborted due to timeout"
         },
         {
           "name": "Bing RSS",
@@ -3221,7 +3214,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:29.406Z"
+      "checkedAt": "2026-12-10T10:27:16.820Z"
     },
     {
       "id": "participated-rcep-hefei",
@@ -3264,7 +3257,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -3273,19 +3266,19 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:29.624Z"
+      "checkedAt": "2026-12-10T10:27:08.420Z"
     },
     {
       "id": "participated-wuhu-robotics",
       "name": "芜湖市投资促进中心·机器人和具身智能产业会议",
       "url": "https://tzcjzx.wuhu.gov.cn/",
-      "status": "complete",
+      "status": "error",
       "queries": [
         "site:tzcjzx.wuhu.gov.cn 2026 (机器人 OR 具身智能 OR 产业高质量发展) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
         "site:tzcjzx.wuhu.gov.cn 2027 (机器人 OR 具身智能 OR 产业高质量发展) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 4,
-      "failed": 0,
+      "read": 0,
+      "failed": 1,
       "results": [
         {
           "title": "芜湖市投资促进中心·机器人和具身智能产业会议",
@@ -3300,40 +3293,13 @@
           "year": 2027,
           "status": "待核实",
           "reason": "正文未提取到带明确举办语义的当届起止日期"
-        },
-        {
-          "title": "2026年长江航运气象服务联盟联席会议在芜召开",
-          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8973018.html",
-          "year": 2026,
-          "status": "待核实",
-          "reason": "正文未提取到带明确举办语义的当届起止日期"
-        },
-        {
-          "title": "中共中央政治局召开会议 中共中央总书记习近平主持会议",
-          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8972753.html",
-          "year": 2026,
-          "status": "待核实",
-          "reason": "正文未提取到带明确举办语义的当届起止日期"
-        },
-        {
-          "title": "中共中央政治局召开会议 中共中央总书记习近平主持会议",
-          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8972753.html",
-          "year": 2027,
-          "status": "待核实",
-          "reason": "正文未提取到带明确举办语义的当届起止日期"
-        },
-        {
-          "title": "市投促中心召开党组（扩大）会议",
-          "url": "https://tzcjzx.wuhu.gov.cn/jgdj/hdkz/8972487.html",
-          "year": 2026,
-          "status": "待核实",
-          "reason": "正文未提取到带明确举办语义的当届起止日期"
         }
       ],
       "providers": [
         {
           "name": "官网直接读取",
-          "status": "read"
+          "status": "error",
+          "error": "The operation was aborted due to timeout"
         },
         {
           "name": "Bing RSS",
@@ -3360,7 +3326,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:29.831Z"
+      "checkedAt": "2026-12-10T10:27:15.297Z"
     },
     {
       "id": "participated-wmc",
@@ -3404,7 +3370,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:28.303Z"
+      "checkedAt": "2026-12-10T10:27:13.382Z"
     },
     {
       "id": "participated-superlink-beijing",
@@ -3433,13 +3399,13 @@
           "name": "Google News RSS",
           "year": 2026,
           "status": "read",
-          "count": 8
+          "count": 7
         },
         {
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -3448,7 +3414,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:30.472Z"
+      "checkedAt": "2026-12-10T10:27:10.088Z"
     },
     {
       "id": "ref-wrc-2027",
@@ -3507,13 +3473,6 @@
         {
           "title": "展会资讯",
           "url": "https://www.jufair.com/information/",
-          "year": 2026,
-          "status": "待核实",
-          "reason": "正文未提取到带明确举办语义的当届起止日期"
-        },
-        {
-          "title": "展会资讯",
-          "url": "https://www.jufair.com/information/",
           "year": 2027,
           "status": "待核实",
           "reason": "正文含多个举办日期，等待人工核对"
@@ -3549,32 +3508,60 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:31.502Z"
+      "checkedAt": "2026-12-10T10:27:14.400Z"
     },
     {
       "id": "ref-cilf-2027",
       "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
       "url": "https://www.cncbl.com/exhibit/show-375.html",
-      "status": "error",
+      "status": "complete",
       "queries": [
         "site:cncbl.com 2026 (中国国际物流与供应链博览会 OR 举办时间 OR 展会日期) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
         "site:cncbl.com 2027 (中国国际物流与供应链博览会 OR 举办时间 OR 展会日期) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 0,
-      "failed": 2,
+      "read": 4,
+      "failed": 0,
       "results": [
         {
           "title": "2027中国（深圳）国际物流与供应链博览会（CILF）",
           "url": "https://www.cncbl.com/exhibit/show-375.html",
-          "status": "正文未读取",
-          "reason": "The operation was aborted due to timeout"
+          "status": "已更新待核实排期",
+          "start": "2027-09-22",
+          "end": "2027-09-24"
+        },
+        {
+          "title": "展会",
+          "url": "https://www.cncbl.com/exhibit/",
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文含多个举办日期，等待人工核对"
+        },
+        {
+          "title": "展会",
+          "url": "https://www.cncbl.com/exhibit/",
+          "year": 2027,
+          "status": "待核实",
+          "reason": "正文含多个举办日期，等待人工核对"
+        },
+        {
+          "title": "2027中国（深圳）国际物流与供应链博览会（CILF）",
+          "url": "https://www.cncbl.com/exhibit/show-378.html",
+          "year": 2027,
+          "status": "参考日期冲突",
+          "reason": "保留已有参考 2027-09-22—2027-09-24；新来源 2027-11-05—2027-11-05"
+        },
+        {
+          "title": "深圳跨境出海博览会定档10月",
+          "url": "https://www.cncbl.com/exhibit/show-374.html",
+          "year": 2027,
+          "status": "待核实",
+          "reason": "正文含多个举办日期，等待人工核对"
         }
       ],
       "providers": [
         {
           "name": "官网直接读取",
-          "status": "error",
-          "error": "The operation was aborted due to timeout"
+          "status": "read"
         },
         {
           "name": "Bing RSS",
@@ -3601,7 +3588,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:49.155Z"
+      "checkedAt": "2026-12-10T10:27:18.446Z"
     },
     {
       "id": "ref-hainan-expo-2027",
@@ -3638,13 +3625,13 @@
           "name": "Google News RSS",
           "year": 2026,
           "status": "read",
-          "count": 2
+          "count": 3
         },
         {
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 8
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -3653,7 +3640,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:31.218Z"
+      "checkedAt": "2026-12-10T10:27:15.860Z"
     },
     {
       "id": "ref-icif-2027",
@@ -3689,8 +3676,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 0
         },
         {
           "name": "Bing RSS",
@@ -3705,7 +3692,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:32.578Z"
+      "checkedAt": "2026-12-10T10:27:18.903Z"
     },
     {
       "id": "ref-ciftis-2027",
@@ -3716,9 +3703,17 @@
         "site:bjnews.com.cn 2026 (年中国国际服务贸易交易会 OR 举办时间 OR 展会日期) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
         "site:bjnews.com.cn 2027 (年中国国际服务贸易交易会 OR 举办时间 OR 展会日期) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 1,
+      "read": 2,
       "failed": 0,
-      "results": [],
+      "results": [
+        {
+          "title": "以首善标准推进信用建设 信用北京论坛发布多项成果",
+          "url": "https://www.bjnews.com.cn/detail/1796894063129166.html",
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        }
+      ],
       "providers": [
         {
           "name": "官网直接读取",
@@ -3749,7 +3744,7 @@
           "count": 7
         }
       ],
-      "checkedAt": "2026-12-10T09:31:35.145Z"
+      "checkedAt": "2026-12-10T10:27:19.439Z"
     },
     {
       "id": "ref-chtf-2027",
@@ -3799,7 +3794,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 1
         },
         {
           "name": "Google News RSS",
@@ -3808,7 +3803,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:34.207Z"
+      "checkedAt": "2026-12-10T10:27:19.290Z"
     },
     {
       "id": "ref-anhui-tech-trade-2027",
@@ -3844,8 +3839,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "read",
-          "count": 5
+          "status": "error",
+          "error": "RSS HTTP 429"
         },
         {
           "name": "Bing RSS",
@@ -3857,10 +3852,10 @@
           "name": "Google News RSS",
           "year": 2027,
           "status": "read",
-          "count": 3
+          "count": 4
         }
       ],
-      "checkedAt": "2026-12-10T09:31:35.026Z"
+      "checkedAt": "2026-12-10T10:27:21.602Z"
     },
     {
       "id": "annual-gg-industrial-embodied-annual",
@@ -3888,8 +3883,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         },
         {
           "name": "Bing RSS",
@@ -3904,7 +3899,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:36.131Z"
+      "checkedAt": "2026-12-10T10:27:21.256Z"
     },
     {
       "id": "annual-gg-humanoid-annual",
@@ -3948,7 +3943,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:37.772Z"
+      "checkedAt": "2026-12-10T10:27:22.380Z"
     },
     {
       "id": "annual-leaderobot-annual",
@@ -3983,7 +3978,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -3992,7 +3987,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:38.223Z"
+      "checkedAt": "2026-12-10T10:27:23.214Z"
     },
     {
       "id": "annual-ofweek-robot-conference",
@@ -4035,8 +4030,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "read",
-          "count": 12
+          "status": "error",
+          "error": "RSS HTTP 429"
         },
         {
           "name": "Bing RSS",
@@ -4051,7 +4046,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:38.604Z"
+      "checkedAt": "2026-12-10T10:27:24.014Z"
     },
     {
       "id": "annual-capek-robot-forum",
@@ -4103,7 +4098,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:38.379Z"
+      "checkedAt": "2026-12-10T10:27:22.188Z"
     },
     {
       "id": "annual-gg-humanoid-tech-summit",
@@ -4146,8 +4141,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 3
         },
         {
           "name": "Bing RSS",
@@ -4162,7 +4157,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:46.576Z"
+      "checkedAt": "2026-12-10T10:27:27.617Z"
     },
     {
       "id": "annual-gg-dexterous-manipulation",
@@ -4205,7 +4200,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Google News RSS",
@@ -4214,7 +4209,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:39.626Z"
+      "checkedAt": "2026-12-10T10:27:23.569Z"
     },
     {
       "id": "annual-mobile-wheeled-humanoid-annual",
@@ -4258,7 +4253,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:40.134Z"
+      "checkedAt": "2026-12-10T10:27:27.089Z"
     },
     {
       "id": "annual-investorscn-robot-industry",
@@ -4308,8 +4303,8 @@
         {
           "name": "Google News RSS",
           "year": 2026,
-          "status": "error",
-          "error": "RSS HTTP 429"
+          "status": "read",
+          "count": 12
         },
         {
           "name": "Bing RSS",
@@ -4324,7 +4319,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:41.429Z"
+      "checkedAt": "2026-12-10T10:27:25.730Z"
     },
     {
       "id": "annual-leaderobot-embodied-industry",
@@ -4376,7 +4371,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:41.628Z"
+      "checkedAt": "2026-12-10T10:27:25.381Z"
     },
     {
       "id": "annual-superlink-suzhou",
@@ -4420,7 +4415,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:42.569Z"
+      "checkedAt": "2026-12-10T10:27:27.873Z"
     },
     {
       "id": "annual-wise",
@@ -4472,7 +4467,7 @@
           "count": 1
         }
       ],
-      "checkedAt": "2026-12-10T09:31:45.184Z"
+      "checkedAt": "2026-12-10T10:27:27.476Z"
     },
     {
       "id": "annual-cyzone-annual",
@@ -4516,7 +4511,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:45.969Z"
+      "checkedAt": "2026-12-10T10:27:30.857Z"
     },
     {
       "id": "annual-jazzyear-gravity",
@@ -4560,7 +4555,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:49.381Z"
+      "checkedAt": "2026-12-10T10:27:31.996Z"
     },
     {
       "id": "annual-gair",
@@ -4604,7 +4599,7 @@
           "count": 0
         }
       ],
-      "checkedAt": "2026-12-10T09:31:48.590Z"
+      "checkedAt": "2026-12-10T10:27:29.820Z"
     },
     {
       "id": "annual-qbit-meet",
@@ -4647,7 +4642,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 8
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -4656,7 +4651,7 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:50.663Z"
+      "checkedAt": "2026-12-10T10:27:32.278Z"
     },
     {
       "id": "annual-demo-china",
@@ -4708,32 +4703,39 @@
           "count": 4
         }
       ],
-      "checkedAt": "2026-12-10T09:31:52.024Z"
+      "checkedAt": "2026-12-10T10:27:31.393Z"
     },
     {
       "id": "annual-geekpark-if",
       "name": "极客公园创新大会 IF（2027举办届次，名称待公告）",
       "url": "https://www.geekpark.net/news/375149",
-      "status": "error",
+      "status": "complete",
       "queries": [
         "site:geekpark.net 2026 (极客公园创新大会 IF OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
         "site:geekpark.net 2027 (极客公园创新大会 IF OR 具身智能) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
       ],
-      "read": 0,
-      "failed": 2,
+      "read": 1,
+      "failed": 0,
       "results": [
         {
           "title": "极客公园创新大会 IF（2027举办届次，名称待公告）",
           "url": "https://www.geekpark.net/news/375149",
-          "status": "正文未读取",
-          "reason": "robots.txt 访问失败"
+          "year": 2026,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
+        },
+        {
+          "title": "极客公园创新大会 IF（2027举办届次，名称待公告）",
+          "url": "https://www.geekpark.net/news/375149",
+          "year": 2027,
+          "status": "待核实",
+          "reason": "正文未提取到带明确举办语义的当届起止日期"
         }
       ],
       "providers": [
         {
           "name": "官网直接读取",
-          "status": "error",
-          "error": "robots.txt 访问失败"
+          "status": "read"
         },
         {
           "name": "Bing RSS",
@@ -4751,7 +4753,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 0
+          "count": 8
         },
         {
           "name": "Google News RSS",
@@ -4760,7 +4762,7 @@
           "count": 10
         }
       ],
-      "checkedAt": "2026-12-10T09:31:56.249Z"
+      "checkedAt": "2026-12-10T10:27:36.440Z"
     },
     {
       "id": "annual-eaircon",
@@ -4803,7 +4805,7 @@
           "name": "Bing RSS",
           "year": 2027,
           "status": "read",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Google News RSS",
@@ -4812,13 +4814,65 @@
           "count": 12
         }
       ],
-      "checkedAt": "2026-12-10T09:31:52.841Z"
+      "checkedAt": "2026-12-10T10:27:35.139Z"
+    },
+    {
+      "id": "ciie-official",
+      "name": "中国国际进口博览会（CIIE）",
+      "url": "https://www.ciie.org/",
+      "status": "error",
+      "queries": [
+        "site:ciie.org 2026 (中国国际进口博览会 OR 进博会 OR 举办时间) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)",
+        "site:ciie.org 2027 (中国国际进口博览会 OR 进博会 OR 举办时间) (展会 OR 展览 OR 会议 OR 论坛 OR conference OR exhibition OR expo)"
+      ],
+      "read": 0,
+      "failed": 2,
+      "results": [
+        {
+          "title": "中国国际进口博览会（CIIE）",
+          "url": "https://www.ciie.org/",
+          "status": "正文未读取",
+          "reason": "页面正文不足，可能需要浏览器读取"
+        }
+      ],
+      "providers": [
+        {
+          "name": "官网直接读取",
+          "status": "error",
+          "error": "页面正文不足，可能需要浏览器读取"
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2026,
+          "status": "read",
+          "count": 12
+        },
+        {
+          "name": "Bing RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 10
+        },
+        {
+          "name": "Google News RSS",
+          "year": 2027,
+          "status": "read",
+          "count": 12
+        }
+      ],
+      "checkedAt": "2026-12-10T10:27:35.581Z"
     }
   ],
   "added": 0,
   "updated": 0,
-  "referenceUpdates": 2,
-  "conflicts": 18,
+  "referenceUpdates": 3,
+  "conflicts": 22,
   "review": [
     {
       "title": "CES 2027 国际消费电子展",
@@ -4884,18 +4938,18 @@
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
     },
     {
-      "title": "展会亮点",
-      "url": "https://www.ceirshow.com/zhanhuiliangdian/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "展会新闻",
       "url": "https://www.fairrobot.cn/list_17/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文含多个举办日期，等待人工核对"
+    },
+    {
+      "title": "展会亮点",
+      "url": "https://www.ceirshow.com/zhanhuiliangdian/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "展会动态",
@@ -4924,6 +4978,13 @@
       "year": 2027,
       "status": "待核实",
       "reason": "正文含多个举办日期，等待人工核对"
+    },
+    {
+      "title": "展会介绍",
+      "url": "https://fairplus.cn/about-fairplus/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "ERF 2027 欧洲机器人论坛",
@@ -4961,13 +5022,6 @@
       "reason": "正文含多个举办日期，等待人工核对"
     },
     {
-      "title": "展会介绍",
-      "url": "https://fairplus.cn/about-fairplus/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "AWE 2027 中国家电及消费电子博览会",
       "url": "https://www.awe.com.cn/",
       "year": 2026,
@@ -4996,6 +5050,20 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
+      "title": "展会集锦",
+      "url": "https://fairplus.cn/highlights/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "展会集锦",
+      "url": "https://fairplus.cn/highlights/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
       "title": "未来家高峰论坛",
       "url": "https://www.awe.com.cn/channels/351.html",
       "year": 2026,
@@ -5012,6 +5080,20 @@
     {
       "title": "HANNOVER MESSE 2027 汉诺威工业博览会",
       "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "往届展会",
+      "url": "https://fairplus.cn/fairplus-2026/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "往届展会",
+      "url": "https://fairplus.cn/fairplus-2026/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5038,15 +5120,15 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Venue / Conference Center",
-      "url": "https://2027.ieee-icra.org/attend/venue-conference-center/",
+      "title": "行业论坛",
+      "url": "https://fairplus.cn/industry-forum/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Venue / Conference Center",
-      "url": "https://2027.ieee-icra.org/attend/venue-conference-center/",
+      "title": "行业论坛",
+      "url": "https://fairplus.cn/industry-forum/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5066,15 +5148,15 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Conference Welcome @ JMCC Pentland",
-      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
+      "title": "Venue / Conference Center",
+      "url": "https://2027.ieee-icra.org/attend/venue-conference-center/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Conference Welcome @ JMCC Pentland",
-      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
+      "title": "Venue / Conference Center",
+      "url": "https://2027.ieee-icra.org/attend/venue-conference-center/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5089,6 +5171,20 @@
     {
       "title": "Call for Satellite Conference Centers",
       "url": "https://2027.ieee-icra.org/contribute/call-for-satellite-conference-centers/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "Conference Welcome @ JMCC Pentland",
+      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "Conference Welcome @ JMCC Pentland",
+      "url": "https://roscon.org.uk/2026/#day2-conference-welcome",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5101,36 +5197,22 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
+      "title": "International Robot Safety Conference",
+      "url": "https://ifr.org/event/international-robot-safety-conference",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "International Robot Safety Conference",
+      "url": "https://ifr.org/event/international-robot-safety-conference",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
       "title": "Explore Conference Topics",
       "url": "https://2027.ieee-iros.org/#topics",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "展会集锦",
-      "url": "https://fairplus.cn/highlights/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "展会集锦",
-      "url": "https://fairplus.cn/highlights/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "International Robot Safety Conference",
-      "url": "https://ifr.org/event/international-robot-safety-conference",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "International Robot Safety Conference",
-      "url": "https://ifr.org/event/international-robot-safety-conference",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5206,20 +5288,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "Conferences",
-      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "已读到日期，尚未识别清晰的独立活动名称"
-    },
-    {
-      "title": "Conferences",
-      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "第十四届亚洲自助售货及智慧零售博览交易会（AVE 2027）",
       "url": "https://www.gzhw.com/zlzsgc/",
       "year": 2027,
@@ -5236,20 +5304,6 @@
     {
       "title": "下一篇 ：蓄势待发！2026世界工业装备及材料供应链博览会10月15日佛山潭洲开幕",
       "url": "https://www.gzhw.com/news/1983-cn.html",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "往届展会",
-      "url": "https://fairplus.cn/fairplus-2026/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "往届展会",
-      "url": "https://fairplus.cn/fairplus-2026/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5272,6 +5326,20 @@
       "title": "2027CCFA全零售AI火花大会",
       "url": "https://www.chinashop.cc/2027/buytickets/guide",
       "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "Conferences",
+      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "Conferences",
+      "url": "https://www.slas.org/footer-nav-links/for-researchers/conferences/",
+      "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
@@ -5318,13 +5386,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "2026中国国际衡器展览会",
-      "url": "https://www.weighment.com/exhi2026/review.htm",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "关于展会",
       "url": "https://www.cisile.com.cn/cnt_20.html",
       "year": 2026,
@@ -5332,22 +5393,8 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "行业论坛",
-      "url": "https://fairplus.cn/industry-forum/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "行业论坛",
-      "url": "https://fairplus.cn/industry-forum/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "展会信息",
-      "url": "https://www.urexpo.com.cn/HTMLIntro.aspx",
+      "title": "2026中国国际衡器展览会",
+      "url": "https://www.weighment.com/exhi2026/review.htm",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5358,6 +5405,13 @@
       "year": 2027,
       "status": "日期冲突",
       "reason": "已收录日期 2027-11-03—2027-11-05，本轮发现 2027-11-02—2027-11-04"
+    },
+    {
+      "title": "展会信息",
+      "url": "https://www.urexpo.com.cn/HTMLIntro.aspx",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "Exhibition News",
@@ -5381,48 +5435,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "IEEE RO-MAN 2027 人机交互通信会议",
-      "url": "https://ro-man.org/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "IEEE RO-MAN 2027 人机交互通信会议",
-      "url": "https://ro-man.org/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
-      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
-      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "Conferences",
-      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/#",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "Conferences",
-      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/#",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "WRC 2027 世界机器人大会",
       "url": "https://wrc.cie.org.cn/news/3616.html",
       "year": 2026,
@@ -5435,6 +5447,41 @@
       "year": 2027,
       "status": "完整会期待核实",
       "reason": "文章包含其他单日活动，日期与已知开幕日不一致，不用于本活动"
+    },
+    {
+      "title": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
+      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
+      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "世界机器人大会论坛",
+      "url": "https://wrc.cie.org.cn/forum/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "Conferences",
+      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/#",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "Conferences",
+      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/#",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "Conferences Overview",
@@ -5451,15 +5498,29 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "世界机器人大会论坛",
-      "url": "https://wrc.cie.org.cn/forum/",
+      "title": "世界机器人博览会",
+      "url": "https://wrc.cie.org.cn/expo/",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "世界机器人博览会",
-      "url": "https://wrc.cie.org.cn/expo/",
+      "title": "IEEE RO-MAN 2027 人机交互通信会议",
+      "url": "https://ro-man.org/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "IEEE RO-MAN 2027 人机交互通信会议",
+      "url": "https://ro-man.org/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "上海市政府·具身智脑生态大会",
+      "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
@@ -5486,55 +5547,6 @@
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
     },
     {
-      "title": "上海市政府·具身智脑生态大会",
-      "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "芜湖市投资促进中心·机器人和具身智能产业会议",
-      "url": "https://tzcjzx.wuhu.gov.cn/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "芜湖市投资促进中心·机器人和具身智能产业会议",
-      "url": "https://tzcjzx.wuhu.gov.cn/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "2026年长江航运气象服务联盟联席会议在芜召开",
-      "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8973018.html",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "中共中央政治局召开会议 中共中央总书记习近平主持会议",
-      "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8972753.html",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "中共中央政治局召开会议 中共中央总书记习近平主持会议",
-      "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8972753.html",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "市投促中心召开党组（扩大）会议",
-      "url": "https://tzcjzx.wuhu.gov.cn/jgdj/hdkz/8972487.html",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "WRC 2027 世界机器人大会",
       "url": "https://www.jufair.com/exhibition/world-robot-conf/",
       "year": 2026,
@@ -5579,30 +5591,79 @@
     {
       "title": "展会资讯",
       "url": "https://www.jufair.com/information/",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
-      "title": "展会资讯",
-      "url": "https://www.jufair.com/information/",
-      "year": 2027,
-      "status": "待核实",
-      "reason": "正文含多个举办日期，等待人工核对"
-    },
-    {
-      "title": "展会日程",
-      "url": "https://www.sz-gjh.com.cn/?lm3/",
       "year": 2026,
       "status": "待核实",
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
     },
     {
-      "title": "展会日程",
-      "url": "https://www.sz-gjh.com.cn/?lm3/",
+      "title": "展会资讯",
+      "url": "https://www.jufair.com/information/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文含多个举办日期，等待人工核对"
+    },
+    {
+      "title": "芜湖市投资促进中心·机器人和具身智能产业会议",
+      "url": "https://tzcjzx.wuhu.gov.cn/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "芜湖市投资促进中心·机器人和具身智能产业会议",
+      "url": "https://tzcjzx.wuhu.gov.cn/",
       "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "2027中国（深圳）国际物流与供应链博览会（CILF）",
+      "url": "https://www.cncbl.com/exhibit/show-375.html",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "展会",
+      "url": "https://www.cncbl.com/exhibit/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文含多个举办日期，等待人工核对"
+    },
+    {
+      "title": "展会",
+      "url": "https://www.cncbl.com/exhibit/",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文含多个举办日期，等待人工核对"
+    },
+    {
+      "title": "第五届中东欧博览会拟明年5月宁波举办",
+      "url": "https://www.cncbl.com/exhibit/show-378.html",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "2027中国（深圳）国际物流与供应链博览会（CILF）",
+      "url": "https://www.cncbl.com/exhibit/show-378.html",
+      "year": 2027,
+      "status": "参考日期冲突",
+      "reason": "保留已有参考 2027-09-22—2027-09-24；新来源 2027-11-05—2027-11-05"
+    },
+    {
+      "title": "深圳跨境出海博览会定档10月",
+      "url": "https://www.cncbl.com/exhibit/show-374.html",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "深圳跨境出海博览会定档10月",
+      "url": "https://www.cncbl.com/exhibit/show-374.html",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文含多个举办日期，等待人工核对"
     },
     {
       "title": "2027年中国国际服务贸易交易会（CIFTIS）",
@@ -5612,16 +5673,23 @@
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
     },
     {
-      "title": "2027 OFweek中国机器人产业大会",
-      "url": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+      "title": "展会日程",
+      "url": "https://www.sz-gjh.com.cn/?lm3/",
       "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "展会日程",
+      "url": "https://www.sz-gjh.com.cn/?lm3/",
+      "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "2027 OFweek中国机器人产业大会",
-      "url": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
-      "year": 2027,
+      "title": "以首善标准推进信用建设 信用北京论坛发布多项成果",
+      "url": "https://www.bjnews.com.cn/detail/1796894063129166.html",
+      "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
@@ -5633,11 +5701,18 @@
       "reason": "正文含多个举办日期，等待人工核对"
     },
     {
-      "title": "2027移动机器人行业发展年会暨轮式人形机器人场景应用年会",
-      "url": "https://www.eet-china.com/mp/a542703.html",
+      "title": "2027 OFweek中国机器人产业大会",
+      "url": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
       "year": 2026,
       "status": "待核实",
-      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "2027 OFweek中国机器人产业大会",
+      "url": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+      "year": 2027,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "2027中国机器人产业大会暨具身智能50人论坛（投资家网）",
@@ -5654,13 +5729,6 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "伊朗议会议长：美国人必须决定是否准备好赢得伊朗的信任",
-      "url": "https://finance.sina.com.cn/7x24/2026-04-13/doc-inhuhmvw5276618.shtml",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "正文未提取到带明确举办语义的当届起止日期"
-    },
-    {
       "title": "2027中国具身智能与人形机器人产业大会（LeadeRobot）",
       "url": "https://www.leaderobot.com/news/7686",
       "year": 2026,
@@ -5668,18 +5736,11 @@
       "reason": "正文含多个举办日期，等待人工核对"
     },
     {
-      "title": "清科·投资界 SuperLink 2027 苏州大会（待当届公告）",
-      "url": "https://events.pedaily.cn/cvcf/1233/",
+      "title": "伊朗议会议长：美国人必须决定是否准备好赢得伊朗的信任",
+      "url": "https://finance.sina.com.cn/7x24/2026-04-13/doc-inhuhmvw5276618.shtml",
       "year": 2026,
       "status": "待核实",
-      "reason": "已读到日期，尚未识别清晰的独立活动名称"
-    },
-    {
-      "title": "大会议程",
-      "url": "https://events.pedaily.cn/cvcf/1233/#box_group_6007",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "2026/07/09 展会邀请 | 同川精密诚邀您莅临WAIC2026 7月17-20日，全球人工智能领域的重要盛会&mdash;&mdash;2026世界人工智能大会（WAIC 2026）将在上海盛大举办。从智能协作到人形机器人落地，从精密传... 了解详情",
@@ -5689,8 +5750,8 @@
       "reason": "正文含多个举办日期，等待人工核对"
     },
     {
-      "title": "创业邦年会暨创业邦100未来独角兽大会 2027（待当届公告）",
-      "url": "https://www.cyzone.cn/conference",
+      "title": "清科·投资界 SuperLink 2027 苏州大会（待当届公告）",
+      "url": "https://events.pedaily.cn/cvcf/1233/",
       "year": 2026,
       "status": "待核实",
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
@@ -5710,8 +5771,8 @@
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
     },
     {
-      "title": "甲子引力 2027 年终盛典（待当届公告）",
-      "url": "https://gravity.jazzyear.com/",
+      "title": "大会议程",
+      "url": "https://events.pedaily.cn/cvcf/1233/#box_group_6007",
       "year": 2026,
       "status": "待核实",
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
@@ -5722,6 +5783,34 @@
       "year": 2026,
       "status": "待核实",
       "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "创业邦年会暨创业邦100未来独角兽大会 2027（待当届公告）",
+      "url": "https://www.cyzone.cn/conference",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "甲子引力 2027 年终盛典（待当届公告）",
+      "url": "https://gravity.jazzyear.com/",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "DEMO CHINA 2027 创新中国大会（待当届公告）",
+      "url": "https://www.cyzone.cn/article/847668.html",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "已读到日期，尚未识别清晰的独立活动名称"
+    },
+    {
+      "title": "新技术、新资本、新机会，第五届全球数字贸易博览会“数贸创投日”邀你相聚杭州",
+      "url": "https://www.cyzone.cn/article/845948.html",
+      "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
       "title": "会议介绍",
@@ -5752,23 +5841,23 @@
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "DEMO CHINA 2027 创新中国大会（待当届公告）",
-      "url": "https://www.cyzone.cn/article/847668.html",
-      "year": 2026,
-      "status": "待核实",
-      "reason": "已读到日期，尚未识别清晰的独立活动名称"
-    },
-    {
-      "title": "新技术、新资本、新机会，第五届全球数字贸易博览会“数贸创投日”邀你相聚杭州",
-      "url": "https://www.cyzone.cn/article/845948.html",
+      "title": "智东西·中国具身智能机器人大会 EAIRCon（2027待当届公告）",
+      "url": "https://www.zhidx.com/p/510153.html",
       "year": 2026,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     },
     {
-      "title": "智东西·中国具身智能机器人大会 EAIRCon（2027待当届公告）",
-      "url": "https://www.zhidx.com/p/510153.html",
+      "title": "极客公园创新大会 IF（2027举办届次，名称待公告）",
+      "url": "https://www.geekpark.net/news/375149",
       "year": 2026,
+      "status": "待核实",
+      "reason": "正文未提取到带明确举办语义的当届起止日期"
+    },
+    {
+      "title": "极客公园创新大会 IF（2027举办届次，名称待公告）",
+      "url": "https://www.geekpark.net/news/375149",
+      "year": 2027,
       "status": "待核实",
       "reason": "正文未提取到带明确举办语义的当届起止日期"
     }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-10T09:30:26.363Z",
-  "completedAt": "2026-12-10T09:30:32.340Z",
+  "startedAt": "2026-12-10T10:26:10.071Z",
+  "completedAt": "2026-12-10T10:26:15.445Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:30:26.457Z",
+      "checkedAt": "2026-12-10T10:26:10.621Z",
       "status": "complete",
       "results": [
         {
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:30:26.539Z",
+      "checkedAt": "2026-12-10T10:26:10.696Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:30:26.635Z",
+      "checkedAt": "2026-12-10T10:26:10.803Z",
       "status": "complete",
       "results": [
         {
@@ -187,19 +187,13 @@
           "verification": "检索发现"
         },
         {
-          "title": "多家沂景资本投资企业入选2026 VENTURE50榜单 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktfd090ZmlZdU4xTHN2U0pER014eC1jVmlJUF9BenVmNFFoUjFLVHVmenY1blAyblFHNzU3am8yT25obFF2RnZyTHU1b3hqN2lHTVhlZHJKd05Na3BSYW5OUHl6X1VxRzBFNG9VZlJkeGtCdzlnVjVnNzJSREdjbU1NR3dWRmVIb2RPdw?oc=5",
-          "publishedAt": "2026-12-07T05:55:05.000Z",
+          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelIwWWNDYjMyZFJJQjBSRGVtd3AtQXJCMkRRNkdKSWtNMGVLSy1zVl9jNkMwTG5ITEtYOWlodDNMRjlleG1JQ0pXN2d3TExyZjlITnlyVmtRNzBLc2xQV3hodjJzLWk5TXZFYjBkaVd6TWZHMEpDdWFwYXR0d2VvYVp2d21jX19E?oc=5",
+          "publishedAt": "2026-12-04T11:26:25.000Z",
           "publisherUrl": "https://m.sohu.com/",
           "publisherName": "Sohu",
           "official": false,
-          "verification": "检索发现",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "venture50",
-            "name": "2026 VENTURE50投资价值企业评选",
-            "status": "已同步公司日历"
-          }
+          "verification": "检索发现"
         },
         {
           "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
@@ -211,20 +205,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年度36氪项目推荐卓越投资人评选正式开启报名 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1BxNlVOdWlkdXhXZWNvVXNIRjhvSkpmLWFLSTRsSzhDY0xQclpnLWc3allRcmNickVMMXZDenN0ejdEMjdFQ20xcTMySUljNzNv?oc=5",
-          "publishedAt": "2026-12-03T19:26:00.000Z",
-          "publisherUrl": "https://eu.36kr.com/",
-          "publisherName": "36Kr",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
           "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
           "publishedAt": "2026-12-02T10:02:00.000Z",
           "publisherUrl": "https://wap.stockstar.com/",
           "publisherName": "证券之星",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "投资南京周报（11.23—11.29）| 全球科研城市榜单发布，南京升至第三 - 凤凰网财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2UmNmazhpRk8yU2J5eUp6eGt4clRpVkNZX3RWQ3lseWljOEhwd0JlR0Zhbm41WVFORkxhTXpULVpnQ2JPQUlPNWpCUzBTT2pU?oc=5",
+          "publishedAt": "2026-11-30T11:06:00.000Z",
+          "publisherUrl": "https://finance.ifeng.com/",
+          "publisherName": "凤凰网财经",
           "official": false,
           "verification": "检索发现"
         }
@@ -249,7 +243,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:30:27.043Z",
+      "checkedAt": "2026-12-10T10:26:11.186Z",
       "status": "complete",
       "results": [
         {
@@ -327,7 +321,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T09:30:27.457Z",
+      "checkedAt": "2026-12-10T10:26:11.660Z",
       "status": "complete",
       "results": [
         {
@@ -374,6 +368,15 @@
           "publisherName": "光明网",
           "official": false,
           "verification": "检索发现"
+        },
+        {
+          "title": "第 85 届普特南数赛公布：MIT 创 5 连冠神话，5 位 00 后本科生横扫榜单 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SbUl2bkxOUEc5RzZJb0lUN1RTeFR2bU5rUVN2WTR4WFVTRXNIZHRIRnNpVndIYnI1OEtPQXA4SHRuSjRZQVRPejlaTXIxMWQ2OWJkV3pLLV9qVzFZanFaa3JEbE92RUc0WEhNTlh2d1ZkX3lHUEtCb2Vza1BlT3c?oc=5",
+          "publishedAt": "2025-03-04T08:00:00.000Z",
+          "publisherUrl": "https://finance.sina.com.cn/",
+          "publisherName": "新浪财经",
+          "official": false,
+          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -385,7 +388,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 5
+          "count": 6
         }
       ],
       "error": null,
@@ -396,7 +399,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T09:30:27.568Z",
+      "checkedAt": "2026-12-10T10:26:11.742Z",
       "status": "complete",
       "results": [
         {
@@ -435,7 +438,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T09:30:27.664Z",
+      "checkedAt": "2026-12-10T10:26:11.906Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -458,7 +461,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T09:30:27.664Z",
+      "checkedAt": "2026-12-10T10:26:11.906Z",
       "status": "complete",
       "results": [
         {
@@ -489,7 +492,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T09:30:28.471Z",
+      "checkedAt": "2026-12-10T10:26:12.775Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -507,7 +510,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T09:30:28.471Z",
+      "checkedAt": "2026-12-10T10:26:12.775Z",
       "status": "complete",
       "results": [
         {
@@ -582,7 +585,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T09:30:32.236Z",
+      "checkedAt": "2026-12-10T10:26:15.062Z",
       "status": "complete",
       "results": [
         {
@@ -697,7 +700,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T09:30:32.340Z",
+      "checkedAt": "2026-12-10T10:26:15.445Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -715,7 +718,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T09:30:32.340Z",
+      "checkedAt": "2026-12-10T10:26:15.445Z",
       "status": "complete",
       "results": [
         {
@@ -741,8 +744,8 @@
     "added": 0,
     "matched": 29,
     "updatedDates": 0,
-    "ignored": 121,
-    "at": "2026-12-10T09:30:34.086Z",
+    "ignored": 126,
+    "at": "2026-12-10T10:26:16.524Z",
     "programs": 11,
     "totalCandidates": 26
   }
