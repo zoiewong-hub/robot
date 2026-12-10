@@ -14,15 +14,17 @@ function renderSources(){
   const row=make('div','source-setting'),line=make('div','source-line');
   const enabled=make('input');enabled.type='checkbox';enabled.checked=source.enabled;enabled.setAttribute('aria-label','启用 '+source.name);enabled.addEventListener('change',()=>{source.enabled=enabled.checked;changed();});
   const name=make('input');name.type='text';name.value=source.name;name.placeholder='来源名称';name.setAttribute('aria-label','来源名称');name.addEventListener('input',()=>{source.name=name.value;changed();});
-  const url=make('input','source-url');url.type='url';url.value=source.url;url.placeholder='https://官方活动页面';url.setAttribute('aria-label','官网地址');url.addEventListener('input',()=>{source.url=url.value;dirty=true;status('有未保存的修改');});
+  const url=make('input','source-url');url.type='url';url.value=source.url;url.placeholder='https://活动或招展信息页面';url.setAttribute('aria-label','来源地址');url.addEventListener('input',()=>{source.url=url.value;dirty=true;status('有未保存的修改');});
   const region=make('select','source-region');region.setAttribute('aria-label','来源地区');for(const value of ['国内','国际'])region.append(new Option(value,value));region.value=source.region;region.addEventListener('change',()=>{source.region=region.value;changed();});
   const remove=make('button','','删除');remove.type='button';remove.addEventListener('click',()=>{draft.sources=draft.sources.filter(item=>item.id!==source.id);renderSources();changed();});
-  line.append(enabled,name,url,region,remove);const queryLabel=make('label','field source-query');queryLabel.append(make('span','muted','补充检索词'));const query=make('input');query.type='text';query.value=source.query;query.placeholder='留空采用方向关键词';query.addEventListener('input',()=>{source.query=query.value;changed();});queryLabel.append(query);row.append(line,queryLabel);return row;
+  line.append(enabled,name,url,region,remove);const queryLabel=make('label','field source-query');queryLabel.append(make('span','muted','补充检索词'));const query=make('input');query.type='text';query.value=source.query;query.placeholder='留空采用方向关键词';query.addEventListener('input',()=>{source.query=query.value;changed();});queryLabel.append(query);
+  const kindLabel=make('label','field source-query');kindLabel.append(make('span','muted','来源类型'));const kind=make('select');kind.setAttribute('aria-label','来源类型 '+source.name);kind.append(new Option('主办方／政府／协会','official'),new Option('招展站／媒体等参考来源','secondary'));kind.value=source.kind||'official';kind.addEventListener('change',()=>{source.kind=kind.value;changed();});kindLabel.append(kind);row.append(line,queryLabel,kindLabel);return row;
  }));
 }
 function renderEntries(){
  const query=$('#entry-search').value.trim().toLowerCase();
- $('#entries').replaceChildren(...catalogue.events.filter(event=>!query||event.name.toLowerCase().includes(query)).map(event=>{
+ const entries=[...catalogue.events,...applyEventPolicy(catalogue,{...draft,overrides:[]}).events.filter(event=>event.projectedFromWatchlist)];
+ $('#entries').replaceChildren(...entries.filter(event=>!query||event.name.toLowerCase().includes(query)).map(event=>{
   const row=make('div','entry-setting'),name=make('div','',event.name);name.append(make('small','',event.start+' · '+event.city+' · '+(event.forms||[event.type]).join('／')));
   const choice=make('select');choice.setAttribute('aria-label','修正 '+event.name+' 的活动形式');choice.append(new Option('按规则自动判断',''));for(const type of EVENT_TYPES)choice.append(new Option(type,type));const previous=draft.overrides.find(rule=>rule.id===event.id);choice.value=previous?.type||'';
   let hidden=previous?.exclude||false;
@@ -31,6 +33,8 @@ function renderEntries(){
  }));
 }
 function renderForm(){
+ draft.datePolicy||={includePastDates:true,includeSecondary:true};
+ $('#date-policy').replaceChildren(checkbox('采用招展站、媒体等补充来源的排期（标注待核实）',draft.datePolicy.includeSecondary,value=>{draft.datePolicy.includeSecondary=value;renderEntries();}),checkbox('未找到本届排期时，用往届同月同日作为参考窗口',draft.datePolicy.includePastDates,value=>{draft.datePolicy.includePastDates=value;renderEntries();}));
  $('#years').value=draft.years.join(', ');
  for(const [id,choices,key]of [['regions',['国内','国际'],'regions'],['types',EVENT_TYPES,'allowedTypes']])$('#'+id).replaceChildren(...choices.map(value=>checkbox(value,draft[key].includes(value),enabled=>{draft[key]=enabled?[...draft[key],value]:draft[key].filter(item=>item!==value);})));
  $('#excluded').value=draft.excludeTerms.join('\n');
@@ -41,7 +45,7 @@ function renderForm(){
 function renderReport(){
  if(!report.completedAt){$('#run-status').textContent='尚无展会爬虫运行记录。保存后启动，运行结果发布后显示。';return;}
  const read=report.sources.reduce((n,s)=>n+s.read,0),failed=report.sources.reduce((n,s)=>n+s.failed,0);
- $('#run-status').textContent='完成时间 '+new Date(report.completedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+' · 配置第'+report.configRevision+'版 · 读取'+read+'页 · 失败'+failed+'次 · 新增'+report.added+'项 · 冲突'+report.conflicts+'项';
+ $('#run-status').textContent='完成时间 '+new Date(report.completedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+' · 配置第'+report.configRevision+'版 · 读取'+read+'页 · 失败'+failed+'次 · 新增'+report.added+'项 · 参考排期更新'+(report.referenceUpdates||0)+'项 · 冲突'+report.conflicts+'项';
  const root=$('#run-results');root.replaceChildren();
  for(const source of report.sources){const details=make('details','log-row'),summary=make('summary','',source.name+' · '+(source.status==='disabled'?'已停用':source.status==='error'?'读取失败':'已完成')+' · 读取'+source.read+'页');details.append(summary);
   for(const query of source.queries||[])details.append(make('pre','',query));
@@ -59,7 +63,7 @@ async function refresh(){
 }
 $('#years').addEventListener('input',()=>{draft.years=lines($('#years').value).map(Number);changed();});
 $('#excluded').addEventListener('input',()=>{draft.excludeTerms=lines($('#excluded').value);changed();});
-$('#add-source').addEventListener('click',()=>{draft.sources.push({id:'source-'+crypto.randomUUID(),name:'',url:'',region:'国内',enabled:true,query:''});renderSources();dirty=true;});
+$('#add-source').addEventListener('click',()=>{draft.sources.push({id:'source-'+crypto.randomUUID(),name:'',url:'',region:'国内',enabled:true,kind:'secondary',query:''});renderSources();dirty=true;});
 $('#entry-search').addEventListener('input',renderEntries);
 $('#refresh-status').addEventListener('click',refresh);
 $('#cancel-pending').addEventListener('click',()=>{pending=null;clearInterval(timer);sessionStorage.removeItem('events-pending');$('#fields').disabled=false;$('#save').disabled=false;$('#cancel-pending').hidden=true;status('已停止等待，当前草稿保留。提交前请刷新状态核对云端版本。');});

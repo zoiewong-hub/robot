@@ -18,7 +18,8 @@
     return node;
   };
   const dateLabel = event => event.start === event.end ? event.start.replaceAll('-', '.') : event.start.replaceAll('-', '.') + ' — ' + event.end.replaceAll('-', '.');
-  const eventState = event => event.end < today ? '已结束' : event.start > today ? '即将举行' : '进行中';
+  const certainty = event => event.dateStatus==='reference'?'往届参考':event.dateStatus==='tentative'?'待核实排期':'';
+  const eventState = event => certainty(event)|| (event.end < today ? '已结束' : event.start > today ? '即将举行' : '进行中');
 
   function syncURL() {
     const url = new URL(location.href);
@@ -77,17 +78,19 @@
       laneEnds[lane] = segment.last;
       const event = segment.event;
       const button = make('button', 'event-row ' + classes[event.type] + (event.parent ? ' child' : ''));
+      if(certainty(event))button.classList.add('unconfirmed');
+      button.dataset.dateStatus=event.dateStatus||'confirmed';
       button.type = 'button';
       button.dataset.event = event.id;
       button.dataset.firstDay = segment.first;
       button.dataset.lastDay = segment.last;
       button.dataset.lane = lane;
-      button.setAttribute('aria-label', event.name + '，' + dateLabel(event) + '，' + event.city);
-      button.title = event.name + ' · ' + dateLabel(event) + ' · ' + event.city;
+      button.setAttribute('aria-label', event.name + '，' + certainty(event) + '，' + dateLabel(event) + '，' + event.city);
+      button.title = event.name + ' · ' + dateLabel(event) + ' · ' + (event.dateNotice||event.city);
       button.style.left = (segment.first-1) / 31 * 100 + '%';
       button.style.width = (segment.last-segment.first+1) / 31 * 100 + '%';
       button.style.top = (6 + lane * 30) + 'px';
-      button.append(make('span', '', event.name));
+      button.append(make('span', '', (event.dateStatus==='reference'?'参·':event.dateStatus==='tentative'?'待·':'')+event.name));
       button.addEventListener('click', () => selectEvent(event.id));
       track.append(button);
     }
@@ -131,7 +134,8 @@
       make('div', 'detail-date', dateLabel(event)),
       make('p', 'detail-place', (event.time ? event.time + ' · ' : '') + event.venue),
       make('p', 'muted', '日期按活动所在地日历记录'));
-    detail.append(safeLink('查看官方活动资料 ↗', event.sources[0].url, 'primary-link'));
+    if(event.dateNotice)detail.insertBefore(make('p','date-notice',event.dateNotice),detail.querySelector('.detail-place'));
+    detail.append(safeLink(certainty(event)?'查看日期参考来源 ↗':'查看官方活动资料 ↗', event.sources[0].url, 'primary-link'));
     const actions = make('div', 'detail-actions');
     const download = make('button', '', '加入我的日历');
     download.addEventListener('click', () => exportCalendar([event]));
@@ -180,7 +184,7 @@
     $('#coverage').textContent = catalogue.coverage;
     $('#watchlist-items').replaceChildren(...(catalogue.watchlist||[]).filter(event=>event.year===year).map(event=>{const row=make('div','watchlist-row');row.append(make('strong','',event.name),make('p','muted',event.summary));for(const source of event.sources)row.append(safeLink(source.label,source.url));return row;}));
     $('#watchlist').hidden=!$('#watchlist-items').childElementCount;
-    $('#watchlist summary').textContent='待公布与待核实活动（'+$('#watchlist-items').childElementCount+'）';
+    $('#watchlist summary').textContent='参考日期依据与待核实活动（'+$('#watchlist-items').childElementCount+'）';
     $('#previous').disabled = year <= 2020;
     $('#next').disabled = year >= 2100;
     $('#months').replaceChildren(make('span', 'day-label', '月份'),
@@ -189,7 +193,8 @@
     $('#rows').replaceChildren(...Array.from({length:12}, (_,index) => renderMonth(index+1)));
     $('#empty').hidden = visible.length > 0;
     const mainCount = visible.filter(event => !event.parent).length;
-    $('#count').textContent = `${year}年 · ${mainCount} 项主活动` + (visible.length-mainCount ? ` · ${visible.length-mainCount} 场同期活动` : '');
+    const references=visible.filter(event=>!event.parent&&event.dateStatus==='reference').length,pending=visible.filter(event=>!event.parent&&event.dateStatus==='tentative').length;
+    $('#count').textContent = `${year}年 · ${mainCount} 项主活动` + (pending||references?`（已确认${mainCount-pending-references} · 待核实${pending} · 往届参考${references}）`:'')+(visible.length-mainCount ? ` · ${visible.length-mainCount} 场同期活动` : '');
     if (!visible.some(event => event.id === selected)) selected = (visible.find(event => event.end >= today) || visible[0])?.id;
     if (selected) selectEvent(selected, scroll);
     else { $('#detail').replaceChildren(make('p','muted','选择左侧活动查看详情')); syncURL(); }
@@ -220,8 +225,8 @@
       end.setUTCDate(end.getUTCDate()+1);
       lines.push('BEGIN:VEVENT', 'UID:'+event.id+'@embodied-events-calendar', 'DTSTAMP:'+stamp,
         'DTSTART;VALUE=DATE:'+event.start.replaceAll('-',''), 'DTEND;VALUE=DATE:'+end.toISOString().slice(0,10).replaceAll('-',''),
-        'SUMMARY:'+escapeICS(event.name), 'LOCATION:'+escapeICS(event.city+' '+event.venue),
-        'DESCRIPTION:'+escapeICS(event.summary+'\n'+(event.time || '')+'\n'+event.sources[0].url), 'URL:'+event.sources[0].url, 'END:VEVENT');
+        'SUMMARY:'+escapeICS((certainty(event)?'【'+certainty(event)+'】':'')+event.name), 'LOCATION:'+escapeICS(event.city+' '+event.venue),
+        'DESCRIPTION:'+escapeICS((event.dateNotice||'')+'\n'+event.summary+'\n'+(event.time || '')+'\n'+event.sources[0].url), 'URL:'+event.sources[0].url, 'STATUS:'+(certainty(event)?'TENTATIVE':'CONFIRMED'), 'END:VEVENT');
     }
     lines.push('END:VCALENDAR');
     const url = URL.createObjectURL(new Blob([lines.map(foldLine).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));

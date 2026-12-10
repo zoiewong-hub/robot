@@ -1,6 +1,6 @@
 import {readFeed} from './keyword-search.mjs';
 import {publicURL} from './worker-source-utils.mjs';
-import {eventSearchQuery,eventForms,eventTopics} from './events-policy.mjs';
+import {eventSearchQuery,eventForms,eventTopics,eventSeriesKey} from './events-policy.mjs';
 
 const normalized=value=>String(value).normalize('NFKC').toLowerCase().replace(/[\s\p{P}]/gu,'');
 const activity=/展会|展览|博览|会议|论坛|大会|开发者|conference|summit|exhibition|expo|roscon|icra|iros|rss|ces/i;
@@ -11,31 +11,37 @@ const dateValue=(year,month,day)=>{
 };
 
 export function extractEventDates(text,year,identity=''){
- const matches=[],tentative=[];
+ const matches=[],tentative=[],rangeSpans=[];
  const add=(match,start,end)=>{
   if(!start||!end||start>end||start.slice(0,4)!==String(year))return;
   const before=text.slice(Math.max(0,match.index-100),match.index);
   const after=text.slice(match.index+match[0].length,match.index+match[0].length+70);
   const englishName=identity.replace(/^20\d{2}\s*/, '').match(/^[A-Za-z][A-Za-z :&-]+/)?.[0]?.trim();
   if(englishName?.split(/\s+/).length>=2&&!normalized(before+match[0]+after).includes(normalized(englishName)))return;
-  if(/(?:截止|投稿|报名|注册|submission|registration|deadline)[^。.!?\n]{0,35}$/i.test(before))return;
+  if(/(?:截止|投稿|报名|注册|发布时间|发布日期|更新时间|更新日期|published|updated|submission|registration|deadline)[^。.!?\n]{0,35}$/i.test(before))return;
   if(/(?:拟于?|暂定|计划于|预计于?|tentativ\w*|proposed)[^。.!?\n，,]{0,45}$/i.test(before)||/^[^。.!?\n]{0,18}(?:暂定|拟定|待确认|tentative|subject to confirmation)/i.test(after)){
-   tentative.push({start,end});return;
+   tentative.push({start,end,quote:text.slice(Math.max(0,match.index-50),match.index+match[0].length+60)});return;
   }
   if(!/(?:展览?时间|展会日期|展期|举办时间|会议时间|活动时间|大会时间|日期|时间\s*[:：]|show dates|event dates|date[s]?\s*[:：]|takes? place|will be held|将于)/i.test(before)&&!/(?:举办|举行|召开|开幕|展出|conference|exhibition|expo)/i.test(after))return;
   matches.push({start,end,quote:text.slice(Math.max(0,match.index-50),match.index+match[0].length+60)});
  };
  const chinese=/(20\d{2})\s*[年./-]\s*(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?\s*(?:[—–－~～至-]\s*(?:(20\d{2})\s*[年./-]\s*)?(?:(\d{1,2})\s*[月./-]\s*)?(\d{1,2})\s*日?)/g;
- for(const match of text.matchAll(chinese))add(match,dateValue(match[1],match[2],match[3]),dateValue(match[4]||match[1],match[5]||match[2],match[6]));
+ for(const match of text.matchAll(chinese)){rangeSpans.push([match.index,match.index+match[0].length]);add(match,dateValue(match[1],match[2],match[3]),dateValue(match[4]||match[1],match[5]||match[2],match[6]));}
  const months='January February March April May June July August September October November December'.split(' ');
  const english=/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\s*[-–—]\s*(?:(January|February|March|April|May|June|July|August|September|October|November|December)\s+)?(\d{1,2}),?\s+(20\d{2})\b/gi;
  for(const match of text.matchAll(english)){
+  rangeSpans.push([match.index,match.index+match[0].length]);
   const startMonth=months.findIndex(m=>m.toLowerCase()===match[1].toLowerCase())+1;
   const endMonth=match[3]?months.findIndex(m=>m.toLowerCase()===match[3].toLowerCase())+1:startMonth;
   add(match,dateValue(match[5],startMonth,match[2]),dateValue(match[5],endMonth,match[4]));
  }
+ const singleChinese=/(20\d{2})\s*[年./-]\s*(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?/g;
+ for(const match of text.matchAll(singleChinese))if(!rangeSpans.some(([start,end])=>match.index>=start&&match.index<end)){const day=dateValue(match[1],match[2],match[3]);add(match,day,day);}
+ const singleEnglish=/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(20\d{2})\b/gi;
+ for(const match of text.matchAll(singleEnglish))if(!rangeSpans.some(([start,end])=>match.index>=start&&match.index<end)){const month=months.findIndex(m=>m.toLowerCase()===match[1].toLowerCase())+1,day=dateValue(match[3],month,match[2]);add(match,day,day);}
  const ranges=[...new Map(matches.map(item=>[item.start+'|'+item.end,item])).values()];
- return ranges.length===1?{status:'confirmed',...ranges[0]}:{status:ranges.length?'conflict':tentative.length?'tentative':'missing',reason:ranges.length?'正文含多个举办日期，等待人工核对':tentative.length?'举办日期标为拟定或待确认，等待正式公告':'正文未提取到带明确举办语义的当届起止日期'};
+ const proposed=[...new Map(tentative.map(item=>[item.start+'|'+item.end,item])).values()];
+ return ranges.length===1?{status:'confirmed',...ranges[0]}:!ranges.length&&proposed.length===1?{status:'tentative',...proposed[0],reason:'举办日期标为拟定或待确认，等待正式公告'}:{status:ranges.length||proposed.length>1?'conflict':'missing',reason:ranges.length||proposed.length>1?'正文含多个举办日期，等待人工核对':'正文未提取到带明确举办语义的当届起止日期'};
 }
 
 function candidateName(title,year){
@@ -45,13 +51,13 @@ function candidateName(title,year){
 }
 
 export async function searchEvents(catalogue,config,{verify,fetcher=fetch,now=new Date(),onSource=()=>{}}={}){
- const report={schemaVersion:1,configRevision:config.revision,startedAt:now.toISOString(),completedAt:null,sources:[],added:0,updated:0,conflicts:0,review:[]};
+ const report={schemaVersion:1,configRevision:config.revision,startedAt:now.toISOString(),completedAt:null,sources:[],added:0,updated:0,referenceUpdates:0,conflicts:0,review:[]};
  const output=structuredClone(catalogue),cache=new Map();
  let cursor=0;
  async function run(){
   while(cursor<config.sources.length){
    const source=config.sources[cursor++],row={id:source.id,name:source.name,url:source.url,status:source.enabled?'checking':'disabled',queries:[],read:0,failed:0,results:[],providers:[]};report.sources.push(row);
-   if(!source.enabled)continue;
+   if(!source.enabled||(source.kind==='secondary'&&config.datePolicy?.includeSecondary===false)){row.status='disabled';continue;}
    const pages=new Map([[source.url,source.name]]);
    let root=null;
    try{root=await verify({...source,purpose:'events'},null,fetcher,cache);row.read++;row.providers.push({name:'官网直接读取',status:'read'});for(const link of root.links||[])if(sameHost(link.url,source.url)&&activity.test(link.title))pages.set(link.url,link.title);}
@@ -72,13 +78,24 @@ export async function searchEvents(catalogue,config,{verify,fetcher=fetch,now=ne
     for(const year of config.years){
      const identity=candidateName(title,year)||candidateName(source.name,year)||'';
      const dates=extractEventDates(body.text,year,identity);
-     if(dates.status!=='confirmed'){
+     if(dates.status!=='confirmed'&&dates.status!=='tentative'){
       if(body.text.includes(String(year))&&activity.test(title)){const item={title,url,year,status:'待核实',reason:dates.reason};row.results.push(item);report.review.push(item);if(dates.status==='conflict')report.conflicts++;}
       continue;
      }
      const name=candidateName(title,year)||candidateName(source.name,year);
-     const existing=output.events.find(event=>event.start.startsWith(String(year))&&event.sources.some(s=>s.url===url))||output.events.find(event=>event.start.startsWith(String(year))&&name&&normalized(event.name)===normalized(name));
+     const watched=output.watchlist?.find(item=>item.year===year&&(item.sources.some(s=>s.url===url)||(name&&eventSeriesKey(item.name)===eventSeriesKey(name))));
+     const provisional=dates.status==='tentative'||source.kind==='secondary';
+     const existing=output.events.find(event=>event.start.startsWith(String(year))&&event.sources.some(s=>s.url===url))||output.events.find(event=>event.start.startsWith(String(year))&&name&&eventSeriesKey(event.name)===eventSeriesKey(name));
+     if(provisional&&watched&&!existing){
+      const prior=watched.tentativeDates;
+      if(prior?.kind==='official'&&source.kind==='secondary'&&prior.start===dates.start&&prior.end===dates.end){row.results.push({title:watched.name,url,status:'参考排期一致，保留官方拟定依据'});continue;}
+      if(prior?.start&&(prior.start!==dates.start||prior.end!==dates.end)&&prior.source!==url&&!(prior.kind==='secondary'&&source.kind!=='secondary')){report.conflicts++;const conflict={title:watched.name,url,year,status:'参考日期冲突',reason:'保留已有参考 '+prior.start+'—'+prior.end+'；新来源 '+dates.start+'—'+dates.end};report.review.push(conflict);row.results.push(conflict);continue;}
+      watched.tentativeDates={start:dates.start,end:dates.end,source:url,kind:source.kind||'official',quote:dates.quote};watched.checkedAt=now.toISOString().slice(0,10);report.referenceUpdates++;row.results.push({title:watched.name,url,status:'已更新待核实排期',start:dates.start,end:dates.end});continue;
+     }
      if(existing){
+      if(!provisional&&existing.dateStatus==='tentative'){
+       existing.start=dates.start;existing.end=dates.end;existing.dateStatus='confirmed';existing.dateNotice='';existing.name=existing.name.replace(/（待当届公告）/g,'');existing.summary='主办方已公布当届完整会期。'+dates.quote;existing.sourceKind='official';existing.dateEvidence={quote:dates.quote,source:url};existing.sources=[{label:'当届官方会期',url},...existing.sources.filter(s=>s.url!==url)];report.updated++;row.results.push({title:existing.name,url,status:'已按官方日期确认'});continue;
+      }
       if(existing.start!==dates.start||existing.end!==dates.end){
        const item={title:existing.name,url,year,status:'日期冲突',reason:'已收录日期 '+existing.start+'—'+existing.end+'，本轮发现 '+dates.start+'—'+dates.end};row.results.push(item);report.review.push(item);report.conflicts++;continue;
       }
@@ -88,13 +105,14 @@ export async function searchEvents(catalogue,config,{verify,fetcher=fetch,now=ne
      const text=(name+' '+body.text.slice(0,1200)).toLowerCase();
      if(!config.topics.some(t=>t.enabled&&t.keywords.some(term=>text.includes(term.toLowerCase())))){row.results.push({title:name,url,status:'范围外',reason:'正文未命中已启用方向'});continue;}
      if(config.excludeTerms.some(term=>text.includes(term.toLowerCase()))){row.results.push({title:name,url,status:'已排除',reason:'命中排除词'});continue;}
-     const id='event-'+[...normalized(name)].reduce((h,char)=>Math.imul(h^char.codePointAt(0),16777619),2166136261).toString(16).replace('-','n');
+     const id=watched?.id.replace(/-watch$/,'')||'event-'+[...normalized(name)].reduce((h,char)=>Math.imul(h^char.codePointAt(0),16777619),2166136261).toString(16).replace('-','n');
      if(output.events.some(event=>event.id===id))continue;
      const city=(body.text.match(/(?:举办城市|举办地点|展会地点|展览地点|会议地点|地点)\s*[:：]\s*([^。\n]{2,50})/)||[])[1]||'地点待核实';
-     const event={id,name,start:dates.start,end:dates.end,city,venue:city,type:'大会论坛',organizer:'组织信息待核对，发现来源：'+source.name,summary:'官方活动页已读取，举办日期见所附原文。'+dates.quote,region:source.region,sources:[{label:'官方活动原文',url}],checkedAt:now.toISOString().slice(0,10),dateEvidence:{quote:dates.quote,source:url},discovered:true};
+     const event={...(watched||{}),id,name:name||watched?.name,start:dates.start,end:dates.end,city:watched?.city||city,venue:watched?.venue||city,type:watched?.type||'大会论坛',organizer:watched?.organizer||'组织信息待核对，发现来源：'+source.name,summary:watched?.summary||'活动页已读取，举办日期见所附原文。'+dates.quote,region:source.region,sources:[{label:source.kind==='secondary'?'招展及补充来源（待核实）':'官方活动原文',url}],checkedAt:now.toISOString().slice(0,10),dateEvidence:{quote:dates.quote,source:url},dateStatus:provisional?'tentative':'confirmed',sourceKind:source.kind||'official',dateNotice:provisional?'本排期来自拟定通知或补充来源，待主办方最终确认。':'',discovered:!watched};
      event.forms=eventForms(event,config);event.type=event.forms[0];event.topics=eventTopics(event,config);
+     if(!provisional&&watched){event.name=event.name.replace(/（待当届公告）/g,'');event.summary='主办方已公布当届完整会期。'+dates.quote;}
      if(!event.topics.length)continue;
-     output.events.push(event);report.added++;row.results.push({title:name,url,status:'已加入日历',start:event.start,end:event.end});
+     output.events.push(event);if(watched)output.watchlist=output.watchlist.filter(item=>item.id!==watched.id);report.added++;row.results.push({title:name,url,status:provisional?'已加入待核实排期':'已加入日历',start:event.start,end:event.end});
     }
    }
    row.status=row.read?'complete':'error';row.checkedAt=new Date().toISOString();onSource(row);

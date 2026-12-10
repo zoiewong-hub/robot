@@ -25,3 +25,5 @@ body[data-layout=stack] #app{height:auto;min-height:calc(100dvh - 32px)}body[dat
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 .settings-link{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:6px 10px;border:1px solid #c8d7ec;border-radius:7px;background:#f5f8ff}.watchlist{border-top:1px solid var(--line);padding:10px 14px;max-height:180px;overflow:auto}.watchlist summary{cursor:pointer;color:#56728f}.watchlist-row{padding:10px 0;border-bottom:1px solid var(--line)}.watchlist-row a{margin-right:12px}
+
+.event-row.unconfirmed{border:1px dashed #416b9b;background-image:repeating-linear-gradient(135deg,transparent,transparent 5px,#ffffff28 5px,#ffffff28 9px)}.legend .date-key:before{background:transparent;border:1px dashed #416b9b;height:9px}.date-notice{padding:10px 12px;background:#fff6db;border-radius:6px;color:#75531d;line-height:1.8}.calendar-footer{flex-wrap:wrap}

@@ -16,6 +16,8 @@ export function normalizeEventConfig(input){
  config.regions=textList(config.regions,2);if(!config.regions.length||config.regions.some(r=>!['国内','国际'].includes(r)))throw Error('地区不正确');
  config.allowedTypes=textList(config.allowedTypes,5);if(!config.allowedTypes.length||config.allowedTypes.some(t=>!EVENT_TYPES.includes(t)))throw Error('活动形式不正确');
  config.excludeTerms=textList(config.excludeTerms);
+ config.datePolicy={includePastDates:config.datePolicy?.includePastDates??true,includeSecondary:config.datePolicy?.includeSecondary??true};
+ if(Object.values(config.datePolicy).some(value=>typeof value!=='boolean'))throw Error('日期参考规则不正确');
  if(!Array.isArray(config.topics)||config.topics.length>10||!config.topics.length)throw Error('查询方向不正确');
  const topicIds=new Set();
  config.topics=config.topics.map(topic=>{if(!identifier(topic.id)||topicIds.has(topic.id)||typeof topic.enabled!=='boolean')throw Error('方向编号重复或无效');topicIds.add(topic.id);return {id:topic.id,label:textList([topic.label])[0],enabled:topic.enabled,keywords:textList(topic.keywords,30)};});
@@ -28,7 +30,8 @@ export function normalizeEventConfig(input){
   if(!identifier(source.id)||ids.has(source.id)||urls.has(url)||typeof source.enabled!=='boolean')throw Error('来源编号或地址重复');
   ids.add(source.id);urls.add(url);
   if(source.region&&!['国内','国际'].includes(source.region))throw Error('来源地区不正确');
-  return {id:source.id,name:textList([source.name])[0],url,enabled:source.enabled,region:source.region||'国内',query:source.query?textList([source.query])[0]:''};
+  const kind=source.kind||'official';if(!['official','secondary'].includes(kind))throw Error('来源类型不正确');
+  return {id:source.id,name:textList([source.name])[0],url,enabled:source.enabled,kind,region:source.region||'国内',query:source.query?textList([source.query])[0]:''};
  });
  if(!Array.isArray(config.overrides)||config.overrides.length>500)throw Error('条目修正数量不正确');
  const overridden=new Set();config.overrides=config.overrides.map(rule=>{
@@ -56,17 +59,47 @@ export function eventTopics(event,config){
  return [...new Set([...(event.topics||[]),...config.topics.filter(topic=>topic.keywords.some(word=>text.includes(word.toLowerCase()))).map(topic=>topic.label)])];
 }
 
+export function eventSeriesKey(name){return String(name).normalize('NFKC').toLowerCase().replace(/\([^)]*(?:待|上届|参考|最近可核)[^)]*\)/g,'').replace(/20\d{2}|第[一二三四五六七八九十百\d]+届|[\s\p{P}]/gu,'');}
+
+function referenceDay(date,targetYear){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||Number.isNaN(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date)return null;
+ const month=Number(date.slice(5,7)),day=Math.min(Number(date.slice(8)),new Date(Date.UTC(targetYear,month,0)).getUTCDate());
+ return targetYear+'-'+String(month).padStart(2,'0')+'-'+String(day).padStart(2,'0');
+}
+
+function pendingCalendarEvents(catalogue,config){
+ const policy=config.datePolicy||{includePastDates:true,includeSecondary:true},events=[];
+ for(const item of catalogue.watchlist||[]){
+  const id=item.id.replace(/-watch$/,''),year=item.year;
+  if((catalogue.events||[]).some(e=>e.id===id||(e.start?.startsWith(String(year))&&eventSeriesKey(e.name)===eventSeriesKey(item.name))))continue;
+  const pending=item.tentativeDates,previous=item.previousEdition||item.lastEdition;
+  let dates,status,notice,sources=item.sources;
+  if(pending?.start&&pending?.end&&(pending.kind!=='secondary'||policy.includeSecondary)){
+   dates=pending;status='tentative';notice=year+'排期待核实：'+(pending.kind==='secondary'?'来自招展站、媒体等补充来源':'来源标注为拟定或暂定日期')+'，实际日期以主办方最终公告为准。';
+   if(pending.source)sources=[{label:year+(pending.kind==='secondary'?'参考排期（补充来源）':'拟定排期'),url:pending.source},...item.sources.filter(s=>s.url!==pending.source)];
+  }else if(policy.includePastDates&&previous?.start&&previous?.end){
+   const baseYear=Number(previous.start.slice(0,4));
+   dates={start:referenceDay(previous.start,year),end:referenceDay(previous.end,year+Number(previous.end.slice(0,4))-baseYear)};
+   status='reference';notice='往届参考：依据'+baseYear+'届 '+previous.start+'—'+previous.end+'，按同月同日放置参考窗口；不代表'+year+'年正式会期，也不保证该活动一定复办。'+(dates.start?.slice(5)!==previous.start.slice(5)?'目标年没有相同日期，已调整至该月最后一天。':'');
+  }
+  if(!dates?.start||!dates?.end||!dates.start.startsWith(String(year))||referenceDay(dates.start,year)!==dates.start||referenceDay(dates.end,Number(dates.end.slice(0,4)))!==dates.end||dates.start>dates.end)continue;
+  events.push({...item,id,start:dates.start,end:dates.end,dateStatus:status,sourceKind:status==='tentative'?pending.kind||'official':undefined,dateNotice:notice,referenceEdition:status==='reference'?previous:undefined,sources,projectedFromWatchlist:true});
+ }
+ return events;
+}
+
 export function applyEventPolicy(catalogue,config){
  const out=structuredClone(catalogue),allowedTopics=new Set(config.topics.filter(t=>t.enabled).map(t=>t.label));
+ out.events=[...out.events,...pendingCalendarEvents(out,config)];
  out.events=out.events.map(event=>{const forms=eventForms(event,config);return {...event,type:forms[0],forms,topics:eventTopics(event,config)};}).filter(event=>{
   const override=config.overrides.find(rule=>rule.id===event.id);
   const text=(event.name+' '+event.summary).toLowerCase();
-  return !override?.exclude&&config.years.some(year=>event.start<=year+'-12-31'&&event.end>=year+'-01-01')&&config.regions.includes(event.region)&&event.forms.some(type=>config.allowedTypes.includes(type))&&event.topics.some(topic=>allowedTopics.has(topic))&&!config.excludeTerms.some(term=>text.includes(term.toLowerCase()));
+  return !override?.exclude&&!(event.dateStatus==='reference'&&config.datePolicy?.includePastDates===false)&&!(event.dateStatus==='tentative'&&event.sourceKind==='secondary'&&config.datePolicy?.includeSecondary===false)&&config.years.some(year=>event.start<=year+'-12-31'&&event.end>=year+'-01-01')&&config.regions.includes(event.region)&&event.forms.some(type=>config.allowedTypes.includes(type))&&event.topics.some(topic=>allowedTopics.has(topic))&&!config.excludeTerms.some(term=>text.includes(term.toLowerCase()));
  });
  for(const event of out.events)if(!out.events.some(parent=>parent.id===event.parent))delete event.parent;
  out.watchlist=(out.watchlist||[]).filter(event=>config.years.includes(event.year)&&config.regions.includes(event.region)&&eventTopics(event,config).some(topic=>allowedTopics.has(topic))&&!config.overrides.some(rule=>rule.id===event.id&&rule.exclude));
  out.configRevision=config.revision;
- out.coverage='按已保存的查询条件收录活动。日期已公布的列入日历，尚未公布或存在冲突的保留在待核实清单。';
+ out.coverage='实线为已确认会期；虚线及文字标签为待核实排期或往届参考。招展站信息和往届窗口仅供规划，实际日期以主办方公告为准。';
  return out;
 }
 
@@ -77,7 +110,7 @@ export function eventSearchQuery(source,year,config){
 }
 
 export function eventConfigChanges(before,after){
- const patch={};for(const key of ['years','regions','topics','allowedTypes','excludeTerms','typeRules','overrides'])if(JSON.stringify(before[key])!==JSON.stringify(after[key]))patch[key]=after[key];
+ const patch={};for(const key of ['years','regions','topics','allowedTypes','excludeTerms','typeRules','overrides','datePolicy'])if(JSON.stringify(before[key])!==JSON.stringify(after[key]))patch[key]=after[key];
  return {patch,sourceUpserts:after.sources.filter(s=>JSON.stringify(s)!==JSON.stringify(before.sources.find(b=>b.id===s.id))),sourceRemoved:before.sources.filter(s=>!after.sources.some(a=>a.id===s.id)).map(s=>s.id)};
 }
 
@@ -93,7 +126,7 @@ export function acceptEventRequest(event,repository,current){
  const request=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(encoded.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0))));
  if(request.baseRevision!==current.revision)throw Error('配置已变化，请返回设置页刷新后重新保存');
  if(!/^[a-zA-Z0-9-]{8,80}$/.test(request.requestId)||!Array.isArray(request.sourceUpserts)||!Array.isArray(request.sourceRemoved))throw Error('请求内容不正确');
- const allowed=['years','regions','topics','allowedTypes','excludeTerms','typeRules','overrides'];
+ const allowed=['years','regions','topics','allowedTypes','excludeTerms','typeRules','overrides','datePolicy'];
  if(!request.patch||Object.keys(request.patch).some(key=>!allowed.includes(key)))throw Error('配置字段不正确');
  const sources=new Map(current.sources.map(source=>[source.id,source]));for(const id of request.sourceRemoved)sources.delete(id);for(const source of request.sourceUpserts)sources.set(source.id,source);
  return normalizeEventConfig({...current,...request.patch,sources:[...sources.values()],revision:current.revision+1,updatedAt:new Date().toISOString(),lastRequestId:request.requestId,lastRequestUrl:event.issue.html_url});

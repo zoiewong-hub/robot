@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "具身智能展会活动日历",
   "updatedAt": "2026-12-10",
-  "coverage": "按已保存的查询条件收录活动。日期已公布的列入日历，尚未公布或存在冲突的保留在待核实清单。",
+  "coverage": "实线为已确认会期；虚线及文字标签为待核实排期或往届参考。招展站信息和往届窗口仅供规划，实际日期以主办方公告为准。",
   "events": [
     {
       "id": "ces-2026",
@@ -2998,25 +2998,27 @@
         "source": "https://www.corl.org/"
       },
       "checkedAt": "2026-12-10"
-    }
-  ],
-  "watchlist": [
+    },
     {
-      "id": "wrc-2027-watch",
+      "id": "wrc-2027",
       "name": "WRC 2027 世界机器人大会",
-      "start": null,
-      "end": null,
+      "start": "2027-08-18",
+      "end": "2027-08-22",
       "city": "中国·北京",
       "venue": "待公布",
       "type": "展会",
       "organizer": "中国电子学会、世界机器人合作组织等",
-      "summary": "主办方已宣布2027年8月18日启幕，完整展期、会场及2027报名细节待公布。仅记录已官宣开幕日，不采用第三方推定8月22日闭幕。",
+      "summary": "主办方已确认2027年8月18日启幕；聚展所列完整会期为8月18—22日，闭幕日仍需官方复核。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "region": "国内",
       "topics": [
         "具身智能",
         "机器人与自动化"
       ],
       "sources": [
+        {
+          "label": "2027参考排期（补充来源）",
+          "url": "https://www.jufair.com/exhibition/world-robot-conf/"
+        },
         {
           "label": "官方信息",
           "url": "https://wrc.cie.org.cn/news/3616.html"
@@ -3038,7 +3040,2017 @@
         "展会",
         "大会论坛",
         "行业交流"
-      ]
+      ],
+      "tentativeDates": {
+        "start": "2027-08-18",
+        "end": "2027-08-22",
+        "source": "https://www.jufair.com/exhibition/world-robot-conf/",
+        "kind": "secondary"
+      },
+      "dateStatus": "tentative",
+      "sourceKind": "secondary",
+      "dateNotice": "2027排期待核实：来自招展站、媒体等补充来源，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "waic-2027",
+      "name": "WAIC 2027 世界人工智能大会",
+      "start": "2027-07-17",
+      "end": "2027-07-20",
+      "city": "中国·上海（上届）",
+      "venue": "待公布",
+      "type": "展会",
+      "organizer": "以官方更新为准",
+      "summary": "尚未核到2027完整日期。已核官方2026年活动为7月17–20日、上海世博展览馆；当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "region": "国内",
+      "topics": [
+        "综合科技",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "大会官网",
+          "url": "https://www.worldaic.com.cn/"
+        },
+        {
+          "label": "国家科技创新中心活动信息（来源为承办单位东浩兰生）",
+          "url": "https://www.ncsti.gov.cn/kcfw/hy/202606/t20260630_250518.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2026年7月17-20日",
+        "source": "https://www.ncsti.gov.cn/kcfw/hy/202606/t20260630_250518.html"
+      },
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-07-17",
+        "end": "2026-07-20",
+        "venue": "上海世博展览馆"
+      },
+      "categories": [
+        "展会",
+        "大会论坛"
+      ],
+      "year": 2027,
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-07-17—2026-07-20，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-07-17",
+        "end": "2026-07-20",
+        "venue": "上海世博展览馆"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "roscon-global-2027",
+      "name": "ROSCon Global 2027",
+      "start": "2027-09-22",
+      "end": "2027-09-24",
+      "city": "待公布",
+      "venue": "待公布",
+      "type": "开发者活动",
+      "organizer": "Open Robotics / ROSCon组织委员会",
+      "summary": "未核到2027日期和城市。官方2026赞助手册记载上届为9月22–24日多伦多，当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://roscon.ros.org/2026/img/ROSCon2026SponsorProspectus.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "September 22–24, 2026 | Sheraton Centre Downtown Toronto",
+        "source": "https://roscon.ros.org/2026/img/ROSCon2026SponsorProspectus.pdf"
+      },
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-22",
+        "end": "2026-09-24",
+        "city": "加拿大·多伦多"
+      },
+      "year": 2027,
+      "forms": [
+        "开发者活动"
+      ],
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-09-22—2026-09-24，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-09-22",
+        "end": "2026-09-24",
+        "city": "加拿大·多伦多"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "corl-2027",
+      "name": "CoRL 2027 机器人学习会议",
+      "start": "2027-11-09",
+      "end": "2027-11-12",
+      "city": "待公布",
+      "venue": "待公布",
+      "type": "学术会议",
+      "organizer": "以官方更新为准",
+      "summary": "官方仍为CoRL2026页面，未核到2027日期和地点。上届11月9–12日于奥斯汀举行。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "region": "国际",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://www.corl.org/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "November 9-12, 2026 | Austin, Texas, US",
+        "source": "https://www.corl.org/"
+      },
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-09",
+        "end": "2026-11-12",
+        "city": "美国·奥斯汀"
+      },
+      "year": 2027,
+      "forms": [
+        "学术会议"
+      ],
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-11-09—2026-11-12，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-11-09",
+        "end": "2026-11-12",
+        "city": "美国·奥斯汀"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "humanoids-2027",
+      "name": "IEEE-RAS Humanoids 2027 人形机器人国际会议",
+      "start": "2027-12-07",
+      "end": "2027-12-09",
+      "city": "待公布",
+      "venue": "待公布",
+      "type": "学术会议",
+      "organizer": "IEEE Robotics and Automation Society",
+      "summary": "2027完整日期和会址待公布；按IEEE RAS活动日历所列2026届12月7—9日设置往届参考窗口。",
+      "region": "国际",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "2026届日期依据",
+          "url": "https://www.ieee-ras.org/events/2026-12-09/"
+        },
+        {
+          "label": "官方信息",
+          "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "invites proposals to organize and host Humanoids 2027",
+        "source": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/"
+      },
+      "year": 2027,
+      "forms": [
+        "学术会议"
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-07",
+        "end": "2026-12-09",
+        "source": "https://www.ieee-ras.org/events/2026-12-09/",
+        "quote": "December 7 — December 9, 2026"
+      },
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-07—2026-12-09，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-07",
+        "end": "2026-12-09",
+        "source": "https://www.ieee-ras.org/events/2026-12-09/",
+        "quote": "December 7 — December 9, 2026"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "roman-2027",
+      "name": "IEEE RO-MAN 2027 人机交互通信会议",
+      "start": "2027-08-24",
+      "end": "2027-08-28",
+      "city": "加拿大·滑铁卢",
+      "venue": "待公布",
+      "type": "学术会议",
+      "organizer": "IEEE RO-MAN组织委员会",
+      "summary": "2027会址已公布为加拿大滑铁卢，日期待确认；用2026届8月24—28日设置往届参考窗口。",
+      "region": "国际",
+      "topics": [
+        "机器人与自动化",
+        "具身智能"
+      ],
+      "sources": [
+        {
+          "label": "2026届日期依据",
+          "url": "https://ro-man2026.org/wp-content/uploads/2025/12/Call-for-special-session_v3.pdf"
+        },
+        {
+          "label": "官方信息",
+          "url": "https://ro-man.org/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "RO-MAN2027 will be held in Waterloo, Ontario, Canada.",
+        "source": "https://ro-man.org/"
+      },
+      "year": 2027,
+      "forms": [
+        "学术会议"
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-08-24",
+        "end": "2026-08-28",
+        "source": "https://ro-man2026.org/wp-content/uploads/2025/12/Call-for-special-session_v3.pdf",
+        "quote": "24 Mon – 28 Fri August 2026"
+      },
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-08-24—2026-08-28，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-08-24",
+        "end": "2026-08-28",
+        "source": "https://ro-man2026.org/wp-content/uploads/2025/12/Call-for-special-session_v3.pdf",
+        "quote": "24 Mon – 28 Fri August 2026"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "heec-2027",
+      "name": "2027高等教育博览会（高博会）",
+      "year": 2027,
+      "start": "2027-05-22",
+      "end": "2027-05-24",
+      "city": "天津（官方预告）",
+      "venue": "待官方公布",
+      "type": "展会",
+      "organizer": "中国高等教育学会",
+      "summary": "官方第64届展后报道预告明年5月相约天津，但未见可核验的2027具体起止日，列为待定。上届展示高端实训机器人、实验室装备及AI教育方案，具备科研教育机器人关联。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "region": "国内",
+      "topics": [
+        "科研教育（具身相关）",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方第64届总结及次年5月天津预告",
+          "url": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": null,
+      "lastEdition": {
+        "year": 2026,
+        "start": "2026-05-22",
+        "end": "2026-05-24",
+        "quote": "5月24日，为期三天的第64届高等教育博览会在南昌圆满落下帷幕。",
+        "source": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+      },
+      "nextEditionEvidence": {
+        "quote": "明年5月，相约天津！",
+        "source": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+      },
+      "forms": [
+        "展会"
+      ],
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-05-22—2026-05-24，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-05-22",
+        "end": "2026-05-24",
+        "quote": "5月24日，为期三天的第64届高等教育博览会在南昌圆满落下帷幕。",
+        "source": "https://heec.cahe.edu.cn/gbhnews/zxdt/19441.html"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "cilf-2027",
+      "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
+      "year": 2027,
+      "start": "2027-09-22",
+      "end": "2027-09-24",
+      "city": "深圳",
+      "venue": "待官方公布",
+      "type": "展会",
+      "organizer": "深圳市物流与供应链管理协会等（2027届以正式通知为准）",
+      "summary": "补充来源列2027年9月22—24日深圳会展中心（福田），适合智慧仓储、无人配送及供应链合作。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "region": "国内",
+      "topics": [
+        "即时零售",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "2027参考排期（补充来源）",
+          "url": "https://www.cncbl.com/exhibit/show-375.html"
+        },
+        {
+          "label": "官方展会主页",
+          "url": "https://scmfair.com/zh/homepage/"
+        },
+        {
+          "label": "中国（深圳）物博会官网",
+          "url": "https://www.scmfair.com/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": null,
+      "forms": [
+        "展会"
+      ],
+      "tentativeDates": {
+        "start": "2027-09-22",
+        "end": "2027-09-24",
+        "source": "https://www.cncbl.com/exhibit/show-375.html",
+        "kind": "secondary"
+      },
+      "dateStatus": "tentative",
+      "sourceKind": "secondary",
+      "dateNotice": "2027排期待核实：来自招展站、媒体等补充来源，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "hainan-expo-2027",
+      "name": "2027 中国国际消费品博览会",
+      "city": "海口",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部、海南省人民政府",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "机电商会直接招展通知采用“拟于2027年4月13—18日”的表述，属于拟定会期。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "sources": [
+        {
+          "label": "2027拟定排期",
+          "url": "https://cccme.org.cn/news/details.aspx?classid=AFDFF761F34DDD0F&id=79BB4D3B40D3410D73B3FF25F2F9D863&xgid=F868932F64EB7AAF"
+        },
+        {
+          "label": "主办方官网",
+          "url": "https://www.hainanexpo.org.cn/"
+        },
+        {
+          "label": "商务部：2026会期与人形机器人参展",
+          "url": "https://dzswgf.mofcom.gov.cn/news/395/2026/4/1776924647296.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-13",
+        "end": "2026-04-18"
+      },
+      "tentativeDates": {
+        "start": "2027-04-13",
+        "end": "2027-04-18",
+        "source": "https://cccme.org.cn/news/details.aspx?classid=AFDFF761F34DDD0F&id=79BB4D3B40D3410D73B3FF25F2F9D863&xgid=F868932F64EB7AAF",
+        "kind": "official"
+      },
+      "year": 2027,
+      "start": "2027-04-13",
+      "end": "2027-04-18",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "tentative",
+      "sourceKind": "official",
+      "dateNotice": "2027排期待核实：来源标注为拟定或暂定日期，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "icif-2027",
+      "name": "2027 中国（深圳）国际文化产业博览交易会",
+      "city": "深圳",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中央宣传部、文化和旅游部、广电总局联合主办；深圳市政府承办（2026届）",
+      "topics": [
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "2027 中国（深圳）国际文化产业博览交易会的2027完整会期尚待主办方确认。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "sources": [
+        {
+          "label": "2027参考排期（补充来源）",
+          "url": "https://www.sznews.com/news/content/mb/2026-09/24/content_32179896.htm"
+        },
+        {
+          "label": "主办方官网",
+          "url": "https://www.cnicif.com/index.html"
+        },
+        {
+          "label": "深圳政府：2026完整会期、文化科技馆与优必选机器人",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12796606.html"
+        },
+        {
+          "label": "文旅局：2026组织机构及机器人展品",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12777669.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-05-21",
+        "end": "2026-05-25"
+      },
+      "year": 2027,
+      "start": "2027-05-20",
+      "end": "2027-05-24",
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-05-20",
+        "end": "2027-05-24",
+        "source": "https://www.sznews.com/news/content/mb/2026-09/24/content_32179896.htm",
+        "kind": "secondary"
+      },
+      "dateStatus": "tentative",
+      "sourceKind": "secondary",
+      "dateNotice": "2027排期待核实：来自招展站、媒体等补充来源，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "cifit-2027",
+      "name": "2027 中国国际投资贸易洽谈会（CIFIT）",
+      "city": "厦门",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部主办（具体联合承办单位以当届官方介绍为准）",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。商务部2026介绍说每年9月8—11日举办，但本轮未核到2027届正式日期，当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "主办方官网",
+          "url": "https://www.chinafair.org.cn/"
+        },
+        {
+          "label": "商务部：2026及历年会期信息",
+          "url": "https://www.mofcom.gov.cn/zwjg/jmxw/oz/art/2026/art_48f7c5c3fc884396b1c351b8ee5d9f3f.html"
+        },
+        {
+          "label": "福建商务厅：新馆、机器人和具身智能展区",
+          "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/zsxdc/ztxw/202609/t20260916_7214406.htm"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-08",
+        "end": "2026-09-11"
+      },
+      "year": 2027,
+      "start": "2027-09-08",
+      "end": "2027-09-11",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-09-08—2026-09-11，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-09-08",
+        "end": "2026-09-11"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "ciftis-2027",
+      "name": "2027年中国国际服务贸易交易会（CIFTIS）",
+      "city": "北京",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "中华人民共和国商务部、北京市人民政府",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "即时零售"
+      ],
+      "summary": "新京报报道中，北京市国际服务贸易事务中心副主任介绍2027服贸会拟于9月8—12日在北京首钢园举办。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "sources": [
+        {
+          "label": "2027参考排期（补充来源）",
+          "url": "https://www.bjnews.com.cn/detail/1796298921129397.html"
+        },
+        {
+          "label": "主办方官网",
+          "url": "https://www.ciftis.org/"
+        },
+        {
+          "label": "商务部：2026会期、主办与场馆",
+          "url": "https://no.mofcom.gov.cn/sqfb/art/2026/art_4d2b5567d5684638abe046b0e0088eed.html"
+        },
+        {
+          "label": "北京科委：运输服务专题展含无人车和具身机器人",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260819_4828418.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-09",
+        "end": "2026-09-13"
+      },
+      "year": 2027,
+      "start": "2027-09-08",
+      "end": "2027-09-12",
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-09-08",
+        "end": "2027-09-12",
+        "source": "https://www.bjnews.com.cn/detail/1796298921129397.html",
+        "kind": "secondary"
+      },
+      "dateStatus": "tentative",
+      "sourceKind": "secondary",
+      "dateNotice": "2027排期待核实：来自招展站、媒体等补充来源，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "chtf-2027",
+      "name": "2027 中国国际高新技术成果交易会（CHTF）",
+      "city": "深圳",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会"
+      ],
+      "region": "国内",
+      "organizer": "深圳市人民政府主办；振威国际会展集团承办",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "招展站列2027年11月15—17日深圳国际会展中心（宝安）；该网站作为补充来源，不视为主办方官网。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "sources": [
+        {
+          "label": "2027参考排期（补充来源）",
+          "url": "https://www.sz-gjh.com.cn/"
+        },
+        {
+          "label": "主办方官网",
+          "url": "https://www.chtf.com/"
+        },
+        {
+          "label": "高交会官网：2026参观日期与场馆",
+          "url": "https://chtf.com/canguanzhiyin/ruchangxuzhiX/"
+        },
+        {
+          "label": "深圳政府：2026完整会期和主承办",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13079207.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-26",
+        "end": "2026-11-28"
+      },
+      "year": 2027,
+      "start": "2027-11-15",
+      "end": "2027-11-17",
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-11-15",
+        "end": "2027-11-17",
+        "source": "https://www.sz-gjh.com.cn/",
+        "kind": "secondary"
+      },
+      "dateStatus": "tentative",
+      "sourceKind": "secondary",
+      "dateNotice": "2027排期待核实：来自招展站、媒体等补充来源，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "brain-ecosystem-2027",
+      "name": "2027 具身智脑技术生态大会",
+      "city": "上海",
+      "venue": "待当届公告",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "上海人工智能研究院",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "上海市政府/闵行区政府报道：日期、正式名称、地址",
+          "url": "https://www.shanghai.gov.cn/nw15343/20260331/38a8635180a44bbd8646b3de48c4dfc0.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-03-27",
+        "end": "2026-03-27"
+      },
+      "year": 2027,
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-03-27—2026-03-27，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-03-27",
+        "end": "2026-03-27"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "anhui-tech-trade-2027",
+      "name": "2027 中国（安徽）科技创新成果转化交易会",
+      "city": "合肥",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "省科技厅函的转载提出拟2027年4月26—28日在合肥举办，先采用为待核实参考。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "sources": [
+        {
+          "label": "2027参考排期（补充来源）",
+          "url": "https://www.keceyun.com/policy/newsdetail/765054.html"
+        },
+        {
+          "label": "芜湖市科技局发布新闻发布会报道，明确日期及主办",
+          "url": "https://kjj.wuhu.gov.cn/gg/kjyw/8924978.html"
+        },
+        {
+          "label": "安徽省政府新闻发布会实录",
+          "url": "https://fbh.anhuinews.com/project/202604/t20260423_9234085.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-26",
+        "end": "2026-04-28"
+      },
+      "year": 2027,
+      "start": "2027-04-26",
+      "end": "2027-04-28",
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-04-26",
+        "end": "2027-04-28",
+        "source": "https://www.keceyun.com/policy/newsdetail/765054.html",
+        "kind": "secondary"
+      },
+      "dateStatus": "tentative",
+      "sourceKind": "secondary",
+      "dateNotice": "2027排期待核实：来自招展站、媒体等补充来源，实际日期以主办方最终公告为准。",
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "rcep-hefei-2027",
+      "name": "2027 RCEP地方政府暨友城合作（黄山）论坛（跟踪合肥新质生产力对接会）",
+      "city": "安徽（单场城市待定）",
+      "venue": "待当届公告",
+      "type": "行业交流",
+      "forms": [
+        "行业交流",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "单场完整主办名单尚未取得；中国—东盟中心参与主办（组织方新闻转录线索）",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。母论坛存在2027举办意向，合肥单场是否继续举办仍待确认。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "中央广电总台国际在线现场报道：单场日期、身份及内容",
+          "url": "https://news.cri.cn/n/20260528/1fd074a3-26bf-9c58-23fa-1a2d75973576.html"
+        },
+        {
+          "label": "商务部自由贸易区服务网：母论坛主办和四市会期",
+          "url": "https://ftafkpt.mofcom.gov.cn/article/fzdongtai/202606/58472_1.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "year": 2027,
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-05-27—2026-05-27，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "wuhu-robotics-2027",
+      "name": "2027 全省机器人和具身智能产业高质量发展推进会议",
+      "city": "芜湖",
+      "venue": "待当届公告",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府（省政府召开的产业推进会；正式主办名单未见完整）",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "芜湖市投资促进中心：6月11日下午报告会属于全省会议及会场",
+          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8936397.html"
+        },
+        {
+          "label": "芜湖市政府工作进展，明确市工信局承办",
+          "url": "https://www.wuhu.gov.cn/openness/public/6596211/41311276.html"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-06-11",
+        "end": "2026-06-11"
+      },
+      "year": 2027,
+      "start": "2027-06-11",
+      "end": "2027-06-11",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-06-11—2026-06-11，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-06-11",
+        "end": "2026-06-11"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "wmc-2027",
+      "name": "2027世界制造业大会",
+      "city": "合肥",
+      "venue": "待当届公告",
+      "type": "展会",
+      "forms": [
+        "展会",
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "安徽省人民政府、国家制造强国建设战略咨询委员会、中国中小企业协会、全球中小企业联盟",
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "淮北市市场监督管理局：2026正式会期及场馆",
+          "url": "https://amr.huaibei.gov.cn/gszx/tggs/58054259.html"
+        },
+        {
+          "label": "大会官网，索引可见2026开幕及共同主办名单，正文需JavaScript",
+          "url": "https://www.wmconvention.com/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-20",
+        "end": "2026-09-23"
+      },
+      "year": 2027,
+      "start": "2027-09-20",
+      "end": "2027-09-23",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-09-20—2026-09-23，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-09-20",
+        "end": "2026-09-23"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "superlink-beijing-2027",
+      "name": "清科SuperLink暨中国股权投资年度大会 2027（待当届公告）",
+      "city": "北京",
+      "venue": "待当届公告",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛"
+      ],
+      "region": "国内",
+      "organizer": "清科控股、投资界",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "清科会议官方2026日程",
+          "url": "https://events.pedaily.cn/cvcf/1273/"
+        },
+        {
+          "label": "主办方投资界官方专题：北京国贸大酒店、日期、主办及分会",
+          "url": "https://news.pedaily.cn/zt/572479.shtml"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-02",
+        "end": "2026-12-03"
+      },
+      "year": 2027,
+      "start": "2027-12-02",
+      "end": "2027-12-03",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-02—2026-12-03，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-02",
+        "end": "2026-12-03"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-12-15",
+      "end": "2027-12-16",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-industrial-embodied-annual-2027",
+      "name": "2027高工工业具身智能机器人年会暨高工金球奖颁奖典礼",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "高工机器人、高工机器人产业研究所（GGII）",
+      "summary": "工业机器人与具身智能融合、产线落地、灵巧操作、传感与核心零部件。对应传统高工机器人年会延续到2026的工业具身智能命名；颁奖作为同场环节，不另计活动。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "高工机器人署名原稿（新浪承载）",
+          "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiff3661198.shtml",
+          "role": "organizer_account",
+          "quote": "12月15日—16日，2026高工工业具身智能机器人年会将在深圳机场凯悦酒店隆重举行。"
+        },
+        {
+          "label": "高工机器人署名活动资料",
+          "url": "https://m.x-techcon.com/article/212965.html",
+          "role": "organizer_attributed_republication"
+        },
+        {
+          "label": "活动汇总（仅用于交叉核对完整主办名单）",
+          "url": "https://aieventnow.com/e/0c1a266a98/",
+          "role": "secondary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-15",
+        "end": "2026-12-16",
+        "city": "深圳",
+        "venue": "深圳机场凯悦酒店",
+        "source": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiff3661198.shtml",
+        "quote": "12月15日—16日，2026高工工业具身智能机器人年会将在深圳机场凯悦酒店隆重举行。"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-12-15—2026-12-16，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-15",
+        "end": "2026-12-16",
+        "city": "深圳",
+        "venue": "深圳机场凯悦酒店",
+        "source": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiff3661198.shtml",
+        "quote": "12月15日—16日，2026高工工业具身智能机器人年会将在深圳机场凯悦酒店隆重举行。"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-11-03",
+      "end": "2027-11-04",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-humanoid-annual-2027",
+      "name": "2027高工人形机器人年会暨高工金球奖颁奖典礼",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "高工人形机器人、高工咨询（当届完整组织名单待公告）",
+      "summary": "独立于工业具身年会的人形机器人年会，覆盖本体、端侧算力、物理AI工具链、感知交互、运动执行及量产。2026为第三届。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "参会企业天准官方活动日历",
+          "url": "https://en.tztek.com/events",
+          "role": "participant_primary",
+          "quote": "November 3rd-4th, 2026"
+        },
+        {
+          "label": "天准参会报道",
+          "url": "https://www.tztek.com/news/114",
+          "role": "participant_primary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-03",
+        "end": "2026-11-04",
+        "city": "深圳",
+        "venue": "深圳机场凯悦酒店",
+        "source": "https://en.tztek.com/events",
+        "quote": "November 3rd-4th, 2026"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-11-03—2026-11-04，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-11-03",
+        "end": "2026-11-04",
+        "city": "深圳",
+        "venue": "深圳机场凯悦酒店",
+        "source": "https://en.tztek.com/events",
+        "quote": "November 3rd-4th, 2026"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-12-10",
+      "end": "2027-12-11",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "leaderobot-annual-2027",
+      "name": "2027中国机器人行业年会暨LeadeRobot机器人行业颁奖典礼",
+      "city": "杭州（上届，2027待确认）",
+      "organizer": "立德机器人平台（机器人大讲堂）；2026杭州高新区（滨江）互联网产业园联合主办",
+      "summary": "年度产业趋势、技术创新、核心零部件、具身智能与商业落地，含报告、展示、颁奖等。2026年文章标题“预见2027”表达次年产业展望，实际会期是2026年12月10—11日。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "机器人大讲堂主办方活动报道（搜索正文可读，打开正文有动态加载）",
+          "url": "https://www.leaderobot.com/news/11152",
+          "role": "organizer_primary",
+          "quote": "大会时间：2026年12月10—11日"
+        },
+        {
+          "label": "主办方参会指南",
+          "url": "https://www.leaderobot.com/news/preview/11290",
+          "role": "organizer_primary"
+        },
+        {
+          "label": "滨江政务账号同步发布",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34362290",
+          "role": "government_account"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-10",
+        "end": "2026-12-11",
+        "city": "杭州",
+        "venue": "杭州滨奥皇冠假日酒店",
+        "source": "https://www.leaderobot.com/news/11152",
+        "quote": "大会时间：2026年12月10—11日"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-12-10—2026-12-11，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-10",
+        "end": "2026-12-11",
+        "city": "杭州",
+        "venue": "杭州滨奥皇冠假日酒店",
+        "source": "https://www.leaderobot.com/news/11152",
+        "quote": "大会时间：2026年12月10—11日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "ofweek-robot-conference-2027",
+      "name": "2027 OFweek中国机器人产业大会",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "OFweek维科网；OFweek维科网·机器人承办",
+      "summary": "机器人产业协同、具身智能演进、人形机器人场景落地与工业机器人应用，配套蓝皮书和年度评选颁奖。2026为第十五届；不把评选报名期作为会议日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "OFweek主办方2026收官报道",
+          "url": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+          "role": "organizer_primary",
+          "quote": "2026年4月10日"
+        },
+        {
+          "label": "主办方开会与评选启动原稿转载",
+          "url": "https://www.gongkong.com/news/202601/447831.html",
+          "role": "organizer_attributed_republication"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-10",
+        "end": "2026-04-10",
+        "city": "深圳",
+        "venue": "深圳湾万怡酒店",
+        "source": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+        "quote": "2026年4月10日"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-04-10—2026-04-10，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-04-10",
+        "end": "2026-04-10",
+        "city": "深圳",
+        "venue": "深圳湾万怡酒店",
+        "source": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+        "quote": "2026年4月10日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-06-05",
+      "end": "2027-06-06",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "capek-robot-forum-2027",
+      "name": "2027中国国际机器人高峰论坛暨恰佩克颁奖活动",
+      "city": "芜湖（上届，2027待确认）",
+      "organizer": "中国机电一体化技术应用协会；中国机器人网参与组织（2027完整名单待定）",
+      "summary": "产业趋势、具身智能、核心部件、工业具身技术与年度奖项。2026整个恰佩克活动为6月5—6日；中国国际机器人高峰论坛本体6月5日已闭幕，因此采用组合活动完整会期并合并计数。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "首钢控股原始新闻未经改写分发",
+          "url": "https://ebs.publicnow.com/view/5C3C938C98DC6A23CC7153C8857AB0F3CC405899",
+          "role": "participant_press_release_distribution",
+          "quote": "6月5日-6日，2026第十二届恰佩克奖活动在芜湖举行。"
+        },
+        {
+          "label": "芜湖政府：6月5日开幕与产业论坛",
+          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8935126.html",
+          "role": "government_primary"
+        },
+        {
+          "label": "中国机器人网署名：主论坛6月5日闭幕",
+          "url": "https://field.10jqka.com.cn/20260605/c677246104.shtml",
+          "role": "organizer_attributed_republication"
+        },
+        {
+          "label": "芜湖发布账号活动表：主办与酒店",
+          "url": "https://www.sohu.com/a/1024305219_121106991",
+          "role": "government_account_republication"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-06-05",
+        "end": "2026-06-06",
+        "city": "芜湖",
+        "venue": "芜湖新华联丽景酒店",
+        "source": "https://ebs.publicnow.com/view/5C3C938C98DC6A23CC7153C8857AB0F3CC405899",
+        "quote": "6月5日-6日，2026第十二届恰佩克奖活动在芜湖举行。"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-06-05—2026-06-06，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-06-05",
+        "end": "2026-06-06",
+        "city": "芜湖",
+        "venue": "芜湖新华联丽景酒店",
+        "source": "https://ebs.publicnow.com/view/5C3C938C98DC6A23CC7153C8857AB0F3CC405899",
+        "quote": "6月5日-6日，2026第十二届恰佩克奖活动在芜湖举行。"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-05-18",
+      "end": "2027-05-19",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-humanoid-tech-summit-2027",
+      "name": "2027高工人形机器人技术应用峰会",
+      "city": "上海（上届，2027待确认）",
+      "organizer": "高工人形机器人、高工咨询（亦见参会企业使用GGII组织署名，待当届完整名单）",
+      "summary": "春季技术应用峰会，独立于高工人形机器人年会，聚焦核心部件、运动控制、灵巧作业、具身智能商业落地。2026原年初计划为4月，实际参会与会后资料为5月18—19日，按后者。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "参会企业同川科技官方新闻列表",
+          "url": "https://www.tc-drive.com/news/",
+          "role": "participant_primary",
+          "quote": "2026年5月18日至19日"
+        },
+        {
+          "label": "参会企业大寰机器人获奖与参会原文",
+          "url": "https://www.dh-robotics.com/14636.html",
+          "role": "participant_primary"
+        },
+        {
+          "label": "参会企业坤维科技署名文章：酒店与主办",
+          "url": "https://www.sohu.com/a/1024972437_121474540",
+          "role": "participant_account"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-05-18",
+        "end": "2026-05-19",
+        "city": "上海",
+        "venue": "上海虹桥新华联索菲特大酒店",
+        "source": "https://www.tc-drive.com/news/",
+        "quote": "2026年5月18日至19日"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-05-18—2026-05-19，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-05-18",
+        "end": "2026-05-19",
+        "city": "上海",
+        "venue": "上海虹桥新华联索菲特大酒店",
+        "source": "https://www.tc-drive.com/news/",
+        "quote": "2026年5月18日至19日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-09-23",
+      "end": "2027-09-23",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-dexterous-manipulation-2027",
+      "name": "2027高工灵巧操作未来技术大会",
+      "city": "北京（上届，2027待确认）",
+      "organizer": "高工人形机器人、高工咨询",
+      "summary": "独立专题大会，聚焦灵巧手、力觉/触觉、手眼协同、具身控制与操作任务落地。2026年初计划亦称高工灵巧手操作落地峰会；避免将计划别名另计一场。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "高工机器人署名活动公告（新浪承载）",
+          "url": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirskfx0411187.shtml",
+          "role": "organizer_account",
+          "quote": "峰会时间：2026年9月23日"
+        },
+        {
+          "label": "参会企业蓝点触控供稿：实际举办报道",
+          "url": "https://www.zidonghua.com.cn/CECTF/ShowInME/353306.html",
+          "role": "participant_attributed_republication"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-23",
+        "end": "2026-09-23",
+        "city": "北京",
+        "venue": "北京市海淀区中关村展示中心·会议中心",
+        "source": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirskfx0411187.shtml",
+        "quote": "峰会时间：2026年9月23日"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-09-23—2026-09-23，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-09-23",
+        "end": "2026-09-23",
+        "city": "北京",
+        "venue": "北京市海淀区中关村展示中心·会议中心",
+        "source": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirskfx0411187.shtml",
+        "quote": "峰会时间：2026年9月23日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-12-09",
+      "end": "2027-12-10",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "mobile-wheeled-humanoid-annual-2027",
+      "name": "2027移动机器人行业发展年会暨轮式人形机器人场景应用年会",
+      "city": "杭州（上届，2027待确认）",
+      "organizer": "移动机器人产业联盟、人形机器人场景应用联盟；新战略承办",
+      "summary": "移动机器人、轮式人形、工业具身应用、优质供应链、标准、后市场与出海。2026两场年会以一展一会组合举办，合并计一项；12月8日理事会为邀请制会前会议，公开年会为12月9—10日。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "移动机器人产业联盟本人账号原创活动介绍",
+          "url": "https://www.eet-china.com/mp/a542703.html",
+          "role": "organizer_account",
+          "quote": "一展一会八大亮点12.09-10 杭州"
+        },
+        {
+          "label": "联盟本人账号2026-12-09实际开幕报道",
+          "url": "https://www.eet-china.com/mp/a545387.html",
+          "role": "organizer_account"
+        },
+        {
+          "label": "活动海报转录：联盟署名、地址及会前理事会",
+          "url": "https://lianpu.com/event/2026-ju-shen-yi-dong-ji-qi-ren-ji-lun-shi-ren-xing-ji-qi-ren",
+          "role": "secondary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-10",
+        "city": "杭州",
+        "venue": "杭州平行世界酒店（临平区五洲路378号）",
+        "source": "https://www.eet-china.com/mp/a542703.html",
+        "quote": "一展一会八大亮点12.09-10 杭州"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-12-09—2026-12-10，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-10",
+        "city": "杭州",
+        "venue": "杭州平行世界酒店（临平区五洲路378号）",
+        "source": "https://www.eet-china.com/mp/a542703.html",
+        "quote": "一展一会八大亮点12.09-10 杭州"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "investorscn-robot-industry-2027",
+      "name": "2027中国机器人产业大会暨具身智能50人论坛（投资家网）",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "投资家网、具身之家",
+      "summary": "技术突破、产业场景、资本对接、商业化与出海。2026为第三届，含金燧石奖发布；与OFweek中国机器人产业大会名称相近但组织方、酒店及会期不同，为独立大会。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "投资家网原稿署名账号会后报道（新浪承载）",
+          "url": "https://finance.sina.com.cn/wm/2026-04-12/doc-inhuhwmp9965411.shtml",
+          "role": "organizer_account",
+          "quote": "2026年4月10日至11日"
+        },
+        {
+          "label": "36氪活动邀请稿：4月10—11日",
+          "url": "https://www.36kr.com/p/3729521748114819",
+          "role": "secondary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-10",
+        "end": "2026-04-11",
+        "city": "深圳",
+        "venue": "深圳南山中洲万豪酒店",
+        "source": "https://finance.sina.com.cn/wm/2026-04-12/doc-inhuhwmp9965411.shtml",
+        "quote": "2026年4月10日至11日"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-04-10—2026-04-11，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-04-10",
+        "end": "2026-04-11",
+        "city": "深圳",
+        "venue": "深圳南山中洲万豪酒店",
+        "source": "https://finance.sina.com.cn/wm/2026-04-12/doc-inhuhwmp9965411.shtml",
+        "quote": "2026年4月10日至11日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": "2027-04-28",
+      "end": "2027-04-29",
+      "dateStatus": "reference",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "leaderobot-embodied-industry-2027",
+      "name": "2027中国具身智能与人形机器人产业大会（LeadeRobot）",
+      "city": "北京（上届，2027待确认）",
+      "organizer": "立德机器人平台（机器人大讲堂）",
+      "summary": "具身与人形机器人产业、供应链、场景方对接、产品发布及人才招聘，2026为第三届。独立于12月中国机器人行业年会，亦区别于苏州同巨主办的中国具身智能与人形机器人创新峰会。大会内4月29日供需对接会不再拆成独立活动。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "机器人大讲堂主办方参会攻略",
+          "url": "https://www.leaderobot.com/news/7686",
+          "role": "organizer_primary",
+          "quote": "活动时间：2026年4月28日—4月29日"
+        },
+        {
+          "label": "主办方展商公告：发起单位与详细场馆",
+          "url": "https://leaderobot.com/news/7682",
+          "role": "organizer_primary"
+        },
+        {
+          "label": "人民政协网实际开幕报道",
+          "url": "https://www.rmzxw.com.cn/c/2026-04-29/3908946.shtml",
+          "role": "media_primary"
+        },
+        {
+          "label": "主办方：4月29日对接会为大会特设活动",
+          "url": "https://www.leaderobot.com/news/7726",
+          "role": "organizer_primary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-28",
+        "end": "2026-04-29",
+        "city": "北京",
+        "venue": "中关村国家自主创新示范区展示交易中心（3号门中关村国际技术交易中心）",
+        "source": "https://www.leaderobot.com/news/7686",
+        "quote": "活动时间：2026年4月28日—4月29日"
+      },
+      "dateNotice": "往届参考：依据2026届 2026-04-28—2026-04-29，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-04-28",
+        "end": "2026-04-29",
+        "city": "北京",
+        "venue": "中关村国家自主创新示范区展示交易中心（3号门中关村国际技术交易中心）",
+        "source": "https://www.leaderobot.com/news/7686",
+        "quote": "活动时间：2026年4月28日—4月29日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "superlink-suzhou-2027",
+      "name": "清科·投资界 SuperLink 2027 苏州大会（待当届公告）",
+      "city": "苏州（上届）",
+      "venue": "待公布；上届苏州太湖万豪酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "organizer": "清科控股、投资界",
+      "summary": "上届设第二十届投资界基金合伙人大会、科创大会、未来产业大会和机器人大会，含机器人投资讨论与项目路演，适合融资及产业资源对接。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "清科会议官方苏州SuperLink完整日程",
+          "url": "https://events.pedaily.cn/cvcf/1233/"
+        },
+        {
+          "label": "主办方历届会议索引",
+          "url": "https://news.pedaily.cn/events/events-e1/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-06-10",
+        "end": "2026-06-11",
+        "source": "https://events.pedaily.cn/cvcf/1233/",
+        "quote": "2026年06月10日 - 11日苏州市 / 600人"
+      },
+      "year": 2027,
+      "start": "2027-06-10",
+      "end": "2027-06-11",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-06-10—2026-06-11，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-06-10",
+        "end": "2026-06-11",
+        "source": "https://events.pedaily.cn/cvcf/1233/",
+        "quote": "2026年06月10日 - 11日苏州市 / 600人"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "wise-2027",
+      "name": "36氪 WISE 2027 商业之王大会（待当届公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届北京亦庄",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技",
+        "机器人与自动化"
+      ],
+      "organizer": "36氪",
+      "summary": "年度商业大会，上届设具身智能与文商旅分会场、产业联盟发布、机器人企业演讲和产业对接，适合融资、应用场景及品牌交流。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "36氪WISE2026官方专题与完整日期",
+          "url": "https://wise.36kr.com/wise-2026-nov"
+        },
+        {
+          "label": "具身智能与文商旅分会场官方专题",
+          "url": "https://topics.36kr.com/topic/4026948901687941"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-26",
+        "end": "2026-11-28",
+        "source": "https://wise.36kr.com/wise-2026-nov",
+        "quote": "WISE2026商业之王”将于11月26日-28日落地北京亦庄"
+      },
+      "deduplication": "主目录已有wise-2026，仅补2027watch，不重复新增2026。",
+      "year": 2027,
+      "start": "2027-11-26",
+      "end": "2027-11-28",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-11-26—2026-11-28，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-11-26",
+        "end": "2026-11-28",
+        "source": "https://wise.36kr.com/wise-2026-nov",
+        "quote": "WISE2026商业之王”将于11月26日-28日落地北京亦庄"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "cyzone-annual-2027",
+      "name": "创业邦年会暨创业邦100未来独角兽大会 2027（待当届公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届中关村东升科技园万丽酒店（合作活动平台所示）",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "创业邦",
+      "summary": "创业企业、VC和CVC年度交流。上届同期SAP产业创新日覆盖工业智能体、物联AI及工业具身智能，适合创业融资与产业AI合作。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "创业邦官方活动索引：第19届年会、2026-12-09",
+          "url": "https://www.cyzone.cn/conference"
+        },
+        {
+          "label": "SAP与创业邦同期研讨会：活动时间与工业具身智能议题",
+          "url": "https://events.sap.cn/w-srdi/ws43/"
+        },
+        {
+          "label": "合作活动平台：上届会址与当天议程",
+          "url": "https://www.jixiao361.com/activity/activityDetail/2115631583549583361"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "https://www.cyzone.cn/conference",
+        "quote": "第19届创业邦年会 暨创业邦100未来独角兽大会 2026-12-09",
+        "corroboratingSource": "https://events.sap.cn/w-srdi/ws43/"
+      },
+      "year": 2027,
+      "start": "2027-12-09",
+      "end": "2027-12-09",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-09—2026-12-09，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "https://www.cyzone.cn/conference",
+        "quote": "第19届创业邦年会 暨创业邦100未来独角兽大会 2026-12-09",
+        "corroboratingSource": "https://events.sap.cn/w-srdi/ws43/"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "jazzyear-gravity-2027",
+      "name": "甲子引力 2027 年终盛典（待当届公告）",
+      "city": "北京（上届）",
+      "venue": "待公布",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技",
+        "机器人与自动化"
+      ],
+      "organizer": "甲子光年",
+      "summary": "科技产业年度盛会，上届包含Physical AI、4D数据及具身模型、机器人商业落地，以及Tech Capital投资会场，适合技术、产业及资本交流。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "甲子光年官方2026年终盛典：日期、主办和完整议程",
+          "url": "https://gravity.jazzyear.com/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "source": "https://gravity.jazzyear.com/",
+        "quote": "会议时间2026年12月1日"
+      },
+      "year": 2027,
+      "start": "2027-12-01",
+      "end": "2027-12-01",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-01—2026-12-01，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "source": "https://gravity.jazzyear.com/",
+        "quote": "会议时间2026年12月1日"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "gair-2027",
+      "name": "GAIR 2027 全球人工智能与机器人大会（待当届公告）",
+      "city": "深圳（上届）",
+      "venue": "待公布；上届深圳前海华侨城JW万豪酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "organizer": "雷峰网、GAIR研究院（2027具体组织架构待公告）",
+      "summary": "人工智能与机器人领域年度峰会，汇集学者、企业领袖和投资人；上届为第九届，适合具身智能技术交流、产业合作和投资人接触。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "雷峰网GAIR2026官方大会页：完整会期、地点和组委会",
+          "url": "https://gair.leiphone.com/gair/gair2026"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-18",
+        "end": "2026-12-19",
+        "source": "https://gair.leiphone.com/gair/gair2026",
+        "quote": "2026 年 12 月 18 日-19 日，第九届 GAIR 全球人工智能与机器人大会"
+      },
+      "year": 2027,
+      "start": "2027-12-18",
+      "end": "2027-12-19",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-18—2026-12-19，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-18",
+        "end": "2026-12-19",
+        "source": "https://gair.leiphone.com/gair/gair2026",
+        "quote": "2026 年 12 月 18 日-19 日，第九届 GAIR 全球人工智能与机器人大会"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "qbit-meet-2027",
+      "name": "量子位 MEET 智能未来大会（2027举办届次，名称待公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届北京金茂万丽酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "量子位",
+      "summary": "年度智能商业峰会，讨论模型、智能体和具身智能产业化。上一届名称为MEET2027，实际举办于2026年12月，不能据名称将其记为2027正式排期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "量子位官方参会指南：明确2026年12月9日与会址",
+          "url": "https://www.qbitai.com/2026/12/515992.html"
+        },
+        {
+          "label": "量子位官方报名稿：具身智能规模化进场议题",
+          "url": "https://www.qbitai.com/2026/10/506609.html"
+        },
+        {
+          "label": "主办方投稿智源社区：展望2027的活动及具身智能",
+          "url": "https://hub.baai.ac.cn/view/60065"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "https://www.qbitai.com/2026/12/515992.html",
+        "quote": "大会时间：2026年12月9日（周三）08:30签到 / 09:15正式开场",
+        "editionName": "MEET2027智能未来大会"
+      },
+      "caution": "MEET2027是2026年底举办的展望下一年活动，不是已官宣的2027年活动。",
+      "year": 2027,
+      "start": "2027-12-09",
+      "end": "2027-12-09",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-09—2026-12-09，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "https://www.qbitai.com/2026/12/515992.html",
+        "quote": "大会时间：2026年12月9日（周三）08:30签到 / 09:15正式开场",
+        "editionName": "MEET2027智能未来大会"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "demo-china-2027",
+      "name": "DEMO CHINA 2027 创新中国大会（待当届公告）",
+      "city": "杭州（上届）",
+      "venue": "待公布",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技",
+        "机器人与自动化"
+      ],
+      "organizer": "创业邦；全球数字贸易博览会组委会办公室（上届联合主办，2027以公告为准）",
+      "summary": "面向早期科技创业企业的展示、路演与VC/CVC产业对接，上届设具身智能的世界：从科研到现实对话，覆盖机器人操作、触觉和数据基础设施。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "创业邦城市创新中心官方回顾：完整9月22–24日、联合主办及具身对话",
+          "url": "https://www.cyzone.cn/article/847668.html"
+        },
+        {
+          "label": "创业邦官方项目集：各专场均列2026-09-22~2026-09-24",
+          "url": "https://www.cyzone.cn/link/projectSet"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-22",
+        "end": "2026-09-24",
+        "source": "https://www.cyzone.cn/article/847668.html",
+        "quote": "9月22-24日，2026 DEMO CHINA在杭州举行。"
+      },
+      "caution": "另一篇创新之星子活动稿写9月22–23日；此处用官方大会总回顾和项目集一致的9月22–24日完整会期。",
+      "year": 2027,
+      "start": "2027-09-22",
+      "end": "2027-09-24",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-09-22—2026-09-24，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-09-22",
+        "end": "2026-09-24",
+        "source": "https://www.cyzone.cn/article/847668.html",
+        "quote": "9月22-24日，2026 DEMO CHINA在杭州举行。"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "geekpark-if-2027",
+      "name": "极客公园创新大会 IF（2027举办届次，名称待公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届798艺术区",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技",
+        "机器人与自动化"
+      ],
+      "organizer": "极客公园",
+      "summary": "科技创业、产品创新年度大会，上届主舞台及深谈包含具身智能、机器人和AI硬件，适合投资、产品和品牌交流。IF2027实际于2026年12月举办。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "极客公园官方2026-12-09回顾：IF2027实际12月5–6日举行",
+          "url": "https://www.geekpark.net/news/375149"
+        },
+        {
+          "label": "主办方首批嘉宾公告：2026-11-05发文，称今年12月5–6日",
+          "url": "https://www.geekpark.net/news/373553"
+        },
+        {
+          "label": "主办方全议程",
+          "url": "https://www.geekpark.net/news/374395"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "source": "https://www.geekpark.net/news/373553",
+        "quote": "今年 12 月 5 日—6 日，北京 798艺术区，还是老地方。",
+        "editionName": "极客公园创新大会2027（IF2027）",
+        "sourcePublishedAt": "2026-11-05"
+      },
+      "caution": "IF2027是2026年底的大会名称，不可按名称年份误放为2027已确定活动。",
+      "year": 2027,
+      "start": "2027-12-05",
+      "end": "2027-12-06",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2026届 2026-12-05—2026-12-06，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2026,
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "source": "https://www.geekpark.net/news/373553",
+        "quote": "今年 12 月 5 日—6 日，北京 798艺术区，还是老地方。",
+        "editionName": "极客公园创新大会2027（IF2027）",
+        "sourcePublishedAt": "2026-11-05"
+      },
+      "projectedFromWatchlist": true
+    },
+    {
+      "id": "eaircon-2027",
+      "name": "智东西·中国具身智能机器人大会 EAIRCon（2027待当届公告）",
+      "city": "深圳（最近可核届次）（上届，2027待确认）",
+      "venue": "待公布；2025届深圳湾万丽酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "organizer": "智猩猩、智东西、机器人前瞻",
+      "summary": "具身智能机器人产业峰会，含主论坛、人形机器人专题、VLA、世界模型和机器人学习研讨会。主办方总览提及2026举办规划，但未核到2026完整会期；采用2025已核实届次。当前采用2025届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "EAIRCon2025官方会址及议程介绍：明确为期一天",
+          "url": "https://www.zhidx.com/p/510153.html"
+        },
+        {
+          "label": "EAIRCon2025官方大会站",
+          "url": "https://eaircon.zhidx.com/2025/"
+        },
+        {
+          "label": "智东西GTIC官方大会矩阵与2026规划",
+          "url": "https://gtic.zhidx.com/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2025,
+        "start": "2025-11-19",
+        "end": "2025-11-19",
+        "source": "https://www.zhidx.com/p/510153.html",
+        "quote": "2025中国具身智能机器人大会（EAIRCon 2025）为期一天",
+        "dateQuote": "11月19日，由智一科技旗下智猩猩联合智东西、机器人前瞻举办的2025中国具身智能机器人大会"
+      },
+      "caution": "不可将GTIC总览中的2026年度举办规划当作已公告日期。",
+      "year": 2027,
+      "start": "2027-11-19",
+      "end": "2027-11-19",
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "reference",
+      "dateNotice": "往届参考：依据2025届 2025-11-19—2025-11-19，按同月同日放置参考窗口；不代表2027年正式会期，也不保证该活动一定复办。",
+      "referenceEdition": {
+        "year": 2025,
+        "start": "2025-11-19",
+        "end": "2025-11-19",
+        "source": "https://www.zhidx.com/p/510153.html",
+        "quote": "2025中国具身智能机器人大会（EAIRCon 2025）为期一天",
+        "dateQuote": "11月19日，由智一科技旗下智猩猩联合智东西、机器人前瞻举办的2025中国具身智能机器人大会"
+      },
+      "projectedFromWatchlist": true
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "wrc-2027-watch",
+      "name": "WRC 2027 世界机器人大会",
+      "start": null,
+      "end": null,
+      "city": "中国·北京",
+      "venue": "待公布",
+      "type": "展会",
+      "organizer": "中国电子学会、世界机器人合作组织等",
+      "summary": "主办方已确认2027年8月18日启幕；聚展所列完整会期为8月18—22日，闭幕日仍需官方复核。当前按补充来源或拟定通知中的排期展示，标注待核实。",
+      "region": "国内",
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "sources": [
+        {
+          "label": "官方信息",
+          "url": "https://wrc.cie.org.cn/news/3616.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.jufair.com/exhibition/world-robot-conf/"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "dateEvidence": {
+        "quote": "2027世界机器人大会的启幕时间也在闭幕式上重磅发布，2027年8月18日",
+        "source": "https://wrc.cie.org.cn/news/3616.html"
+      },
+      "knownOpening": "2027-08-18",
+      "categories": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "year": 2027,
+      "forms": [
+        "展会",
+        "大会论坛",
+        "行业交流"
+      ],
+      "tentativeDates": {
+        "start": "2027-08-18",
+        "end": "2027-08-22",
+        "source": "https://www.jufair.com/exhibition/world-robot-conf/",
+        "kind": "secondary"
+      }
     },
     {
       "id": "waic-2027-watch",
@@ -3049,7 +5061,7 @@
       "venue": "待公布",
       "type": "展会",
       "organizer": "以官方更新为准",
-      "summary": "尚未核到2027完整日期。已核官方2026年活动为7月17–20日、上海世博展览馆；该日期只作上一届证据，不移用于2027。",
+      "summary": "尚未核到2027完整日期。已核官方2026年活动为7月17–20日、上海世博展览馆；当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "region": "国内",
       "topics": [
         "综合科技",
@@ -3095,7 +5107,7 @@
       "venue": "待公布",
       "type": "开发者活动",
       "organizer": "Open Robotics / ROSCon组织委员会",
-      "summary": "未核到2027日期和城市。官方2026赞助手册记载上届为9月22–24日多伦多，不据此推算2027。",
+      "summary": "未核到2027日期和城市。官方2026赞助手册记载上届为9月22–24日多伦多，当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "region": "国际",
       "topics": [
         "机器人与自动化",
@@ -3132,7 +5144,7 @@
       "venue": "待公布",
       "type": "学术会议",
       "organizer": "以官方更新为准",
-      "summary": "官方仍为CoRL2026页面，未核到2027日期和地点。上届11月9–12日于奥斯汀举行。",
+      "summary": "官方仍为CoRL2026页面，未核到2027日期和地点。上届11月9–12日于奥斯汀举行。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "region": "国际",
       "topics": [
         "具身智能",
@@ -3169,13 +5181,17 @@
       "venue": "待公布",
       "type": "学术会议",
       "organizer": "IEEE Robotics and Automation Society",
-      "summary": "IEEE RAS于2026年11月发布2027承办征集，候选区域为欧洲、中东与非洲；尚未核到正式日期和会址。",
+      "summary": "2027完整日期和会址待公布；按IEEE RAS活动日历所列2026届12月7—9日设置往届参考窗口。",
       "region": "国际",
       "topics": [
         "具身智能",
         "机器人与自动化"
       ],
       "sources": [
+        {
+          "label": "2026届日期依据",
+          "url": "https://www.ieee-ras.org/events/2026-12-09/"
+        },
         {
           "label": "官方信息",
           "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/"
@@ -3189,7 +5205,14 @@
       "year": 2027,
       "forms": [
         "学术会议"
-      ]
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-07",
+        "end": "2026-12-09",
+        "source": "https://www.ieee-ras.org/events/2026-12-09/",
+        "quote": "December 7 — December 9, 2026"
+      }
     },
     {
       "id": "roman-2027-watch",
@@ -3200,13 +5223,17 @@
       "venue": "待公布",
       "type": "学术会议",
       "organizer": "IEEE RO-MAN组织委员会",
-      "summary": "官方已公布2027会址为加拿大安大略省滑铁卢，尚未核到2027日期。",
+      "summary": "2027会址已公布为加拿大滑铁卢，日期待确认；用2026届8月24—28日设置往届参考窗口。",
       "region": "国际",
       "topics": [
         "机器人与自动化",
         "具身智能"
       ],
       "sources": [
+        {
+          "label": "2026届日期依据",
+          "url": "https://ro-man2026.org/wp-content/uploads/2025/12/Call-for-special-session_v3.pdf"
+        },
         {
           "label": "官方信息",
           "url": "https://ro-man.org/"
@@ -3220,7 +5247,14 @@
       "year": 2027,
       "forms": [
         "学术会议"
-      ]
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-08-24",
+        "end": "2026-08-28",
+        "source": "https://ro-man2026.org/wp-content/uploads/2025/12/Call-for-special-session_v3.pdf",
+        "quote": "24 Mon – 28 Fri August 2026"
+      }
     },
     {
       "id": "heec-2027-watch",
@@ -3232,7 +5266,7 @@
       "venue": "待官方公布",
       "type": "展会",
       "organizer": "中国高等教育学会",
-      "summary": "官方第64届展后报道预告明年5月相约天津，但未见可核验的2027具体起止日，列为待定。上届展示高端实训机器人、实验室装备及AI教育方案，具备科研教育机器人关联。",
+      "summary": "官方第64届展后报道预告明年5月相约天津，但未见可核验的2027具体起止日，列为待定。上届展示高端实训机器人、实验室装备及AI教育方案，具备科研教育机器人关联。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "region": "国内",
       "topics": [
         "科研教育（具身相关）"
@@ -3270,7 +5304,7 @@
       "venue": "待官方公布",
       "type": "展会",
       "organizer": "深圳市物流与供应链管理协会等（2027届以正式通知为准）",
-      "summary": "已发现第三方声称2027年9月22—24日，但所核验的官方网站仍为2026届议程，故不填入2027日历。上届明确设无人物流产业发展大会及智能驾驶产业论坛，适合无人配送与物流机器人合作。",
+      "summary": "补充来源列2027年9月22—24日深圳会展中心（福田），适合智慧仓储、无人配送及供应链合作。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "region": "国内",
       "topics": [
         "即时零售",
@@ -3278,26 +5312,29 @@
       ],
       "sources": [
         {
-          "label": "官方2026届完整议程",
-          "url": "https://scmfair.com/event-highlights/agenda/agenda-2026/"
-        },
-        {
           "label": "官方展会主页",
           "url": "https://scmfair.com/zh/homepage/"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.cncbl.com/exhibit/show-375.html"
+        },
+        {
+          "label": "中国（深圳）物博会官网",
+          "url": "https://www.scmfair.com/"
         }
       ],
       "checkedAt": "2026-12-10",
       "dateEvidence": null,
-      "lastEdition": {
-        "year": 2026,
-        "start": "2026-12-02",
-        "end": "2026-12-04",
-        "quote": "Wednesday, 2 December 2026; Friday, 4 December 2026",
-        "source": "https://scmfair.com/event-highlights/agenda/agenda-2026/"
-      },
       "forms": [
         "展会"
-      ]
+      ],
+      "tentativeDates": {
+        "start": "2027-09-22",
+        "end": "2027-09-24",
+        "source": "https://www.cncbl.com/exhibit/show-375.html",
+        "kind": "secondary"
+      }
     },
     {
       "id": "hainan-expo-2027-watch",
@@ -3314,7 +5351,7 @@
         "机器人与自动化",
         "综合科技"
       ],
-      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。中国机电产品进出口商会直接招展通知写明拟于2027年4月13—18日。可标拟定；如果日历仅允许主办政府正式确认，则留待定并保留该线索。未找到主办政府/展会官网可读取的2027具体日期文字。",
+      "summary": "机电商会直接招展通知采用“拟于2027年4月13—18日”的表述，属于拟定会期。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "sources": [
         {
           "label": "主办方官网",
@@ -3336,7 +5373,9 @@
       },
       "tentativeDates": {
         "start": "2027-04-13",
-        "end": "2027-04-18"
+        "end": "2027-04-18",
+        "source": "https://cccme.org.cn/news/details.aspx?classid=AFDFF761F34DDD0F&id=79BB4D3B40D3410D73B3FF25F2F9D863&xgid=F868932F64EB7AAF",
+        "kind": "official"
       },
       "year": 2027,
       "start": null,
@@ -3358,7 +5397,7 @@
         "机器人与自动化",
         "综合科技"
       ],
-      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。深圳新闻网2026-09-24有第二十三届拟2027年5月20—24日线索，但本轮未从主办/政府网页核到该具体日期，严格主源口径先待定。",
+      "summary": "2027 中国（深圳）国际文化产业博览交易会的2027完整会期尚待主办方确认。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "sources": [
         {
           "label": "主办方官网",
@@ -3371,6 +5410,10 @@
         {
           "label": "文旅局：2026组织机构及机器人展品",
           "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_12777669.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.sznews.com/news/content/mb/2026-09/24/content_32179896.htm"
         }
       ],
       "previousEdition": {
@@ -3381,7 +5424,13 @@
       "year": 2027,
       "start": null,
       "end": null,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-05-20",
+        "end": "2027-05-24",
+        "source": "https://www.sznews.com/news/content/mb/2026-09/24/content_32179896.htm",
+        "kind": "secondary"
+      }
     },
     {
       "id": "cifit-2027-watch",
@@ -3398,7 +5447,7 @@
         "具身智能",
         "机器人与自动化"
       ],
-      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。商务部2026介绍说每年9月8—11日举办，但本轮未核到2027届正式日期，不自动推算填日期。",
+      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。商务部2026介绍说每年9月8—11日举办，但本轮未核到2027届正式日期，当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "sources": [
         {
           "label": "主办方官网",
@@ -3439,7 +5488,7 @@
         "机器人与自动化",
         "即时零售"
       ],
-      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。北京政府2026-11-16已报道2027首场推介；媒体2026-12-03引述事务中心领导公布2027年9月8—12日，但本轮未核到主办/政府原文具体日期，严格主源口径暂待定。",
+      "summary": "新京报报道中，北京市国际服务贸易事务中心副主任介绍2027服贸会拟于9月8—12日在北京首钢园举办。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "sources": [
         {
           "label": "主办方官网",
@@ -3452,6 +5501,10 @@
         {
           "label": "北京科委：运输服务专题展含无人车和具身机器人",
           "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260819_4828418.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.bjnews.com.cn/detail/1796298921129397.html"
         }
       ],
       "previousEdition": {
@@ -3462,7 +5515,13 @@
       "year": 2027,
       "start": null,
       "end": null,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-09-08",
+        "end": "2027-09-12",
+        "source": "https://www.bjnews.com.cn/detail/1796298921129397.html",
+        "kind": "secondary"
+      }
     },
     {
       "id": "chtf-2027-watch",
@@ -3480,7 +5539,7 @@
         "机器人与自动化",
         "综合科技"
       ],
-      "summary": "跟踪2027届安排；尚未核到可作为正式日程的完整起止日期。真正官网chtf.com的2026-12-01闭幕标题明确2027年鹏城再相见；未核到官方具体日期。不要采纳近似域名招展站声称的2027年11月15—17日作为正式日程。",
+      "summary": "招展站列2027年11月15—17日深圳国际会展中心（宝安）；该网站作为补充来源，不视为主办方官网。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "sources": [
         {
           "label": "主办方官网",
@@ -3493,6 +5552,10 @@
         {
           "label": "深圳政府：2026完整会期和主承办",
           "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13079207.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.sz-gjh.com.cn/"
         }
       ],
       "previousEdition": {
@@ -3503,7 +5566,13 @@
       "year": 2027,
       "start": null,
       "end": null,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-11-15",
+        "end": "2027-11-17",
+        "source": "https://www.sz-gjh.com.cn/",
+        "kind": "secondary"
+      }
     },
     {
       "id": "brain-ecosystem-2027-watch",
@@ -3520,7 +5589,7 @@
         "具身智能",
         "机器人与自动化"
       ],
-      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "sources": [
         {
           "label": "上海市政府/闵行区政府报道：日期、正式名称、地址",
@@ -3554,7 +5623,7 @@
         "机器人与自动化",
         "综合科技"
       ],
-      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。已发现拟2027年4月26—28日的省科技厅函转载，等待主办方正式公告。",
+      "summary": "省科技厅函的转载提出拟2027年4月26—28日在合肥举办，先采用为待核实参考。当前按补充来源或拟定通知中的排期展示，标注待核实。",
       "sources": [
         {
           "label": "芜湖市科技局发布新闻发布会报道，明确日期及主办",
@@ -3563,6 +5632,10 @@
         {
           "label": "安徽省政府新闻发布会实录",
           "url": "https://fbh.anhuinews.com/project/202604/t20260423_9234085.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.keceyun.com/policy/newsdetail/765054.html"
         }
       ],
       "previousEdition": {
@@ -3573,7 +5646,13 @@
       "year": 2027,
       "start": null,
       "end": null,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-10",
+      "tentativeDates": {
+        "start": "2027-04-26",
+        "end": "2027-04-28",
+        "source": "https://www.keceyun.com/policy/newsdetail/765054.html",
+        "kind": "secondary"
+      }
     },
     {
       "id": "rcep-hefei-2027-watch",
@@ -3590,7 +5669,7 @@
         "具身智能",
         "机器人与自动化"
       ],
-      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。母论坛存在2027举办意向，合肥单场是否继续举办仍待确认。",
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。母论坛存在2027举办意向，合肥单场是否继续举办仍待确认。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "sources": [
         {
           "label": "中央广电总台国际在线现场报道：单场日期、身份及内容",
@@ -3626,7 +5705,7 @@
         "具身智能",
         "机器人与自动化"
       ],
-      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "sources": [
         {
           "label": "芜湖市投资促进中心：6月11日下午报告会属于全省会议及会场",
@@ -3664,7 +5743,7 @@
         "机器人与自动化",
         "综合科技"
       ],
-      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "sources": [
         {
           "label": "淮北市市场监督管理局：2026正式会期及场馆",
@@ -3687,7 +5766,7 @@
     },
     {
       "id": "superlink-beijing-2027-watch",
-      "name": "SuperLink 2027（北京投资大会，待当届公告）",
+      "name": "清科SuperLink暨中国股权投资年度大会 2027（待当届公告）",
       "city": "北京",
       "venue": "待当届公告",
       "type": "大会论坛",
@@ -3700,7 +5779,7 @@
         "具身智能",
         "机器人与自动化"
       ],
-      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。不按2026会期推算2027日期，也不保证活动一定复办。",
+      "summary": "跟踪后续届次，尚无可核实的2027正式起止日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
       "sources": [
         {
           "label": "清科会议官方2026日程",
@@ -3720,7 +5799,877 @@
       "start": null,
       "end": null,
       "checkedAt": "2026-12-10"
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-industrial-embodied-annual-2027-watch",
+      "name": "2027高工工业具身智能机器人年会暨高工金球奖颁奖典礼",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "高工机器人、高工机器人产业研究所（GGII）",
+      "summary": "工业机器人与具身智能融合、产线落地、灵巧操作、传感与核心零部件。对应传统高工机器人年会延续到2026的工业具身智能命名；颁奖作为同场环节，不另计活动。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "高工机器人署名原稿（新浪承载）",
+          "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiff3661198.shtml",
+          "role": "organizer_account",
+          "quote": "12月15日—16日，2026高工工业具身智能机器人年会将在深圳机场凯悦酒店隆重举行。"
+        },
+        {
+          "label": "高工机器人署名活动资料",
+          "url": "https://m.x-techcon.com/article/212965.html",
+          "role": "organizer_attributed_republication"
+        },
+        {
+          "label": "活动汇总（仅用于交叉核对完整主办名单）",
+          "url": "https://aieventnow.com/e/0c1a266a98/",
+          "role": "secondary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-15",
+        "end": "2026-12-16",
+        "city": "深圳",
+        "venue": "深圳机场凯悦酒店",
+        "source": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiff3661198.shtml",
+        "quote": "12月15日—16日，2026高工工业具身智能机器人年会将在深圳机场凯悦酒店隆重举行。"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-humanoid-annual-2027-watch",
+      "name": "2027高工人形机器人年会暨高工金球奖颁奖典礼",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "高工人形机器人、高工咨询（当届完整组织名单待公告）",
+      "summary": "独立于工业具身年会的人形机器人年会，覆盖本体、端侧算力、物理AI工具链、感知交互、运动执行及量产。2026为第三届。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "参会企业天准官方活动日历",
+          "url": "https://en.tztek.com/events",
+          "role": "participant_primary",
+          "quote": "November 3rd-4th, 2026"
+        },
+        {
+          "label": "天准参会报道",
+          "url": "https://www.tztek.com/news/114",
+          "role": "participant_primary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-03",
+        "end": "2026-11-04",
+        "city": "深圳",
+        "venue": "深圳机场凯悦酒店",
+        "source": "https://en.tztek.com/events",
+        "quote": "November 3rd-4th, 2026"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "leaderobot-annual-2027-watch",
+      "name": "2027中国机器人行业年会暨LeadeRobot机器人行业颁奖典礼",
+      "city": "杭州（上届，2027待确认）",
+      "organizer": "立德机器人平台（机器人大讲堂）；2026杭州高新区（滨江）互联网产业园联合主办",
+      "summary": "年度产业趋势、技术创新、核心零部件、具身智能与商业落地，含报告、展示、颁奖等。2026年文章标题“预见2027”表达次年产业展望，实际会期是2026年12月10—11日。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "机器人大讲堂主办方活动报道（搜索正文可读，打开正文有动态加载）",
+          "url": "https://www.leaderobot.com/news/11152",
+          "role": "organizer_primary",
+          "quote": "大会时间：2026年12月10—11日"
+        },
+        {
+          "label": "主办方参会指南",
+          "url": "https://www.leaderobot.com/news/preview/11290",
+          "role": "organizer_primary"
+        },
+        {
+          "label": "滨江政务账号同步发布",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34362290",
+          "role": "government_account"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-10",
+        "end": "2026-12-11",
+        "city": "杭州",
+        "venue": "杭州滨奥皇冠假日酒店",
+        "source": "https://www.leaderobot.com/news/11152",
+        "quote": "大会时间：2026年12月10—11日"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "ofweek-robot-conference-2027-watch",
+      "name": "2027 OFweek中国机器人产业大会",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "OFweek维科网；OFweek维科网·机器人承办",
+      "summary": "机器人产业协同、具身智能演进、人形机器人场景落地与工业机器人应用，配套蓝皮书和年度评选颁奖。2026为第十五届；不把评选报名期作为会议日期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "OFweek主办方2026收官报道",
+          "url": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+          "role": "organizer_primary",
+          "quote": "2026年4月10日"
+        },
+        {
+          "label": "主办方开会与评选启动原稿转载",
+          "url": "https://www.gongkong.com/news/202601/447831.html",
+          "role": "organizer_attributed_republication"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-10",
+        "end": "2026-04-10",
+        "city": "深圳",
+        "venue": "深圳湾万怡酒店",
+        "source": "https://robot.ofweek.com/2026-04/ART-898890-8120-30684906.html",
+        "quote": "2026年4月10日"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "capek-robot-forum-2027-watch",
+      "name": "2027中国国际机器人高峰论坛暨恰佩克颁奖活动",
+      "city": "芜湖（上届，2027待确认）",
+      "organizer": "中国机电一体化技术应用协会；中国机器人网参与组织（2027完整名单待定）",
+      "summary": "产业趋势、具身智能、核心部件、工业具身技术与年度奖项。2026整个恰佩克活动为6月5—6日；中国国际机器人高峰论坛本体6月5日已闭幕，因此采用组合活动完整会期并合并计数。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "首钢控股原始新闻未经改写分发",
+          "url": "https://ebs.publicnow.com/view/5C3C938C98DC6A23CC7153C8857AB0F3CC405899",
+          "role": "participant_press_release_distribution",
+          "quote": "6月5日-6日，2026第十二届恰佩克奖活动在芜湖举行。"
+        },
+        {
+          "label": "芜湖政府：6月5日开幕与产业论坛",
+          "url": "https://tzcjzx.wuhu.gov.cn/zsdt/gzdt/8935126.html",
+          "role": "government_primary"
+        },
+        {
+          "label": "中国机器人网署名：主论坛6月5日闭幕",
+          "url": "https://field.10jqka.com.cn/20260605/c677246104.shtml",
+          "role": "organizer_attributed_republication"
+        },
+        {
+          "label": "芜湖发布账号活动表：主办与酒店",
+          "url": "https://www.sohu.com/a/1024305219_121106991",
+          "role": "government_account_republication"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-06-05",
+        "end": "2026-06-06",
+        "city": "芜湖",
+        "venue": "芜湖新华联丽景酒店",
+        "source": "https://ebs.publicnow.com/view/5C3C938C98DC6A23CC7153C8857AB0F3CC405899",
+        "quote": "6月5日-6日，2026第十二届恰佩克奖活动在芜湖举行。"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-humanoid-tech-summit-2027-watch",
+      "name": "2027高工人形机器人技术应用峰会",
+      "city": "上海（上届，2027待确认）",
+      "organizer": "高工人形机器人、高工咨询（亦见参会企业使用GGII组织署名，待当届完整名单）",
+      "summary": "春季技术应用峰会，独立于高工人形机器人年会，聚焦核心部件、运动控制、灵巧作业、具身智能商业落地。2026原年初计划为4月，实际参会与会后资料为5月18—19日，按后者。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "参会企业同川科技官方新闻列表",
+          "url": "https://www.tc-drive.com/news/",
+          "role": "participant_primary",
+          "quote": "2026年5月18日至19日"
+        },
+        {
+          "label": "参会企业大寰机器人获奖与参会原文",
+          "url": "https://www.dh-robotics.com/14636.html",
+          "role": "participant_primary"
+        },
+        {
+          "label": "参会企业坤维科技署名文章：酒店与主办",
+          "url": "https://www.sohu.com/a/1024972437_121474540",
+          "role": "participant_account"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-05-18",
+        "end": "2026-05-19",
+        "city": "上海",
+        "venue": "上海虹桥新华联索菲特大酒店",
+        "source": "https://www.tc-drive.com/news/",
+        "quote": "2026年5月18日至19日"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "gg-dexterous-manipulation-2027-watch",
+      "name": "2027高工灵巧操作未来技术大会",
+      "city": "北京（上届，2027待确认）",
+      "organizer": "高工人形机器人、高工咨询",
+      "summary": "独立专题大会，聚焦灵巧手、力觉/触觉、手眼协同、具身控制与操作任务落地。2026年初计划亦称高工灵巧手操作落地峰会；避免将计划别名另计一场。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "高工机器人署名活动公告（新浪承载）",
+          "url": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirskfx0411187.shtml",
+          "role": "organizer_account",
+          "quote": "峰会时间：2026年9月23日"
+        },
+        {
+          "label": "参会企业蓝点触控供稿：实际举办报道",
+          "url": "https://www.zidonghua.com.cn/CECTF/ShowInME/353306.html",
+          "role": "participant_attributed_republication"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-23",
+        "end": "2026-09-23",
+        "city": "北京",
+        "venue": "北京市海淀区中关村展示中心·会议中心",
+        "source": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirskfx0411187.shtml",
+        "quote": "峰会时间：2026年9月23日"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "mobile-wheeled-humanoid-annual-2027-watch",
+      "name": "2027移动机器人行业发展年会暨轮式人形机器人场景应用年会",
+      "city": "杭州（上届，2027待确认）",
+      "organizer": "移动机器人产业联盟、人形机器人场景应用联盟；新战略承办",
+      "summary": "移动机器人、轮式人形、工业具身应用、优质供应链、标准、后市场与出海。2026两场年会以一展一会组合举办，合并计一项；12月8日理事会为邀请制会前会议，公开年会为12月9—10日。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "移动机器人产业联盟本人账号原创活动介绍",
+          "url": "https://www.eet-china.com/mp/a542703.html",
+          "role": "organizer_account",
+          "quote": "一展一会八大亮点12.09-10 杭州"
+        },
+        {
+          "label": "联盟本人账号2026-12-09实际开幕报道",
+          "url": "https://www.eet-china.com/mp/a545387.html",
+          "role": "organizer_account"
+        },
+        {
+          "label": "活动海报转录：联盟署名、地址及会前理事会",
+          "url": "https://lianpu.com/event/2026-ju-shen-yi-dong-ji-qi-ren-ji-lun-shi-ren-xing-ji-qi-ren",
+          "role": "secondary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-10",
+        "city": "杭州",
+        "venue": "杭州平行世界酒店（临平区五洲路378号）",
+        "source": "https://www.eet-china.com/mp/a542703.html",
+        "quote": "一展一会八大亮点12.09-10 杭州"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "investorscn-robot-industry-2027-watch",
+      "name": "2027中国机器人产业大会暨具身智能50人论坛（投资家网）",
+      "city": "深圳（上届，2027待确认）",
+      "organizer": "投资家网、具身之家",
+      "summary": "技术突破、产业场景、资本对接、商业化与出海。2026为第三届，含金燧石奖发布；与OFweek中国机器人产业大会名称相近但组织方、酒店及会期不同，为独立大会。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "投资家网原稿署名账号会后报道（新浪承载）",
+          "url": "https://finance.sina.com.cn/wm/2026-04-12/doc-inhuhwmp9965411.shtml",
+          "role": "organizer_account",
+          "quote": "2026年4月10日至11日"
+        },
+        {
+          "label": "36氪活动邀请稿：4月10—11日",
+          "url": "https://www.36kr.com/p/3729521748114819",
+          "role": "secondary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-10",
+        "end": "2026-04-11",
+        "city": "深圳",
+        "venue": "深圳南山中洲万豪酒店",
+        "source": "https://finance.sina.com.cn/wm/2026-04-12/doc-inhuhwmp9965411.shtml",
+        "quote": "2026年4月10日至11日"
+      }
+    },
+    {
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "region": "国内",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "dateStatus": "unannounced",
+      "checkedAt": "2026-12-10",
+      "venue": "待当届公告",
+      "id": "leaderobot-embodied-industry-2027-watch",
+      "name": "2027中国具身智能与人形机器人产业大会（LeadeRobot）",
+      "city": "北京（上届，2027待确认）",
+      "organizer": "立德机器人平台（机器人大讲堂）",
+      "summary": "具身与人形机器人产业、供应链、场景方对接、产品发布及人才招聘，2026为第三届。独立于12月中国机器人行业年会，亦区别于苏州同巨主办的中国具身智能与人形机器人创新峰会。大会内4月29日供需对接会不再拆成独立活动。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "机器人大讲堂主办方参会攻略",
+          "url": "https://www.leaderobot.com/news/7686",
+          "role": "organizer_primary",
+          "quote": "活动时间：2026年4月28日—4月29日"
+        },
+        {
+          "label": "主办方展商公告：发起单位与详细场馆",
+          "url": "https://leaderobot.com/news/7682",
+          "role": "organizer_primary"
+        },
+        {
+          "label": "人民政协网实际开幕报道",
+          "url": "https://www.rmzxw.com.cn/c/2026-04-29/3908946.shtml",
+          "role": "media_primary"
+        },
+        {
+          "label": "主办方：4月29日对接会为大会特设活动",
+          "url": "https://www.leaderobot.com/news/7726",
+          "role": "organizer_primary"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-04-28",
+        "end": "2026-04-29",
+        "city": "北京",
+        "venue": "中关村国家自主创新示范区展示交易中心（3号门中关村国际技术交易中心）",
+        "source": "https://www.leaderobot.com/news/7686",
+        "quote": "活动时间：2026年4月28日—4月29日"
+      }
+    },
+    {
+      "id": "superlink-suzhou-2027-watch",
+      "name": "清科·投资界 SuperLink 2027 苏州大会（待当届公告）",
+      "city": "苏州（上届）",
+      "venue": "待公布；上届苏州太湖万豪酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "organizer": "清科控股、投资界",
+      "summary": "上届设第二十届投资界基金合伙人大会、科创大会、未来产业大会和机器人大会，含机器人投资讨论与项目路演，适合融资及产业资源对接。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "清科会议官方苏州SuperLink完整日程",
+          "url": "https://events.pedaily.cn/cvcf/1233/"
+        },
+        {
+          "label": "主办方历届会议索引",
+          "url": "https://news.pedaily.cn/events/events-e1/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-06-10",
+        "end": "2026-06-11",
+        "source": "https://events.pedaily.cn/cvcf/1233/",
+        "quote": "2026年06月10日 - 11日苏州市 / 600人"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "wise-2027-watch",
+      "name": "36氪 WISE 2027 商业之王大会（待当届公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届北京亦庄",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "36氪",
+      "summary": "年度商业大会，上届设具身智能与文商旅分会场、产业联盟发布、机器人企业演讲和产业对接，适合融资、应用场景及品牌交流。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "36氪WISE2026官方专题与完整日期",
+          "url": "https://wise.36kr.com/wise-2026-nov"
+        },
+        {
+          "label": "具身智能与文商旅分会场官方专题",
+          "url": "https://topics.36kr.com/topic/4026948901687941"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-11-26",
+        "end": "2026-11-28",
+        "source": "https://wise.36kr.com/wise-2026-nov",
+        "quote": "WISE2026商业之王”将于11月26日-28日落地北京亦庄"
+      },
+      "deduplication": "主目录已有wise-2026，仅补2027watch，不重复新增2026。",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "cyzone-annual-2027-watch",
+      "name": "创业邦年会暨创业邦100未来独角兽大会 2027（待当届公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届中关村东升科技园万丽酒店（合作活动平台所示）",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "创业邦",
+      "summary": "创业企业、VC和CVC年度交流。上届同期SAP产业创新日覆盖工业智能体、物联AI及工业具身智能，适合创业融资与产业AI合作。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "创业邦官方活动索引：第19届年会、2026-12-09",
+          "url": "https://www.cyzone.cn/conference"
+        },
+        {
+          "label": "SAP与创业邦同期研讨会：活动时间与工业具身智能议题",
+          "url": "https://events.sap.cn/w-srdi/ws43/"
+        },
+        {
+          "label": "合作活动平台：上届会址与当天议程",
+          "url": "https://www.jixiao361.com/activity/activityDetail/2115631583549583361"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "https://www.cyzone.cn/conference",
+        "quote": "第19届创业邦年会 暨创业邦100未来独角兽大会 2026-12-09",
+        "corroboratingSource": "https://events.sap.cn/w-srdi/ws43/"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "jazzyear-gravity-2027-watch",
+      "name": "甲子引力 2027 年终盛典（待当届公告）",
+      "city": "北京（上届）",
+      "venue": "待公布",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "甲子光年",
+      "summary": "科技产业年度盛会，上届包含Physical AI、4D数据及具身模型、机器人商业落地，以及Tech Capital投资会场，适合技术、产业及资本交流。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "甲子光年官方2026年终盛典：日期、主办和完整议程",
+          "url": "https://gravity.jazzyear.com/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "source": "https://gravity.jazzyear.com/",
+        "quote": "会议时间2026年12月1日"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "gair-2027-watch",
+      "name": "GAIR 2027 全球人工智能与机器人大会（待当届公告）",
+      "city": "深圳（上届）",
+      "venue": "待公布；上届深圳前海华侨城JW万豪酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化",
+        "综合科技"
+      ],
+      "organizer": "雷峰网、GAIR研究院（2027具体组织架构待公告）",
+      "summary": "人工智能与机器人领域年度峰会，汇集学者、企业领袖和投资人；上届为第九届，适合具身智能技术交流、产业合作和投资人接触。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "雷峰网GAIR2026官方大会页：完整会期、地点和组委会",
+          "url": "https://gair.leiphone.com/gair/gair2026"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-18",
+        "end": "2026-12-19",
+        "source": "https://gair.leiphone.com/gair/gair2026",
+        "quote": "2026 年 12 月 18 日-19 日，第九届 GAIR 全球人工智能与机器人大会"
+      },
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "qbit-meet-2027-watch",
+      "name": "量子位 MEET 智能未来大会（2027举办届次，名称待公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届北京金茂万丽酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "量子位",
+      "summary": "年度智能商业峰会，讨论模型、智能体和具身智能产业化。上一届名称为MEET2027，实际举办于2026年12月，不能据名称将其记为2027正式排期。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "量子位官方参会指南：明确2026年12月9日与会址",
+          "url": "https://www.qbitai.com/2026/12/515992.html"
+        },
+        {
+          "label": "量子位官方报名稿：具身智能规模化进场议题",
+          "url": "https://www.qbitai.com/2026/10/506609.html"
+        },
+        {
+          "label": "主办方投稿智源社区：展望2027的活动及具身智能",
+          "url": "https://hub.baai.ac.cn/view/60065"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "https://www.qbitai.com/2026/12/515992.html",
+        "quote": "大会时间：2026年12月9日（周三）08:30签到 / 09:15正式开场",
+        "editionName": "MEET2027智能未来大会"
+      },
+      "caution": "MEET2027是2026年底举办的展望下一年活动，不是已官宣的2027年活动。",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "demo-china-2027-watch",
+      "name": "DEMO CHINA 2027 创新中国大会（待当届公告）",
+      "city": "杭州（上届）",
+      "venue": "待公布",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "创业邦；全球数字贸易博览会组委会办公室（上届联合主办，2027以公告为准）",
+      "summary": "面向早期科技创业企业的展示、路演与VC/CVC产业对接，上届设具身智能的世界：从科研到现实对话，覆盖机器人操作、触觉和数据基础设施。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "创业邦城市创新中心官方回顾：完整9月22–24日、联合主办及具身对话",
+          "url": "https://www.cyzone.cn/article/847668.html"
+        },
+        {
+          "label": "创业邦官方项目集：各专场均列2026-09-22~2026-09-24",
+          "url": "https://www.cyzone.cn/link/projectSet"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-09-22",
+        "end": "2026-09-24",
+        "source": "https://www.cyzone.cn/article/847668.html",
+        "quote": "9月22-24日，2026 DEMO CHINA在杭州举行。"
+      },
+      "caution": "另一篇创新之星子活动稿写9月22–23日；此处用官方大会总回顾和项目集一致的9月22–24日完整会期。",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "geekpark-if-2027-watch",
+      "name": "极客公园创新大会 IF（2027举办届次，名称待公告）",
+      "city": "北京（上届）",
+      "venue": "待公布；上届798艺术区",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "综合科技"
+      ],
+      "organizer": "极客公园",
+      "summary": "科技创业、产品创新年度大会，上届主舞台及深谈包含具身智能、机器人和AI硬件，适合投资、产品和品牌交流。IF2027实际于2026年12月举办。当前采用2026届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "极客公园官方2026-12-09回顾：IF2027实际12月5–6日举行",
+          "url": "https://www.geekpark.net/news/375149"
+        },
+        {
+          "label": "主办方首批嘉宾公告：2026-11-05发文，称今年12月5–6日",
+          "url": "https://www.geekpark.net/news/373553"
+        },
+        {
+          "label": "主办方全议程",
+          "url": "https://www.geekpark.net/news/374395"
+        }
+      ],
+      "previousEdition": {
+        "year": 2026,
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "source": "https://www.geekpark.net/news/373553",
+        "quote": "今年 12 月 5 日—6 日，北京 798艺术区，还是老地方。",
+        "editionName": "极客公园创新大会2027（IF2027）",
+        "sourcePublishedAt": "2026-11-05"
+      },
+      "caution": "IF2027是2026年底的大会名称，不可按名称年份误放为2027已确定活动。",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
+    },
+    {
+      "id": "eaircon-2027-watch",
+      "name": "智东西·中国具身智能机器人大会 EAIRCon（2027待当届公告）",
+      "city": "深圳（最近可核届次）（上届，2027待确认）",
+      "venue": "待公布；2025届深圳湾万丽酒店",
+      "type": "大会论坛",
+      "forms": [
+        "大会论坛",
+        "行业交流"
+      ],
+      "topics": [
+        "具身智能",
+        "机器人与自动化"
+      ],
+      "organizer": "智猩猩、智东西、机器人前瞻",
+      "summary": "具身智能机器人产业峰会，含主论坛、人形机器人专题、VLA、世界模型和机器人学习研讨会。主办方总览提及2026举办规划，但未核到2026完整会期；采用2025已核实届次。当前采用2025届同月同日参考窗口，2027是否复办与正式日期仍待确认。",
+      "sources": [
+        {
+          "label": "EAIRCon2025官方会址及议程介绍：明确为期一天",
+          "url": "https://www.zhidx.com/p/510153.html"
+        },
+        {
+          "label": "EAIRCon2025官方大会站",
+          "url": "https://eaircon.zhidx.com/2025/"
+        },
+        {
+          "label": "智东西GTIC官方大会矩阵与2026规划",
+          "url": "https://gtic.zhidx.com/"
+        }
+      ],
+      "previousEdition": {
+        "year": 2025,
+        "start": "2025-11-19",
+        "end": "2025-11-19",
+        "source": "https://www.zhidx.com/p/510153.html",
+        "quote": "2025中国具身智能机器人大会（EAIRCon 2025）为期一天",
+        "dateQuote": "11月19日，由智一科技旗下智猩猩联合智东西、机器人前瞻举办的2025中国具身智能机器人大会"
+      },
+      "caution": "不可将GTIC总览中的2026年度举办规划当作已公告日期。",
+      "year": 2027,
+      "start": null,
+      "end": null,
+      "region": "国内",
+      "checkedAt": "2026-12-10",
+      "dateStatus": "unannounced"
     }
   ],
-  "configRevision": 2
+  "configRevision": 3
 }
