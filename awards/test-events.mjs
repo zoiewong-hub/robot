@@ -12,7 +12,9 @@ assert.equal(extractEventDates('Show dates: March 16–18, 2027',2027).start,'20
 assert.equal(extractEventDates('analytica USA Show dates: November 2–4, 2027',2027,'analytica China 2027').status,'missing');
 assert.equal(extractEventDates('analytica China Show dates: November 3–5, 2027',2027,'analytica China 2027').start,'2027-11-03');
 assert.equal(extractEventDates('展会时间：2027年4月1日至4月3日。活动时间：2027年5月1日至5月3日',2027).status,'conflict');
-assert(eventForms({name:'机器人博览会暨产业论坛',type:'大会论坛'},config).includes('展会'));
+assert.equal(eventForms({name:'机器人博览会暨产业论坛',type:'大会论坛'},config)[0],'展会');
+assert.equal(applyEventPolicy(catalogue,config).events.find(event=>event.id==='wrc-2026').type,'展会');
+assert.equal(eventForms({name:'中国具身智能大会',type:'学术会议'},config)[0],'学术会议');
 const before=structuredClone(config),after=structuredClone(config);after.overrides.push({id:'wrc-2026',type:'展会',exclude:false,topics:[]});
 const changes=eventConfigChanges(before,after),url=new URL(buildEventRequestURL({baseRevision:config.revision,requestId:'request-events-test',...changes}));
 const event={issue:{title:EVENTS_REQUEST_TITLE,user:{login:'zoiewong-hub'},body:url.searchParams.get('body')}};

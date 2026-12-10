@@ -80,7 +80,9 @@ function eventForms(event,config){
  const curated=event.discovered?[]:event.forms||[event.type];
  const matched=config.typeRules.filter(rule=>rule.keywords.some(word=>event.name.toLowerCase().includes(word.toLowerCase()))).map(rule=>rule.type);
  const forms=[...new Set([...matched,...curated].filter(type=>EVENT_TYPES.includes(type)))];
- return forms.length?forms:['大会论坛'];
+ if(!forms.length)return ['大会论坛'];
+ const primary=forms.includes('展会')?'展会':curated.find(type=>EVENT_TYPES.includes(type))||forms[0];
+ return [primary,...forms.filter(type=>type!==primary)];
 }
 
 function eventTopics(event,config){
