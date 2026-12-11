@@ -37,7 +37,7 @@
     if (event.end < start || event.start > end) return false;
     if (!$('#sessions').checked && event.parent) return false;
     if ($('#region').value && event.region !== $('#region').value) return false;
-    if ($('#type').value && !(event.forms||[event.type]).includes($('#type').value)) return false;
+    if ($('#type').value && event.type !== $('#type').value) return false;
     if ($('#topic').value && !(event.topics||[]).includes($('#topic').value)) return false;
     if ($('#upcoming').checked && event.end < today) return false;
     const query = $('#search').value.trim().toLocaleLowerCase();
@@ -180,7 +180,8 @@
   function showDetail(event) {
     const detail = $('#detail');
     const tags = make('div', 'tags');
-    for (const text of [...(event.forms||[event.type]),...(event.topics||[]),event.region,event.city]) tags.append(make('span', 'tag', text));
+    tags.append(make('span','tag event-type '+classes[event.type],event.type));
+    for (const text of [...(event.topics||[]),event.region,event.city]) tags.append(make('span', 'tag', text));
     tags.append(make('span', 'tag state', eventState(event)));
     detail.replaceChildren(make('h2', '', event.name), tags,
       make('div', 'detail-date', dateLabel(event)),

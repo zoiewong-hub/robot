@@ -12,12 +12,16 @@
 <body data-layout="split">
 <main id="app">
   <header>
-    <div class="heading"><h1>具身智能展会活动日历</h1><span id="updated"></span></div>
+    <div class="header-main">
+    <h1>具身智能展会活动日历</h1>
     <div class="toolbar">
       <div class="year-controls"><button id="previous" aria-label="上一年">‹</button><strong id="year"></strong><button id="next" aria-label="下一年">›</button></div>
       <label class="layout-control">页面风格<select id="layout"><option value="split">左右工作台</option><option value="stack">上下浏览</option></select></label>
       <a href="settings.html" class="settings-link">查询设置</a>
+      <span id="updated"></span>
     </div>
+    </div>
+    <div class="header-options">
     <div class="filters">
       <input id="search" type="search" placeholder="搜索活动、城市、主办方" aria-label="搜索活动、城市、主办方">
       <select id="region" aria-label="地区"><option value="">全部地区</option><option>国内</option><option>国际</option></select>
@@ -28,6 +32,7 @@
       <button id="clear">清除筛选</button>
     </div>
     <div class="legend" aria-label="活动类型图例"><span class="exhibition">展会</span><span class="conference">大会论坛</span><span class="academic">学术会议</span><span class="developer">开发者活动</span><span class="exchange">行业交流</span><span class="date-key">虚线：待核实／往届参考</span></div>
+    </div>
   </header>
   <div class="workspace">
     <section class="calendar" aria-label="全年活动举办日期">

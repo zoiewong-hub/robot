@@ -99,7 +99,7 @@ export function applyEventPolicy(catalogue,config){
  out.events=out.events.map(event=>{const forms=eventForms(event,config);return {...event,type:forms[0],forms,topics:eventTopics(event,config)};}).filter(event=>{
   const override=config.overrides.find(rule=>rule.id===event.id);
   const text=(event.name+' '+event.summary).toLowerCase();
-  return !override?.exclude&&!(event.dateStatus==='reference'&&config.datePolicy?.includePastDates===false)&&!(event.dateStatus==='tentative'&&event.sourceKind==='secondary'&&config.datePolicy?.includeSecondary===false)&&config.years.some(year=>event.start<=year+'-12-31'&&event.end>=year+'-01-01')&&config.regions.includes(event.region)&&event.forms.some(type=>config.allowedTypes.includes(type))&&event.topics.some(topic=>allowedTopics.has(topic))&&!config.excludeTerms.some(term=>text.includes(term.toLowerCase()));
+  return !override?.exclude&&!(event.dateStatus==='reference'&&config.datePolicy?.includePastDates===false)&&!(event.dateStatus==='tentative'&&event.sourceKind==='secondary'&&config.datePolicy?.includeSecondary===false)&&config.years.some(year=>event.start<=year+'-12-31'&&event.end>=year+'-01-01')&&config.regions.includes(event.region)&&config.allowedTypes.includes(event.type)&&event.topics.some(topic=>allowedTopics.has(topic))&&!config.excludeTerms.some(term=>text.includes(term.toLowerCase()));
  });
  for(const event of out.events)if(!out.events.some(parent=>parent.id===event.parent))delete event.parent;
  out.watchlist=(out.watchlist||[]).filter(event=>config.years.includes(event.year)&&config.regions.includes(event.region)&&eventTopics(event,config).some(topic=>allowedTopics.has(topic))&&!config.overrides.some(rule=>rule.id===event.id&&rule.exclude));
