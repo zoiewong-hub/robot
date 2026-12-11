@@ -36,7 +36,9 @@ export function normalizeEventConfig(input){
  if(!Array.isArray(config.overrides)||config.overrides.length>500)throw Error('条目修正数量不正确');
  const overridden=new Set();config.overrides=config.overrides.map(rule=>{
   if(!identifier(rule.id)||overridden.has(rule.id)||typeof rule.exclude!=='boolean'||!EVENT_TYPES.includes(rule.type))throw Error('条目修正规则不正确');overridden.add(rule.id);
-  return {id:rule.id,type:rule.type,exclude:rule.exclude,topics:textList(rule.topics,10)};
+  const topics=textList(rule.topics,1);
+  if(topics.some(label=>!config.topics.some(topic=>topic.label===label)))throw Error('请选择一个有效的主要方向');
+  return {id:rule.id,type:rule.type,exclude:rule.exclude,topics};
  });
  return config;
 }
@@ -56,12 +58,21 @@ export function eventTopics(event,config){
  const merged=config.topics.some(topic=>topic.label==='具身智能与机器人');
  const labels=values=>[...new Set(values.map(label=>merged&&['具身智能','机器人与自动化','综合科技'].includes(label)?'具身智能与机器人':label))];
  const override=config.overrides.find(rule=>rule.id===event.id);
- if(override?.topics.length)return labels(override.topics);
+ if(override?.topics.length)return labels(override.topics).slice(0,1);
+ const direction=id=>config.topics.find(topic=>topic.id===id)?.label;
+ const one=id=>direction(id)?[direction(id)]:[];
+ const name=event.name||'';
+ const curated=event.discovered?[]:labels(event.topics||[]).filter(label=>config.topics.some(topic=>topic.label===label));
  const broad=(/文化产业博览|高新技术成果交易|国际进口博览|国际消费品博览|国际服务贸易交易|国际投资贸易洽谈|世界制造业大会|科技创新成果转化交易|消费电子展|家电及消费电子|\bCES\b|\bAWE\b|\bLEAP\b|HANNOVER MESSE|世界人工智能大会/i.test(event.name)&&(event.type==='展会'||event.forms?.includes('展会')))||(/进博会|高交会|文博会|消博会|服贸会|投洽会|科交会/.test(event.name)&&!/分论坛|专题|专场/.test(event.name));
  if(merged&&broad&&config.topics.some(topic=>topic.label==='综合性展会'))return ['综合性展会'];
- if(!event.discovered&&event.topics?.length)return labels(event.topics);
- const text=[event.name,event.summary,event.organizer,...(event.programs||[])].join(' ').toLowerCase();
- return labels([...(event.topics||[]).filter(label=>label!=='具身智能'),...config.topics.filter(topic=>topic.keywords.some(word=>(topic.id==='embodied'||(merged&&topic.id==='robotics')?event.name.toLowerCase():text).includes(word.toLowerCase()))).map(topic=>topic.label)]);
+ // Classify the event's main purpose, not every application mentioned in its description.
+ if(direction('education')&&(/科研|教育|教学|实验室|科学仪器|分析生化|\bSLAS\d*\b|\bBett\b|\bCISILE\b|\banalytica\b/i.test(name)||(event.type==='学术会议'&&(curated.includes(direction('robotics'))||/机器人|robot|humanoid|CoRL/i.test(name)))))return one('education');
+ if(direction('retail')&&(/零售|售货|便利服务|EuroCIS|CHINASHOP|\bISRE\b|\bNAMA\b/i.test(name)))return one('retail');
+ if(curated.includes(direction('robotics'))&&/物流|供应链|LogiMAT|ProMat|CeMAT/i.test(name))return one('robotics');
+ if(curated.length)return curated.slice(0,1);
+ const matched=config.topics.filter(topic=>topic.keywords.some(word=>name.toLowerCase().includes(word.toLowerCase())));
+ const primary=['general','education','retail','robotics','embodied'].map(id=>matched.find(topic=>topic.id===id)).find(Boolean)||matched[0];
+ return primary?[primary.label]:[];
 }
 
 export function eventSeriesKey(name){return String(name).normalize('NFKC').toLowerCase().replace(/\([^)]*(?:待|上届|参考|最近可核)[^)]*\)/g,'').replace(/20\d{2}|第[一二三四五六七八九十百\d]+届|[\s\p{P}]/gu,'');}
@@ -102,7 +113,7 @@ export function applyEventPolicy(catalogue,config){
   return !override?.exclude&&!(event.dateStatus==='reference'&&config.datePolicy?.includePastDates===false)&&!(event.dateStatus==='tentative'&&event.sourceKind==='secondary'&&config.datePolicy?.includeSecondary===false)&&config.years.some(year=>event.start<=year+'-12-31'&&event.end>=year+'-01-01')&&config.regions.includes(event.region)&&config.allowedTypes.includes(event.type)&&event.topics.some(topic=>allowedTopics.has(topic))&&!config.excludeTerms.some(term=>text.includes(term.toLowerCase()));
  });
  for(const event of out.events)if(!out.events.some(parent=>parent.id===event.parent))delete event.parent;
- out.watchlist=(out.watchlist||[]).filter(event=>config.years.includes(event.year)&&config.regions.includes(event.region)&&eventTopics(event,config).some(topic=>allowedTopics.has(topic))&&!config.overrides.some(rule=>rule.id===event.id&&rule.exclude));
+ out.watchlist=(out.watchlist||[]).map(event=>({...event,topics:eventTopics(event,config)})).filter(event=>config.years.includes(event.year)&&config.regions.includes(event.region)&&event.topics.some(topic=>allowedTopics.has(topic))&&!config.excludeTerms.some(term=>(event.name+' '+event.summary).toLowerCase().includes(term.toLowerCase()))&&!config.overrides.some(rule=>(rule.id===event.id||rule.id===event.id.replace(/-watch$/,''))&&rule.exclude));
  out.configRevision=config.revision;
  out.coverage='实线为已确认会期；虚线及文字标签为待核实排期或往届参考。招展站信息和往届窗口仅供规划，实际日期以主办方公告为准。';
  return out;

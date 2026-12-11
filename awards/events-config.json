@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "updatedAt": "2026-12-10T10:05:14.883Z",
   "lastRequestId": null,
   "years": [
@@ -35,7 +35,6 @@
         "ROSCon",
         "ICRA",
         "IROS",
-        "自动化",
         "GTC"
       ]
     },
@@ -72,10 +71,14 @@
         "无人零售",
         "智慧零售",
         "自助售货",
-        "无人配送",
+        "零售",
+        "便利服务",
         "vending",
         "retail",
-        "物流装备"
+        "EuroCIS",
+        "CHINASHOP",
+        "ISRE",
+        "NAMA"
       ]
     },
     {
@@ -89,14 +92,25 @@
         "教育装备",
         "laboratory automation",
         "robotics education",
-        "SLAS"
+        "SLAS",
+        "Bett",
+        "CISILE",
+        "analytica",
+        "ICRA",
+        "IROS",
+        "RSS",
+        "CoRL",
+        "HRI",
+        "Humanoids",
+        "RO-MAN"
       ]
     }
   ],
   "excludeTerms": [
     "招聘会",
     "招商加盟骗局",
-    "虚拟币"
+    "虚拟币",
+    "LogiMAT India"
   ],
   "typeRules": [
     {
@@ -218,7 +232,7 @@
       "id": "events-source-6",
       "name": "LogiMAT India 2027 印度物流与自动化展",
       "url": "https://www.logimat.in/",
-      "enabled": true,
+      "enabled": false,
       "kind": "official",
       "region": "国际",
       "query": ""

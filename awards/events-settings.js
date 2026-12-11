@@ -30,11 +30,12 @@ function renderEntries(){
  $('#unplaced-section').hidden=!unplaced.length;
  $('#unplaced-events').replaceChildren(...unplaced.map(event=>{const row=make('div','log-row');row.append(make('strong','',event.name),make('p','muted',event.summary));for(const source of event.sources||[]){const link=make('a','',source.label);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';row.append(link,document.createTextNode(' '));}return row;}));
  $('#entries').replaceChildren(...entries.filter(event=>!query||event.name.toLowerCase().includes(query)).map(event=>{
-  const row=make('div','entry-setting'),name=make('div','',event.name);name.append(make('small','',event.start+' · '+event.city+' · '+event.type));
+  const row=make('div','entry-setting'),name=make('div','',event.name),primaryType=eventForms(event,{...draft,overrides:[]})[0],primaryTopic=eventTopics(event,draft)[0];name.append(make('small','',event.start+' · '+event.city+' · '+primaryType+' · '+(primaryTopic||'待归类')));
   const choice=make('select');choice.setAttribute('aria-label','修正 '+event.name+' 的活动形式');choice.append(new Option('按规则自动判断',''));for(const type of EVENT_TYPES)choice.append(new Option(type,type));const previous=draft.overrides.find(rule=>rule.id===event.id);choice.value=previous?.type||'';
   let hidden=previous?.exclude||false;
-  function update(){draft.overrides=draft.overrides.filter(rule=>rule.id!==event.id);if(choice.value||hidden)draft.overrides.push({id:event.id,type:choice.value||event.type,exclude:hidden,topics:previous?.topics||[]});changed();}
-  choice.addEventListener('change',update);const hide=checkbox('隐藏',hidden,value=>{hidden=value;update();});row.append(name,choice,hide);return row;
+  const direction=make('select');direction.setAttribute('aria-label','修正 '+event.name+' 的主要方向');direction.append(new Option('方向自动归类',''));for(const topic of draft.topics)direction.append(new Option(topic.label,topic.label));direction.value=previous?.topics?.[0]||'';
+  function update(){draft.overrides=draft.overrides.filter(rule=>rule.id!==event.id);if(choice.value||direction.value||hidden)draft.overrides.push({id:event.id,type:choice.value||primaryType,exclude:hidden,topics:direction.value?[direction.value]:[]});changed();}
+  choice.addEventListener('change',update);direction.addEventListener('change',update);const hide=checkbox('隐藏',hidden,value=>{hidden=value;update();});row.append(name,choice,direction,hide);return row;
  }));
 }
 function renderForm(){
