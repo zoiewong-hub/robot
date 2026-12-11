@@ -1,17 +1,26 @@
 {
   "schemaVersion": 1,
   "configRevision": 2,
-  "startedAt": "2026-12-10T10:26:10.071Z",
-  "completedAt": "2026-12-10T10:26:15.445Z",
+  "startedAt": "2026-12-11T01:41:44.883Z",
+  "completedAt": "2026-12-11T01:41:51.033Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T10:26:10.621Z",
+      "checkedAt": "2026-12-11T01:41:45.148Z",
       "status": "complete",
       "results": [
+        {
+          "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS - 凤凰网财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUklZMVRDOU9CX3hCaUg2MjJGUDE3cFBVN1B0cWstVGd1Q1pRMzJZTkM2WXFhZGJPVEZ6S2hDX1RNb0R4ZVdYOUh2aDFnNTZM?oc=5",
+          "publishedAt": "2026-12-10T09:47:06.000Z",
+          "publisherUrl": "https://finance.ifeng.com/",
+          "publisherName": "凤凰网财经",
+          "official": false,
+          "verification": "检索发现"
+        },
         {
           "title": "移动机器人双年度优质供商奖&行业优质服务商奖&具身智能物流创新TOP正式揭晓！ - 电子工程专辑EE Times China",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wT0hfNDlocHBsenMzZVFiWnFnYUhrVHRnQTd1QnlZS1hPVlZSQW5jNGgyUUZrOG1nVTlRR2pOVWtpdHBWemYxTkhvbGVxLUM2VVhn?oc=5",
@@ -56,15 +65,6 @@
           "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
-        },
-        {
-          "title": "登顶具身智能权威榜单！无界动力发布 MWA™ 隐空间世界模型 - 雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdWk3R1I2XzloV1JPZTJReENLaFBnWm1od2o0STFzYWoxZXJoclAzcmFrZmxlZjU1d1pHbzRxMkFlZHNxc3NQbTlWUjRHY0dZWTdRZnM4NnBHREVfY0ZHM09SbHdzaWVEUWNlWkxR?oc=5",
-          "publishedAt": "2026-06-29T07:00:00.000Z",
-          "publisherUrl": "https://www.leiphone.com/",
-          "publisherName": "雷峰网",
-          "official": false,
-          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -87,7 +87,7 @@
       "query": "清华",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T10:26:10.696Z",
+      "checkedAt": "2026-12-11T01:41:45.250Z",
       "status": "complete",
       "results": [
         {
@@ -165,7 +165,7 @@
       "query": "投资",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T10:26:10.803Z",
+      "checkedAt": "2026-12-11T01:41:45.393Z",
       "status": "complete",
       "results": [
         {
@@ -183,15 +183,6 @@
           "publishedAt": "2026-12-08T01:42:46.000Z",
           "publisherUrl": "https://f.sdnews.com.cn/",
           "publisherName": "泰山财经",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelIwWWNDYjMyZFJJQjBSRGVtd3AtQXJCMkRRNkdKSWtNMGVLSy1zVl9jNkMwTG5ITEtYOWlodDNMRjlleG1JQ0pXN2d3TExyZjlITnlyVmtRNzBLc2xQV3hodjJzLWk5TXZFYjBkaVd6TWZHMEpDdWFwYXR0d2VvYVp2d21jX19E?oc=5",
-          "publishedAt": "2026-12-04T11:26:25.000Z",
-          "publisherUrl": "https://m.sohu.com/",
-          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
         },
@@ -221,6 +212,15 @@
           "publisherName": "凤凰网财经",
           "official": false,
           "verification": "检索发现"
+        },
+        {
+          "title": "蝉联中国最佳科技VC、中国顶级投资人评选，元璟资本获甲子光年、界面新闻多项荣誉 | 元璟family - 手机搜狐网",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OVd6dDg1TFNrZEN3d1l1LVhqQ1kwckdpNlRaOFZ4TzlQSHI4UEJIbDdnZTF0bzZiSXBMU3F6RnJyZF9BM0RIZXhGTG1PSmdwVjQ5ckRB?oc=5",
+          "publishedAt": "2026-12-02T13:53:53.000Z",
+          "publisherUrl": "https://www.sohu.com/",
+          "publisherName": "手机搜狐网",
+          "official": false,
+          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -243,7 +243,7 @@
       "query": "创业",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T10:26:11.186Z",
+      "checkedAt": "2026-12-11T01:41:45.857Z",
       "status": "complete",
       "results": [
         {
@@ -274,6 +274,15 @@
           "verification": "检索发现"
         },
         {
+          "title": "《2025胡润U35中国创业先锋》榜单发布 槟气创始人刘东原入选 - 中国日报网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UEEyWERBUFkyT1lSU3dKbWh6OHhNRnhrWDU5bVhYdDlka3dlYjRrUnZPbkpIdlFfZTZTSXN5UVhTc3FObEZ4TUJFazc4ck9kM1lsaXhOSHJEenAzSjZtNE10Z3p5RE9wVWQwVFBxWDZmWGhKdUs1djFJakk?oc=5",
+          "publishedAt": "2026-07-22T07:00:00.000Z",
+          "publisherUrl": "https://cn.chinadaily.com.cn/",
+          "publisherName": "中国日报网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "铜陵学院在2026年度发明创业奖评选中获3项殊荣 - 凤凰网安徽",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NTmlRMXJ3VVBRdzFuNE5ORUZTOVRhTkxXcHJYb2VnLThvSk5jZmJNRHAyUkt2NHcwemJJMFBqVmJ4VFVXWG5zcW9B?oc=5",
           "publishedAt": "2026-09-20T07:00:00.000Z",
@@ -288,15 +297,6 @@
           "publishedAt": "2026-07-16T07:00:00.000Z",
           "publisherUrl": "https://huacheng.gz-cmc.com/",
           "publisherName": "广州日报新花城",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "《2025胡润U35中国创业先锋》榜单发布 槟气创始人刘东原入选 - 中国日报网",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UEEyWERBUFkyT1lSU3dKbWh6OHhNRnhrWDU5bVhYdDlka3dlYjRrUnZPbkpIdlFfZTZTSXN5UVhTc3FObEZ4TUJFazc4ck9kM1lsaXhOSHJEenAzSjZtNE10Z3p5RE9wVWQwVFBxWDZmWGhKdUs1djFJakk?oc=5",
-          "publishedAt": "2026-07-22T07:00:00.000Z",
-          "publisherUrl": "https://cn.chinadaily.com.cn/",
-          "publisherName": "中国日报网",
           "official": false,
           "verification": "检索发现"
         }
@@ -321,7 +321,7 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
-      "checkedAt": "2026-12-10T10:26:11.660Z",
+      "checkedAt": "2026-12-11T01:41:46.295Z",
       "status": "complete",
       "results": [
         {
@@ -330,15 +330,6 @@
           "publishedAt": "2026-12-09T11:47:31.000Z",
           "publisherUrl": "https://ent.sina.cn/",
           "publisherName": "新浪网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "“00后”中国博士生成为这项荣誉全球唯一获奖者 - 科学网—新闻",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05dlZWdGczZ2hIZEtVSDk5ZjlWNGhMSHRmVWtlczdSWkpqdmROdXpVSmgyU2VJdXBzTWlHZ1hwMDVvMDRqUkN0YWN3eTBRamdlZG9tRWliVS0tYTdaWTIyRWh2dTk?oc=5",
-          "publishedAt": "2025-06-04T07:00:00.000Z",
-          "publisherUrl": "https://news.sciencenet.cn/",
-          "publisherName": "科学网—新闻",
           "official": false,
           "verification": "检索发现"
         },
@@ -361,20 +352,20 @@
           "verification": "检索发现"
         },
         {
-          "title": "上海交通大学“00后”博士生邱月淇，全球唯一获奖者！ - 光明网",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKRFQ0X2Z1V0R0MU1ILXAySF9UcWdiaVlGTjRyUVhuc3RSWXVpWEZuQWhJOG5zRmQ5T3A3Z0pDUnhyX0hHR21tcTM2UlcwcW9mMUlzRXMzX3BMeGVOV2Vv?oc=5",
-          "publishedAt": "2025-06-06T07:00:00.000Z",
+          "title": "00后邱月淇，全球唯一获奖者！来自上海→ - 光明网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNmVkTk5COFZqMDc5Q3NrT2htUkNockoxQ1FJUHE2dnM2YS13ZEtlZ3hwVzZuTC1BZC04N2F4OTQ5ZkJYWjhZenBBV1JkN1N5UVpxanpNZTlzRmt2SjZv?oc=5",
+          "publishedAt": "2025-06-05T07:00:00.000Z",
           "publisherUrl": "https://m.gmw.cn/",
           "publisherName": "光明网",
           "official": false,
           "verification": "检索发现"
         },
         {
-          "title": "第 85 届普特南数赛公布：MIT 创 5 连冠神话，5 位 00 后本科生横扫榜单 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SbUl2bkxOUEc5RzZJb0lUN1RTeFR2bU5rUVN2WTR4WFVTRXNIZHRIRnNpVndIYnI1OEtPQXA4SHRuSjRZQVRPejlaTXIxMWQ2OWJkV3pLLV9qVzFZanFaa3JEbE92RUc0WEhNTlh2d1ZkX3lHUEtCb2Vza1BlT3c?oc=5",
-          "publishedAt": "2025-03-04T08:00:00.000Z",
-          "publisherUrl": "https://finance.sina.com.cn/",
-          "publisherName": "新浪财经",
+          "title": "上海交通大学“00后”博士生邱月淇，全球唯一获奖者！ - 光明网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKRFQ0X2Z1V0R0MU1ILXAySF9UcWdiaVlGTjRyUVhuc3RSWXVpWEZuQWhJOG5zRmQ5T3A3Z0pDUnhyX0hHR21tcTM2UlcwcW9mMUlzRXMzX3BMeGVOV2Vv?oc=5",
+          "publishedAt": "2025-06-06T07:00:00.000Z",
+          "publisherUrl": "https://m.gmw.cn/",
+          "publisherName": "光明网",
           "official": false,
           "verification": "检索发现"
         }
@@ -388,7 +379,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 6
+          "count": 5
         }
       ],
       "error": null,
@@ -399,7 +390,7 @@
       "query": "中国AI出海未来独角兽企业TOP100",
       "calendar": "company",
       "award": "discovered-88de1605",
-      "checkedAt": "2026-12-10T10:26:11.742Z",
+      "checkedAt": "2026-12-11T01:41:46.490Z",
       "status": "complete",
       "results": [
         {
@@ -438,7 +429,7 @@
       "query": "全球具身智能标杆企业TOP100",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T10:26:11.906Z",
+      "checkedAt": "2026-12-11T01:41:46.618Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -461,7 +452,7 @@
       "query": "中国科技50强",
       "calendar": "company",
       "award": "discovered-d1507f31",
-      "checkedAt": "2026-12-10T10:26:11.906Z",
+      "checkedAt": "2026-12-11T01:41:46.618Z",
       "status": "complete",
       "results": [
         {
@@ -492,7 +483,7 @@
       "query": "世界互联网大会杰出贡献奖",
       "calendar": "company",
       "award": "discovered-373c8b5e",
-      "checkedAt": "2026-12-10T10:26:12.775Z",
+      "checkedAt": "2026-12-11T01:41:47.418Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -510,7 +501,7 @@
       "query": "具身智能商业化TOP100榜单",
       "calendar": "company",
       "award": "discovered-5f84d00f",
-      "checkedAt": "2026-12-10T10:26:12.775Z",
+      "checkedAt": "2026-12-11T01:41:47.418Z",
       "status": "complete",
       "results": [
         {
@@ -585,7 +576,7 @@
       "query": "世界互联网大会领先科技奖",
       "calendar": "company",
       "award": "wic-science",
-      "checkedAt": "2026-12-10T10:26:15.062Z",
+      "checkedAt": "2026-12-11T01:41:49.324Z",
       "status": "complete",
       "results": [
         {
@@ -700,7 +691,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "company",
       "award": "sra-company",
-      "checkedAt": "2026-12-10T10:26:15.445Z",
+      "checkedAt": "2026-12-11T01:41:51.033Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -718,7 +709,7 @@
       "query": "商业之王",
       "calendar": "company",
       "award": "wise-enterprises",
-      "checkedAt": "2026-12-10T10:26:15.445Z",
+      "checkedAt": "2026-12-11T01:41:51.033Z",
       "status": "complete",
       "results": [
         {
@@ -741,12 +732,12 @@
   ],
   "calendarUpdates": [],
   "calendarSync": {
-    "added": 0,
-    "matched": 29,
+    "added": 1,
+    "matched": 27,
     "updatedDates": 0,
-    "ignored": 126,
-    "at": "2026-12-10T10:26:16.524Z",
-    "programs": 11,
+    "ignored": 122,
+    "at": "2026-12-11T01:41:52.289Z",
+    "programs": 8,
     "totalCandidates": 26
   }
 }

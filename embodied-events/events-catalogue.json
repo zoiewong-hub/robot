@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "具身智能展会活动日历",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "coverage": "实线为已确认会期；虚线及文字标签为待核实排期或往届参考。招展站信息和往届窗口仅供规划，实际日期以主办方公告为准。",
   "events": [
     {
@@ -708,7 +708,7 @@
           "url": "https://fairplus.cn/about-fairplus/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "region": "国内",
       "categories": [
         "展会",
@@ -744,7 +744,7 @@
           "url": "https://www.ceirshow.com/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "region": "国内",
       "categories": [
         "展会",
@@ -1099,7 +1099,7 @@
       "organizer": "浙江省机器人产业发展协会、高登会展集团",
       "summary": "人形机器人全产业链专业展，配套人形机器人发展大会与产业供需对接，覆盖感知、算法、执行及应用。",
       "region": "国内",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "sources": [
         {
           "label": "官方信息",
@@ -1252,7 +1252,7 @@
           "url": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "将于2027年3月8-10日在上海新国际博览中心举行",
         "source": "https://www.automatica-sh.com.cn/automatica-shanghai-2027-pre-registration"
@@ -1426,7 +1426,7 @@
           "url": "https://global.iteschina.com/zh-cn/about"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "Date | 2027.3.24-3.27",
         "source": "https://global.iteschina.com/en/about/"
@@ -1574,7 +1574,7 @@
           "url": "https://2027.ieee-icra.org/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "May 24–28, 2027",
         "source": "https://2027.ieee-icra.org/"
@@ -1608,7 +1608,7 @@
           "url": "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "June 22-25, 2027 in Munich",
         "source": "https://automatica-munich.com/en/trade-fair/plan-your-visit/opening-hours/"
@@ -1826,7 +1826,7 @@
           "url": "https://irex.nikkan.co.jp/?lang=en"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "会期：2027年12月1日（水）～12月4日（土）",
         "source": "https://www.jara.jp/about/img/release/jigyo_keikaku/jara_jigyo_keikaku_2026.pdf"
@@ -1967,7 +1967,7 @@
           "url": "https://www.ciefc.com/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "展会时间：2027年3月4-6日",
         "source": "https://www.gzhw.com/news/1982-cn.html"
@@ -1996,7 +1996,7 @@
           "url": "https://www.chinashop.cc/2027/buytickets/guide"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "2027CCFA全零售AI火花大会；2027年4月13-14日",
         "source": "https://www.chinashop.cc/2027/buytickets/guide"
@@ -2127,7 +2127,7 @@
           "url": "https://www.ceieaexpo.org/cnt_30.html"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "展出时间：2027年4月23日至25日",
         "source": "https://www.ceieaexpo.org/cnt_791.html"
@@ -2227,7 +2227,7 @@
           "url": "https://www.cisile.com.cn/cnt_21.html"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "展出时间：2027 年 5 月 26-28 日",
         "source": "https://www.cisile.com.cn/cnt_20.html"
@@ -2325,7 +2325,7 @@
           "url": "https://www.hmf-china.com/En/Events/Information/?CID=14&EID=52"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": {
         "quote": "日期：2027年10月27-30日",
         "source": "https://www.cemat-asia.com/about_us/show-cn_313.html"
@@ -3298,7 +3298,7 @@
           "url": "https://www.scmfair.com/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": null,
       "forms": [
         "展会"
@@ -3558,7 +3558,7 @@
       "year": 2027,
       "start": "2027-11-15",
       "end": "2027-11-17",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "tentativeDates": {
         "start": "2027-11-15",
         "end": "2027-11-17",
@@ -3648,7 +3648,7 @@
       "year": 2027,
       "start": "2027-04-26",
       "end": "2027-04-28",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "tentativeDates": {
         "start": "2027-04-26",
         "end": "2027-04-28",
@@ -5201,7 +5201,7 @@
           "url": "https://www.scmfair.com/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "dateEvidence": null,
       "forms": [
         "展会"
@@ -5437,7 +5437,7 @@
       "year": 2027,
       "start": null,
       "end": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "tentativeDates": {
         "start": "2027-11-15",
         "end": "2027-11-17",
@@ -5515,7 +5515,7 @@
       "year": 2027,
       "start": null,
       "end": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "tentativeDates": {
         "start": "2027-04-26",
         "end": "2027-04-28",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-10T10:25:07.217Z",
-  "completedAt": "2026-12-10T10:25:27.075Z",
+  "startedAt": "2026-12-11T01:40:37.840Z",
+  "completedAt": "2026-12-11T01:40:56.511Z",
   "sources": [
     {
       "id": "ofweek",
@@ -11,7 +11,7 @@
       "category": "ai",
       "url": "https://robot.ofweek.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:10.102Z",
+      "checkedAt": "2026-12-11T01:40:40.405Z",
       "searchQuery": "site:robot.ofweek.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -73,6 +73,22 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
+          "title": "【零次方】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nTmsyblVtUnlkUmluVUFCa2hkaGVXU01LUmJaVzAzVkRkX1ExTUw2QlFNZ1FKV2YyZGZ1MEJxLW8wTFNVeXlZbG0zMDVncFVJZ0dtSFQyRUpQdjZ0Nml3V21WaFJPTXNmb042UVJWaw?oc=5",
+          "publishedAt": "2026-03-05T08:00:00.000Z",
+          "publisherUrl": "https://robot.ofweek.com/",
+          "publisherName": "OFweek机器人网",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取",
+          "calendarSync": {
+            "calendar": "company",
+            "award": "ofweek",
+            "name": "维科杯·OFweek 2025中国机器人行业年度评选",
+            "status": "已同步公司日历"
+          }
+        },
+        {
           "title": "【格蓝若机器人】参加“维科杯·OFweek 2025中国机器人行业年度评选” - OFweek机器人网",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZ0w1YmJucER3NGloVFRZZ0FITWhoOHFYcWsweHpXUUluY2FuTnlqRHREUTFPM0ZoTVh2cktlNTl6SG4tNDhxeUtjb3puSUd3VWFwbXl6M2JjdjdkN21FcXNGcWc2Z19rbG5GTGtncw?oc=5",
           "publishedAt": "2026-01-20T08:00:00.000Z",
@@ -87,16 +103,6 @@
             "name": "维科杯·OFweek 2025中国机器人行业年度评选",
             "status": "已同步公司日历"
           }
-        },
-        {
-          "title": "双奖加冕 | 拓斯达入选“福布斯中国AI 50强”，并获“2026具身智能产业落地标杆奖” - OFweek机器人网",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EOGZ6QzVmUHgyTnRyYkdwaUlrTHBvOEduSnZTdzlpQkFJZEcxOWdvUEtjOXNfWjlaeWh2bmFROXJvTlM5SEFnRlVTaUZpMFpQZllsNmt3VGNlenJKNzNfQVFQR1g2di1GcWpJTmN4NA?oc=5",
-          "publishedAt": "2026-05-26T07:00:00.000Z",
-          "publisherUrl": "https://robot.ofweek.com/",
-          "publisherName": "OFweek机器人网",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
         }
       ],
       "providers": [
@@ -120,13 +126,23 @@
       "category": "ai",
       "url": "https://www.leaderobot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:11.000Z",
+      "checkedAt": "2026-12-11T01:40:40.668Z",
       "searchQuery": "site:leaderobot.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
-          "title": "申报倒计时｜第七届LeadeRobot机器人行业评选申报即将截止 - 机器人大讲堂",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yRnJnTDk2azFtWV9rZk4ySHR3bE9Zb0puZ1VwME9NZFIzUFhsdnV2M05xQ2dvdTJQUGpzR251X0VnS2N3TFVsSDZoejduZw?oc=5",
-          "publishedAt": "2026-11-19T08:00:00.000Z",
+          "title": "欢迎申报！2025年LeadeRobot人形机器人行业评选正在进行中 - 机器人大讲堂",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5US0ltLVowTjNtdGY0bzNXOVlvc3lYdV9VWEUtSWwyYW8wTGhINGVhTFp4TkktR3dnalZQeTZvaW1JRTB2U0VYWGpwWkM?oc=5",
+          "publishedAt": "2025-03-06T08:00:00.000Z",
+          "publisherUrl": "https://www.leaderobot.com/",
+          "publisherName": "机器人大讲堂",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "第七届LeadeRobot机器人行业评选，22个奖项、6大榜单|今日启动申报 - 机器人大讲堂",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mQ1pyTG41b0RSQVN2Wk5jZWFLdnE1WG42Q3BFQnFWQmN5WWhqVjQ4N09QN0syblNlMTdOWjZiTE50Uk95TXlGT20wai1qZw?oc=5",
+          "publishedAt": "2026-11-02T08:00:00.000Z",
           "publisherUrl": "https://www.leaderobot.com/",
           "publisherName": "机器人大讲堂",
           "status": "研究线索",
@@ -156,19 +172,9 @@
           }
         },
         {
-          "title": "欢迎申报！2025年LeadeRobot人形机器人行业评选正在进行中 - 机器人大讲堂",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5US0ltLVowTjNtdGY0bzNXOVlvc3lYdV9VWEUtSWwyYW8wTGhINGVhTFp4TkktR3dnalZQeTZvaW1JRTB2U0VYWGpwWkM?oc=5",
-          "publishedAt": "2025-03-06T08:00:00.000Z",
-          "publisherUrl": "https://www.leaderobot.com/",
-          "publisherName": "机器人大讲堂",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "第七届LeadeRobot机器人行业评选，22个奖项、6大榜单|今日启动申报 - 机器人大讲堂",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mQ1pyTG41b0RSQVN2Wk5jZWFLdnE1WG42Q3BFQnFWQmN5WWhqVjQ4N09QN0syblNlMTdOWjZiTE50Uk95TXlGT20wai1qZw?oc=5",
-          "publishedAt": "2026-11-02T08:00:00.000Z",
+          "title": "第七届LeadeRobot机器人行业评选六大榜单正式发布 - 机器人大讲堂",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54cVF4blB0cjFKeTc0dDNoRnlweDRncjFJTWZ0S3NmMm9fVENseXctaFdxeUZwS1hBNDRBb05SLWRQdFFqSnM4MU9YVTJGZw?oc=5",
+          "publishedAt": "2026-12-10T17:16:04.000Z",
           "publisherUrl": "https://www.leaderobot.com/",
           "publisherName": "机器人大讲堂",
           "status": "研究线索",
@@ -223,7 +229,7 @@
       "category": "ai",
       "url": "https://www.robot-china.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:10.026Z",
+      "checkedAt": "2026-12-11T01:40:40.113Z",
       "searchQuery": "site:robot-china.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -247,7 +253,7 @@
       "category": "ai",
       "url": "https://www.gg-robot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:10.499Z",
+      "checkedAt": "2026-12-11T01:40:40.707Z",
       "searchQuery": "site:gg-robot.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -276,7 +282,7 @@
       "category": "ai",
       "url": "https://www.c114.com.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:13.069Z",
+      "checkedAt": "2026-12-11T01:40:43.325Z",
       "searchQuery": "site:c114.com.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -378,7 +384,7 @@
       "category": "ai",
       "url": "https://www.qbitai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:14.438Z",
+      "checkedAt": "2026-12-11T01:40:43.008Z",
       "searchQuery": "site:qbitai.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -449,7 +455,7 @@
       "category": "ai",
       "url": "https://www.jiqizhixin.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:13.053Z",
+      "checkedAt": "2026-12-11T01:40:42.707Z",
       "searchQuery": "site:jiqizhixin.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -473,7 +479,7 @@
       "category": "ai",
       "url": "https://www.163.com/tech/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:23.007Z",
+      "checkedAt": "2026-12-11T01:40:52.235Z",
       "searchQuery": "site:163.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -491,6 +497,16 @@
             "name": "中国AI出海未来独角兽企业TOP100",
             "status": "已同步公司日历"
           }
+        },
+        {
+          "title": "AI绘画、海报、短视频作品评选活动创建教程分享，新手一学就会！ - 网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aQ3I0QVZ2dkJHaTlVQ19EN3BHUUNuYmZuZFpaLTFNNmV6MzdFdGtVRnVaZDdWRUxRb0s4ZnF3aDRrX0NQbTBKaHl1UkFBREJQdWtXZ0V3bFJfcUdUUWFpMGlfVEY4aUJmV3VzdXZlYWo?oc=5",
+          "publishedAt": "2026-12-09T01:51:00.000Z",
+          "publisherUrl": "https://c.m.163.com/",
+          "publisherName": "网易新闻客户端",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
           "title": "HarmonyOS 2026年度先锋榜·小艺榜单揭晓：AI体验覆盖衣食住行四大板块 - 网易新闻客户端",
@@ -513,20 +529,14 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
-          "title": "2026网易科技未来大奖年度AI榜单揭晓：AI进入“交付”时代|新锐|腾讯|讯飞_手机网易网 - 手机网易网",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RR0F2RS1tUnNnVXNWTnVXRkxwUzRwSjN0VVhoQlEzZmk4aFFIYUhadVZiVTNaWFJ2Vk51VXpxMUEwUjA1azVjMnpDV21tYlFIODJmbFdfUEpkaEU2bUZUNW0xaWs?oc=5",
-          "publishedAt": "2026-12-08T00:44:50.000Z",
+          "title": "四大奖项22项获奖成果，汽车科技评选揭榜 - 手机网易网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ydDhIZWJ2X1c5MTVsLXJXV2dxcjZ3TFdlQTA4N3FTNjZUeXZWZGp6ZUV3c2RTVHkzaW1hSUw5SVBSSEx4Z0lqalFSSnBjS2RfUEJzaGxkMlJiTkpKX3lGQ293?oc=5",
+          "publishedAt": "2026-12-10T10:35:50.000Z",
           "publisherUrl": "https://www.163.com/",
           "publisherName": "手机网易网",
           "status": "研究线索",
           "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "netease",
-            "name": "2026网易科技未来大奖年度AI系列榜单",
-            "status": "已同步公司日历"
-          }
+          "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
           "title": "浙大系独角兽企业 2025 年 28 家企业",
@@ -639,7 +649,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 4
+          "count": 5
         }
       ],
       "error": null,
@@ -765,7 +775,7 @@
       "category": "startup",
       "url": "https://www.cyzone.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:18.235Z",
+      "checkedAt": "2026-12-11T01:40:47.192Z",
       "searchQuery": "site:cyzone.cn (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -815,15 +825,15 @@
       "category": "startup",
       "url": "https://36kr.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:16.845Z",
+      "checkedAt": "2026-12-11T01:40:45.491Z",
       "searchQuery": "site:36kr.com (机器人 OR 具身智能 OR AI OR 科技 OR 创业) (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
-          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - 36Kr",
+          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNjlLblF3VlpxRWh1dFIwRk5RVG13c3dzWE5xNjk0RWc2MWZURzdFMzhYTXJhQk4tbV9VRlR6X3pxTmI3TThDeHJ4OHFYQQ?oc=5",
           "publishedAt": "2026-12-03T19:26:00.000Z",
           "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "publisherName": "36氪",
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
@@ -837,21 +847,6 @@
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UMmpXQUw3MzUyaFZiSXVfX09MY0EyaTlyQ3NCdHpvNHhFZDlaQ05yd0xBdWNoSU1HckpxeEhsTVlLaWNsLWI3N1RuREVndw?oc=5",
-          "publishedAt": "2026-12-03T07:52:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取",
-          "calendarSync": {
-            "calendar": "company",
-            "status": "不纳入申报日历",
-            "reason": "用户指定从公司日历移除。"
-          }
         }
       ],
       "providers": [
@@ -868,7 +863,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 3
+          "count": 2
         }
       ],
       "error": null
@@ -880,7 +875,7 @@
       "category": "business",
       "url": "https://www.forbeschina.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:21.313Z",
+      "checkedAt": "2026-12-11T01:40:49.884Z",
       "searchQuery": "site:forbeschina.com (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -904,30 +899,20 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
-          "title": "活动 | 2026福布斯中国·福厨30评选颁奖典礼即将举行 - 福布斯中国",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qRU9nZWdyMEtRSk9fQUlxNXNLc1V2RjJsVXZlLTZZSXp2cDRMbElDb2w1RmZyU3FnLXBLYzV1TDhfQ0paNFlEMjhpYXoxOU9FQWc?oc=5",
+          "title": "活动 | 2026 福布斯中国全球化物流行业30&30系列评选报名即将收官- 科技 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZaWRta2ExcVpIdXNDSlpNY2Nvd2ZDM2dndTlIR0M3TzRJcG5OSXhGWkR4eXVlUGVXOXVJTTM2LU1uRWRuMHJORS1XMjlsaVMtTS1mOEFucw?oc=5",
+          "publishedAt": "2026-10-09T07:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "活动 | 2026福布斯中国·福厨30评选颁奖典礼即将举行 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QTWNEQmx4YVZ2dmhWUHR6X09zZVRxbHRoSzR3M2pYVlhzaTE5bkQ2UDFKbFI1ajJDYnh5azNjOHBMUlMxM3E4UWxMVDdlamc?oc=5",
           "publishedAt": "2026-12-02T08:00:00.000Z",
           "publisherUrl": "https://forbeschina.com/",
-          "publisherName": "福布斯中国",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "活动 | 2026福布斯中国・福厨30评选官方代表团重磅亮相 - 福布斯中国",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZaEtwSFZ2Vm8yb1dCVUI4UndBRXhPNmxBbFppWUJuUzlVVUtvZXhfRXBSTVp5M1R3djYwNFFZVDlwNUkxSVd6QVR2UU5IVDNFM0ZvUg?oc=5",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "publisherUrl": "https://forbeschina.com/",
-          "publisherName": "福布斯中国",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "礼来、亚马逊、万事达卡因何领衔美国最具创新力大型企业榜单- 创新 - Forbes China",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OXkwUXVSSmtRa1V6TlVoYnVwTVE4N09vdzM3TnBLSXdqYmxkcTB1S3NnWnYtRGMwVnF6d1VNajBmZEl3d2VCc2JLejRWM1JKcnNVcDdUUQ?oc=5",
-          "publishedAt": "2026-11-29T08:00:00.000Z",
-          "publisherUrl": "https://www.forbeschina.com/",
           "publisherName": "Forbes China",
           "status": "研究线索",
           "read": false,
@@ -944,6 +929,26 @@
           "verification": "订阅标记的来源匹配，原文尚未读取"
         },
         {
+          "title": "活动 | 2026福布斯中国・福厨30评选官方代表团重磅亮相 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcTVsVkJZeWJHSFN6RHlBb0c0WGpMSWI2YmRPNnNRYTk4bktVTmZRT29CTzgzOVFpSDlzalgyWkZvcVRoaUZHMWpXUzNESE1ZbFVRSzNfekQ1MUk?oc=5",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "publisherUrl": "https://www.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "2026福布斯中国最具影响力华人精英100人评选｜福布斯中国 - Forbes China",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aTkFZdEkzSVktbzNLVnVsWDRTZzJJLXdGN2sxcFZaRl95anl3MTZiN1Y2Vk9LLXZsWU9fVG1uTVhoSElJSlRBblFoQ01vV3c?oc=5",
+          "publishedAt": "2026-11-18T05:21:27.000Z",
+          "publisherUrl": "https://2026nachinese.forbeschina.com/",
+          "publisherName": "Forbes China",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
           "title": "活动 | 2026 福布斯中国文化影响力标杆品牌评选结果正式揭晓 - 福布斯中国",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zaUpkZThNUVRnbTlsWm9uMnJ3ZTVHU3JSdTdBNTViWjh6b1J4SkpOQjJldUFoSUVLVU93THBmTl8xQjdVTXk4em1KWWgxcS1MNnpCQWg0RGV3ZUk?oc=5",
           "publishedAt": "2026-12-06T12:01:53.000Z",
@@ -952,33 +957,6 @@
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
-        },
-        {
-          "title": "活动 | “2026 福布斯中国人机共生科技智能先锋评选”结果正式发布- 投资 - Forbes China",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Yel9LMTJ2UkJKZXRzeHFGaU45UzNvNDJDbllsbW9rSGdZNGMwb0tSbWZNbWlMRWZfaUZ4TGIyZFlYM0k1dTlwMklMUUpISHQ5SFU3T0dtdw?oc=5",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "publisherUrl": "https://www.forbeschina.com/",
-          "publisherName": "Forbes China",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取",
-          "calendarSync": {
-            "calendar": "company",
-            "award": "forbesintelligent",
-            "name": "2026福布斯中国人机共生科技智能先锋评选",
-            "status": "已同步公司日历",
-            "dateNote": "复查未找到可核实的截止日"
-          },
-          "followUp": {
-            "query": "site:forbeschina.com \"2026福布斯中国人机共生科技智能先锋评选\" (申报 OR 征集 OR 截止 OR 延期 OR 发布)",
-            "matches": [
-              {
-                "title": "活动 | “2026 福布斯中国人机共生科技智能先锋评选”结果正式发布 - Forbes China",
-                "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Yel9LMTJ2UkJKZXRzeHFGaU45UzNvNDJDbllsbW9rSGdZNGMwb0tSbWZNbWlMRWZfaUZ4TGIyZFlYM0k1dTlwMklMUUpISHQ5SFU3T0dtdw?oc=5"
-              }
-            ],
-            "status": "复查未找到可核实的截止日"
-          }
         }
       ],
       "providers": [
@@ -990,7 +968,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 11
+          "count": 12
         }
       ],
       "error": null,
@@ -1018,7 +996,7 @@
       "category": "business",
       "url": "https://www.fortunechina.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:23.290Z",
+      "checkedAt": "2026-12-11T01:40:51.754Z",
       "searchQuery": "site:fortunechina.com (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -1138,7 +1116,7 @@
       "category": "robot",
       "url": "https://www.unitree.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:21.717Z",
+      "checkedAt": "2026-12-11T01:40:50.347Z",
       "searchQuery": "site:unitree.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1162,7 +1140,7 @@
       "category": "robot",
       "url": "https://www.agibot.com.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:21.999Z",
+      "checkedAt": "2026-12-11T01:40:50.797Z",
       "searchQuery": "site:agibot.com.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1197,7 +1175,7 @@
       "category": "robot",
       "url": "https://www.ubtrobot.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:22.244Z",
+      "checkedAt": "2026-12-11T01:40:51.189Z",
       "searchQuery": "site:ubtrobot.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [],
       "providers": [
@@ -1221,15 +1199,15 @@
       "category": "robot",
       "url": "https://www.deeprobotics.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:23.221Z",
+      "checkedAt": "2026-12-11T01:40:53.990Z",
       "searchQuery": "site:deeprobotics.cn (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
-          "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 杭州云深处科技股份有限公司",
+          "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 云深处",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcURlaXJWNjRJcDNkV2NMVlFJVVFneHJoNmhqZ203OTlPMUlMOEhwZ2ljczJFT2JZSlA1ckl1WnEtZGllZmFLMHBnSmFqU3M3dllPM3kwel9BcVE?oc=5",
           "publishedAt": "2026-11-03T08:00:00.000Z",
           "publisherUrl": "https://www.deeprobotics.cn/",
-          "publisherName": "杭州云深处科技股份有限公司",
+          "publisherName": "云深处",
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取",
@@ -1430,7 +1408,7 @@
       "category": "model",
       "url": "https://www.galaxea-ai.com/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:23.264Z",
+      "checkedAt": "2026-12-11T01:40:52.109Z",
       "searchQuery": "site:galaxea-ai.com (获奖 OR 入选 OR 荣誉 OR award)",
       "results": [
         {
@@ -1465,24 +1443,9 @@
       "category": "association",
       "url": "https://www.caai.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:27.075Z",
+      "checkedAt": "2026-12-11T01:40:56.511Z",
       "searchQuery": "site:caai.cn (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
-        {
-          "title": "关于“第十一届吴文俊人工智能科学技术奖颁奖盛典暨2021中国人工智能产业年会”延期举办的第二轮通知 - 人工智能学会",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80SmJ3VE1ZUzA0Z2JQYVYyNVhKU3laNXhjdFVuYm4wNV9QemhHYTB0MmtDUF8tQnpRMTVQbWpHNmhuMzREcTVBODJ4WEFnSUdzeXFpQnVIbXpfZw?oc=5",
-          "publishedAt": "2026-12-05T11:54:41.000Z",
-          "publisherUrl": "https://wwjkjj.caai.cn/",
-          "publisherName": "人工智能学会",
-          "status": "研究线索",
-          "read": false,
-          "verification": "订阅标记的来源匹配，原文尚未读取",
-          "calendarSync": {
-            "calendar": "company",
-            "status": "不纳入申报日历",
-            "reason": "官方明确不受理自荐，仅接受单位或专家提名。"
-          }
-        },
         {
           "title": "吴文俊奖提名",
           "url": "https://www.caai.cn/site/term/82.html",
@@ -1502,6 +1465,16 @@
           "publishedAt": "2026-01-20T05:10:21.000Z",
           "publisherUrl": "https://www.caai.cn/",
           "publisherName": "中国人工智能学会",
+          "status": "研究线索",
+          "read": false,
+          "verification": "订阅标记的来源匹配，原文尚未读取"
+        },
+        {
+          "title": "第四届全国创新争先奖评选表彰结果揭晓 - 人工智能学会",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pWWNnMkhwLTVYQXdqRXZsSHZRaWdzRzZqOHNPeHdBejh3cmZXcjZ4VXZLV0hyUVNFSTF4VXZYNzU0Z1Roa3E3eVo2QlFCenRCVzB3YQ?oc=5",
+          "publishedAt": "2026-05-30T07:00:00.000Z",
+          "publisherUrl": "https://www.caai.cn/",
+          "publisherName": "人工智能学会",
           "status": "研究线索",
           "read": false,
           "verification": "订阅标记的来源匹配，原文尚未读取"
@@ -1533,7 +1506,7 @@
       "category": "government",
       "url": "https://kjt.ah.gov.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:25.188Z",
+      "checkedAt": "2026-12-11T01:40:54.102Z",
       "searchQuery": "site:kjt.ah.gov.cn (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
@@ -1562,15 +1535,10 @@
       "category": "university",
       "url": "https://www.innovation.tsinghua.edu.cn/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:25.519Z",
+      "checkedAt": "2026-12-11T01:40:56.242Z",
       "searchQuery": "site:innovation.tsinghua.edu.cn (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [],
       "providers": [
-        {
-          "name": "官网申报目录",
-          "status": "error",
-          "error": "robots.txt 访问失败"
-        },
         {
           "name": "Bing RSS",
           "status": "read",
@@ -1591,7 +1559,7 @@
       "category": "international",
       "url": "https://www.wipo.int/en/web/awards/global/",
       "status": "complete",
-      "checkedAt": "2026-12-10T10:25:26.480Z",
+      "checkedAt": "2026-12-11T01:40:56.043Z",
       "searchQuery": "site:wipo.int (申报 OR 报名 OR 征集 OR 榜单 OR 年度名册 OR 评选 OR 延期 OR 补充通知)",
       "results": [
         {
@@ -1638,11 +1606,11 @@
   ],
   "calendarSync": {
     "added": 0,
-    "matched": 29,
+    "matched": 28,
     "updatedDates": 0,
-    "ignored": 72,
-    "at": "2026-12-10T10:25:27.075Z",
-    "programs": 12,
+    "ignored": 73,
+    "at": "2026-12-11T01:40:56.512Z",
+    "programs": 10,
     "totalCandidates": 26
   }
 }
