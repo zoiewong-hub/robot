@@ -1,6 +1,6 @@
 import {readFeed} from './keyword-search.mjs';
 import {publicURL} from './worker-source-utils.mjs';
-import {eventSearchQuery,eventForms,eventTopics,eventSeriesKey} from './events-policy.mjs';
+import {eventSearchQuery,eventForms,eventTopics,eventSeriesKey,isGenericLogisticsEvent} from './events-policy.mjs';
 
 const normalized=value=>String(value).normalize('NFKC').toLowerCase().replace(/[\s\p{P}]/gu,'');
 const activity=/展会|展览|博览|会议|论坛|大会|开发者|conference|summit|exhibition|expo|roscon|icra|iros|rss|ces/i;
@@ -86,6 +86,9 @@ export async function searchEvents(catalogue,config,{verify,fetcher=fetch,now=ne
      }
      const name=candidateName(title,year)||candidateName(source.name,year);
      const watched=output.watchlist?.find(item=>item.year===year&&(item.sources.some(s=>s.url===url)||(name&&eventSeriesKey(item.name)===eventSeriesKey(name))));
+     if(isGenericLogisticsEvent({name:name||title,parent:watched?.parent})){
+      row.results.push({title:name||title,url,status:'范围外',reason:'活动主主题为物流、仓储或供应链展览，包含机器人展品不作为机器人主题活动的收录依据'});continue;
+     }
      if(watched?.knownOpening&&dates.start===dates.end){
       const item={title:watched.name,url,year,status:'完整会期待核实',reason:dates.start===watched.knownOpening?'仅核到官方开幕日，保留完整参考窗口':'文章包含其他单日活动，日期与已知开幕日不一致，不用于本活动'};row.results.push(item);report.review.push(item);continue;
      }

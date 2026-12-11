@@ -1256,39 +1256,6 @@
       ]
     },
     {
-      "id": "logimat-stuttgart-2027",
-      "name": "LogiMAT 2027国际内部物流解决方案及流程管理展",
-      "start": "2027-03-16",
-      "end": "2027-03-18",
-      "city": "斯图加特，德国",
-      "venue": "Messe Stuttgart",
-      "type": "展会",
-      "categories": [
-        "展会",
-        "行业交流"
-      ],
-      "organizer": "EUROEXPO Messe- und Kongress-GmbH",
-      "summary": "聚焦内部物流、物料流和配送流程技术，适合仓储搬运、拣选分拣与移动机器人方案对接。与即时零售的关联在仓配履约自动化环节。",
-      "region": "国际",
-      "topics": [
-        "具身智能与机器人"
-      ],
-      "sources": [
-        {
-          "label": "官方2027届信息",
-          "url": "https://www.logimat-messe.de/sites/default/files/Downloads/logimat-exhibition_terms_and_conditions_2027_en.pdf"
-        }
-      ],
-      "checkedAt": "2026-12-10",
-      "dateEvidence": {
-        "quote": "March 16 – 18, 2027",
-        "source": "https://www.logimat-messe.de/sites/default/files/Downloads/logimat-exhibition_terms_and_conditions_2027_en.pdf"
-      },
-      "forms": [
-        "展会"
-      ]
-    },
-    {
       "id": "awe-2027",
       "name": "AWE 2027 中国家电及消费电子博览会",
       "start": "2027-03-17",
@@ -1992,68 +1959,6 @@
       ]
     },
     {
-      "id": "promat-2027",
-      "name": "ProMat 2027制造与供应链技术展",
-      "start": "2027-04-19",
-      "end": "2027-04-21",
-      "city": "芝加哥，美国",
-      "venue": "McCormick Place",
-      "type": "展会",
-      "organizer": "MHI",
-      "summary": "制造、物料搬运和供应链专业展，适合智能仓储及订单履约自动化方案对接。具身关联集中在仓内移动、搬运、拣选及机器人系统集成。",
-      "region": "国际",
-      "topics": [
-        "具身智能与机器人"
-      ],
-      "sources": [
-        {
-          "label": "官方2027届信息",
-          "url": "https://www.promatshow.com/"
-        }
-      ],
-      "checkedAt": "2026-12-10",
-      "dateEvidence": {
-        "quote": "McCormick Place - Chicago, IL | April 19-21, 2027",
-        "source": "https://www.promatshow.com/"
-      },
-      "forms": [
-        "展会"
-      ]
-    },
-    {
-      "id": "logimat-china-2027",
-      "name": "LogiMAT China 2027国际内部物流解决方案及流程管理展览会",
-      "start": "2027-04-21",
-      "end": "2027-04-23",
-      "city": "深圳",
-      "venue": "深圳会展中心（福田）",
-      "type": "展会",
-      "organizer": "斯图加特展览（南京）有限公司",
-      "summary": "聚焦仓储、搬运、拣选、分拣等内部物流自动化，与机器人产业链活动FAIR plus同期。适合AMR、物流机器人和零售仓配履约解决方案对接。",
-      "region": "国内",
-      "topics": [
-        "具身智能与机器人"
-      ],
-      "sources": [
-        {
-          "label": "官方2027届信息",
-          "url": "https://www.logimat.cn/about_venue"
-        },
-        {
-          "label": "德国母展官方确认中国届日期",
-          "url": "https://www.logimat-messe.de/de/node/68197"
-        }
-      ],
-      "checkedAt": "2026-12-10",
-      "dateEvidence": {
-        "quote": "2027年4月21-23日深圳会展中心（福田）",
-        "source": "https://www.logimat.cn/about_venue"
-      },
-      "forms": [
-        "展会"
-      ]
-    },
-    {
       "id": "china-education-equipment-89-2027",
       "name": "第89届中国教育装备展示会",
       "start": "2027-04-23",
@@ -2186,39 +2091,6 @@
       ]
     },
     {
-      "id": "let-guangzhou-2027",
-      "name": "2027中国（广州）国际物流装备与技术展览会（LET）",
-      "start": "2027-06-02",
-      "end": "2027-06-04",
-      "city": "广州",
-      "venue": "中国进出口商品交易会展馆A区",
-      "type": "展会",
-      "organizer": "汉诺威米兰佰特展览（广州）有限公司",
-      "summary": "官方2027展会介绍明确突出AI与具身智能在物流中的应用，覆盖AGV/AMR、物流机器人、无人配送车及仓储分拣。适合零售仓配自动化、物流机器人供需对接。",
-      "region": "国内",
-      "topics": [
-        "具身智能与机器人"
-      ],
-      "sources": [
-        {
-          "label": "官方2027届信息",
-          "url": "https://www.chinalet.cn/home/"
-        },
-        {
-          "label": "德国汉诺威主办集团官方2027档期",
-          "url": "https://www.messe.de/de/messen/"
-        }
-      ],
-      "checkedAt": "2026-12-10",
-      "dateEvidence": {
-        "quote": "举办时间：2027年6月2-4日",
-        "source": "https://www.chinalet.cn/home/"
-      },
-      "forms": [
-        "展会"
-      ]
-    },
-    {
       "id": "isre-2027",
       "name": "ISRE 2027第十二届国际智慧零售博览会",
       "start": "2027-09-01",
@@ -2242,39 +2114,6 @@
       "dateEvidence": {
         "quote": "时 间：2027年09月1-3日",
         "source": "https://www.urexpo.com.cn/HTMLIntro.aspx"
-      },
-      "forms": [
-        "展会"
-      ]
-    },
-    {
-      "id": "cemat-asia-2027",
-      "name": "CeMAT ASIA 2027亚洲国际物流技术与运输系统展览会",
-      "start": "2027-10-27",
-      "end": "2027-10-30",
-      "city": "上海",
-      "venue": "上海新国际博览中心",
-      "type": "展会",
-      "organizer": "德国汉诺威展览公司、汉诺威米兰展览（上海）有限公司、中国物流与采购联合会、中国机械工程学会",
-      "summary": "展品覆盖系统集成、AGV与物流机器人、输送分拣等，适合智能仓储与零售履约自动化采购、物流机器人技术合作。",
-      "region": "国内",
-      "topics": [
-        "具身智能与机器人"
-      ],
-      "sources": [
-        {
-          "label": "官方2027届信息",
-          "url": "https://www.cemat-asia.com/about_us/show-cn_313.html"
-        },
-        {
-          "label": "主办集团官方日期及组织机构",
-          "url": "https://www.hmf-china.com/En/Events/Information/?CID=14&EID=52"
-        }
-      ],
-      "checkedAt": "2026-12-11",
-      "dateEvidence": {
-        "quote": "日期：2027年10月27-30日",
-        "source": "https://www.cemat-asia.com/about_us/show-cn_313.html"
       },
       "forms": [
         "展会"
@@ -3157,48 +2996,6 @@
       "forms": [
         "展会"
       ]
-    },
-    {
-      "id": "cilf-2027-watch",
-      "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
-      "year": 2027,
-      "start": null,
-      "end": null,
-      "city": "深圳",
-      "venue": "待官方公布",
-      "type": "展会",
-      "organizer": "深圳市物流与供应链管理协会等（2027届以正式通知为准）",
-      "summary": "补充来源列2027年9月22—24日深圳会展中心（福田），适合智慧仓储、无人配送及供应链合作。当前按补充来源或拟定通知中的排期展示，标注待核实。",
-      "region": "国内",
-      "topics": [
-        "具身智能与机器人"
-      ],
-      "sources": [
-        {
-          "label": "官方展会主页",
-          "url": "https://scmfair.com/zh/homepage/"
-        },
-        {
-          "label": "2027参考排期来源",
-          "url": "https://www.cncbl.com/exhibit/show-375.html"
-        },
-        {
-          "label": "中国（深圳）物博会官网",
-          "url": "https://www.scmfair.com/"
-        }
-      ],
-      "checkedAt": "2026-12-11",
-      "dateEvidence": null,
-      "forms": [
-        "展会"
-      ],
-      "tentativeDates": {
-        "start": "2027-09-22",
-        "end": "2027-09-24",
-        "source": "https://www.cncbl.com/exhibit/show-375.html",
-        "kind": "secondary",
-        "quote": "没有登录，请登录后查看详情 展会备注 <p>展会看点：第21届中国（深圳）国际物流与供应链博览会定于2027年9月22日至24日在深圳会展中心（福田）举办，由深圳市物流与供应链管理协会主办。</p><p>看点一：以供应链为主题，覆盖港口航运、航空货"
-      }
     },
     {
       "id": "hainan-expo-2027-watch",

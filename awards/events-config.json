@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "updatedAt": "2026-12-10T10:05:14.883Z",
   "lastRequestId": null,
   "years": [
@@ -430,7 +430,7 @@
       "id": "events-source-28",
       "name": "ProMat 2027制造与供应链技术展",
       "url": "https://www.promatshow.com/",
-      "enabled": true,
+      "enabled": false,
       "kind": "official",
       "region": "国际",
       "query": ""
@@ -439,7 +439,7 @@
       "id": "events-source-29",
       "name": "LogiMAT China 2027国际内部物流解决方案及流程管理展览会",
       "url": "https://www.logimat.cn/about_venue",
-      "enabled": true,
+      "enabled": false,
       "kind": "official",
       "region": "国内",
       "query": ""
@@ -484,7 +484,7 @@
       "id": "events-source-34",
       "name": "2027中国（广州）国际物流装备与技术展览会（LET）",
       "url": "https://www.chinalet.cn/home/",
-      "enabled": true,
+      "enabled": false,
       "kind": "official",
       "region": "国内",
       "query": ""
@@ -502,7 +502,7 @@
       "id": "events-source-36",
       "name": "CeMAT ASIA 2027亚洲国际物流技术与运输系统展览会",
       "url": "https://www.cemat-asia.com/about_us/show-cn_313.html",
-      "enabled": true,
+      "enabled": false,
       "kind": "official",
       "region": "国内",
       "query": ""
@@ -574,7 +574,7 @@
       "id": "events-source-44",
       "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
       "url": "https://www.scmfair.com/",
-      "enabled": true,
+      "enabled": false,
       "kind": "official",
       "region": "国内",
       "query": ""
@@ -700,7 +700,7 @@
       "id": "ref-cilf-2027",
       "name": "2027中国（深圳）国际物流与供应链博览会（CILF）",
       "url": "https://www.cncbl.com/exhibit/show-375.html",
-      "enabled": true,
+      "enabled": false,
       "kind": "secondary",
       "region": "国内",
       "query": "(中国国际物流与供应链博览会 OR 举办时间 OR 展会日期)"
@@ -931,7 +931,44 @@
       "query": "(中国国际进口博览会 OR 进博会 OR 举办时间)"
     }
   ],
-  "overrides": [],
+  "overrides": [
+    {
+      "id": "logimat-stuttgart-2027",
+      "type": "展会",
+      "exclude": true,
+      "topics": []
+    },
+    {
+      "id": "promat-2027",
+      "type": "展会",
+      "exclude": true,
+      "topics": []
+    },
+    {
+      "id": "logimat-china-2027",
+      "type": "展会",
+      "exclude": true,
+      "topics": []
+    },
+    {
+      "id": "let-guangzhou-2027",
+      "type": "展会",
+      "exclude": true,
+      "topics": []
+    },
+    {
+      "id": "cemat-asia-2027",
+      "type": "展会",
+      "exclude": true,
+      "topics": []
+    },
+    {
+      "id": "cilf-2027",
+      "type": "展会",
+      "exclude": true,
+      "topics": []
+    }
+  ],
   "datePolicy": {
     "includePastDates": true,
     "includeSecondary": true

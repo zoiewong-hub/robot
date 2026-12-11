@@ -4,7 +4,9 @@ import {eventTopics,normalizeEventConfig,applyEventPolicy} from './events-policy
 const original=JSON.parse(await fs.readFile('events-config.json','utf8'));
 const config=normalizeEventConfig({...original,topics:[{id:'robotics',label:'具身智能与机器人',enabled:true,keywords:['具身智能','机器人','robotics','自动化']},{id:'general',label:'综合性展会',enabled:true,keywords:['进博会','高交会','文博会','消博会']},...original.topics.filter(t=>['retail','education'].includes(t.id))]});
 const logistics={name:'2027中国（广州）国际物流装备与技术展览会（LET）',summary:'具身智能在物流中的应用',topics:['机器人与自动化','即时零售'],type:'展会'};
-assert.deepEqual(eventTopics(logistics,config),['具身智能与机器人']);
+assert.deepEqual(eventTopics(logistics,config),[],'a logistics exhibition is outside the robotics topic even with an old audited tag');
+for(const name of ['LogiMAT 2027国际内部物流解决方案及流程管理展','ProMat 2027制造与供应链技术展','CeMAT ASIA 2027亚洲国际物流技术与运输系统展览会','2027中国国际物流与供应链博览会（CILF）','2028国际仓储自动化展','Supply Chain Expo 2028'])assert.deepEqual(eventTopics({name,type:'展会',topics:['具身智能与机器人'],summary:'含机器人、无人配送、AMR应用'},config),[]);
+for(const name of ['2027物流机器人技术展','2027移动机器人行业发展年会','2027具身智能机器人仓储应用论坛'])assert.deepEqual(eventTopics({name,type:'大会论坛',topics:['具身智能与机器人']},config),['具身智能与机器人'],'robot-specific events remain eligible');
 for(const name of ['EuroCIS 2027欧洲零售科技展','2027智慧零售博览会','2027亚洲自助售货展'])assert.deepEqual(eventTopics({name,type:'展会',topics:['即时零售','具身智能与机器人']},config),['即时零售']);
 for(const name of ['SLAS2027国际会议暨展览','CISILE 2027科学仪器及实验室装备展','analytica China 2027分析生化展'])assert.deepEqual(eventTopics({name,type:'展会',topics:['科研教育（具身相关）','具身智能与机器人']},config),['科研教育（具身相关）']);
 assert.deepEqual(eventTopics({name:'ICRA 2027 IEEE机器人与自动化国际会议',type:'学术会议',topics:['具身智能与机器人']},config),['科研教育（具身相关）']);
@@ -21,6 +23,7 @@ assert(!published.events.some(e=>e.topics.some(t=>['具身智能','综合科技'
 assert(published.events.every(event=>event.topics.length===1),'every calendar event has exactly one primary direction');
 assert(published.watchlist.every(event=>eventTopics(event,config).length<=1),'pending entries cannot belong to several direction lists');
 assert(!published.events.some(event=>/LogiMAT India/i.test(event.name)),'removed India show cannot re-enter the calendar');
+assert(!published.events.some(event=>/LogiMAT|ProMat|CeMAT|\bCILF\b|国际物流装备/i.test(event.name)),'generic logistics shows must be absent from every direction');
 for(const topic of config.topics){
  const single={...config,topics:config.topics.map(item=>({...item,enabled:item.id===topic.id}))};
  const subset=applyEventPolicy(data,single);

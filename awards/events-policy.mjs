@@ -54,7 +54,16 @@ export function eventForms(event,config){
  return [primary,...forms.filter(type=>type!==primary)];
 }
 
+export function isGenericLogisticsEvent(event){
+ const name=String(event.name||'').normalize('NFKC');
+ const robotics=/机器人|具身智能|robot(?:ics|s)?|humanoid/i.test(name);
+ if(event.parent&&robotics)return false;
+ if(/LogiMAT|ProMat|CeMAT|\bCILF\b|物博会/i.test(name))return true;
+ return /物流|仓储|供应链|物料搬运|运输系统|intralogistics|logistics|warehous|supply\s+chain|material\s+handling/i.test(name)&&/展|博览|exhibition|expo|trade\s+fair|show/i.test(name)&&!robotics;
+}
+
 export function eventTopics(event,config){
+ if(isGenericLogisticsEvent(event))return [];
  const merged=config.topics.some(topic=>topic.label==='具身智能与机器人');
  const labels=values=>[...new Set(values.map(label=>merged&&['具身智能','机器人与自动化','综合科技'].includes(label)?'具身智能与机器人':label))];
  const override=config.overrides.find(rule=>rule.id===event.id);
@@ -68,7 +77,6 @@ export function eventTopics(event,config){
  // Classify the event's main purpose, not every application mentioned in its description.
  if(direction('education')&&(/科研|教育|教学|实验室|科学仪器|分析生化|\bSLAS\d*\b|\bBett\b|\bCISILE\b|\banalytica\b/i.test(name)||(event.type==='学术会议'&&(curated.includes(direction('robotics'))||/机器人|robot|humanoid|CoRL/i.test(name)))))return one('education');
  if(direction('retail')&&(/零售|售货|便利服务|EuroCIS|CHINASHOP|\bISRE\b|\bNAMA\b/i.test(name)))return one('retail');
- if(curated.includes(direction('robotics'))&&/物流|供应链|LogiMAT|ProMat|CeMAT/i.test(name))return one('robotics');
  if(curated.length)return curated.slice(0,1);
  const matched=config.topics.filter(topic=>topic.keywords.some(word=>name.toLowerCase().includes(word.toLowerCase())));
  const primary=['general','education','retail','robotics','embodied'].map(id=>matched.find(topic=>topic.id===id)).find(Boolean)||matched[0];
