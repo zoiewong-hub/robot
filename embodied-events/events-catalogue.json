@@ -4643,14 +4643,18 @@
       "sources": [
         {
           "label": "2027参考排期（补充来源）",
-          "url": "https://www.jufair.com/exhibition/world-robot-conf/"
+          "url": "https://www.jufair.com/information/"
         },
         {
           "label": "官方信息",
           "url": "https://wrc.cie.org.cn/news/3616.html"
+        },
+        {
+          "label": "2027参考排期来源",
+          "url": "https://www.jufair.com/exhibition/world-robot-conf/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-14",
       "dateEvidence": {
         "quote": "2027世界机器人大会的启幕时间也在闭幕式上重磅发布，2027年8月18日",
         "source": "https://wrc.cie.org.cn/news/3616.html"
@@ -4670,8 +4674,9 @@
       "tentativeDates": {
         "start": "2027-08-18",
         "end": "2027-08-22",
-        "source": "https://www.jufair.com/exhibition/world-robot-conf/",
-        "kind": "secondary"
+        "source": "https://www.jufair.com/information/",
+        "kind": "secondary",
+        "quote": "C(World Robot Conference)的展会亮点 备受瞩目的北京世界机器人大会WRC将于2027.08.18-08.22在北京北人亦创国际会展中心隆重举办，本文详细介绍了WRC机器人大会的参展价值与展会亮点。... 12-14 13:08:"
       },
       "dateStatus": "tentative",
       "sourceKind": "secondary",
@@ -6241,7 +6246,7 @@
           "url": "https://www.jufair.com/exhibition/world-robot-conf/"
         }
       ],
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-14",
       "dateEvidence": {
         "quote": "2027世界机器人大会的启幕时间也在闭幕式上重磅发布，2027年8月18日",
         "source": "https://wrc.cie.org.cn/news/3616.html"
@@ -6261,8 +6266,9 @@
       "tentativeDates": {
         "start": "2027-08-18",
         "end": "2027-08-22",
-        "source": "https://www.jufair.com/exhibition/world-robot-conf/",
-        "kind": "secondary"
+        "source": "https://www.jufair.com/information/",
+        "kind": "secondary",
+        "quote": "C(World Robot Conference)的展会亮点 备受瞩目的北京世界机器人大会WRC将于2027.08.18-08.22在北京北人亦创国际会展中心隆重举办，本文详细介绍了WRC机器人大会的参展价值与展会亮点。... 12-14 13:08:"
       }
     }
   ],

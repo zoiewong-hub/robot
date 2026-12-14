@@ -5,9 +5,9 @@
     "slug": "awards-company",
     "title": "公司奖项榜单日历"
   },
-  "revision": 37,
-  "updatedAt": "2026-12-14T03:36:19.858Z",
-  "sourceCheckedAt": "2026-12-14T03:36:14.676Z",
+  "revision": 38,
+  "updatedAt": "2026-12-14T15:23:08.486Z",
+  "sourceCheckedAt": "2026-12-14T15:23:01.375Z",
   "data": {
     "awards": [
       {
@@ -2860,14 +2860,14 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rUnd3UHB3TThlalp1RW42WVpHVG9FRWVFOHlpcnlnZHQ1NGdiVFJrMk1nSFctNWZSS1dsLTQ0Y0F6eXpVWFZQMWpieFlKM3lFaWU3X0V4T01pRm0yVGdRaEZhbk1HSzJiN19HVDIyTEg?oc=5",
           "publisher": "OFweek机器人",
           "title": "【宇泛智能】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "ofweek",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZW1zeWZCRXlpSUFZa2IydFN1Z1FYYnBEY2VrVVc5dFhOR25vR2FIcjIwQmdnY183Z1ZJdmhnLXZNaWlvUU9PbVZoS0RyRldwQkJRejdscGNFeTVrdzBEVmZ5ZlhwMV9PVjFncDF4aGE?oc=5",
           "publisher": "OFweek机器人",
           "title": "“维科杯·OFweek 2025中国机器人行业年度评选”网络投票正式开启！ - OFweek机器人网",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "ofweek",
@@ -2888,28 +2888,28 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDM2VIenBGaWRPNjdCX3hLTmZua3NTOS03REVlX0RtTGxzSlRtMDNheDhoQWN0V0Zsa1hCOW93VU10Qk5CWjhuZmlUOWd1cVl1bjZtU0h2Mklrc2lwTVctbXJqMExhblluVjhyX3BuenA?oc=5",
           "publisher": "OFweek机器人",
           "title": "【猿声科技】参加\"维科杯·OFweek 2025中国机器人行业年度评选\" - OFweek机器人网",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QVI2QlllRkxicGRIRDYxRFNBU0I2bTh0NmtqS3dhdmExdjhTM2FGd2wzQzFvMHlaekFNLUxWcFl3TXlvckJzSEkzVnhaZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "奖项申报 | 第七届 LeadeRobot 机器人行业评选：盘点 2026 年真正跑出来的力量 - 机器人大讲堂",
-          "at": "2026-12-09T09:26:45.458Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yRnJnTDk2azFtWV9rZk4ySHR3bE9Zb0puZ1VwME9NZFIzUFhsdnV2M05xQ2dvdTJQUGpzR251X0VnS2N3TFVsSDZoejduZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "申报倒计时｜第七届LeadeRobot机器人行业评选申报即将截止 - 机器人大讲堂",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mQ1pyTG41b0RSQVN2Wk5jZWFLdnE1WG42Q3BFQnFWQmN5WWhqVjQ4N09QN0syblNlMTdOWjZiTE50Uk95TXlGT20wai1qZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "第七届LeadeRobot机器人行业评选，22个奖项、6大榜单|今日启动申报 - 机器人大讲堂",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "c114",
@@ -2972,7 +2972,7 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcURlaXJWNjRJcDNkV2NMVlFJVVFneHJoNmhqZ203OTlPMUlMOEhwZ2ljczJFT2JZSlA1ckl1WnEtZGllZmFLMHBnSmFqU3M3dllPM3kwel9BcVE?oc=5",
           "publisher": "云深处科技",
           "title": "云深处科技获2026世界互联网大会杰出贡献奖 - 杭州云深处科技股份有限公司",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-65c5dad6",
@@ -2986,7 +2986,7 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWk1PRTBCTGVYRzRLa0JlWnhLbVladWYtNmtiY0tqNnhkWm9MMzFrS1JRWWlJZDNJMnhUV1JVT0ZNRy1NTmtwc3VSYmNyWFBUdFJKY3VmTUgxUlUwb2wxVU5UZFNUS3AwbndlSEhBcnpaNC1rSDRZOWY0TnJScUd6NDlJNmtBNlJqTVB6VmFrdGtXRWNYZFE?oc=5",
           "publisher": "WIPO全球奖",
           "title": "Apply Now: WIPO Global Awards 2026 Open for Innovative and Creative Startups and SMEs Worldwide - WIPO",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wipo",
@@ -3028,7 +3028,7 @@
           "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
           "publisher": "关键词：投资",
           "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "venture50",
@@ -3042,7 +3042,7 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZ0w1YmJucER3NGloVFRZZ0FITWhoOHFYcWsweHpXUUluY2FuTnlqRHREUTFPM0ZoTVh2cktlNTl6SG4tNDhxeUtjb3puSUd3VWFwbXl6M2JjdjdkN21FcXNGcWc2Z19rbG5GTGtncw?oc=5",
           "publisher": "OFweek机器人",
           "title": "【格蓝若机器人】参加“维科杯·OFweek 2025中国机器人行业年度评选” - OFweek机器人网",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-da3b1f07",
@@ -3056,7 +3056,7 @@
           "url": "https://www.fortunechina.com/rankings/c/2026-01/27/content_446881.htm",
           "publisher": "财富中国",
           "title": "2026年《财富》中国科技50强申报",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-38c5789f",
@@ -3091,7 +3091,7 @@
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OQ0t0WGNtWUxiWWYwR2Vid3dhZzQxb2Y5VU9fWFY4RVI4NUdKamRsaXlsS29BcGV0YnNSTmg0NzhhOWktdWJTRjU0SlBSWlRGd2xDdFkzODIxQQ?oc=5",
           "publisher": "亿欧",
           "title": "2026全球具身智能标杆企业TOP100榜单解读 - 亿欧",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-d55b8aea",
@@ -3112,7 +3112,7 @@
           "url": "https://cn.wicinternet.org/node_163573.htm",
           "publisher": "云深处科技",
           "title": "世界互联网大会杰出贡献奖",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-69677b5",
@@ -3189,77 +3189,77 @@
           "url": "https://cn.wicinternet.org/2026-03/20/content_38660331.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "世界互联网大会领先科技奖 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/2026-05/26/content_38791087.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "世界互联网大会领先科技奖 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/2026-06/09/content_38819845.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "世界互联网大会领先科技奖 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/2026-11/03/content_39082076.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "世界互联网大会领先科技奖 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/scitec.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "世界互联网大会领先科技奖 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/node_171634.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "2026年世界互联网大会领先科技奖",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/node_166734.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "2025年世界互联网大会领先科技奖",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "wic-science",
           "url": "https://cn.wicinternet.org/node_160998.htm",
           "publisher": "关键词：世界互联网大会领先科技奖",
           "title": "2024年世界互联网大会领先科技奖",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-5f84d00f",
           "url": "https://www.iyiou.com/analysis/202608031136978",
           "publisher": "关键词：具身智能商业化TOP100榜单",
           "title": "具身智能商业化TOP100榜单 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-5f84d00f",
           "url": "https://www.iyiou.com/analysis/202609081139197",
           "publisher": "关键词：具身智能商业化TOP100榜单",
           "title": "具身智能商业化TOP100榜单 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "discovered-5f84d00f",
           "url": "https://www.worldrobotconference.com/expo/event/267.html",
           "publisher": "关键词：具身智能商业化TOP100榜单",
           "title": "具身智能商业化TOP100榜单 · 官方申报资料",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "leaderobot",
@@ -3273,7 +3273,7 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55MHZ5MGExcXMtRjA5UGxWNDRqenZ6Z05wektRWW5NOE13WGJKYk14TWtqY0xSVC1RcGxkS3l3M0dyYVAtWFZxUl96ZmxsVHJlZ0cwNUV4U2xTdVBVcERYOE05WFNSQkk?oc=5",
           "publisher": "雷锋网",
           "title": "诺亦腾机器人入选 The Information 2026 全球最具潜力50家初创企业榜单 - 雷峰网",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "ofweek",
@@ -3294,44 +3294,44 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54cVF4blB0cjFKeTc0dDNoRnlweDRncjFJTWZ0S3NmMm9fVENseXctaFdxeUZwS1hBNDRBb05SLWRQdFFqSnM4MU9YVTJGZw?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "第七届LeadeRobot机器人行业评选六大榜单正式发布 - 机器人大讲堂",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lUEpLZjVBb2VhRFlQU01PSFdiTDBaUE1JT04tcXBPYk5EUm5vTldMQzJrN1pnaDVEM1MyRUFweFNDVjMya2xGRA?oc=5",
           "publisher": "机器人大讲堂 LeadeRobot",
           "title": "奔赴机器人新山海——LeadeRobot 2026 机器人行业评选年度奖项，致敬向上的力量 - 机器人大讲堂",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "ces",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11UXRSZFprUnRUamtQYUdlV2FRcElHdWpHZGJXZ0FyaVdYdDRheTQzWWFjOHZFMF9pSXlaY3dhaUZ3cHd6SHJER3R6R2g5SURWLWdGLVE2V2FhanFFOW15Mk43U0JiYUQxMWtVZ3M5Vkc?oc=5",
           "publisher": "网易科技",
           "title": "CES2027前瞻 | 这个创新奖榜单揭示了明年科技新趋势 - 网易新闻客户端",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "cyzone100",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLQ1NrQm1xZ2lWWHF3al9UQ0VnZVNfa2xtT2o1Q1NDeWlENVVBMVJQY1JDc0xRTExSRENDU2lEVTRzZmo3dUVUeUppaUZPQXRsTVNDeQ?oc=5",
           "publisher": "亿欧",
           "title": "从咖啡机器人起步，影智XBOT入选创业邦年度未来独角兽榜单 - 亿欧",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         },
         {
           "award": "leaderobot",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83QXI3ODhwaU5rOXZpWnJDN3JyWUhaSDlHLWhoaUtPWkVPNVZoNjYxVndOTDBQRWRFUkUtVHMwVmc1VlZ5X2phX09yb3htS2ZYOUJYU0x3?oc=5",
           "publisher": "腾讯科技",
           "title": "第七届LeadeRobot机器人行业评选六大榜单正式发布 - 腾讯新闻",
-          "at": "2026-12-14T03:36:14.676Z"
+          "at": "2026-12-14T15:23:01.375Z"
         }
       ],
       "lastSync": {
         "added": 0,
         "matched": 30,
         "updatedDates": 0,
-        "ignored": 111,
-        "at": "2026-12-14T03:36:14.678Z",
-        "programs": 11,
+        "ignored": 124,
+        "at": "2026-12-14T15:23:01.378Z",
+        "programs": 10,
         "totalCandidates": 28
       }
     }

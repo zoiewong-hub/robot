@@ -1,23 +1,32 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-14T03:35:28.698Z",
-  "completedAt": "2026-12-14T03:35:33.117Z",
+  "startedAt": "2026-12-14T15:22:03.768Z",
+  "completedAt": "2026-12-14T15:22:08.681Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-14T03:35:28.995Z",
+      "checkedAt": "2026-12-14T15:22:04.019Z",
       "status": "complete",
       "results": [
         {
-          "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS - 凤凰网财经",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUklZMVRDOU9CX3hCaUg2MjJGUDE3cFBVN1B0cWstVGd1Q1pRMzJZTkM2WXFhZGJPVEZ6S2hDX1RNb0R4ZVdYOUh2aDFnNTZM?oc=5",
-          "publishedAt": "2026-12-10T09:47:06.000Z",
-          "publisherUrl": "https://finance.ifeng.com/",
-          "publisherName": "凤凰网财经",
+          "title": "禾芯动力荣获“具身智能场景开拓奖”，农业场景跑出“真作业”样本 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSnE2ZUM2UXRmLWtIOE53UXBjU2tNbHJKS0pOR0JHQU5OWkZsa2VVWW9fOTdtSWlKcmJsbnNYclBReEJ1TzBSaXhsREQxcjg?oc=5",
+          "publishedAt": "2026-12-11T10:00:52.000Z",
+          "publisherUrl": "https://hainan.ifeng.com/",
+          "publisherName": "凤凰网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS - 潮起网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JMllnOFBIX0lCYm9CbW9kemZXQ2xNQ2ZzTm1BUGhBZWlDY2lTR0tPRHNvd0dDaURURE4yMUNoYVhCbVN4OUpERVVkR0NoNV9sM1RFeGw1X0p0RVh2MmxJVGhrTQ?oc=5",
+          "publishedAt": "2026-12-10T10:30:26.000Z",
+          "publisherUrl": "https://www.ichaoqi.com/",
+          "publisherName": "潮起网",
           "official": false,
           "verification": "检索发现"
         },
@@ -36,15 +45,6 @@
           "publishedAt": "2026-07-30T07:00:00.000Z",
           "publisherUrl": "https://m.36kr.com/",
           "publisherName": "36氪",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "禾芯动力荣获“具身智能场景开拓奖”，农业场景跑出“真作业”样本 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSnE2ZUM2UXRmLWtIOE53UXBjU2tNbHJKS0pOR0JHQU5OWkZsa2VVWW9fOTdtSWlKcmJsbnNYclBReEJ1TzBSaXhsREQxcjg?oc=5",
-          "publishedAt": "2026-12-11T10:00:52.000Z",
-          "publisherUrl": "https://hainan.ifeng.com/",
-          "publisherName": "凤凰网",
           "official": false,
           "verification": "检索发现"
         },
@@ -87,7 +87,7 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-14T03:35:29.162Z",
+      "checkedAt": "2026-12-14T15:22:04.134Z",
       "status": "complete",
       "results": [
         {
@@ -107,6 +107,15 @@
           "publisherName": "天津日报",
           "official": false,
           "verification": "检索发现"
+        },
+        {
+          "title": "楚雄州2026年云南青年创业省长奖暨青年五四奖章推荐对象公示 来看看有你认识的吗？ - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sYTJZY0ctd0JyN3oxWEZLZl83X1Y3M05xeVRDZkRHcmdscEsxS05TZDhvWFVJbHExMWpEWTZYWGRNVk1rSnhxX0dZUlA?oc=5",
+          "publishedAt": "2026-10-11T07:00:00.000Z",
+          "publisherUrl": "https://feng.ifeng.com/",
+          "publisherName": "凤凰网",
+          "official": false,
+          "verification": "检索发现"
         }
       ],
       "providers": [
@@ -118,7 +127,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 2
+          "count": 3
         }
       ],
       "error": null,
@@ -129,7 +138,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-14T03:35:29.296Z",
+      "checkedAt": "2026-12-14T15:22:04.240Z",
       "status": "complete",
       "results": [
         {
@@ -138,6 +147,15 @@
           "publishedAt": "2026-06-06T07:00:00.000Z",
           "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
           "publisherName": "清华大学公共管理学院",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
+          "publishedAt": "2026-07-06T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -156,15 +174,6 @@
           "publishedAt": "2026-05-15T07:00:00.000Z",
           "publisherUrl": "https://wap.eastmoney.com/",
           "publisherName": "东方财富网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
-          "publishedAt": "2026-07-06T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
           "official": false,
           "verification": "检索发现"
         },
@@ -207,18 +216,9 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-14T03:35:29.437Z",
+      "checkedAt": "2026-12-14T15:22:04.322Z",
       "status": "complete",
       "results": [
-        {
-          "title": "在《外国直接投资》（fDi）杂志的 2026 年度评选中，苏哈自贸区（SOHAR Freezone） 成功跻身全球第四位 - 美通社",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tcjRtdFRLRHJ5RHB4TGlBanhyaFZxMHQwZTEwbGgtaXlDTzNkVDJmNlptQmYxOEFEM1pFMFVuOTZkMXRFeXZ3NlBaaTJGcUQ5bmJJWlg3MA?oc=5",
-          "publishedAt": "2026-12-07T21:26:00.000Z",
-          "publisherUrl": "https://www.prnasia.com/",
-          "publisherName": "美通社",
-          "official": false,
-          "verification": "检索发现"
-        },
         {
           "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
           "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
@@ -229,11 +229,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNjlLblF3VlpxRWh1dFIwRk5RVG13c3dzWE5xNjk0RWc2MWZURzdFMzhYTXJhQk4tbV9VRlR6X3pxTmI3TThDeHJ4OHFYQQ?oc=5",
-          "publishedAt": "2026-12-04T08:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "title": "在《外国直接投资》（fDi）杂志的 2026 年度评选中，苏哈自贸区（SOHAR Freezone） 成功跻身全球第四位 - 美通社",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tcjRtdFRLRHJ5RHB4TGlBanhyaFZxMHQwZTEwbGgtaXlDTzNkVDJmNlptQmYxOEFEM1pFMFVuOTZkMXRFeXZ3NlBaaTJGcUQ5bmJJWlg3MA?oc=5",
+          "publishedAt": "2026-12-07T21:26:00.000Z",
+          "publisherUrl": "https://www.prnasia.com/",
+          "publisherName": "美通社",
           "official": false,
           "verification": "检索发现"
         },
@@ -247,6 +247,15 @@
           "verification": "检索发现"
         },
         {
+          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNjlLblF3VlpxRWh1dFIwRk5RVG13c3dzWE5xNjk0RWc2MWZURzdFMzhYTXJhQk4tbV9VRlR6X3pxTmI3TThDeHJ4OHFYQQ?oc=5",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "投中榜·2026年度最佳国资投资机构榜单发布 - 投中网",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RY1ExVktLYmo2SWhNUmJzQ1lHQ3pLTlJkMi1MYnlBZ2JwS2hDUWZGdS1KVzNqSFlUa2RtYUlYQTlDZDMtdGJyem1QUm1KZFkyMU5scnp2R3E4OW5LMVFtZ1phRUtMOXNjLXc?oc=5",
           "publishedAt": "2026-11-20T08:00:00.000Z",
@@ -256,11 +265,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "蝉联中国最佳科技VC、中国顶级投资人评选，元璟资本获甲子光年、界面新闻多项荣誉 | 元璟family - 手机搜狐网",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OVd6dDg1TFNrZEN3d1l1LVhqQ1kwckdpNlRaOFZ4TzlQSHI4UEJIbDdnZTF0bzZiSXBMU3F6RnJyZF9BM0RIZXhGTG1PSmdwVjQ5ckRB?oc=5",
-          "publishedAt": "2026-12-02T13:53:53.000Z",
-          "publisherUrl": "https://www.sohu.com/",
-          "publisherName": "手机搜狐网",
+          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
+          "publishedAt": "2026-12-02T10:02:00.000Z",
+          "publisherUrl": "https://wap.stockstar.com/",
+          "publisherName": "证券之星",
           "official": false,
           "verification": "检索发现"
         }
@@ -285,7 +294,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-14T03:35:29.437Z",
+      "checkedAt": "2026-12-14T15:22:04.322Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -303,7 +312,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-14T03:35:29.437Z",
+      "checkedAt": "2026-12-14T15:22:04.322Z",
       "status": "complete",
       "results": [
         {
@@ -334,7 +343,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-14T03:35:30.980Z",
+      "checkedAt": "2026-12-14T15:22:06.097Z",
       "status": "complete",
       "results": [
         {
