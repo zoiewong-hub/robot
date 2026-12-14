@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-09T02:33:22.315Z",
+  "revision": 3,
+  "updatedAt": "2026-12-14T03:28:31.420Z",
   "lastRequestId": "5413171c-3a17-4ba6-9f11-586a56236e01",
   "lastRequestUrl": "https://github.com/zoiewong-hub/robot/issues/9",
   "keywords": [
@@ -38,6 +38,20 @@
       "query": "00后",
       "calendar": "company",
       "award": "",
+      "enabled": true
+    },
+    {
+      "id": "company-growth100",
+      "query": "36氪 最具价值成长企业100",
+      "calendar": "company",
+      "award": "pasttop100",
+      "enabled": true
+    },
+    {
+      "id": "company-gei-nezha",
+      "query": "GEI 中国哪吒企业 申报 榜单",
+      "calendar": "company",
+      "award": "gei-nezha",
       "enabled": true
     }
   ],
