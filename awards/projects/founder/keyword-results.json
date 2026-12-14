@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "configRevision": 1,
-  "startedAt": "2026-12-11T02:13:59.449Z",
-  "completedAt": "2026-12-11T02:14:03.237Z",
+  "startedAt": "2026-12-14T03:35:28.698Z",
+  "completedAt": "2026-12-14T03:35:33.117Z",
   "keywords": [
     {
       "id": "embodied",
       "query": "具身智能",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-11T02:13:59.679Z",
+      "checkedAt": "2026-12-14T03:35:28.995Z",
       "status": "complete",
       "results": [
         {
@@ -18,15 +18,6 @@
           "publishedAt": "2026-12-10T09:47:06.000Z",
           "publisherUrl": "https://finance.ifeng.com/",
           "publisherName": "凤凰网财经",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "移动机器人双年度优质供商奖&行业优质服务商奖&具身智能物流创新TOP正式揭晓！ - 电子工程专辑EE Times China",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wT0hfNDlocHBsenMzZVFiWnFnYUhrVHRnQTd1QnlZS1hPVlZSQW5jNGgyUUZrOG1nVTlRR2pOVWtpdHBWemYxTkhvbGVxLUM2VVhn?oc=5",
-          "publishedAt": "2026-12-09T15:14:00.000Z",
-          "publisherUrl": "https://www.eet-china.com/",
-          "publisherName": "电子工程专辑EE Times China",
           "official": false,
           "verification": "检索发现"
         },
@@ -40,11 +31,29 @@
           "verification": "检索发现"
         },
         {
-          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36Kr",
+          "title": "揭秘具身智能的榜单生意链：刷榜狂欢背后的繁荣与泡沫 - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ES2tHQnYtVEhJTUQxT3d5eTFTUFI1cGZmTUJpSExaU09EblR4dXZaS0hkdmhRbEQtX25pa1JfSHhJTzgyRnBzVE9XbEx0Zw?oc=5",
           "publishedAt": "2026-07-30T07:00:00.000Z",
           "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "publisherName": "36氪",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "禾芯动力荣获“具身智能场景开拓奖”，农业场景跑出“真作业”样本 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSnE2ZUM2UXRmLWtIOE53UXBjU2tNbHJKS0pOR0JHQU5OWkZsa2VVWW9fOTdtSWlKcmJsbnNYclBReEJ1TzBSaXhsREQxcjg?oc=5",
+          "publishedAt": "2026-12-11T10:00:52.000Z",
+          "publisherUrl": "https://hainan.ifeng.com/",
+          "publisherName": "凤凰网",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "自变量发布 WALL-API-1.0，主流榜单超越 Astra，扛起具身智能「预训练」的大旗 - 爱范儿",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9tMzR2WW5SNzdDYWpXRTJTZndDbXQ1RXJ5WVZ4VER1bXdScGZvSW1XV1ZUd2JvVk1Ed1BLQlhNM2Iwczg?oc=5",
+          "publishedAt": "2026-11-23T08:00:00.000Z",
+          "publisherUrl": "https://www.ifanr.com/",
+          "publisherName": "爱范儿",
           "official": false,
           "verification": "检索发现"
         },
@@ -54,15 +63,6 @@
           "publishedAt": "2026-10-14T07:00:00.000Z",
           "publisherUrl": "https://news.pedaily.cn/",
           "publisherName": "投资界",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "2026具身智能企业估值50强榜单揭晓：TOP50总估值近万亿，宇树2261亿登顶 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdRdjkyd2ZSc1RKZC13ai1SYTBDRFN2djBmc2Q3WTdQaHozaEpjMFo4em13Y0xFTGZSdUllTDRUbDB0YmdhUk0yYkplTUhaQTZsVExTaUJ5TDN3djhLVjRkaWFyV3ZWNFhpUnQzU1FvUzhrZ21Hc01lVHdJbXJ6M1JQX2E4aEZO?oc=5",
-          "publishedAt": "2026-09-01T07:00:00.000Z",
-          "publisherUrl": "https://m.sohu.com/",
-          "publisherName": "Sohu",
           "official": false,
           "verification": "检索发现"
         }
@@ -87,18 +87,9 @@
       "query": "青年创业",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-11T02:13:59.762Z",
+      "checkedAt": "2026-12-14T03:35:29.162Z",
       "status": "complete",
       "results": [
-        {
-          "title": "五年近150人上榜、融资超50亿元！这张U30青年创业榜单蓄起长三角科创“一池春水” - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04c1YxODNBa3VSZEM3VTUzcEhhRURCUHE0RjA2dU1JVThqTXhzWEg5U3pRVVoyYmg0QmVSaUZQVVloYlpuazhsV3dUcEE?oc=5",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
-          "publisherUrl": "https://feng.ifeng.com/",
-          "publisherName": "凤凰网",
-          "official": false,
-          "verification": "检索发现"
-        },
         {
           "title": "2025年度长三角G60科创走廊U30青年创业榜单和“星耀G60”创业人才榜单入榜名单公示_上观新闻 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vNzlLWmxMc2pFOThvZWN4ODJRMUJ1NXJOb2t6cFVZVG05QjNOQ3J4VWk2RUdBOExPX1N0ZHJianRCM3RJTFdIQjNYZGdFZ1F0SGVSaWZRenI?oc=5",
@@ -127,7 +118,7 @@
         {
           "name": "Google News RSS",
           "status": "read",
-          "count": 3
+          "count": 2
         }
       ],
       "error": null,
@@ -138,7 +129,7 @@
       "query": "清华",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-11T02:13:59.894Z",
+      "checkedAt": "2026-12-14T03:35:29.296Z",
       "status": "complete",
       "results": [
         {
@@ -147,15 +138,6 @@
           "publishedAt": "2026-06-06T07:00:00.000Z",
           "publisherUrl": "https://www.sppm.tsinghua.edu.cn/",
           "publisherName": "清华大学公共管理学院",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "北京清华长庚医院9位学者入选2026年全球前2%顶尖科学家榜单 - 北京市卫生健康委员会",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUF91dVdNYVkxWFZaNlZ3a2VRd3FCTFF5TGhYOUdrSnF2SHBPa09tMHJDM3YtTTRRb1dGampUSkx1WUh4Tk9xNUlwMGpWWVhVdDNhX1hRelA4RXh1RUJmaVpSQVk2cmc5al9EVS1GMnUycTZXWGk0NlF4TnE?oc=5",
-          "publishedAt": "2026-10-19T07:00:00.000Z",
-          "publisherUrl": "https://wjw.beijing.gov.cn/",
-          "publisherName": "北京市卫生健康委员会",
           "official": false,
           "verification": "检索发现"
         },
@@ -178,6 +160,15 @@
           "verification": "检索发现"
         },
         {
+          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
+          "publishedAt": "2026-07-06T07:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
           "title": "清华×斯坦福团队Ctrl-World世界模型登顶具身智能榜单 - 光明网",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWTNOQmpzWTkxV2kwNldoUHo0TVVrMWZHQjdHVUxNVW1fblFoY2paOFI0dlVGbWJtVU1zZGpkQk15c2N5X05Ib0wxaHQ1dURFaW5EVUQzVG1ndHhuVThTcw?oc=5",
           "publishedAt": "2026-02-26T08:00:00.000Z",
@@ -187,11 +178,11 @@
           "verification": "检索发现"
         },
         {
-          "title": "ICML放榜，清华阿里拿下最高奖，谷歌DeepMind再封经典 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRkJvMlRoM1ZVZURsLUhuMzI2SmNrOXJTS2hRaGh5bVhiZnY3TmM1Nk1rcGIydm83UmZEc2gzNDlBdHoyRk0yVW9DTWxrdw?oc=5",
-          "publishedAt": "2026-07-06T07:00:00.000Z",
-          "publisherUrl": "https://m.36kr.com/",
-          "publisherName": "36Kr",
+          "title": "清华电机系2011级校友陈欣获美国国家科学基金会早期职业生涯发展奖（NSF CAREER Award） - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93RjFwXzRubDRyd1NIQzFjNUJWOUQ0T3hrSF9adTFQdE5nenp6ZlZlWjFwUjloR3lraEpyRDZFU0Z6VVRneDExVjlPOFFNYXlrYWY3QzNBN2hVWVpzNkdhSlpPbHNWSzVuYW1ISnExRnlCaUt3TWc?oc=5",
+          "publishedAt": "2026-05-24T07:00:00.000Z",
+          "publisherUrl": "https://finance.sina.com.cn/",
+          "publisherName": "新浪财经",
           "official": false,
           "verification": "检索发现"
         }
@@ -216,7 +207,7 @@
       "query": "投资",
       "calendar": "founder",
       "award": "",
-      "checkedAt": "2026-12-11T02:14:00.187Z",
+      "checkedAt": "2026-12-14T03:35:29.437Z",
       "status": "complete",
       "results": [
         {
@@ -229,11 +220,29 @@
           "verification": "检索发现"
         },
         {
-          "title": "聚焦硬科技投资，千山资本连续入选行业榜单 - 泰山财经",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lN0pHaURCVzkwUTR2OUkwMEpRY2JmYUo1bkFoc2lXdWVCcDI3azJaMkFTVmZkUmoyNmRqejlPU3h6WHhOSUQyYnRoeFFkQzczX3FGQ3VBeUhaeTVQbmtBalpnODg?oc=5",
-          "publishedAt": "2026-12-08T01:42:46.000Z",
-          "publisherUrl": "https://f.sdnews.com.cn/",
-          "publisherName": "泰山财经",
+          "title": "启明星 | 30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWlp5eUR2dGxwNk9EeGZQbzZFQl9FbEd2RFVNMUNTZ21paE1admU2TkxyTG9COXJJRFdPaU9DU2ljTzk1eFJnbjhqampWZHVBd0pxZFVhUFhia0NNNlZxX2pKS2NINnRfZGRLLUNHZ1NKTWpPb3FuODdFWjhDLU1rS0NINDVTNUxiX242cFkydWhvQVFtVUtRT3c5dFRLUlRvOUJ2V2pkRmUyRXBrREhGNmVSeC1hQTRwTTRUTjBadHRrZ1F5bzJCY0FGSTBfa0hZMVVGeE41MU5pYktRNW54MklER2J1blBoUHVyRUJUOFYxM1p3dWlVSVpVX0FUWkp5Zm05Yk1vMlZuVl9Da3lIMjUyVjZLQ0k5Q2tZSnNxNWo2Y19wS2kwUzdpLXQxOHNCZkpvYTRfSGF5SHlIZUtXc0xNM0R0dzF4QWZ5M0xNNmFwb0JIbHNOVlpjSGxqUmU0MnFyRUlrdVhyVk91MGozdGhXcU8?oc=5",
+          "publishedAt": "2026-12-03T19:49:54.000Z",
+          "publisherUrl": "https://www.qimingvc.com/",
+          "publisherName": "启明创投",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "2026年度36氪项目推荐卓越投资人评选开启！ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNjlLblF3VlpxRWh1dFIwRk5RVG13c3dzWE5xNjk0RWc2MWZURzdFMzhYTXJhQk4tbV9VRlR6X3pxTmI3TThDeHJ4OHFYQQ?oc=5",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "publisherUrl": "https://m.36kr.com/",
+          "publisherName": "36Kr",
+          "official": false,
+          "verification": "检索发现"
+        },
+        {
+          "title": "界面新闻2026中国顶级风险投资人榜单发布，沈南鹏、刘芹、朱啸虎、牛奎光、刘昼分列前五 - Jiemian.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9idXNaemE3WGRkM0h2bENla3FsVTl5QUNpUWZtbVRLbmwtVGh2MldMNjUxaF9LMWlKbkxTaENXci1taWtEeVVfQWxqNV8yR3FZenhLOHp3?oc=5",
+          "publishedAt": "2026-11-30T04:05:09.000Z",
+          "publisherUrl": "https://m.jiemian.com/",
+          "publisherName": "Jiemian.com",
           "official": false,
           "verification": "检索发现"
         },
@@ -243,24 +252,6 @@
           "publishedAt": "2026-11-20T08:00:00.000Z",
           "publisherUrl": "https://m.chinaventure.com.cn/",
           "publisherName": "投中网",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "2026年1-11月销售榜单出炉：中旅投资346.7亿位列17，多元协同积蓄长期动能_公司新闻_财经 - 证券之星",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSjdpblhDTDRhN0VUTkxFck1YY3BESHptcW1wbmpObUxnNGZ3eUo5aXQ4cVZ6RVdyckdQZGVQbHd4cWt6ekZ2NTZka3E5dDV1cHZDTEN4MzNjVVdUbDdTbA?oc=5",
-          "publishedAt": "2026-12-02T10:02:00.000Z",
-          "publisherUrl": "https://wap.stockstar.com/",
-          "publisherName": "证券之星",
-          "official": false,
-          "verification": "检索发现"
-        },
-        {
-          "title": "投资南京周报（11.23—11.29）| 全球科研城市榜单发布，南京升至第三 - 凤凰网财经",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2UmNmazhpRk8yU2J5eUp6eGt4clRpVkNZX3RWQ3lseWljOEhwd0JlR0Zhbm41WVFORkxhTXpULVpnQ2JPQUlPNWpCUzBTT2pU?oc=5",
-          "publishedAt": "2026-11-30T11:06:00.000Z",
-          "publisherUrl": "https://finance.ifeng.com/",
-          "publisherName": "凤凰网财经",
           "official": false,
           "verification": "检索发现"
         },
@@ -294,7 +285,7 @@
       "query": "深圳机器人年度评选",
       "calendar": "founder",
       "award": "sra",
-      "checkedAt": "2026-12-11T02:14:00.187Z",
+      "checkedAt": "2026-12-14T03:35:29.437Z",
       "status": "complete",
       "results": [],
       "providers": [
@@ -312,7 +303,7 @@
       "query": "中国40位40岁以下的商界精英",
       "calendar": "founder",
       "award": "fortune",
-      "checkedAt": "2026-12-11T02:14:00.187Z",
+      "checkedAt": "2026-12-14T03:35:29.437Z",
       "status": "complete",
       "results": [
         {
@@ -343,7 +334,7 @@
       "query": "全球青年领军者计划",
       "calendar": "founder",
       "award": "wic-youth",
-      "checkedAt": "2026-12-11T02:14:01.911Z",
+      "checkedAt": "2026-12-14T03:35:30.980Z",
       "status": "complete",
       "results": [
         {
